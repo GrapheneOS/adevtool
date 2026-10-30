@@ -1,7 +1,0 @@
-canonical_name: "etl_ls"
-version: 79000000001
-configs {
-}
-last_updated {
-  seconds: 1762942285
-}

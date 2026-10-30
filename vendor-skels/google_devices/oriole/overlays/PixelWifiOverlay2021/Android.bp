@@ -1,1 +1,0 @@
-runtime_resource_overlay { name: "PixelWifiOverlay2021", product_specific: true, }
