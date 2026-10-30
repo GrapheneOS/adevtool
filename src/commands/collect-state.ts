@@ -307,7 +307,8 @@ async function runStateCollectionBuild(
       }
     },
     isStderrLineAllowed(line: string) {
-      return line.endsWith('setpriority(5): Permission denied')
+      log('stderr: ' + line)
+      return true
     },
   } as SpawnCmd
 

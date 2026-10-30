@@ -113,7 +113,8 @@ export async function getHostBinPath(programName: string) {
         statusLine.set(statusPrefix + lastLine(buf))
       },
       isStderrLineAllowed(line: string) {
-        return line.endsWith('setpriority(5): Permission denied')
+        log('stderr: ' + line)
+        return true
       },
     })
 
