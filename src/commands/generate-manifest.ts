@@ -41,6 +41,7 @@ interface XmlElement {
 export class GenerateManifest extends Command {
   static flags = {
     config: Flags.file({ default: path.join(OS_CHECKOUT_DIR, '.repo/manifests/config.yml') }),
+    srcManifest: Flags.file(),
     addFork: Flags.string({ multiple: true }),
     delFork: Flags.string({ multiple: true }),
     // must be set when addFork/delFork are used
@@ -54,23 +55,27 @@ export class GenerateManifest extends Command {
 
     let config = await parseConfig(flags.config)
 
-    let tmpDir = await fs.mkdtemp('aosp-manifest')
     let manifestStr: string
-    try {
-      let out = await spawnAsync('git', [
-        '-C',
-        tmpDir,
-        'clone',
-        '--branch', // accepts tags as well
-        config.aosp_revision,
-        '--depth=1',
-        '--quiet',
-        'https://android.googlesource.com/platform/manifest',
-      ])
-      assert(out.length === 0)
-      manifestStr = await readFile(path.join(tmpDir, 'manifest/default.xml'))
-    } finally {
-      await fs.rm(tmpDir, { recursive: true })
+    if (flags.srcManifest !== undefined) {
+      manifestStr = await readFile(flags.srcManifest)
+    } else {
+      let tmpDir = await fs.mkdtemp('aosp-manifest')
+      try {
+        let out = await spawnAsync('git', [
+          '-C',
+          tmpDir,
+          'clone',
+          '--branch', // accepts tags as well
+          config.aosp_revision,
+          '--depth=1',
+          '--quiet',
+          'https://android.googlesource.com/platform/manifest',
+        ])
+        assert(out.length === 0)
+        manifestStr = await readFile(path.join(tmpDir, 'manifest/default.xml'))
+      } finally {
+        await fs.rm(tmpDir, { recursive: true })
+      }
     }
 
     let cloneDepth1AospRepos = new Set(config.clone_depth_1_aosp_repos)
