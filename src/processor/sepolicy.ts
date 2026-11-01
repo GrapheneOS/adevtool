@@ -71,6 +71,10 @@ export async function processSepolicy(
   let definedAttrs = new Set<string>(customState.sepolicy[Partition.System].typeAttrNames)
   let definedTypes = new Set<string>()
 
+  // Suffix of versioned platform types in vendor policy, e.g. "_202604"
+  let versionedTypeSuffix = '_' + (await readPlatSepolicyVersion(pathResolver))
+  let stockPublicPolicy = await loadStockPublicPolicy(pathResolver, versionedTypeSuffix)
+
   for (let part of EXT_SYS_PARTITIONS) {
     let selinuxDir = getSelinuxDir(part, pathResolver)
     let exclusions = getPartSepolicy(deviceConfig.sepolicy_exclusions, part)
@@ -166,24 +170,26 @@ export async function processSepolicy(
       let parsedCil = await parseCilFile(selinuxDir, part)
       let customTypeAttrs = customSepolicy.types
       let typeLines: string[] = []
-      let privateTypeAttributeLines: string[] = []
+      let privateTypeLines: string[] = []
+      let hasPublicPolicy = sepolicyPubDirPath !== null
+      let isPublicType = (type: string) => !hasPublicPolicy || stockPublicPolicy.types.has(type)
+      let isPublicAttr = (attr: string) => !hasPublicPolicy || stockPublicPolicy.attrNames.has(attr)
+      let isPublicTypeAttr = (type: string, attr: string) =>
+        !hasPublicPolicy || (stockPublicPolicy.typeAttrs.get(type)?.has(attr) ?? false)
+      let linesFor = (isPublic: boolean) => (isPublic ? typeLines : privateTypeLines)
+      let declareAttr = (attr: string) => {
+        if (!definedAttrs.has(attr)) {
+          linesFor(isPublicAttr(attr)).push('attribute ' + attr + ';')
+          definedAttrs.add(attr)
+        }
+      }
       for (let e of customSepolicy.typeAttrNames) {
         definedAttrs.add(e)
       }
-      let typeSuffix: string | null = null
-      if (part === Partition.Vendor) {
-        let version = await readFile(path.join(selinuxDir, 'plat_sepolicy_vers.txt'))
-        assert(version.endsWith('\n'), version)
-        version = version.slice(0, -1)
-        assert(!version.includes('\n'), version)
-        typeSuffix = '_' + version
-      }
+      let typeSuffix = part === Partition.Vendor ? versionedTypeSuffix : null
       for (let [type, attrs] of Object.entries(parsedCil.typeAttrs)) {
         for (let attr of attrs) {
-          if (!definedAttrs.has(attr)) {
-            typeLines.push('attribute ' + attr + ';')
-            definedAttrs.add(attr)
-          }
+          declareAttr(attr)
         }
         let customAttrs = customTypeAttrs[type]
         let typeStr = type
@@ -213,31 +219,35 @@ export async function processSepolicy(
           ) {
             continue
           }
-          typeLines.push('type ' + typeStr + (attrs.length > 0 ? ', ' + attrs.join(', ') : '') + ';')
+          if (isPublicType(typeStr)) {
+            let publicAttrs = attrs.filter(attr => isPublicTypeAttr(typeStr, attr))
+            typeLines.push(typeDeclLine(typeStr, publicAttrs))
+            for (let attr of attrs) {
+              if (!publicAttrs.includes(attr)) {
+                privateTypeLines.push(typeAttributeLine(typeStr, attr))
+              }
+            }
+          } else {
+            privateTypeLines.push(typeDeclLine(typeStr, attrs))
+          }
           definedTypes.add(typeStr)
           for (let attr of attrs) {
             attrsSet.add(attr)
           }
         } else {
+          let isPlatformType = customState.sepolicy[Partition.System].types[typeStr] !== undefined
           for (let attr of attrs) {
             if (attrsSet.has(attr)) {
               continue
             }
             attrsSet.add(attr)
-            let line = 'typeattribute ' + typeStr + ' ' + attr + ';'
-            if (sepolicyPubDirPath !== null && customState.sepolicy[Partition.System].types[typeStr] !== undefined) {
-              privateTypeAttributeLines.push(line)
-            } else {
-              typeLines.push(line)
-            }
+            let isPublic = !hasPublicPolicy || (!isPlatformType && isPublicTypeAttr(typeStr, attr))
+            linesFor(isPublic).push(typeAttributeLine(typeStr, attr))
           }
         }
       }
       for (let attr of parsedCil.typeAttrNames) {
-        if (!definedAttrs.has(attr)) {
-          typeLines.push('attribute ' + attr + ';')
-          definedAttrs.add(attr)
-        }
+        declareAttr(attr)
       }
       let cilLines = renameBaseTypeattrs(part, parsedCil)
 
@@ -255,10 +265,11 @@ export async function processSepolicy(
           })(),
         )
       }
-      if (privateTypeAttributeLines.length > 0) {
+      if (privateTypeLines.length > 0) {
+        assert(sepolicyPubDirPath !== null)
         writes.push(
           (async () => {
-            await mkdirAndWriteFile(sepolicyDirPath, 'typeattributes.te', privateTypeAttributeLines.join('\n'))
+            await mkdirAndWriteFile(sepolicyDirPath, 'types.te', privateTypeLines.join('\n'))
             writtenAny = true
           })(),
         )
@@ -274,15 +285,10 @@ export async function processSepolicy(
           })(),
         )
         if (part === Partition.Vendor) {
-          let version = await readFile(path.join(selinuxDir, 'plat_sepolicy_vers.txt'))
-          assert(version.endsWith('\n'), version)
-          version = version.slice(0, -1)
-          assert(!version.includes('\n'), version)
-          let typeSuffix = '_' + version
           let allExpr = (await parseCil(part, filteredCilLines)).allExprs
           let mapper = (token: string) => {
-            if (token.endsWith(typeSuffix)) {
-              return token.slice(0, -typeSuffix.length)
+            if (token.endsWith(versionedTypeSuffix)) {
+              return token.slice(0, -versionedTypeSuffix.length)
             }
             return token
           }
@@ -434,6 +440,7 @@ async function parseCil(partition: Partition, cil: string[]) {
         assert(expr.length === 3)
         continue
       case 'neverallow':
+      case 'neverallowx':
       case 'expandtypeattribute':
         continue
       default:
@@ -464,6 +471,54 @@ async function parseCil(partition: Partition, cil: string[]) {
 
 function getSelinuxDir(part: Partition, pathResolver: PathResolver) {
   return pathResolver.resolve(part, 'etc/selinux')
+}
+
+async function readPlatSepolicyVersion(pathResolver: PathResolver) {
+  let version = await readFile(path.join(getSelinuxDir(Partition.Vendor, pathResolver), 'plat_sepolicy_vers.txt'))
+  assert(version.endsWith('\n'), version)
+  version = version.slice(0, -1)
+  assert(!version.includes('\n'), version)
+  return version
+}
+
+// Public policy of the stock OS that is exported to the vendor policy, i.e. the combined platform, system_ext and
+// product public policy. Based on the versioned public policy (vendor/etc/selinux/plat_pub_versioned.cil)
+interface StockPublicPolicy {
+  // unversioned names of public types
+  types: Set<string>
+  attrNames: Set<string>
+  // unversioned public type name -> type attributes that are assigned to it by the public policy
+  typeAttrs: Map<string, Set<string>>
+}
+
+async function loadStockPublicPolicy(pathResolver: PathResolver, versionedTypeSuffix: string) {
+  let filePath = path.join(getSelinuxDir(Partition.Vendor, pathResolver), 'plat_pub_versioned.cil')
+  let parsedCil = await parseCil(Partition.Vendor, (await readFile(filePath)).split('\n'))
+  let res: StockPublicPolicy = {
+    types: new Set<string>(),
+    attrNames: new Set<string>(parsedCil.typeAttrNames.filter(name => !name.endsWith(versionedTypeSuffix))),
+    typeAttrs: new Map<string, Set<string>>(),
+  }
+  for (let [type, attrs] of Object.entries(parsedCil.typeAttrs)) {
+    if (type.endsWith(versionedTypeSuffix)) {
+      // versioned type in an attribute set, e.g. (typeattributeset domain (... foo_202604 ...))
+      let unversionedType = type.slice(0, -versionedTypeSuffix.length)
+      res.typeAttrs.set(unversionedType, new Set(attrs.filter(attr => !attr.endsWith(versionedTypeSuffix))))
+    } else if (attrs.includes(type + versionedTypeSuffix)) {
+      // versioned type declaration, e.g. (typeattributeset foo_202604 (foo))
+      res.types.add(type)
+    }
+  }
+  assert(res.types.size > 0, filePath)
+  return res
+}
+
+function typeDeclLine(type: string, attrs: string[]) {
+  return 'type ' + type + (attrs.length > 0 ? ', ' + attrs.join(', ') : '') + ';'
+}
+
+function typeAttributeLine(type: string, attr: string) {
+  return 'typeattribute ' + type + ' ' + attr + ';'
 }
 
 export async function loadSepolicy(pathResolver: PathResolver) {
