@@ -24,7 +24,7 @@ import { PseudoPath } from '../blobs/file-list'
 import { copyKernel } from '../blobs/kernel'
 import { processOverlays } from '../blobs/overlays2'
 import { BUILD_VERSION_SDK_PROP, loadPartitionProps } from '../blobs/props'
-import { BuildSystemPackages } from '../build/make'
+import { BuildSystemPackages, getFrameworkResStableIdsPath } from '../build/make'
 import {
   DEVICE_CONFIGS_FLAG_WITH_BUILD_ID,
   DeviceBuildId,
@@ -36,6 +36,7 @@ import {
   CARRIER_SETTINGS_DIR,
   CARRIER_SETTINGS_FACTORY_PATH,
   COLLECTED_SYSTEM_STATE_DIR,
+  getHostBinPath,
   OS_CHECKOUT_DIR,
   VENDOR_MODULE_SKELS_DIR,
   VENDOR_MODULE_SPECS_DIR,
@@ -59,6 +60,7 @@ import { processSystemServerClassPaths } from '../processor/classpath'
 import { processSepolicy } from '../processor/sepolicy'
 import { processSysconfig } from '../processor/sysconfig'
 import { processVintf } from '../processor/vintf'
+import { dumpResourceIds } from '../util/aapt2'
 import { gitDiff } from '../util/cli'
 import { mapGet } from '../util/data'
 import {
@@ -81,6 +83,13 @@ async function doDevice(
   verbose: boolean,
 ) {
   let kernelCopy = copyKernel(pathResolver, dirs)
+
+  // framework-res is built with --stable-ids to make its resource IDs match the stock OS ones
+  let frameworkResStableIds = dumpResourceIds(
+    await getHostBinPath('aapt2'),
+    pathResolver.resolve(Partition.System, 'framework/framework-res.apk'),
+    getFrameworkResStableIdsPath(dirs),
+  )
 
   // customSrc can point to a (directory containing) system state JSON
   let customState = await loadCustomState(config, customSrc)
@@ -163,7 +172,12 @@ async function doDevice(
     customState,
   )
 
-  await Promise.all([writeEnvsetupCommands(config, dirs), writeReadme(config, dirs, propResults), kernelCopy])
+  await Promise.all([
+    writeEnvsetupCommands(config, dirs),
+    writeReadme(config, dirs, propResults),
+    kernelCopy,
+    frameworkResStableIds,
+  ])
 }
 
 export default class GenerateFull extends Command {

@@ -219,6 +219,10 @@ PRODUCT_MANUFACTURER := ${mapGet(productProps, 'ro.product.product.manufacturer'
     blocks.push(`$(call soong_config_set,bootanimation_zip,canvas_size,${canvasSize})`)
   }
 
+  if (customState !== null) {
+    blocks.push(`$(call soong_config_set,framework_res,stable_ids,${getFrameworkResStableIdsPath(dirs)})`)
+  }
+
   let propConfigs: string[] = []
 
   let attestationProps = ['brand', 'device', 'manufacturer', 'model', 'name']
@@ -573,4 +577,8 @@ export async function genProductsMakefile(productName: string, dirs: VendorDirec
 
 function makeKvLine(k: string, v: string) {
   return `${k} := ${v}`
+}
+
+export function getFrameworkResStableIdsPath(dirs: VendorDirectories) {
+  return path.join(dirs.out, 'framework-res-stable-ids.txt')
 }
