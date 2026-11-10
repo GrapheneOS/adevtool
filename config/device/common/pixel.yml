@@ -37,3 +37,10 @@ filters:
     match:
       - vbmeta_system
       - vbmeta_vendor
+
+# Variables for GrapheneOS script/generate-release.sh and script/generate-delta.sh
+generate_release_env:
+  AVB_ALGORITHM: SHA256_RSA4096
+  DISABLE_DPM: true
+  DISABLE_UART: true
+  GSCFIRMWARESRC: dauntless # Titan M2 codename

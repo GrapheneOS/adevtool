@@ -12,6 +12,8 @@ export interface VendorDirectories {
   firmware: string
 }
 
+export const GENERATE_RELEASE_ENV_FILE_NAME = 'env-for-generate-release.sh'
+
 export async function createVendorDirs(vendor: string, device: string) {
   let root = process.env['ADEVTOOL_VENDOR_DIR_ROOT'] ?? 'vendor'
   let out = path.join(root, vendor, device)

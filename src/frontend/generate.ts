@@ -1,10 +1,11 @@
+import assert from 'assert'
 import { promises as fs } from 'fs'
 import path from 'path'
 
-import { VendorDirectories } from '../blobs/build'
+import { GENERATE_RELEASE_ENV_FILE_NAME, VendorDirectories } from '../blobs/build'
 import { ApkSigningMode, BlobEntry, blobNeedsSoong } from '../blobs/entry'
 import { listPart, PartPath, PseudoPath } from '../blobs/file-list'
-import { loadPartitionProps, PartitionProps } from '../blobs/props'
+import { BASEBAND_VERSION_PROP, BOOTLOADER_VERSION_PROP, loadPartitionProps, PartitionProps } from '../blobs/props'
 import {
   blobToFileCopy,
   BuildSystemPackages,
@@ -22,7 +23,7 @@ import {
   SPECIAL_FILE_EXTENSIONS,
   TYPE_SHARED_LIBRARY,
 } from '../build/soong'
-import { DeviceConfig, getExcludedPackages } from '../config/device'
+import { DeviceConfig, GenerateReleaseEnvValue, getExcludedPackages } from '../config/device'
 import { Filters, filterValue } from '../config/filters'
 import { getHostBinPath } from '../config/paths'
 import { parseSystemState, SystemState } from '../config/system-state'
@@ -393,6 +394,7 @@ export async function generateBuildFiles(
   let copyFiles: string[] = []
   let symlinks: Symlink[] = []
   let namedModules = new Map<string, SoongModule>()
+  let apexNames = new Set<string>()
 
   // Conflict resolution: all candidate modules with the same name, plus counters
   let conflictModules = new Map<string, SoongModule[]>()
@@ -410,6 +412,11 @@ export async function generateBuildFiles(
     for (let entry of entries) {
       let relPath = entry.partPath.relPath
       if (!relPath.endsWith('.so')) {
+        if (relPath.endsWith('.apex')) {
+          let apexName = path.basename(entry.partPath.relPath)
+          assert(!apexNames.has(apexName), apexName)
+          apexNames.add(apexName)
+        }
         continue
       }
 
@@ -558,6 +565,9 @@ export async function generateBuildFiles(
   }
 
   writes.push(genModulesMakefile(config, symlinks, fwPaths, dirs))
+  if (fwPaths !== null) {
+    writes.push(writeGenerateReleaseEnv(config, dirs, propResults, Array.from(apexNames)))
+  }
   writes.push(genBoardMakefile(config, sepolicyDirs, propResults, fwPaths, dirs, pathResolver, customState === null))
 
   writes.push(
@@ -596,4 +606,42 @@ export async function writeEnvsetupCommands(config: DeviceConfig, dirs: VendorDi
   cmds.push('')
 
   await fs.writeFile(path.join(dirs.out, 'cmds-for-envsetup.sh'), cmds.join('\n'))
+}
+
+export async function writeGenerateReleaseEnv(
+  config: DeviceConfig,
+  dirs: VendorDirectories,
+  propResults: PropResults,
+  stockApexes: string[],
+) {
+  let stockProps = propResults.stockProps
+  let env = new Map<string, GenerateReleaseEnvValue>(Object.entries(config.generate_release_env))
+
+  let vendorProps = mapGet(stockProps, Partition.Vendor)
+  env.set('BOOTLOADER', mapGet(vendorProps, BOOTLOADER_VERSION_PROP).toLowerCase())
+  let basebandVersion = vendorProps.get(BASEBAND_VERSION_PROP)
+  if (basebandVersion !== undefined) {
+    env.set('RADIO', basebandVersion.toLowerCase())
+  }
+
+  // Stock OS APEXes are signed with the same keys as APEXes that are built from source
+  for (let apex of stockApexes) {
+    assert(/^[A-Za-z0-9_.-]+\.apex$/.test(apex), apex)
+  }
+  env.set('STOCK_APEXES', stockApexes.toSorted().join(' '))
+
+  let cmds: string[] = []
+
+  for (let name of Array.from(env.keys()).sort()) {
+    let value = env.get(name)
+    if (value === null) {
+      cmds.push(`unset ${name}`)
+    } else {
+      let quoted = "'" + String(value).replaceAll("'", "'\\''") + "'"
+      cmds.push(`export ${name}=${quoted}`)
+    }
+  }
+  cmds.push('')
+
+  await fs.writeFile(path.join(dirs.out, GENERATE_RELEASE_ENV_FILE_NAME), cmds.join('\n'))
 }

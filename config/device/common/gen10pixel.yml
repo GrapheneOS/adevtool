@@ -3,3 +3,7 @@ includes:
 
 device:
   platform: laguna
+
+generate_release_env:
+  FASTBOOT_MAX_DOWNLOAD_SIZE: '0x10000000'
+  OTA_ARGS: --disable_ublk

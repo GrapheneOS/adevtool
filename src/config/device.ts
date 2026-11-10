@@ -131,11 +131,18 @@ export interface DeviceConfig {
   // Additional AOSP packages to include in PRODUCT_PACKAGES.
   extra_packages: string[]
 
+  // Variables for script/generate-release.sh and script/generate-delta.sh.
+  // Value of null unsets the variable that was set by an included config.
+  // Variables in AUTO_GENERATE_RELEASE_ENV_VARS are set automatically.
+  generate_release_env: { [name: string]: GenerateReleaseEnvValue }
+
   apk_map: { [apk_path: string]: ApkMapping }
   apex_map: { [apex_path: string]: ApexMapping }
   unique_base_apks: string[]
   unique_base_apexes: string[]
 }
+
+export type GenerateReleaseEnvValue = string | boolean | null
 
 export interface ApkMapping {
   stock_os_path: string
@@ -286,6 +293,8 @@ const DEFAULT_CONFIG_BASE = {
 
   extra_packages: [],
 
+  generate_release_env: {},
+
   apk_map: {},
   apex_map: {},
   unique_base_apks: [],
@@ -382,10 +391,25 @@ export async function loadDeviceConfigs(strings: string[], buildIdOverride?: str
         `${key}: backport_dirs.product includes etc/CarrierSettings but device.backport_build_id is missing`,
       )
     }
+    checkGenerateReleaseEnv(config)
     map.set(key, config)
   }
 
   return Array.from(map.values())
+}
+
+const AUTO_GENERATE_RELEASE_ENV_VARS = new Set(['BOOTLOADER', 'RADIO', 'STOCK_APEXES'])
+
+function checkGenerateReleaseEnv(config: DeviceConfig) {
+  for (let [name, value] of Object.entries(config.generate_release_env)) {
+    assert(/^[A-Za-z_][A-Za-z0-9_]*$/.test(name), name)
+    assert(!AUTO_GENERATE_RELEASE_ENV_VARS.has(name), name)
+    assert(
+      value === null || typeof value === 'string' || typeof value === 'boolean',
+      `expected string, boolean or null value, got ${JSON.stringify(value)}` +
+        (typeof value === 'number' ? ' (numbers have to be quoted)' : ''),
+    )
+  }
 }
 
 async function loadAndMergeDeviceConfig(configPath: string) {

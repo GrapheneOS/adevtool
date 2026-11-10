@@ -3,3 +3,7 @@ includes:
 
 device:
   platform: zumapro
+
+generate_release_env:
+  DISABLE_FIPS: true
+  FASTBOOT_MAX_DOWNLOAD_SIZE: '0xf900000'

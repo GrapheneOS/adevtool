@@ -1,7 +1,7 @@
 import assert from 'assert'
 import { promises as fs } from 'fs'
 import path, { basename, dirname } from 'path'
-import { getVersionCheckFilePath, VendorDirectories } from '../blobs/build'
+import { GENERATE_RELEASE_ENV_FILE_NAME, getVersionCheckFilePath, VendorDirectories } from '../blobs/build'
 import { BlobEntry } from '../blobs/entry'
 import { PartPath } from '../blobs/file-list'
 import { KERNEL_DIR_RELATIVE_PATH } from '../blobs/kernel'
@@ -533,7 +533,10 @@ export async function genBoardMakefile(
     let androidInfo = generateAndroidInfo(config.device.name, propResults.stockProps)
     let androidInfoPath = path.join(dirs.firmware, 'android-info.txt')
     await fs.writeFile(androidInfoPath, androidInfo)
-    blocks.push(makeKvLine('TARGET_BOARD_INFO_FILE', androidInfoPath))
+    addBlock(blocks, [
+      makeKvLine('TARGET_BOARD_INFO_FILE', androidInfoPath),
+      makeKvLine('TARGET_GENERATE_RELEASE_ENV_FILE', path.join(dirs.out, GENERATE_RELEASE_ENV_FILE_NAME)),
+    ])
   }
 
   if (sepolicyDirs !== null) {
