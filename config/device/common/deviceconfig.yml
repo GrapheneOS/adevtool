@@ -1,1 +1,10 @@
-deviceconfig: {}
+deviceconfig:
+  device_personalization_services:
+    # Pixel Health reads these flags for its thermometer features. The server returns them only
+    # for devices with the temperature sensor.
+    version_apk: '{product,system_ext}/{app,priv-app}/DevicePersonalization*/*.apk'
+    flags:
+      com.google.android.apps.pixel.health:
+        - Thermometer__bts_enabled
+        - Thermometer__bts_enabled_countries
+        - Thermometer__otsv2_enabled
