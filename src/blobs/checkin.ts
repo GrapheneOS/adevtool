@@ -615,7 +615,7 @@ function isIncludedImageApkPath(f: { partition: Partition; relPath: string }): b
   return !isFrameworkResourceApk(f)
 }
 
-async function iterImageApkPaths(resolver: PathResolver): Promise<string[]> {
+export async function iterImageApkPaths(resolver: PathResolver): Promise<string[]> {
   let out: string[] = []
   for (let partition of ALL_SYS_PARTITIONS) {
     let files = await listPart(partition, resolver)

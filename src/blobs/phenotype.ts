@@ -112,12 +112,7 @@ export function buildPhenotypeRequest(
   return Buffer.from(GetExperimentsAndConfigsRequest.encode(request).finish())
 }
 
-export async function preparePhenotypeRequest(
-  deviceName: string,
-  build: string | undefined,
-  registrations: AppRegistration | AppRegistration[],
-  locale: PhenotypeLocale = {},
-) {
+export async function loadPhenotypeDevice(deviceName: string, build: string | undefined) {
   let devices = await loadDeviceConfigs([deviceName])
   if (devices.length !== 1) {
     throw new Error('-d must select exactly one device')
@@ -130,6 +125,16 @@ export async function preparePhenotypeRequest(
     throw new Error(`${device.device.name}: factory image for ${buildId} was not prepared`)
   }
   let props = await loadPartitionProps(new PathResolver(image.unpackedFactoryImageDir))
+  return { device, imageDir: image.unpackedFactoryImageDir, props }
+}
+
+export async function preparePhenotypeRequest(
+  deviceName: string,
+  build: string | undefined,
+  registrations: AppRegistration | AppRegistration[],
+  locale: PhenotypeLocale = {},
+) {
+  let { device, props } = await loadPhenotypeDevice(deviceName, build)
   return { device, request: buildPhenotypeRequest(props, device.device.name, registrations, locale) }
 }
 
