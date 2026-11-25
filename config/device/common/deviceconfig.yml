@@ -8,3 +8,13 @@ deviceconfig:
         - Thermometer__bts_enabled
         - Thermometer__bts_enabled_countries
         - Thermometer__otsv2_enabled
+  display_manager:
+    # PixelDisplayService and HbmSVManager read this namespace. SmallAreaDetectionController
+    # in system_server reads this flag, which replaces the config_smallAreaDetectionAllowlist
+    # resource supplied by Pixel device overlays.
+    # The factory images lack com.android.refreshratecontrol, the version package of this
+    # namespace.
+    version_apk: null
+    flags:
+      global:
+        - small_area_detection_allowlist
