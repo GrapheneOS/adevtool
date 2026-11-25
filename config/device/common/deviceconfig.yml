@@ -18,3 +18,20 @@ deviceconfig:
     flags:
       global:
         - small_area_detection_allowlist
+  netd_native:
+    # libnetd_resolv in netd reads these DeviceConfig values through system properties. Their
+    # defaults are compiled into the resolver and have no device resource overlay.
+    # doh_session_resumption and doh_early_data are left out on purpose. They let DNS over HTTP/3
+    # use QUIC 0-RTT, which is not forward secret and can be replayed.
+    flags:
+      global:
+        # Do the DNS over TLS connect and handshake on the connection's own thread, so that a
+        # query does not block on them.
+        - dot_async_handshake
+        # Time limit for the DNS over TLS connect and handshake. The default is 127 seconds.
+        - dot_connect_timeout_ms
+        # How many times a DNS over TLS query is sent before it is abandoned. The default is 3.
+        - dot_maxtries
+        # Keep listening on the sockets of nameservers that were already tried, so that a late
+        # UDP reply is still used.
+        - keep_listening_udp
