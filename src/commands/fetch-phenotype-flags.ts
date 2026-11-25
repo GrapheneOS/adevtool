@@ -16,13 +16,14 @@ export default class FetchPhenotypeFlags extends Command {
     buildId: Flags.string({ char: 'b', description: 'factory image build ID (default: current device build)' }),
     apk: Flags.file({
       exists: true,
-      description: 'app base APK providing registration metadata (default: namespace only)',
+      description: 'app base APK providing registration metadata for each namespace (default: namespace only)',
     }),
     namespace: Flags.string({
       required: true,
-      description: 'exact configuration namespace, including #Android-package when applicable',
+      multiple: true,
+      description: 'configuration namespace, including #Android-package when applicable (repeatable)',
     }),
-    flag: Flags.string({ description: 'output only this flag as a Flag textproto' }),
+    flag: Flags.string({ description: 'output only this flag as a Flag textproto (requires one namespace)' }),
     language: Flags.string({ default: 'en', description: 'request language code, e.g. en or fr (not en-US)' }),
     country: Flags.string({ default: 'US', description: 'request country code, e.g. US or CH' }),
     output: Flags.string({ char: 'o', description: 'write response, flag or request preview textproto to this file' }),
@@ -36,14 +37,22 @@ export default class FetchPhenotypeFlags extends Command {
     if (flags.dryRun && flags.rawOut !== undefined) {
       throw new Error('--rawOut does not apply to --dryRun')
     }
-    if (!flags.namespace) {
+    let namespaces = [...new Set(flags.namespace)]
+    if (namespaces.length === 0 || namespaces.some(name => !name.trim())) {
       throw new Error('A Phenotype namespace is required')
     }
-    let app =
-      flags.apk === undefined
-        ? AppRegistration.fromPartial({ configPackage: { name: flags.namespace } })
-        : await extractPhenotypeRegistration(flags.apk, flags.namespace)
-    let { request } = await preparePhenotypeRequest(flags.device, flags.buildId, app, {
+    if (flags.flag !== undefined && namespaces.length !== 1) {
+      throw new Error('--flag requires exactly one namespace')
+    }
+    let apps: AppRegistration[] = []
+    for (let name of namespaces) {
+      let app =
+        flags.apk === undefined
+          ? AppRegistration.fromPartial({ configPackage: { name } })
+          : await extractPhenotypeRegistration(flags.apk, name)
+      apps.push(app)
+    }
+    let { request } = await preparePhenotypeRequest(flags.device, flags.buildId, apps, {
       language: flags.language,
       country: flags.country,
     })
@@ -56,7 +65,7 @@ export default class FetchPhenotypeFlags extends Command {
         await fs.writeFile(flags.rawOut, response)
       }
       if (flags.flag !== undefined) {
-        let flag = getPhenotypeFlag(response, flags.namespace, flags.flag)
+        let flag = getPhenotypeFlag(response, namespaces[0], flags.flag)
         textproto = await phenotypeTextproto('decode', 'Flag', Buffer.from(Flag.encode(flag).finish()))
       } else {
         textproto = await phenotypeTextproto('decode', 'GetExperimentsAndConfigsResponse', response)

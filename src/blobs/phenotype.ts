@@ -96,15 +96,18 @@ export function buildPhenotypeClientProperties(props: PartitionProps, codename: 
 export function buildPhenotypeRequest(
   props: PartitionProps,
   codename: string,
-  app: AppRegistration,
+  registrations: AppRegistration | AppRegistration[],
   locale: PhenotypeLocale = {},
 ) {
+  let apps = Array.isArray(registrations) ? registrations : [registrations]
+  if (apps.length === 0) throw new Error('At least one Phenotype registration is required')
+  let variant = apps[0].configPackage?.variant
   let request = GetExperimentsAndConfigsRequest.fromPartial({
     clientProperties: buildPhenotypeClientProperties(props, codename, locale),
-    app: [app],
+    app: apps,
     fetchReason: FETCH_REASON,
     clientType: CLIENT_TYPE,
-    triggeringPackage: app.configPackage?.variant,
+    triggeringPackage: apps.every(app => app.configPackage?.variant === variant) ? variant : undefined,
   })
   return Buffer.from(GetExperimentsAndConfigsRequest.encode(request).finish())
 }
@@ -112,7 +115,7 @@ export function buildPhenotypeRequest(
 export async function preparePhenotypeRequest(
   deviceName: string,
   build: string | undefined,
-  app: AppRegistration,
+  registrations: AppRegistration | AppRegistration[],
   locale: PhenotypeLocale = {},
 ) {
   let devices = await loadDeviceConfigs([deviceName])
@@ -127,7 +130,7 @@ export async function preparePhenotypeRequest(
     throw new Error(`${device.device.name}: factory image for ${buildId} was not prepared`)
   }
   let props = await loadPartitionProps(new PathResolver(image.unpackedFactoryImageDir))
-  return { device, request: buildPhenotypeRequest(props, device.device.name, app, locale) }
+  return { device, request: buildPhenotypeRequest(props, device.device.name, registrations, locale) }
 }
 
 export async function fetchPhenotypeFlags(request: Buffer): Promise<Buffer> {
