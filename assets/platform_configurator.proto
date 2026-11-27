@@ -1,0 +1,26 @@
+// Value of the Phenotype flag ModuleConfig__namespace_list in the Play services config package
+// com.google.android.gms.platformconfigurator. It lists the DeviceConfig namespaces that Play
+// services fills from Phenotype. The field names come from the text description that Play services
+// 26.40 builds for a list entry.
+
+syntax = "proto2";
+
+package platform_configurator;
+
+message NamespaceList {
+  repeated Namespace namespace = 1;
+}
+
+message Namespace {
+  optional string name = 1;
+  // Play services registers the namespace with the version code of this package. If it is empty or
+  // the package is not installed, Play services uses the version of its PlatformConfigurator module.
+  optional string version_package = 2;
+  optional bool native = 3;
+  optional bool boot_commit = 4;
+  // Every entry sets this field. Play services 26.40 does not read it.
+  optional bool unknown_5 = 5;
+  optional bool boot_stable = 8;
+  // Device types that use the entry. An entry without device types applies to every device.
+  repeated int32 device_type = 9 [packed = true];
+}

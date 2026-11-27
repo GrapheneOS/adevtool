@@ -44,4 +44,5 @@ protoc --plugin=vendor/adevtool/node_modules/.bin/protoc-gen-ts_proto \
     vendor/adevtool/assets/heterodyne.proto
 
 protoc --plugin=vendor/adevtool/node_modules/.bin/protoc-gen-ts_proto --ts_proto_out vendor/adevtool/src/proto-ts \
-    vendor/adevtool/assets/emergency_number_preferences.proto
+    vendor/adevtool/assets/emergency_number_preferences.proto \
+    vendor/adevtool/assets/platform_configurator.proto

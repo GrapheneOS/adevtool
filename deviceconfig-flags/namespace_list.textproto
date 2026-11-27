@@ -1,0 +1,1204 @@
+# Value of the Play services Phenotype flag ModuleConfig__namespace_list.
+namespace {
+  name: "activity_manager_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "input_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "rollback_boot"
+  version_package: ""
+  native: false
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "runtime_native_boot"
+  version_package: "com.google.android.art"
+  native: true
+  boot_commit: true
+  unknown_5: true
+}
+namespace {
+  name: "storage_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "window_manager_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "profcollect_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "statsd_native_boot"
+  version_package: "com.google.android.os.statsd"
+  native: true
+  boot_commit: true
+  unknown_5: true
+}
+namespace {
+  name: "statsd_java_boot"
+  version_package: "com.google.android.os.statsd"
+  native: false
+  boot_commit: true
+  unknown_5: true
+}
+namespace {
+  name: "activity_manager"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "aiai_controlled_releases"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "app_compat"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "attention_manager_service"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "autofill"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "backup_service"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "bluetooth"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "car"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "configuration"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "connectivity"
+  version_package: "com.google.android.networkstack"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "connectivity_thermal_power_manager"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "content_capture"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "device_personalization_services"
+  version_package: "com.google.android.as"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "display_manager"
+  version_package: "com.android.refreshratecontrol"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "flipendo"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "game_driver"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "intelligence_bubbles"
+  version_package: "com.google.android.as"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "launcher"
+  version_package: "com.google.android.apps.nexuslauncher"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "netd_native"
+  version_package: "com.google.android.resolv"
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "notification_assistant"
+  version_package: "com.google.android.extservices"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "oslo"
+  version_package: "com.google.oslo"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "package_manager_service"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "permissions"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "privacy"
+  version_package: "com.google.android.permissioncontroller"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "rollback"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "runtime"
+  version_package: "com.google.android.art"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "runtime_native"
+  version_package: "com.google.android.art"
+  native: true
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "settings_stats"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "system_scheduler"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "systemui"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "telephony"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "textclassifier"
+  version_package: "com.google.android.extservices"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "widget"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "wifi"
+  version_package: "com.google.android.wifi"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "window_manager"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "input_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "twoshay_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "exo"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "adaptive_charging"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "wallpaper_content"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "latency_tracker"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "interaction_jank_monitor"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "statsd_native"
+  version_package: "com.google.android.os.statsd"
+  native: true
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "on_device_abuse"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "system_time"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "media_native"
+  version_package: "com.android.media"
+  native: true
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "swcodec_native"
+  version_package: "com.android.media.swcodec"
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "app_hibernation"
+  version_package: "com.google.android.permissioncontroller"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "game_overlay"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "rotation_resolver"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "statsd_java"
+  version_package: "com.google.android.os.statsd"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "appsearch"
+  version_package: "com.google.android.appsearch"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "ota"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "battery_saver"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "location"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "constrain_display_apis"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "nnapi_native"
+  version_package: "com.android.neuralnetworks"
+  native: true
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "device_idle"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "app_standby"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "odad"
+  version_package: "com.google.android.odad"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "media"
+  version_package: "com.android.media"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "app_compat_overrides"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "alarm_manager"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "jobscheduler"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "virtualization_framework_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "tare"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "tethering"
+  version_package: "com.google.android.tethering"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "lmkd_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "clipboard"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "captive_portal_login"
+  version_package: "com.google.android.captiveportallogin"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "adservices"
+  version_package: "com.google.android.adservices"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "logcat_manager"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "private_compute_services"
+  version_package: "com.google.android.as.oss"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "surface_flinger_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "mglru_native"
+  version_package: "1"
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "vcn"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "vendor_system_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "bluetooth_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "uwb"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "memory_safety_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "leaked_animator"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "wear"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "dropbox"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "vendor_system_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "arc_app_compat"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "ipsec"
+  version_package: "com.google.android.ipsec"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "sdk_sandbox"
+  version_package: "com.google.android.sdksandbox"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "system_server_watchdog"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "vpn"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "touchflow_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "device_policy_manager"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "input_method"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "remote_key_provisioning_native"
+  version_package: "rkpd"
+  native: true
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "backup_and_restore"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "nearby"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "app_cloning"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "media_better_together"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "camera_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "credential_manager"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "cellular_security"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "kiwi"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "hdmi_control"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "devicelock"
+  version_package: "com.google.android.devicelockcontroller"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "health_connect"
+  version_package: "com.google.android.healthfitness"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "companion"
+  version_package: "android.companion"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "launcher_lily"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "auto_pin_confirmation"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "shared"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "shared_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "shared_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+}
+namespace {
+  name: "tv_hdr_output_control"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "haptics"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "biometrics"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "wearable_sensing"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "accessibility"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "remote_auth"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "text"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "low_power_standby"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "on_device_personalization"
+  version_package: "com.google.android.ondevicepersonalization"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "health_fitness"
+  version_package: "com.google.android.healthfitness"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "edgetpu_native"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "wear_connectivity"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "mediaprovider"
+  version_package: "com.google.android.mediaprovider"
+  native: false
+  boot_commit: false
+  unknown_5: true
+}
+namespace {
+  name: "aicore"
+  version_package: "com.google.android.aicore"
+  native: false
+  boot_commit: false
+  unknown_5: false
+}
+namespace {
+  name: "pdf_viewer"
+  version_package: "com.google.android.mediaprovider"
+  native: false
+  boot_commit: false
+  unknown_5: false
+  boot_stable: true
+}
+namespace {
+  name: "profiling"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "astrea_controlled_releases"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "growth"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "multiuser"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "xr_app_compat_overrides"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "tethering_boot"
+  version_package: "com.google.android.tethering"
+  native: false
+  boot_commit: true
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "audioproxy"
+  version_package: "com.google.android.audioproxy"
+  native: false
+  boot_commit: false
+  unknown_5: false
+  boot_stable: true
+}
+namespace {
+  name: "thread_network"
+  version_package: "com.google.android.tethering"
+  native: true
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "security"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+  boot_stable: true
+}
+namespace {
+  name: "com_android_healthfitness"
+  version_package: "com.google.android.healthfitness"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_mediaprovider"
+  version_package: "com.google.android.mediaprovider"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "pixel_pearl"
+  version_package: "com.google.android.apps.pixel.psi"
+  native: false
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "com_android_networkstack"
+  version_package: "com.google.android.networkstack"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_tethering"
+  version_package: "com.google.android.tethering"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_captiveportallogin"
+  version_package: "com.google.android.captiveportallogin"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "network_security"
+  version_package: "com.google.android.tethering"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "computer_control"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "com_android_resolv"
+  version_package: "com.google.android.resolv"
+  native: true
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_sdkext"
+  version_package: "com.google.android.sdkext"
+  native: true
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_extservices"
+  version_package: "com.google.android.extservices"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "pixel_faceauth"
+  version_package: ""
+  native: true
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "safetycore"
+  version_package: "com.google.android.apps.safetycore"
+  native: false
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "com_android_crashrecovery"
+  version_package: "com.google.android.crashrecovery"
+  native: true
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_profiling"
+  version_package: "com.google.android.profiling"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_bt"
+  version_package: "com.google.android.bt"
+  native: true
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_nfcservices"
+  version_package: "com.google.android.nfcservices"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "memory_management_native_boot"
+  version_package: ""
+  native: true
+  boot_commit: true
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "com_android_webapp"
+  version_package: "com.google.android.webapp"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_telephonycore"
+  version_package: "com.google.android.telephonycore"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_uprobestats"
+  version_package: "com.google.android.uprobestats"
+  native: true
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "com_android_uwb"
+  version_package: "com.google.android.uwb"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
+namespace {
+  name: "mobserve"
+  version_package: ""
+  native: false
+  boot_commit: false
+  unknown_5: false
+  boot_stable: false
+}
+namespace {
+  name: "cellbroadcast"
+  version_package: "com.google.android.cellbroadcast"
+  native: false
+  boot_commit: false
+  unknown_5: true
+  boot_stable: false
+}
