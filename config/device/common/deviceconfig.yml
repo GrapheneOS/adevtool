@@ -35,3 +35,11 @@ deviceconfig:
         # Keep listening on the sockets of nameservers that were already tried, so that a late
         # UDP reply is still used.
         - keep_listening_udp
+  telephony:
+    flags:
+      global:
+        # Lets a dual SIM device have calls on both SIMs at the same time. With a call up on one
+        # SIM, a call on the other SIM can be answered and the first call stays up.
+        # PhoneConfigurationManager reads it and allows two active voice subscriptions when the
+        # modem reports more than one logical modem.
+        - enable_virtual_dsda
