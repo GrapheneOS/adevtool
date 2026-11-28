@@ -52,6 +52,8 @@ deviceconfig:
         # PhoneConfigurationManager reads it and allows two active voice subscriptions when the
         # modem reports more than one logical modem.
         - enable_virtual_dsda
+        # PhoneInterfaceManager reboots the modem when the user resets mobile network settings.
+        - reset_network_erase_modem_config_enabled
   tethering:
     # ConnectivityService in the Tethering module reads this flag.
     flags:
