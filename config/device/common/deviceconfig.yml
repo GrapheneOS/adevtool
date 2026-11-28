@@ -1,17 +1,13 @@
 deviceconfig:
   connectivity:
-    # NetworkMonitor in the NetworkStack module reads these flags. Each value is a NetworkStack
-    # version, and the feature is on when the installed module has at least that version.
+    # NetworkMonitor reads this flag. The feature is on when the installed NetworkStack module
+    # has at least the specified version.
     version_apk: 'system/system/priv-app/NetworkStackGoogle/NetworkStackGoogle.apk'
     flags:
       global:
         # Do private DNS resolution and probes on a background thread, in place of a blocking
         # lookup. A change of the private DNS settings then restarts the evaluation.
         - networkmonitor_async_privdns_resolution
-        # Probe a network that has not validated again as soon as it stops being suspended,
-        # without waiting for the reevaluation timer.
-        # A Phenotype experiment can return 0 or 341411030 depending on the pseudonymous cookie.
-        - reevaluate_when_resume
   device_personalization_services:
     # Pixel Health reads these flags for its thermometer features. The server returns them only
     # for devices with the temperature sensor.
@@ -57,13 +53,9 @@ deviceconfig:
         # modem reports more than one logical modem.
         - enable_virtual_dsda
   tethering:
-    # ConnectivityService and NetworkStatsService in the Tethering module read these flags.
+    # ConnectivityService in the Tethering module reads this flag.
     flags:
       global:
-        # How many times NetworkStatsService loads its stored usage history with both the faster
-        # reader and the old one to compare them. After a match it keeps the faster reader.
-        # A Phenotype experiment can return 0 or 1 depending on the pseudonymous cookie.
-        - netstats_fastdatainput_target_attempts
         # When network requests are registered, match only the new requests against the
         # networks. The value is a Tethering module version, and the feature is on when the
         # installed module has at least that version.
