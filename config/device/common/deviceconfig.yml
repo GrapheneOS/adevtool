@@ -47,6 +47,8 @@ deviceconfig:
   telephony:
     flags:
       global:
+        # Report carrier APN configuration errors, including malformed MMS server URLs.
+        - anomaly_apn_config_enabled
         # How long DataNetwork waits for the modem to finish setting up or tearing down a
         # cellular data connection before it moves to the disconnected state, in milliseconds.
         - anomaly_network_connecting_timeout
@@ -54,6 +56,9 @@ deviceconfig:
         # In Android 17 QPR2, DataConfigManager ignores this DeviceConfig key and uses
         # a fixed handover timeout.
         - anomaly_network_handover_timeout
+        # Report invalid access networks or unsupported APN types from the
+        # Qualified Networks Service.
+        - anomaly_qns_param
         # Lets a dual SIM device have calls on both SIMs at the same time. With a call up on one
         # SIM, a call on the other SIM can be answered and the first call stays up.
         # PhoneConfigurationManager reads it and allows two active voice subscriptions when the
