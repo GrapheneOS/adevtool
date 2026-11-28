@@ -16,6 +16,11 @@ import { BUILD_VERSION_SDK_PROP, getProp, PartitionProps } from './props'
 // com.google.android.platform.<namespace>.
 export const DEVICE_CONFIG_PACKAGE_PREFIX = 'com.google.android.platform.'
 
+// Google issued this cookie for a request without an account, Android ID or prior cookie.
+// Reuse its experiment assignments for DeviceConfig fetches across devices.
+export const DEVICE_CONFIG_PSEUDONYMOUS_COOKIE =
+  'CuoBCAESnAEBM9Agl7HwPkgI0FabFYJUNOBFeLwHVhzYX2aA3KiNuF3jUNCnP6gFCeyXWuLmJNmbiSNPD_AH9Zk6DC2HLFB8isOL2hu0xxbbT3Oc2VrHcoqZ8IoyRRvSMQMMou7DrizBASv-Bw7S2gh4z9BA4ooYU-Gjq0tnjF1NWAfrn5PE_CpnmluhQS23x1GmlARrrpx9LdgrdmiVOPPIZHgoATJFAXBKQs88ksYGoycBEw4zeweHeqnPQrHOg1Buq2z23QdlJGjXc5o20EuYR4O9M2AgRMRs99RkxKu0ytt6vwoKMon8OU8N'
+
 // Path patterns in an unpacked factory image.
 const PARTITIONS = '{system/system,system_ext,product,vendor}'
 const PLAY_SERVICES_PATTERNS = [
@@ -125,4 +130,13 @@ export async function getDeviceConfigRegistrations(
   }
 
   return registrations
+}
+
+/** Describe the requested DeviceConfig namespaces and the flags selected for each device snapshot. */
+export function deviceConfigExperimentNamespaces(device: DeviceConfig, namespaces: string[]) {
+  return namespaces.map(name => ({
+    packageName: DEVICE_CONFIG_PACKAGE_PREFIX + name,
+    label: name,
+    configuredFlags: Object.values(device.deviceconfig[name].flags).flat(),
+  }))
 }

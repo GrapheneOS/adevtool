@@ -1,6 +1,11 @@
 import { Command, Flags } from '@oclif/core'
 import { promises as fs } from 'fs'
-import { DEVICE_CONFIG_PACKAGE_PREFIX, getDeviceConfigRegistrations } from '../blobs/deviceconfig'
+import {
+  DEVICE_CONFIG_PACKAGE_PREFIX,
+  DEVICE_CONFIG_PSEUDONYMOUS_COOKIE,
+  deviceConfigExperimentNamespaces,
+  getDeviceConfigRegistrations,
+} from '../blobs/deviceconfig'
 import {
   buildPhenotypeRequest,
   fetchPhenotypeFlags,
@@ -9,6 +14,7 @@ import {
   phenotypeTextproto,
 } from '../blobs/phenotype'
 import { extractPhenotypeRegistration } from '../blobs/phenotype-apk'
+import { detectExperiments, PHENOTYPE_EXPERIMENT_FLAGS } from '../frontend/phenotype-experiments'
 import { AppRegistration, Flag } from '../proto-ts/vendor/adevtool/assets/heterodyne'
 import { useStderrForLogs } from '../util/log'
 
@@ -19,6 +25,7 @@ export default class FetchPhenotypeFlags extends Command {
     'flags may differ from those received by the installed app.'
 
   static flags = {
+    ...PHENOTYPE_EXPERIMENT_FLAGS,
     device: Flags.string({ char: 'd', required: true, description: 'one Device config path or name' }),
     buildId: Flags.string({ char: 'b', description: 'factory image build ID (default: current device build)' }),
     apk: Flags.file({
@@ -32,13 +39,22 @@ export default class FetchPhenotypeFlags extends Command {
     namespace: Flags.string({
       required: true,
       multiple: true,
-      description: 'Phenotype name including any #Android-package suffix, or a DeviceConfig name with --device-config (repeatable)',
+      description:
+        'Phenotype name including any #Android-package suffix, or a DeviceConfig name with --device-config (repeatable)',
     }),
-    flag: Flags.string({ description: 'output only this flag as a Flag textproto (requires one namespace)' }),
+    flag: Flags.string({
+      description: 'output one flag, or its sampled values with --detect-experiments (requires one namespace)',
+    }),
     language: Flags.string({ default: 'en', description: 'request language code, e.g. en or fr (not en-US)' }),
     country: Flags.string({ default: 'US', description: 'request country code, e.g. US or CH' }),
-    output: Flags.string({ char: 'o', description: 'write response, flag or request preview textproto to this file' }),
-    rawOut: Flags.string({ description: 'save the full raw response protobuf, regardless of --flag' }),
+    output: Flags.string({
+      char: 'o',
+      description: 'write the response, flag, request preview or experiment report to this file',
+    }),
+    rawOut: Flags.string({
+      exclusive: ['detect-experiments'],
+      description: 'save the full raw response protobuf, regardless of --flag',
+    }),
     dryRun: Flags.boolean({ default: false, description: 'print the generated request without contacting Phenotype' }),
   }
 
@@ -78,10 +94,17 @@ export default class FetchPhenotypeFlags extends Command {
     let request = buildPhenotypeRequest(props, device.device.name, apps, {
       language: flags.language,
       country: flags.country,
+      pseudonymousCookie:
+        flags['device-config'] && !flags['detect-experiments'] ? DEVICE_CONFIG_PSEUDONYMOUS_COOKIE : undefined,
     })
-    let textproto: Buffer
+    let output: Buffer | string
     if (flags.dryRun) {
-      textproto = await phenotypeTextproto('decode', 'GetExperimentsAndConfigsRequest', request)
+      output = await phenotypeTextproto('decode', 'GetExperimentsAndConfigsRequest', request)
+    } else if (flags['detect-experiments']) {
+      let packages = flags['device-config']
+        ? deviceConfigExperimentNamespaces(device, namespaces)
+        : namespaces.map(packageName => ({ packageName }))
+      output = (await detectExperiments(device.device.name, request, packages, flags)) + '\n'
     } else {
       let response = await fetchPhenotypeFlags(request)
       if (flags.rawOut !== undefined) {
@@ -90,15 +113,15 @@ export default class FetchPhenotypeFlags extends Command {
       if (flags.flag !== undefined) {
         let pkg = flags['device-config'] ? DEVICE_CONFIG_PACKAGE_PREFIX + namespaces[0] : namespaces[0]
         let flag = getPhenotypeFlag(response, pkg, flags.flag)
-        textproto = await phenotypeTextproto('decode', 'Flag', Buffer.from(Flag.encode(flag).finish()))
+        output = await phenotypeTextproto('decode', 'Flag', Buffer.from(Flag.encode(flag).finish()))
       } else {
-        textproto = await phenotypeTextproto('decode', 'GetExperimentsAndConfigsResponse', response)
+        output = await phenotypeTextproto('decode', 'GetExperimentsAndConfigsResponse', response)
       }
     }
     if (flags.output !== undefined) {
-      await fs.writeFile(flags.output, textproto)
+      await fs.writeFile(flags.output, output)
     } else {
-      process.stdout.write(textproto)
+      process.stdout.write(output)
     }
   }
 }

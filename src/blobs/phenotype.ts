@@ -35,9 +35,10 @@ const URL = 'https://www.googleapis.com/experimentsandconfigs/v1/getExperimentsA
 const GMS_VERSION_CODE = 263436035
 const CRONET_VERSION = '151.0.7922.83'
 
-interface PhenotypeLocale {
+interface PhenotypeRequestOptions {
   language?: string
   country?: string
+  pseudonymousCookie?: string
 }
 
 export async function phenotypeTextproto(
@@ -65,7 +66,11 @@ export async function parsePhenotypeApp(textproto: Buffer, configPackageName?: s
   return app
 }
 
-export function buildPhenotypeClientProperties(props: PartitionProps, codename: string, locale: PhenotypeLocale = {}) {
+export function buildPhenotypeClientProperties(
+  props: PartitionProps,
+  codename: string,
+  options: PhenotypeRequestOptions = {},
+) {
   let sdkVersion = Number(getProp(props, BUILD_VERSION_SDK_PROP))
   let fingerprint = deriveBuildFingerprint(props)
   let buildId = getProp(props, BUILD_ID_PROP)
@@ -73,6 +78,7 @@ export function buildPhenotypeClientProperties(props: PartitionProps, codename: 
     throw new Error(`${codename}: missing or invalid SDK version, build ID or fingerprint in factory image`)
   }
   return {
+    pseudonymousCookie: options.pseudonymousCookie,
     clientInfo: {
       clientType: ClientInfo_ClientType.ANDROID,
       androidClientInfo: {
@@ -82,8 +88,8 @@ export function buildPhenotypeClientProperties(props: PartitionProps, codename: 
         osBuild: buildId,
         hardware: getProp(props, HARDWARE_PROP) ?? getProp(props, BOOT_HARDWARE_PROP) ?? codename,
         device: synthRoProduct(props, 'device') ?? codename,
-        locale: locale.language ?? 'en',
-        country: locale.country ?? 'US',
+        locale: options.language ?? 'en',
+        country: options.country ?? 'US',
         manufacturer: synthRoProduct(props, 'manufacturer'),
         brand: synthRoProduct(props, 'brand'),
         board: getProp(props, 'ro.product.board'),
@@ -97,13 +103,13 @@ export function buildPhenotypeRequest(
   props: PartitionProps,
   codename: string,
   registrations: AppRegistration | AppRegistration[],
-  locale: PhenotypeLocale = {},
+  options: PhenotypeRequestOptions = {},
 ) {
   let apps = Array.isArray(registrations) ? registrations : [registrations]
   if (apps.length === 0) throw new Error('At least one Phenotype registration is required')
   let variant = apps[0].configPackage?.variant
   let request = GetExperimentsAndConfigsRequest.fromPartial({
-    clientProperties: buildPhenotypeClientProperties(props, codename, locale),
+    clientProperties: buildPhenotypeClientProperties(props, codename, options),
     app: apps,
     fetchReason: FETCH_REASON,
     clientType: CLIENT_TYPE,
@@ -132,10 +138,10 @@ export async function preparePhenotypeRequest(
   deviceName: string,
   build: string | undefined,
   registrations: AppRegistration | AppRegistration[],
-  locale: PhenotypeLocale = {},
+  options: PhenotypeRequestOptions = {},
 ) {
   let { device, props } = await loadPhenotypeDevice(deviceName, build)
-  return { device, request: buildPhenotypeRequest(props, device.device.name, registrations, locale) }
+  return { device, request: buildPhenotypeRequest(props, device.device.name, registrations, options) }
 }
 
 export async function fetchPhenotypeFlags(request: Buffer): Promise<Buffer> {
@@ -185,4 +191,58 @@ export function getPhenotypeBytesFlag(response: Buffer, packageName: string, fla
     throw new Error(`${packageName}: flag ${flagName} is not a bytes value`)
   }
   return Buffer.from(flag.bytesValue.value)
+}
+
+export type FlagValueFormatter = (value: string | boolean | number, type: FlagType) => string
+
+function formatFlagValue(flag: Flag, format: FlagValueFormatter): string {
+  switch (flag.type) {
+    case FlagType.LONG:
+      if (flag.longValue !== undefined) return format(flag.longValue, flag.type)
+      break
+    case FlagType.BOOL:
+      if (flag.boolValue !== undefined) return format(flag.boolValue, flag.type)
+      break
+    case FlagType.STRING:
+      if (flag.stringValue !== undefined) return format(flag.stringValue, flag.type)
+      break
+    case FlagType.DOUBLE:
+      if (flag.doubleValue !== undefined) return format(flag.doubleValue, flag.type)
+      break
+    case FlagType.BYTES:
+      if (flag.bytesValue?.value !== undefined) {
+        // Play services uses standard Base64 without padding for DeviceConfig byte values.
+        return format(Buffer.from(flag.bytesValue.value).toString('base64').replace(/=+$/, ''), flag.type)
+      }
+  }
+  throw new Error(`Invalid Phenotype value for ${flag.name} (type ${flag.type})`)
+}
+
+/**
+ * Read the typed values of one Phenotype package. The optional selection limits which flags
+ * are formatted. A flag appearing in several flag sets must have the same formatted value in each.
+ */
+export function readPhenotypeFlagValues(
+  response: GetExperimentsAndConfigsResponse,
+  configPackageName: string,
+  format: FlagValueFormatter,
+  selection?: Set<string>,
+) {
+  let packages = response.packageResult.filter(p => p.packageRef?.name === configPackageName)
+  if (packages.length !== 1 || packages[0].namedFlagSet.length !== 0) {
+    throw new Error(`${configPackageName}: expected one package with typed flag sets`)
+  }
+
+  let values = new Map<string, string>()
+  for (let flag of packages[0].flagSet.flatMap(set => set.flag)) {
+    if (flag.name === undefined) throw new Error(`${configPackageName}: missing flag name`)
+    if (selection && !selection.has(flag.name)) continue
+    let value = formatFlagValue(flag, format)
+    // The server can return a flag in several flag sets. They have to agree.
+    if (values.has(flag.name) && values.get(flag.name) !== value) {
+      throw new Error(`${configPackageName}: conflicting values for ${flag.name}`)
+    }
+    values.set(flag.name, value)
+  }
+  return values
 }
