@@ -44,6 +44,12 @@ deviceconfig:
         # Keep listening on the sockets of nameservers that were already tried, so that a late
         # UDP reply is still used.
         - keep_listening_udp
+  privacy:
+    version_apk: 'unpacked_apexes/system/system/apex/com.google.android.permission.*/priv-app/GooglePermissionController*/*.apk'
+    flags:
+      global:
+        # Minimum delay before Safety Center can notify about issues such as a missing screen lock.
+        - safety_center_notifications_min_delay
   telephony:
     flags:
       global:
