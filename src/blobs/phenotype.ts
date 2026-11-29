@@ -94,6 +94,8 @@ export function buildPhenotypeClientProperties(
         brand: synthRoProduct(props, 'brand'),
         board: getProp(props, 'ro.product.board'),
         fingerprint,
+        // Without a client version, Phenotype can omit flags, e.g. some DeviceConfig flags.
+        gmsVersionCode: GMS_VERSION_CODE,
       },
     },
   }

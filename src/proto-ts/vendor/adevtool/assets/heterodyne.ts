@@ -703,6 +703,7 @@ export interface AndroidClientInfo {
   board?: string | undefined;
   radioVersion?: string | undefined;
   fingerprint?: string | undefined;
+  gmsVersionCode?: number | undefined;
   _unknownFields?: { [key: number]: Uint8Array[] } | undefined;
 }
 
@@ -3323,6 +3324,7 @@ function createBaseAndroidClientInfo(): AndroidClientInfo {
     board: undefined,
     radioVersion: undefined,
     fingerprint: undefined,
+    gmsVersionCode: undefined,
     _unknownFields: {},
   };
 }
@@ -3370,6 +3372,9 @@ export const AndroidClientInfo: MessageFns<AndroidClientInfo> = {
     }
     if (message.fingerprint !== undefined) {
       writer.uint32(138).string(message.fingerprint);
+    }
+    if (message.gmsVersionCode !== undefined) {
+      writer.uint32(152).int32(message.gmsVersionCode);
     }
     if (message._unknownFields !== undefined) {
       for (const [key, values] of globalThis.Object.entries(message._unknownFields)) {
@@ -3501,6 +3506,14 @@ export const AndroidClientInfo: MessageFns<AndroidClientInfo> = {
           message.fingerprint = reader.string();
           continue;
         }
+        case 19: {
+          if (tag !== 152) {
+            break;
+          }
+
+          message.gmsVersionCode = reader.int32();
+          continue;
+        }
       }
       if ((tag & 7) === 4 || tag === 0) {
         break;
@@ -3550,6 +3563,11 @@ export const AndroidClientInfo: MessageFns<AndroidClientInfo> = {
         ? globalThis.String(object.radio_version)
         : undefined,
       fingerprint: isSet(object.fingerprint) ? globalThis.String(object.fingerprint) : undefined,
+      gmsVersionCode: isSet(object.gmsVersionCode)
+        ? globalThis.Number(object.gmsVersionCode)
+        : isSet(object.gms_version_code)
+        ? globalThis.Number(object.gms_version_code)
+        : undefined,
     };
   },
 
@@ -3597,6 +3615,9 @@ export const AndroidClientInfo: MessageFns<AndroidClientInfo> = {
     if (message.fingerprint !== undefined) {
       obj.fingerprint = message.fingerprint;
     }
+    if (message.gmsVersionCode !== undefined) {
+      obj.gmsVersionCode = Math.round(message.gmsVersionCode);
+    }
     return obj;
   },
 
@@ -3619,6 +3640,7 @@ export const AndroidClientInfo: MessageFns<AndroidClientInfo> = {
     message.board = object.board ?? undefined;
     message.radioVersion = object.radioVersion ?? undefined;
     message.fingerprint = object.fingerprint ?? undefined;
+    message.gmsVersionCode = object.gmsVersionCode ?? undefined;
     return message;
   },
 };
