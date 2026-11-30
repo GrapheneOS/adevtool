@@ -1,4 +1,16 @@
 deviceconfig:
+  activity_manager:
+    # CachedAppOptimizer uses the delay and memory thresholds to decide when to write a
+    # process's zram pages to backing storage after compaction. ActivityManager caps the
+    # process's OOM adjustment after writeback.
+    flags:
+      global:
+        - zram_writeback_dmabuf_mem_threshold_kb
+        - zram_writeback_enabled
+        - zram_writeback_gpu_mem_threshold_kb
+        - zram_writeback_oom_adj
+        - zram_writeback_threshold_kb
+        - zram_writeback_wait_seconds
   connectivity:
     # NetworkMonitor reads this flag. The feature is on when the installed NetworkStack module
     # has at least the specified version.
