@@ -12,8 +12,7 @@ import { BlobEntry } from './entry'
 export async function copyBlobs(
   entries: Iterable<BlobEntry>,
   pathResolver: PathResolver,
-  destDirLocalNamespace: string,
-  destDirRootNamespace: string,
+  destDir: string,
   device: string,
   pixelModemCarrierInfoOverrides: PixelModemCarrierInfoOverride[],
 ) {
@@ -55,7 +54,6 @@ export async function copyBlobs(
       patched = await maybePatch(entry, srcPath, device)
     }
 
-    let destDir = entry.useRootSoongNamespace === true ? destDirRootNamespace : destDirLocalNamespace
     let outPath = path.join(destDir, entry.partPath.asPseudoPath())
     await fs.mkdir(path.dirname(outPath), { recursive: true })
 
@@ -75,11 +73,7 @@ export async function copyBlobs(
 // Only supports the Pixel modem cfg.db schema, not arbitrary vendor carrier databases.
 // Extending this to update existing rows needs extra care: MCC/MNC is not unique, and multiple
 // rows can have different SIM matching rules whose wildcard fields must not be overwritten blindly.
-async function patchPixelModemCarrierInfo(
-  dbPath: string,
-  device: string,
-  overrides: PixelModemCarrierInfoOverride[],
-) {
+async function patchPixelModemCarrierInfo(dbPath: string, device: string, overrides: PixelModemCarrierInfoOverride[]) {
   let origMode = (await fs.stat(dbPath)).mode
   await fs.chmod(dbPath, 0o600)
   let sqlite3 = await getHostBinPath('sqlite3')

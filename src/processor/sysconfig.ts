@@ -298,7 +298,7 @@ export async function processSysconfig(
     }
   }
   if (soongModules.length > 0) {
-    let file = serializeBlueprint({ namespace: true, modules: soongModules })
+    let file = serializeBlueprint({ modules: soongModules })
     await fs.writeFile(path.join(rootOutDir, 'Android.bp'), file)
   }
   return moduleNames

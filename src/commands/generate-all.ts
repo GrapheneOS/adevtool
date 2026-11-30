@@ -4,12 +4,7 @@ import { CopyOptions, promises as fs } from 'fs'
 import path from 'path'
 
 import assert from 'assert'
-import {
-  createVendorDirs,
-  PROPRIETARY_DIR_IN_ROOT_SOONG_NAMESPACE,
-  VendorDirectories,
-  writeVersionCheckFile,
-} from '../blobs/build'
+import { createVendorDirs, VendorDirectories, writeVersionCheckFile } from '../blobs/build'
 import {
   decodeCarrierConfigs,
   downloadAllConfigs,
@@ -129,15 +124,13 @@ async function doDevice(
   if (verbose) log('Marking apps as presigned')
   let updatePresignedPromise = updatePresigned(entries, pathResolver, sdkVersion)
 
-  // modifies entries array, needs await
-  let systemServerCpJars = await processSystemServerClassPaths(entries, pathResolver, customState)
+  let systemServerCpJars = await processSystemServerClassPaths(pathResolver, customState)
 
   if (verbose) log('Copying blobs')
   let copyBlobsPromise = copyBlobs(
     entries,
     pathResolver,
     dirs.proprietary,
-    path.join(dirs.out, PROPRIETARY_DIR_IN_ROOT_SOONG_NAMESPACE),
     config.device.name,
     config.pixel_modem_carrier_info_overrides,
   )

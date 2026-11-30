@@ -1,7 +1,7 @@
 import { promises as fs } from 'fs'
 import path from 'path'
 
-import { PROPRIETARY_DIR_IN_ROOT_SOONG_NAMESPACE, VendorDirectories } from '../blobs/build'
+import { VendorDirectories } from '../blobs/build'
 import { ApkSigningMode, BlobEntry, blobNeedsSoong } from '../blobs/entry'
 import { listPart, PartPath, PseudoPath } from '../blobs/file-list'
 import { loadPartitionProps, PartitionProps } from '../blobs/props'
@@ -392,9 +392,7 @@ export async function generateBuildFiles(
   // Create Soong modules, Make rules, and symlink modules
   let copyFiles: string[] = []
   let symlinks: Symlink[] = []
-  let allNamedModules = new Map<string, SoongModule>()
-  let localNamespaceModules: SoongModule[] = []
-  let rootNamespaceModules: SoongModule[] = []
+  let namedModules = new Map<string, SoongModule>()
 
   // Conflict resolution: all candidate modules with the same name, plus counters
   let conflictModules = new Map<string, SoongModule[]>()
@@ -469,7 +467,7 @@ export async function generateBuildFiles(
       // If already exists: skip if it's the other arch variant of a library in
       // the same partition AND has the same name (incl. ext), otherwise rename the
       // module to avoid conflict
-      if (allNamedModules.has(name)) {
+      if (namedModules.has(name)) {
         for (let conflictModule of conflictModules.get(name)!) {
           if (
             conflictModule._type == TYPE_SHARED_LIBRARY &&
@@ -503,12 +501,7 @@ export async function generateBuildFiles(
         entrySrcPaths,
         dexOnlyLibraries,
       )
-      allNamedModules.set(resolvedName, module)
-      if (entry.useRootSoongNamespace === true) {
-        rootNamespaceModules.push(module)
-      } else {
-        localNamespaceModules.push(module)
-      }
+      namedModules.set(resolvedName, module)
 
       // Save all conflicting modules for conflict resolution
       if (conflictModules.get(name)?.push(module) === undefined) {
@@ -524,10 +517,6 @@ export async function generateBuildFiles(
   }
 
   let gservicesFlags = await generateGservicesFlags(config, dirs.out)
-  let extraSoongNamespaces: string[] = []
-  if (gservicesFlags.soongNamespace !== undefined) {
-    extraSoongNamespaces.push(gservicesFlags.soongNamespace)
-  }
 
   let packages: BuildSystemPackages[] = []
   packages.push(...buildPkgs)
@@ -537,7 +526,7 @@ export async function generateBuildFiles(
       names: gservicesFlags.packageNames,
     })
   }
-  packages.push({ type: 'file-based packages', names: Array.from(allNamedModules.keys()).sort() })
+  packages.push({ type: 'file-based packages', names: Array.from(namedModules.keys()).sort() })
   if (config.extra_packages.length > 0) {
     packages.push({ type: 'extra packages', names: config.extra_packages })
   }
@@ -548,24 +537,21 @@ export async function generateBuildFiles(
 
   let writes: Promise<void>[] = []
 
-  if (localNamespaceModules.length > 0) {
+  writes.push(
+    fs.writeFile(
+      path.join(dirs.out, 'Android.bp'),
+      serializeBlueprint({
+        namespace: true,
+      }),
+    ),
+  )
+
+  if (namedModules.size > 0) {
     writes.push(
       fs.writeFile(
         path.join(dirs.proprietary, 'Android.bp'),
         serializeBlueprint({
-          namespace: true,
-          modules: localNamespaceModules,
-        }),
-      ),
-    )
-  }
-
-  if (rootNamespaceModules.length > 0) {
-    writes.push(
-      fs.writeFile(
-        path.join(dirs.out, PROPRIETARY_DIR_IN_ROOT_SOONG_NAMESPACE, 'Android.bp'),
-        serializeBlueprint({
-          modules: rootNamespaceModules,
+          modules: Array.from(namedModules.values()),
         }),
       ),
     )
@@ -585,7 +571,6 @@ export async function generateBuildFiles(
       dirs,
       pathResolver,
       customState,
-      extraSoongNamespaces,
     ),
   )
 

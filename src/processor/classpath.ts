@@ -1,6 +1,5 @@
 import assert from 'assert'
 import { promises as fs } from 'fs'
-import { BlobEntry } from '../blobs/entry'
 import { SystemState } from '../config/system-state'
 import { Classpath, ExportedClasspathsJars } from '../proto-ts/packages/modules/common/proto/classpaths'
 import { Partition, PathResolver } from '../util/partitions'
@@ -10,27 +9,11 @@ export interface SystemServerClasspathJar {
   makefileName: string
 }
 
-export async function processSystemServerClassPaths(
-  blobEntries: BlobEntry[],
-  pathResolver: PathResolver,
-  customState: SystemState,
-) {
+export async function processSystemServerClassPaths(pathResolver: PathResolver, customState: SystemState) {
   let presentPaths = new Set(customState.systemServerClassPaths)
   return (await loadSystemServerClassPaths2(pathResolver))
     .filter(jar => !presentPaths.has(jar.makefileName))
     .map(jar => {
-      if (jar.type === Classpath.SYSTEMSERVERCLASSPATH) {
-        let relPath = jar.relPath
-        let foundBlob = false
-        for (let entry of blobEntries) {
-          if (entry.partPath.relPath === relPath && entry.partPath.partition == jar.partition) {
-            entry.useRootSoongNamespace = true
-            foundBlob = true
-            break
-          }
-        }
-        assert(foundBlob, jar.makefileName)
-      }
       let makefileArrayName: string
       if (jar.type === Classpath.SYSTEMSERVERCLASSPATH) {
         makefileArrayName = 'PRODUCT_SYSTEM_SERVER_JARS'

@@ -21,7 +21,6 @@ interface FlagSet {
 }
 
 export interface GservicesFlagsResult {
-  soongNamespace: string | undefined
   packageNames: string[]
 }
 
@@ -42,22 +41,21 @@ export async function generateGservicesFlagsFromDir(
 
   let flagSets = await loadFlagSets(sourceDir)
   if (flagSets.length === 0) {
-    return { soongNamespace: undefined, packageNames: [] }
+    return { packageNames: [] }
   }
 
   let outputFlagSets = getOutputFlagSets(flagSets)
   if (outputFlagSets.length === 0) {
-    return { soongNamespace: undefined, packageNames: [] }
+    return { packageNames: [] }
   }
 
   let modules: SoongModule[] = []
   for (let flagSet of outputFlagSets) {
     modules.push(await writeFlagSet(outputDir, flagSet))
   }
-  await fs.writeFile(path.join(outputDir, 'Android.bp'), serializeBlueprint({ namespace: true, modules }))
+  await fs.writeFile(path.join(outputDir, 'Android.bp'), serializeBlueprint({ modules }))
 
   return {
-    soongNamespace: outputDir,
     packageNames: modules.map(module => module.name!),
   }
 }
