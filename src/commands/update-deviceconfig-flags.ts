@@ -40,7 +40,7 @@ const snapshotValue: FlagValueFormatter = value => {
   return JSON.stringify(String(value))
 }
 
-/** Returns the contents of a snapshot file, a JSON object with the named flags of one config package. */
+/** Returns a JSON snapshot if the response contains any of the selected flags. */
 function buildSnapshot(response: GetExperimentsAndConfigsResponse, namespace: string, flagNames: string[]) {
   let values = readPhenotypeFlagValues(
     response,
@@ -48,8 +48,8 @@ function buildSnapshot(response: GetExperimentsAndConfigsResponse, namespace: st
     snapshotValue,
     new Set(flagNames),
   )
+  if (values.size === 0) return undefined
   // Assemble from JSON text to preserve the number representation. Sort keys for stable output.
-  if (values.size === 0) return '{}\n'
   let rows = [...values.keys()].sort().map(key => `  ${JSON.stringify(key)}: ${values.get(key)}`)
   return '{\n' + rows.join(',\n') + '\n}\n'
 }
@@ -153,6 +153,7 @@ export default class UpdateDeviceconfigFlags extends Command {
       for (let [namespace, entry] of Object.entries(config.deviceconfig)) {
         for (let [scope, flagNames] of Object.entries(entry.flags)) {
           let contents = buildSnapshot(response, namespace, flagNames)
+          if (contents === undefined) continue
           let file = namespace + '.json'
           await mkdirAndWriteFile(path.join(staged, scope), file, contents)
           outputs.push(path.join(outputDir, scope, file))

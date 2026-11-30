@@ -375,6 +375,32 @@ export async function loadDeviceConfigs2(flags: DeviceConfigFlags) {
   return await loadDeviceConfigs(flags.devices, flags.buildId)
 }
 
+const DEVICE_CONFIG_NAMESPACE_PATTERN = /^\w[\w.-]*$/
+const PACKAGE_NAME_PATTERN = /^\w+(\.\w+)+$/
+
+function validateDeviceConfigNamespaces(config: DeviceConfig) {
+  let { name } = config.device
+  for (let [namespace, entry] of Object.entries(config.deviceconfig)) {
+    assert(DEVICE_CONFIG_NAMESPACE_PATTERN.test(namespace), `${name}: invalid DeviceConfig namespace ${namespace}`)
+    assert(entry.flags, `${name}: no DeviceConfig flags for ${namespace}`)
+    for (let [scope, flags] of Object.entries(entry.flags)) {
+      assert(
+        scope === DEVICE_CONFIG_GLOBAL_SCOPE || PACKAGE_NAME_PATTERN.test(scope),
+        `${name}: invalid DeviceConfig scope ${scope} for ${namespace}`,
+      )
+      assert(
+        Array.isArray(flags) && flags.every(flag => typeof flag === 'string'),
+        `${name}: invalid DeviceConfig flags for ${namespace}`,
+      )
+    }
+    // A null version_apk sends no version, so a version package would have no effect.
+    assert(
+      entry.version_package === undefined || entry.version_apk !== null,
+      `${name}: ${namespace} sets version_package with a null version_apk`,
+    )
+  }
+}
+
 // Each string should refer to a Device or DeviceList config.
 // There's two supported string formats: config path and config name from config dir (without .yml suffix),
 // i.e. path/to/device_name.yml and device_name
@@ -398,25 +424,7 @@ export async function loadDeviceConfigs(strings: string[], buildIdOverride?: str
 
   for await (let config of promises) {
     let key = config.device.name
-    for (let [namespace, entry] of Object.entries(config.deviceconfig)) {
-      assert(/^[a-zA-Z0-9_][a-zA-Z0-9_.-]*$/.test(namespace), `${key}: invalid DeviceConfig namespace ${namespace}`)
-      assert(entry.flags, `${key}: no DeviceConfig flags for ${namespace}`)
-      for (let [scope, flags] of Object.entries(entry.flags)) {
-        assert(
-          scope === DEVICE_CONFIG_GLOBAL_SCOPE || /^[a-zA-Z0-9_]+(?:\.[a-zA-Z0-9_]+)+$/.test(scope),
-          `${key}: invalid DeviceConfig scope ${scope} for ${namespace}`,
-        )
-        assert(
-          Array.isArray(flags) && flags.every(flag => typeof flag === 'string'),
-          `${key}: invalid DeviceConfig flags for ${namespace}`,
-        )
-      }
-      // A null version_apk sends no version, so a version package would have no effect.
-      assert(
-        entry.version_package === undefined || entry.version_apk !== null,
-        `${key}: ${namespace} sets version_package with a null version_apk`,
-      )
-    }
+    validateDeviceConfigNamespaces(config)
     if (map.get(key) !== undefined) {
       console.warn(`loadDeviceConfigs: more than one config was passed for ${key}, only the last one will be used`)
     }

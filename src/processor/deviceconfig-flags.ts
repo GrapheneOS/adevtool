@@ -20,9 +20,14 @@ export async function generateDeviceConfigFlags(config: DeviceConfig, vendorDir:
       // A device that has no snapshot for this entry gets no module for it.
       if (!(await isFile(source))) continue
 
+      // Older snapshots contain an empty object when none of the selected flags were returned.
+      let contents = await fs.readFile(source, 'utf8')
+      let flags = JSON.parse(contents)
+      if (Object.keys(flags).length === 0) continue
+
       let output = path.join(outputDir, snapshot)
       await fs.mkdir(path.dirname(output), { recursive: true })
-      await fs.copyFile(source, output)
+      await fs.writeFile(output, contents)
 
       modules.push({
         _type: 'prebuilt_etc',
