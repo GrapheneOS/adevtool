@@ -59,6 +59,7 @@ sysprop_inclusions:
   - bluetooth.profile.pbap.server.enabled = true
   - bluetooth.profile.sap.server.enabled = false
   - bluetooth.profile.sap.server.enabled = true
+  - bluetooth.profile.tmap.broadcast_media_receiver.enabled = true
   - bluetooth.profile.vap.server.enabled = true
   - bluetooth.profile.vcp.controller.enabled = false
   - bluetooth.profile.vcp.controller.enabled = true
@@ -77,6 +78,7 @@ sysprop_inclusions:
   - dalvik.vm.heaptargetutilization = 0.5
   - debug.bugle.enable_emergency_satellite_messaging
   - debug.c2.use_dmabufheaps = 1
+  - debug.hwc.disable_uncomp_rot_yuv = true
   - debug.hwc.m2m_cfg = single_layer:true,gca_only:true,tile:false
   - debug.hwc.m2m_cfg = single_layer:true,gca_only:true,tile:false,buffer_prealloc:true
   - debug.hwc.winupdate = 1
@@ -91,8 +93,10 @@ sysprop_inclusions:
   - debug.sf.disable_transparent_region_hint = true
   - debug.sf.early.app.duration = 16600000
   - debug.sf.early.sf.duration = 16600000
+  - debug.sf.early.sf.duration.experimental = 11600000
   - debug.sf.earlyGl.app.duration = 16600000
   - debug.sf.earlyGl.sf.duration = 16600000
+  - debug.sf.earlyGl.sf.duration.experimental = 11600000
   - debug.sf.enable_adpf_cpu_hint = true
   - debug.sf.enable_gl_backpressure = 1
   - debug.sf.enable_sdr_dimming = 1
@@ -103,6 +107,7 @@ sysprop_inclusions:
   - debug.sf.ignore_hwc_physical_display_orientation = true
   - debug.sf.late.app.duration = 16600000
   - debug.sf.late.sf.duration = 10500000
+  - debug.sf.late.sf.duration.experimental = 7500000
   - debug.sf.layer_caching_active_layer_timeout_ms = 1000
   - debug.sf.productionize_readback_screenshot = 0
   - debug.sf.productionize_readback_screenshot = 1
@@ -156,6 +161,7 @@ sysprop_inclusions:
   - mmd.zram.writeback.max_bytes_per_day = 25769803776
   - mmd.zram.writeback.max_idle_seconds = 86400
   - mmd.zram.writeback.min_idle_seconds = 0
+  - mmd.zram.writeback.partition_name = userdata_exp.zram
   - mmd.zram.writeback.use_nr_tags_prop = true
   - persist.bluetooth.a2dp_aac.vbr_supported = true
   - persist.bluetooth.a2dp_offload.cap = sbc-aac-aptx-aptxhd-ldac
@@ -167,11 +173,16 @@ sysprop_inclusions:
   - persist.bluetooth.bqr.event_mask = 94
   - persist.bluetooth.bqr.min_interval_ms = 500
   - persist.bluetooth.bqr.offload.associate_eventid = 9,17
+  - persist.bluetooth.bqr.offload.associate_eventmask = 14,15
   - persist.bluetooth.bqr.offload.associate_eventmask = 4,5
   - persist.bluetooth.bqr.offload.eventid = 3
+  - persist.bluetooth.bqr.offload.eventid = 3,4,2
   - persist.bluetooth.bqr.offload.mode = 1
+  - persist.bluetooth.bqr.offload.mode = 1,1,3
   - persist.bluetooth.bqr.offload.timeout_s = 0
+  - persist.bluetooth.bqr.offload.timeout_s = 0,0,300
   - persist.bluetooth.bqr.offload.weight = 10
+  - persist.bluetooth.bqr.offload.weight = 20,10,40
   - persist.bluetooth.bqr.vnd_quality_mask = 16
   - persist.bluetooth.bqr.vnd_trace_mask = 0
   - persist.bluetooth.extended_dump_on_fail.enabled = true
@@ -179,8 +190,6 @@ sysprop_inclusions:
   - persist.bluetooth.firmware.selection = BCM.hcd
   - persist.bluetooth.firmware.selection = BTFW.hcd
   - persist.bluetooth.leaudio.allow_list
-  - persist.bluetooth.leaudio.allow_list_extend = LinkBuds Open
-  - persist.bluetooth.leaudio.allow_list_extend = LinkBuds Open,YY3005,YY3006,SM-R640
   - persist.bluetooth.leaudio.allow_list_extend = LinkBuds Open,YY3005,YY3006,SM-R640,890101-0100,895491-0100
   - persist.bluetooth.leaudio.allow_list_extend = LinkBuds Open,YY3005,YY3006,SM-R640,R4,R5,890101-0100,895491-0100
   - persist.bluetooth.leaudio.notify.idle.during.call = true
@@ -516,6 +525,7 @@ sysprop_inclusions:
   - ro.support_hide_display_cutout = true
   - ro.support_one_handed_mode = false
   - ro.support_one_handed_mode = true
+  - ro.surface_flinger.allow_external_formats_in_precompilation = true
   - ro.surface_flinger.display_primary_blue
   - ro.surface_flinger.display_primary_green
   - ro.surface_flinger.display_primary_red
@@ -529,7 +539,9 @@ sysprop_inclusions:
   - ro.surface_flinger.max_frame_buffer_acquired_buffers = 3
   - ro.surface_flinger.primary_display_orientation = ORIENTATION_0
   - ro.surface_flinger.prime_shader_cache.ultrahdr = 1
+  - ro.surface_flinger.prime_shader_cache.ultrahdr = true
   - ro.surface_flinger.protected_contents = true
+  - ro.surface_flinger.renderengine_graphite_vulkan = true
   - ro.surface_flinger.resync_on_tx_timeout = 750000000
   - ro.surface_flinger.set_display_power_timer_ms = 1000
   - ro.surface_flinger.set_idle_timer_ms = 0
@@ -567,10 +579,12 @@ sysprop_inclusions:
   - ro.vendor.display.enable_screen_context_telemetry.global = true
   - ro.vendor.display.enable_screen_context_telemetry.local
   - ro.vendor.display.enable_screen_context_telemetry.local = true
+  - ro.vendor.display.fault_handling_supported = true
   - ro.vendor.display.g2d_devfreq.name = g2d_clamp
   - ro.vendor.display.g2d_fabric_devfreq.name = fabdisp_clamp
   - ro.vendor.display.g2d_fabric_devfreq.name = fabmed_freq
   - ro.vendor.display.gmc_devfreq.name = gmc_clamp
+  - ro.vendor.display.onmode.min_dpu_clock = 214
   - ro.vendor.display.primarydisplay_dpu_path = sswrp_dpu@ec00000/efd8000.dsi2host
   - ro.vendor.display.primarydisplay_dpu_path = sswrp_dpu@f400000/f7d8000.dsi2host
   - ro.vendor.display.primarydisplay_dpu_path = sswrp_dpu@f400000/f7f8000.dsi2host
@@ -629,6 +643,7 @@ sysprop_inclusions:
   - ro.vendor.primarydisplay.xrr.prox_mode = 120@120
   - ro.vendor.primarydisplay.xrr.version
   - ro.vendor.primarydisplay.xrr.version = 2.1
+  - ro.vendor.primarydisplay.xrr.vrr.expected_present.headsup_ns = 30000000
   - ro.vendor.primarydisplay.xrr.vrr.expected_present.timeout_ns = 500000000
   - ro.vendor.primarydisplay.xrr.vrr_expected_present.headsup_ns = 30000000
   - ro.vendor.primarydisplay.xrr.vrr_expected_present.timeout_ns = 100000000
@@ -654,6 +669,7 @@ sysprop_inclusions:
   - ro.vendor.secondarydisplay.xrr.vrr_expected_present.timeout_ns = 500000000
   - ro.vendor.sjtag_ap_is_unlocked
   - ro.vendor.sjtag_gsa_is_unlocked
+  - ro.vendor.storage.super_partition_warn_limit = 9274654720
   - ro.vendor.sys.
   - ro.vendor.sys.modem.
   - ro.vendor.sys.modem.logging.loc = /data/vendor/slog

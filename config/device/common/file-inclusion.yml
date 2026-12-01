@@ -87,15 +87,7 @@ filters:
       - recovery/system/lib64/libprotobuf-cpp-lite-6.33.5-absl20260526.so
       - recovery/system/lib64/librecovery_ui_ext.so
       - recovery/system/lib64/libtrusty.so
-      - system_ext/etc/adaptivehaptics.protolog.pb
-      - system_ext/lib64/vendor.google.whitechapel.audio.extension-V10-ndk.so
       - system/etc/angle/feature_config_vk.binarypb
-      - system/lib64/android.hardware.audio.common-V6-ndk.so
-      - system/lib64/android.hardware.audio.core-V5-ndk.so
-      - system/lib64/android.hardware.audio.core.sounddose-V5-ndk.so
-      - system/lib64/android.hardware.audio.effect-V5-ndk.so
-      - system/lib64/android.media.audio.common.types-V6-ndk.so
-      - system/lib64/android.media.audio.eraser.types-V3-ndk.so
       - system/lib64/liblmkd_flags_c.so
       - system/lib64/libstatslog_gpustats.so
       - system/lib64/libstatslog_inputflinger.so
@@ -117,6 +109,7 @@ filters:
       - system_ext/bin/mosey_server
       - system_ext/bin/sconed
       - system_ext/bin/userdata_alias_remove
+      - system_ext/etc/adaptivehaptics.protolog.pb
       - system_ext/etc/init/android.hidl.allocator@1.0-service.rc
       - system_ext/etc/init/init.gs_watchdogd.rc
       - system_ext/etc/init/init.pms.rc
@@ -133,6 +126,7 @@ filters:
       - system_ext/framework/com.google.android.camera.extensions.jar
       - system_ext/framework/com.google.android.camerax.extensions.jar
       - system_ext/framework/com.google.android.modem.pms.lib.jar
+      - system_ext/framework/com.google.android.moseylib.jar
       - system_ext/framework/com.google.input.gia.giaservicemanager.jar
       - system_ext/framework/com.google.pixel.camera.connectivity.jar
       - system_ext/framework/com.google.pixel.camera.services.cameraidremapper.jar
@@ -140,6 +134,7 @@ filters:
       - system_ext/framework/comet-services.jar
       - system_ext/framework/felix-services.jar
       - system_ext/framework/google-ril.jar
+      - system_ext/framework/intelligent_camera_manager.jar
       - system_ext/framework/laguna-plugin-provider.jar
       - system_ext/framework/malibu-plugin-provider.jar
       - system_ext/framework/oemrilhook.jar
@@ -165,6 +160,7 @@ filters:
       - system_ext/lib64/libpowerstatshaldataprovider.so
       - system_ext/lib64/libtrm.so
       - system_ext/lib64/vendor.google.whitechapel.audio.audioext@4.0.so
+      - system_ext/lib64/vendor.google.whitechapel.audio.extension-V10-ndk.so
       - system_ext/lib64/vendor.google.whitechapel.audio.extension-V5-ndk.so
       - system_ext/lib64/vendor.google.whitechapel.audio.extension-V6-ndk.so
       - system_ext/lib64/vendor.google.whitechapel.audio.extension-V7-ndk.so
@@ -213,12 +209,13 @@ filters:
       - system_ext/priv-app/HbmSVManager/lib/arm64/libhbmsvmanager_jni.so
       - system_ext/priv-app/PixelDisplayService/lib/arm64/libpixeldisplaymanager_jni.so
       - system_ext/priv-app/PixelModemService/PixelModemService.apk
-      - vendor_ramdisk/system/bin/modprobe
       - vendor/apex/com.google.android.hardware.biometrics.fingerprint.apex
+      - vendor/apex/com.google.android.intelligentcamera.apex
       - vendor/apex/com.google.android.widevine-13130248.apex
       - vendor/apex/com.google.android.widevine-15027108-cp2a.apex
       - vendor/apex/com.google.android.widevine-15719561.apex
       - vendor/apex/com.google.muzel.hardware.threadnetwork.apex
+      - vendor/apex/com.google.pixel.audio.hal.apex
       - vendor/apex/com.google.pixel.audio.resource.apex
       - vendor/apex/com.google.pixel.camera.hal.apex
       - vendor/apex/com.google.pixel.euicc.update.apex
@@ -324,6 +321,7 @@ filters:
       - vendor/bin/hw/android.hardware.memtrack-service.pixel
       - vendor/bin/hw/android.hardware.neuralnetworks@service-darwinn-aidl
       - vendor/bin/hw/android.hardware.nfc-service.st
+      - vendor/bin/hw/android.hardware.nfc2-service.st
       - vendor/bin/hw/android.hardware.oemlock-service.citadel
       - vendor/bin/hw/android.hardware.power-service.pixel-libperfmgr
       - vendor/bin/hw/android.hardware.power.stats-service.pixel
@@ -447,6 +445,8 @@ filters:
       - vendor/bin/usf_stats
       - vendor/bin/wfc-pkt-router
       - vendor/bin/wl
+      - vendor/etc/4CS4_DEFAULT.ini
+      - vendor/etc/9YI4_DEFAULT.ini
       - vendor/etc/a2dp_audio_policy_configuration_7_0.xml
       - vendor/etc/a2dp_in_audio_policy_configuration_7_0.xml
       - vendor/etc/aidl/hfp/hfp_codec_capabilities.xml
@@ -545,6 +545,7 @@ filters:
       - vendor/etc/audio_policy_configuration_bluetooth_legacy_hal.xml
       - vendor/etc/audio_policy_configuration_le_offload_disabled.xml
       - vendor/etc/audio_policy_volumes.xml
+      - vendor/etc/avf/assignable_devices.xml
       - vendor/etc/battery_mapping.ini
       - vendor/etc/bluetooth/bluetooth_channel_sounding_calibration.json
       - vendor/etc/bluetooth/bt_vendor.conf
@@ -557,6 +558,7 @@ filters:
       - vendor/etc/BZ5_DEFAULT.ini
       - vendor/etc/BZ5_LWN.ini
       - vendor/etc/cert-chain.crt
+      - vendor/etc/CGY4_DEFAULT.ini
       - vendor/etc/chre/activity.napp_header
       - vendor/etc/chre/activity.so
       - vendor/etc/chre/aidb_recorder.napp_header
@@ -585,6 +587,8 @@ filters:
       - vendor/etc/chre/geofence.so
       - vendor/etc/chre/gesture.napp_header
       - vendor/etc/chre/gesture.so
+      - vendor/etc/chre/gesture_dram.napp_header
+      - vendor/etc/chre/gesture_dram.so
       - vendor/etc/chre/health.napp_header
       - vendor/etc/chre/health.so
       - vendor/etc/chre/hh.napp_header
@@ -762,6 +766,7 @@ filters:
       - vendor/etc/displayconfig/smoothcal_lut_data-google-fleb.txt
       - vendor/etc/displayconfig/smoothcal_lut_data-google-rgeb.txt
       - vendor/etc/displayconfig/smoothcal_lut_data-google-staea.txt
+      - vendor/etc/displaypluginconfig/brownout_mitigation_config.xml
       - vendor/etc/distonomy_s.tflite
       - vendor/etc/dma_heap.json
       - vendor/etc/docv.csv
@@ -781,6 +786,7 @@ filters:
       - vendor/etc/fstab.modem
       - vendor/etc/fstab.modem_data
       - vendor/etc/fstab.persist
+      - vendor/etc/fstab.persist.from_data
       - vendor/etc/fstab.zram.2g
       - vendor/etc/fstab.zram.3g
       - vendor/etc/fstab.zram.40p
@@ -795,6 +801,7 @@ filters:
       - vendor/etc/fstab.zumapro
       - vendor/etc/future_vt_prediction_model.tflite
       - vendor/etc/ggauge.ini
+      - vendor/etc/gia_device_configuration.pb
       - vendor/etc/gnss/bypass.bin
       - vendor/etc/gnss/ca.pem
       - vendor/etc/gnss/gnss.cer
@@ -1002,6 +1009,7 @@ filters:
       - vendor/etc/init/mtkrild.rc
       - vendor/etc/init/muxreport.rc
       - vendor/etc/init/nfc-service-default.rc
+      - vendor/etc/init/nfc2-service-default.rc
       - vendor/etc/init/nvram_daemon.rc
       - vendor/etc/init/pcie_power.rc
       - vendor/etc/init/pixel-bgtasks-experiment.rc
@@ -1087,12 +1095,14 @@ filters:
       - vendor/etc/mdl_coll_default.cfg
       - vendor/etc/mdota/custom/carrier_config_a900a-MP_260514-260515-M-15423500
       - vendor/etc/mdota/custom/carrier_config_a900a-MP_260716-260716-M-15880348
+      - vendor/etc/mdota/custom/carrier_config_a900a-QPR_261007-261007-M-16537144
       - vendor/etc/mdota/custom/mcf_file_sec.bin
       - vendor/etc/mdota/custom/MTK_COMBO_NWOTA_APAC_COMMON_SBPID_158_426_02.mcfnwota
       - vendor/etc/mdota/custom/MTK_COMBO_NWOTA_APAC_COMMON_SBPID_221__.mcfnwota
       - vendor/etc/mdota/custom/MTK_COMBO_NWOTA_ATT_SBPID_267__.mcfnwota
       - vendor/etc/mdota/custom/MTK_COMBO_NWOTA_EU_COMMON_SBPID_158_420_04.mcfnwota
       - vendor/etc/mdota/custom/MTK_COMBO_NWOTA_VZW_SBPID_446__.mcfnwota
+      - vendor/etc/mdota/custom/MTK_NWOTA_BELL_CA_PROJECT_SPECIFIC.mcfnwota
       - vendor/etc/mdota/custom/MTK_NWOTA_GENERAL.mcfnwota
       - vendor/etc/mdota/custom/MTK_NWOTA_GENERAL_001_01.mcfnwota
       - vendor/etc/mdota/custom/MTK_NWOTA_GENERAL_302.mcfnwota
@@ -1182,7 +1192,10 @@ filters:
       - vendor/etc/mdota/custom/MTK_NWOTA_SBPID_6.mcfnwota
       - vendor/etc/mdota/custom/MTK_NWOTA_SBPID_7.mcfnwota
       - vendor/etc/mdota/custom/MTK_NWOTA_SBPID_8.mcfnwota
+      - vendor/etc/mdota/custom/MTK_OPOTA_ALOSIM_GID.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_ALOSIM_SPN.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_ATT_MX.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_DISH_US_PROJECT_SPECIFIC.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_GENERAL.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_GENERAL_001_01.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_GENERAL_334.mcfopota
@@ -1194,11 +1207,14 @@ filters:
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10001.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10002.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10003.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10004.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10005.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_103.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_104.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_107.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_11.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_111.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_112.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_12.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_121.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_128.mcfopota
@@ -1211,16 +1227,19 @@ filters:
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_15.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_151.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_154.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_156.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_157.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_16.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_162.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_165.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_17.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_175.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_18.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_182.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_189.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_19.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_195.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_196.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_20.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_204.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_SBPID_206.mcfopota
@@ -1245,16 +1264,25 @@ filters:
       - vendor/etc/mdota/custom/MTK_OPOTA_TELEKOM_AIRBUS_DE.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_TELEKOM_DE.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_TELEKOM_ODIDO_NL.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_TELENOR_NAF2_NO.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_TELIA_DK.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_TELIA_NAF_NO.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_THREE_AT.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_THREE_AT_PROJECT_SPECIFIC.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_THREE_GB.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_THREE_IE.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_TMO_US_PRIVATE_NETWORK.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_TMO_US_PROJECT_SPECIFIC.mcfopota
+      - vendor/etc/mdota/custom/MTK_OPOTA_UMOBILE_MY_PROJECT_SPECIFIC.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_VODAFONE_DE.mcfopota
       - vendor/etc/mdota/custom/MTK_OPOTA_VODAFONE_GB.mcfopota
       - vendor/etc/mdota/custom/MTK_OTA.mcfota
+      - vendor/etc/mdota/custom/MTK_OTA_26_FOLD.mcfota
+      - vendor/etc/mdota/custom/MTK_OTA_26_MMW.mcfota
+      - vendor/etc/mdota/custom/MTK_OTA_26_SUB6.mcfota
       - vendor/etc/mdota/custom/MTK_OTA_Fold.mcfota
+      - vendor/etc/mdota/custom/MTK_OTA_M_27_NA.mcfota
+      - vendor/etc/mdota/custom/MTK_OTA_M_27_ROW.mcfota
       - vendor/etc/mdota/custom/MTK_OTA_MMW.mcfota
       - vendor/etc/mdota/custom/MTK_OTA_SUB6.mcfota
       - vendor/etc/media_codecs.xml
@@ -1303,8 +1331,8 @@ filters:
       - vendor/etc/modem_ml_models.conf
       - vendor/etc/modem_ml_tflite_models.conf
       - vendor/etc/modem_stat.conf
-      - vendor/etc/MT5_ATL_WDG.ini
       - vendor/etc/MT5_ATL.ini
+      - vendor/etc/MT5_ATL_WDG.ini
       - vendor/etc/MT5_DEFAULT.ini
       - vendor/etc/open_carrier_info.dat
       - vendor/etc/panel_ctrl_google-bzea_cal0.pb
@@ -1319,6 +1347,7 @@ filters:
       - vendor/etc/panel_ctrl_google-pkkda_cal0.pb
       - vendor/etc/panel_ctrl_google-rgea_cal0.pb
       - vendor/etc/pixelstats_config.json
+      - vendor/etc/PKK4_DEFAULT.ini
       - vendor/etc/pmgd/config.json
       - vendor/etc/powerhint-a0.json
       - vendor/etc/powerhint-mainline.json
@@ -1638,6 +1667,7 @@ filters:
       - vendor/firmware/rgx.sh.70.3.2448.1042
       - vendor/firmware/rgx.sh.71.2.2448.1212
       - vendor/firmware/s6e3ft0_img.bin
+      - vendor/firmware/s6e3ft0_img_vrr.bin
       - vendor/firmware/s6e3ft0_selftest_limit.csv
       - vendor/firmware/s6sy79x.bin
       - vendor/firmware/SAMSUNGKLUDG4UHGC-B0E13103.img
@@ -1669,12 +1699,16 @@ filters:
       - vendor/firmware/synaptics_4cs4.img
       - vendor/firmware/synaptics_4cs4_ba.img
       - vendor/firmware/synaptics_4cs4_bb.img
+      - vendor/firmware/synaptics_4cs4_vrr.img
+      - vendor/firmware/synaptics_4cs4_vrr_ba.img
       - vendor/firmware/synaptics_b.img
       - vendor/firmware/synaptics_bz.img
       - vendor/firmware/synaptics_c.img
       - vendor/firmware/synaptics_cgy4.img
+      - vendor/firmware/synaptics_cgy4_vrr.img
       - vendor/firmware/synaptics_mt.img
       - vendor/firmware/synaptics_pkk4.img
+      - vendor/firmware/synaptics_pkk4_vrr.img
       - vendor/firmware/ti_sp_tuning.bin
       - vendor/firmware/tismartpa_driver_tuning.bin
       - vendor/firmware/tx_mcu.signed.bin
@@ -1693,11 +1727,6 @@ filters:
       - vendor/framework/com.google.android.camera.experimental2024.jar
       - vendor/framework/com.google.android.camera.experimental2025.jar
       - vendor/framework/com.google.android.camera.experimental2026.jar
-      - vendor/lib/com.google.hardware.pixel.display-V17-ndk.so
-      - vendor/lib/com.google.hardware.pixel.display-V24-ndk.so
-      - vendor/lib/usf_sensor_hal_flags_c_lib.so
-      - vendor/lib/vendor.google.whitechapel.audio.extension-V10-ndk.so
-      - vendor/lib/vendor.google.whitechapel.audio.extension-V7-ndk.so
       - vendor/lib64/aconfig_gpu_flags_c_lib.so
       - vendor/lib64/aconfig_gpu_img_flags_c_lib.so
       - vendor/lib64/aconfig_gsc_flags_c_lib.so
@@ -1752,6 +1781,7 @@ filters:
       - vendor/lib64/android.hardware.drm.common-V1-ndk.so
       - vendor/lib64/android.hardware.dumpstate-V1-ndk.so
       - vendor/lib64/android.hardware.gnss-V3-ndk.so
+      - vendor/lib64/android.hardware.gnss-V7-ndk.so
       - vendor/lib64/android.hardware.gnss.measurement_corrections@1.0.so
       - vendor/lib64/android.hardware.gnss.measurement_corrections@1.1.so
       - vendor/lib64/android.hardware.gnss.visibility_control@1.0.so
@@ -1788,6 +1818,7 @@ filters:
       - vendor/lib64/android.hardware.input.processor-V1-ndk.so
       - vendor/lib64/android.hardware.keymaster-V4-ndk.so
       - vendor/lib64/android.hardware.light-V2-ndk.so
+      - vendor/lib64/android.hardware.light-V3-ndk.so
       - vendor/lib64/android.hardware.media.bufferpool2-V2-ndk.so
       - vendor/lib64/android.hardware.media.bufferpool@2.0.so
       - vendor/lib64/android.hardware.media.c2-V2-ndk.so
@@ -1800,6 +1831,7 @@ filters:
       - vendor/lib64/android.hardware.neuralnetworks@1.2.so
       - vendor/lib64/android.hardware.neuralnetworks@1.3.so
       - vendor/lib64/android.hardware.nfc-V1-ndk.so
+      - vendor/lib64/android.hardware.nfc-V2-ndk.so
       - vendor/lib64/android.hardware.npu-V1-ndk.so
       - vendor/lib64/android.hardware.oemlock-impl.nos.so
       - vendor/lib64/android.hardware.oemlock-V1-ndk.so
@@ -1819,18 +1851,28 @@ filters:
       - vendor/lib64/android.hardware.power@1.1.so
       - vendor/lib64/android.hardware.power@1.2.so
       - vendor/lib64/android.hardware.radio-V3-ndk.so
+      - vendor/lib64/android.hardware.radio-V5-ndk.so
       - vendor/lib64/android.hardware.radio.config-V3-ndk.so
+      - vendor/lib64/android.hardware.radio.config-V5-ndk.so
       - vendor/lib64/android.hardware.radio.config@1.0.so
       - vendor/lib64/android.hardware.radio.config@1.1.so
       - vendor/lib64/android.hardware.radio.config@1.2.so
       - vendor/lib64/android.hardware.radio.data-V3-ndk.so
+      - vendor/lib64/android.hardware.radio.data-V5-ndk.so
       - vendor/lib64/android.hardware.radio.deprecated@1.0.so
+      - vendor/lib64/android.hardware.radio.ims-V4-ndk.so
+      - vendor/lib64/android.hardware.radio.ims.media-V2-ndk.so
       - vendor/lib64/android.hardware.radio.messaging-V3-ndk.so
+      - vendor/lib64/android.hardware.radio.messaging-V5-ndk.so
       - vendor/lib64/android.hardware.radio.modem-V3-ndk.so
+      - vendor/lib64/android.hardware.radio.modem-V5-ndk.so
       - vendor/lib64/android.hardware.radio.network-V3-ndk.so
+      - vendor/lib64/android.hardware.radio.network-V5-ndk.so
       - vendor/lib64/android.hardware.radio.sap-V1-ndk.so
       - vendor/lib64/android.hardware.radio.sim-V3-ndk.so
+      - vendor/lib64/android.hardware.radio.sim-V5-ndk.so
       - vendor/lib64/android.hardware.radio.voice-V3-ndk.so
+      - vendor/lib64/android.hardware.radio.voice-V5-ndk.so
       - vendor/lib64/android.hardware.radio@1.2.so
       - vendor/lib64/android.hardware.radio@1.3.so
       - vendor/lib64/android.hardware.radio@1.4.so
@@ -1844,6 +1886,7 @@ filters:
       - vendor/lib64/android.hardware.security.keymint-impl.nos.so
       - vendor/lib64/android.hardware.security.keymint-V1-ndk.so
       - vendor/lib64/android.hardware.security.keymint-V3-ndk.so
+      - vendor/lib64/android.hardware.security.keymint-V4-ndk.so
       - vendor/lib64/android.hardware.security.keymint-V6-ndk.so
       - vendor/lib64/android.hardware.security.rkp-V3-ndk.so
       - vendor/lib64/android.hardware.security.sharedsecret-V1-ndk.so
@@ -2186,6 +2229,7 @@ filters:
       - vendor/lib64/libkeymaster_messages.so
       - vendor/lib64/libkeymaster_portable.so
       - vendor/lib64/libkeymint_support_V3.so
+      - vendor/lib64/libkeymint_support_V4.so
       - vendor/lib64/libkeystore-engine-wifi-hidl.so
       - vendor/lib64/liblazy_static.dylib.so
       - vendor/lib64/liblibc.dylib.so
@@ -2211,6 +2255,7 @@ filters:
       - vendor/lib64/libmetrics_logger.so
       - vendor/lib64/libminijail.so
       - vendor/lib64/libmipc.so
+      - vendor/lib64/libmnl.so
       - vendor/lib64/libmodem_ml_svc_proto.so
       - vendor/lib64/libmodem_svc_proto_legacy_soong.so
       - vendor/lib64/libmosey_daemon_ffi.so
@@ -2319,6 +2364,7 @@ filters:
       - vendor/lib64/libstrsim.dylib.so
       - vendor/lib64/libsueznanoappclients.so
       - vendor/lib64/libsystem_properties_bindgen_sys.dylib.so
+      - vendor/lib64/libsysutils.so
       - vendor/lib64/libtachyon_core.so
       - vendor/lib64/libtachyon_dsp_core.so
       - vendor/lib64/libthermal_tflite_wrapper.so
@@ -2354,6 +2400,7 @@ filters:
       - vendor/lib64/modem_log_dumper.so
       - vendor/lib64/modem_ml_pw_rpc_gen.so
       - vendor/lib64/modemml-tflite-service-aidl-V1-ndk.so
+      - vendor/lib64/nfc_nci.st21nfc.base.so
       - vendor/lib64/nfc_nci.st21nfc.default.so
       - vendor/lib64/nos_app_avb.so
       - vendor/lib64/nos_app_keymaster.so

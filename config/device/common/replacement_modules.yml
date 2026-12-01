@@ -8,12 +8,10 @@ replacement_module_exclusions:
   - android.frameworks.stats-V1-cpp.vendor # frameworks/hardware/interfaces/stats/aidl | vendor/lib64/android.frameworks.stats-V1-cpp.so
   - android.frameworks.stats-V1-ndk.vendor # frameworks/hardware/interfaces/stats/aidl | vendor/lib64/android.frameworks.stats-V1-ndk.so
   - android.frameworks.stats-V2-ndk.vendor # frameworks/hardware/interfaces/stats/aidl | vendor/lib64/android.frameworks.stats-V2-ndk.so
+  - android.frameworks.stats-V3-ndk.vendor # frameworks/hardware/interfaces/stats/aidl | vendor/lib64/android.frameworks.stats-V3-ndk.so
   - android.hardware.audio.common-util.vendor # hardware/interfaces/audio/common/all-versions/default | vendor/lib64/android.hardware.audio.common-util.so
   - android.hardware.audio.common-V4-ndk.vendor # hardware/interfaces/audio/aidl | vendor/lib64/android.hardware.audio.common-V4-ndk.so
   - android.hardware.audio.common-V5-ndk.vendor # hardware/interfaces/audio/aidl | vendor/lib64/android.hardware.audio.common-V5-ndk.so
-  - android.hardware.audio.common-V6-ndk
-  - android.hardware.audio.common-V6-ndk:32
-  - android.hardware.audio.common-V6-ndk:64
   - android.hardware.audio.common@2.0.vendor # hardware/interfaces/audio/common/2.0 | vendor/lib64/android.hardware.audio.common@2.0.so
   - android.hardware.audio.common@5.0.vendor # hardware/interfaces/audio/common/5.0 | vendor/lib64/android.hardware.audio.common@5.0.so
   - android.hardware.audio.common@7.0-enums.vendor # hardware/interfaces/audio/common/7.0 | vendor/lib64/android.hardware.audio.common@7.0-enums.so
@@ -23,26 +21,16 @@ replacement_module_exclusions:
   - android.hardware.audio.common@7.1-util.vendor # hardware/interfaces/audio/common/all-versions/default | vendor/lib64/android.hardware.audio.common@7.1-util.so
   - android.hardware.audio.core-V3-ndk.vendor # hardware/interfaces/audio/aidl | vendor/lib64/android.hardware.audio.core-V3-ndk.so
   - android.hardware.audio.core-V4-ndk.vendor # hardware/interfaces/audio/aidl | vendor/lib64/android.hardware.audio.core-V4-ndk.so
-  - android.hardware.audio.core-V5-ndk
-  - android.hardware.audio.core-V5-ndk:32
-  - android.hardware.audio.core-V5-ndk:64
   - android.hardware.audio.core.sounddose-V3-ndk.vendor # hardware/interfaces/audio/aidl | vendor/lib64/android.hardware.audio.core.sounddose-V3-ndk.so
   - android.hardware.audio.core.sounddose-V4-ndk.vendor # hardware/interfaces/audio/aidl | vendor/lib64/android.hardware.audio.core.sounddose-V4-ndk.so
-  - android.hardware.audio.core.sounddose-V5-ndk
-  - android.hardware.audio.core.sounddose-V5-ndk:32
-  - android.hardware.audio.core.sounddose-V5-ndk:64
   - android.hardware.audio.effect-V3-ndk.vendor # hardware/interfaces/audio/aidl | vendor/lib64/android.hardware.audio.effect-V3-ndk.so
   - android.hardware.audio.effect-V4-ndk.vendor # hardware/interfaces/audio/aidl | vendor/lib64/android.hardware.audio.effect-V4-ndk.so
-  - android.hardware.audio.effect-V5-ndk
-  - android.hardware.audio.effect-V5-ndk:32
-  - android.hardware.audio.effect-V5-ndk:64
   - android.hardware.audio.effect@7.0-impl # hardware/interfaces/audio/effect/all-versions/default | vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so
   - android.hardware.audio.effect@7.0-util.vendor # hardware/interfaces/audio/effect/all-versions/default/util | vendor/lib64/android.hardware.audio.effect@7.0-util.so
   - android.hardware.audio.effect@7.0.vendor # hardware/interfaces/audio/effect/7.0 | vendor/lib64/android.hardware.audio.effect@7.0.so
   - android.hardware.audio.low_latency.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.audio.low_latency.prebuilt.xml
   - android.hardware.audio.pro.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.audio.pro.prebuilt.xml
   - android.hardware.audio.service # hardware/interfaces/audio/common/all-versions/default/service | vendor/bin/hw/android.hardware.audio.service,vendor/etc/init/android.hardware.auc
-  - android.hardware.audio.sounddose-V5-ndk # hardware/interfaces/audio/aidl/sounddose | system/lib64/android.hardware.audio.sounddose-V5-ndk.so
   - android.hardware.audio@7.0.vendor # hardware/interfaces/audio/7.0 | vendor/lib64/android.hardware.audio@7.0.so
   - android.hardware.audio@7.1-impl # hardware/interfaces/audio/core/all-versions/default | vendor/lib64/hw/android.hardware.audio@7.1-impl.so
   - android.hardware.audio@7.1-util.vendor # hardware/interfaces/audio/core/all-versions/default/util | vendor/lib64/android.hardware.audio@7.1-util.so
@@ -51,7 +39,6 @@ replacement_module_exclusions:
   - android.hardware.biometrics.common-V3-ndk.vendor # hardware/interfaces/biometrics/common/aidl | vendor/lib64/android.hardware.biometrics.common-V3-ndk.so
   - android.hardware.biometrics.fingerprint-V3-ndk.vendor # hardware/interfaces/biometrics/fingerprint/aidl | vendor/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so
   - android.hardware.bluetooth-V1-ndk.vendor # hardware/interfaces/bluetooth/aidl | vendor/lib64/android.hardware.bluetooth-V1-ndk.so
-  - android.hardware.bluetooth.audio-impl # hardware/interfaces/bluetooth/audio/aidl/default | vendor/etc/vintf/manifest/bluetooth_audio.xml,vendor/lib64/android.hardware.bluetooth.o
   - android.hardware.bluetooth.audio-V5-ndk.vendor # hardware/interfaces/bluetooth/audio/aidl | vendor/lib64/android.hardware.bluetooth.audio-V5-ndk.so
   - android.hardware.bluetooth.audio-V6-ndk.vendor # hardware/interfaces/bluetooth/audio/aidl | vendor/lib64/android.hardware.bluetooth.audio-V6-ndk.so
   - android.hardware.bluetooth.audio@2.0.vendor # hardware/interfaces/bluetooth/audio/2.0 | vendor/lib64/android.hardware.bluetooth.audio@2.0.so
@@ -77,18 +64,16 @@ replacement_module_exclusions:
   - android.hardware.common-V2-ndk.vendor # hardware/interfaces/common/aidl | vendor/lib64/android.hardware.common-V2-ndk.so
   - android.hardware.common-V2-rust # hardware/interfaces/common/aidl | system/lib64/libandroid_hardware_common_V2.dylib.so
   - android.hardware.common.fmq-V1-ndk.vendor # hardware/interfaces/common/fmq/aidl | vendor/lib64/android.hardware.common.fmq-V1-ndk.so
-  - android.hardware.common.fmq-V1-rust # hardware/interfaces/common/fmq/aidl | system/lib64/libandroid_hardware_common_fmq_V1.dylib.so
   - android.hardware.context_hub.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.context_hub.prebuilt.xml
   - android.hardware.contexthub-V3-ndk.vendor # hardware/interfaces/contexthub/aidl | vendor/lib64/android.hardware.contexthub-V3-ndk.so
   - android.hardware.contexthub-V4-ndk.vendor # hardware/interfaces/contexthub/aidl | vendor/lib64/android.hardware.contexthub-V4-ndk.so
   - android.hardware.contexthub-V5-ndk.vendor # hardware/interfaces/contexthub/aidl | vendor/lib64/android.hardware.contexthub-V5-ndk.so
   - android.hardware.device_unique_attestation.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.device_unique_attestation.prebuilt.xml
   - android.hardware.drm-service.clearkey # frameworks/av/drm/mediadrm/plugins/clearkey/aidl | vendor/bin/hw/android.hardware.drm-service.clearkey,vendor/etc/init/android.hardware.dc
-  - android.hardware.drm-service.clearkey.xml_vintf # frameworks/av/drm/mediadrm/plugins/clearkey/aidl | vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml
   - android.hardware.drm-V1-ndk.vendor # hardware/interfaces/drm/aidl | vendor/lib64/android.hardware.drm-V1-ndk.so
   - android.hardware.drm-V2-ndk.vendor # hardware/interfaces/drm/aidl | vendor/lib64/android.hardware.drm-V2-ndk.so
   - android.hardware.drm-V3-ndk.vendor # hardware/interfaces/drm/aidl | vendor/lib64/android.hardware.drm-V3-ndk.so
-  - android.hardware.drm-V3-ndk.vendor:64
+  - android.hardware.drm-V3-ndk.vendor:64 # hardware/interfaces/drm/aidl | vendor/lib64/android.hardware.drm-V3-ndk.so
   - android.hardware.drm.common-V1-ndk.vendor # hardware/interfaces/drm/common/aidl | vendor/lib64/android.hardware.drm.common-V1-ndk.so
   - android.hardware.dumpstate-V1-ndk.vendor # hardware/interfaces/dumpstate/aidl | vendor/lib64/android.hardware.dumpstate-V1-ndk.so
   - android.hardware.fastboot-V1-ndk.recovery # hardware/interfaces/fastboot/aidl | recovery/system/lib64/android.hardware.fastboot-V1-ndk.so
@@ -117,7 +102,6 @@ replacement_module_exclusions:
   - android.hardware.graphics.common@1.2.vendor # hardware/interfaces/graphics/common/1.2 | vendor/lib64/android.hardware.graphics.common@1.2.so
   - android.hardware.graphics.composer3-V4-ndk.vendor # hardware/interfaces/graphics/composer/aidl | vendor/lib64/android.hardware.graphics.composer3-V4-ndk.so
   - android.hardware.graphics.composer3-V5-ndk.vendor # hardware/interfaces/graphics/composer/aidl | vendor/lib64/android.hardware.graphics.composer3-V5-ndk.so
-  - android.hardware.graphics.composer3-V6-ndk # hardware/interfaces/graphics/composer/aidl | system/lib64/android.hardware.graphics.composer3-V6-ndk.so
   - android.hardware.graphics.composer@2.1-resources.vendor # hardware/interfaces/graphics/composer/2.1/utils/resources | vendor/lib64/android.hardware.graphics.composer@2.1-resourco
   - android.hardware.graphics.composer@2.1.vendor # hardware/interfaces/graphics/composer/2.1 | vendor/lib64/android.hardware.graphics.composer@2.1.so
   - android.hardware.graphics.composer@2.2-resources.vendor # hardware/interfaces/graphics/composer/2.2/utils/resources | vendor/lib64/android.hardware.graphics.composer@2.2-resourco
@@ -128,13 +112,11 @@ replacement_module_exclusions:
   - android.hardware.graphics.mapper@2.1.vendor # hardware/interfaces/graphics/mapper/2.1 | vendor/lib64/android.hardware.graphics.mapper@2.1.so
   - android.hardware.graphics.mapper@3.0.vendor # hardware/interfaces/graphics/mapper/3.0 | vendor/lib64/android.hardware.graphics.mapper@3.0.so
   - android.hardware.graphics.mapper@4.0.vendor # hardware/interfaces/graphics/mapper/4.0 | vendor/lib64/android.hardware.graphics.mapper@4.0.so
-  - android.hardware.hardware_keystore.xml # hardware/interfaces/security/keymint/aidl/default | vendor/etc/permissions/android.hardware.hardware_keystore.xml
   - android.hardware.health-V1-ndk.vendor # hardware/interfaces/health/aidl | vendor/lib64/android.hardware.health-V1-ndk.so
   - android.hardware.health-V4-ndk.vendor # hardware/interfaces/health/aidl | vendor/lib64/android.hardware.health-V4-ndk.so
   - android.hardware.health-V5-ndk.vendor # hardware/interfaces/health/aidl | vendor/lib64/android.hardware.health-V5-ndk.so
   - android.hardware.health.storage-service.default # hardware/interfaces/health/storage/aidl/default | vendor/bin/hw/android.hardware.health.storage-service.default,vendor/etc/initl
   - android.hardware.health.storage-V1-ndk.vendor # hardware/interfaces/health/storage/aidl | vendor/lib64/android.hardware.health.storage-V1-ndk.so
-  - android.hardware.hid-rust # frameworks/base/core/java | system/lib64/libandroid_hardware_hid.dylib.so
   - android.hardware.input.common-V1-ndk.vendor # hardware/interfaces/input/common/aidl | vendor/lib64/android.hardware.input.common-V1-ndk.so
   - android.hardware.input.processor-V1-ndk.vendor # hardware/interfaces/input/processor/aidl | vendor/lib64/android.hardware.input.processor-V1-ndk.so
   - android.hardware.keymaster-V4-ndk.vendor # hardware/interfaces/keymaster/aidl | vendor/lib64/android.hardware.keymaster-V4-ndk.so
@@ -156,7 +138,6 @@ replacement_module_exclusions:
   - android.hardware.neuralnetworks@1.1.vendor # hardware/interfaces/neuralnetworks/1.1 | vendor/lib64/android.hardware.neuralnetworks@1.1.so
   - android.hardware.neuralnetworks@1.2.vendor # hardware/interfaces/neuralnetworks/1.2 | vendor/lib64/android.hardware.neuralnetworks@1.2.so
   - android.hardware.neuralnetworks@1.3.vendor # hardware/interfaces/neuralnetworks/1.3 | vendor/lib64/android.hardware.neuralnetworks@1.3.so
-  - android.hardware.nfc-service.st # hardware/st/nfc/aidl | vendor/bin/hw/android.hardware.nfc-service.st,vendor/etc/init/nfc-service-default.rc,vendor/etc/vintf/manifest/nfc-servil
   - android.hardware.nfc-V1-ndk.vendor # hardware/interfaces/nfc/aidl | vendor/lib64/android.hardware.nfc-V1-ndk.so
   - android.hardware.nfc-V2-ndk.vendor # hardware/interfaces/nfc/aidl | vendor/lib64/android.hardware.nfc-V2-ndk.so
   - android.hardware.nfc.ese.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.nfc.ese.prebuilt.xml
@@ -231,14 +212,9 @@ replacement_module_exclusions:
   - android.hardware.secure_element@1.2-service-gto # hardware/st/secure_element2/secure_element/1.2 | vendor/bin/hw/android.hardware.secure_element@1.2-service-gto,vendor/etc/init/c
   - android.hardware.secure_element@1.2-service-gto-ese2 # hardware/st/secure_element2/secure_element/1.2 | vendor/bin/hw/android.hardware.secure_element@1.2-service-gto-ese2,vendorc
   - android.hardware.secure_element@1.2.vendor # hardware/interfaces/secure_element/1.2 | vendor/lib64/android.hardware.secure_element@1.2.so
-  - android.hardware.secure_element_gto.xml # hardware/st/secure_element2/secure_element/aidl | vendor/etc/vintf/manifest/android.hardware.secure_element_gto.xml
   - android.hardware.security.keymint-V1-ndk.vendor # hardware/interfaces/security/keymint/aidl | vendor/lib64/android.hardware.security.keymint-V1-ndk.so
   - android.hardware.security.keymint-V3-ndk.vendor # hardware/interfaces/security/keymint/aidl | vendor/lib64/android.hardware.security.keymint-V3-ndk.so
   - android.hardware.security.keymint-V4-ndk.vendor # hardware/interfaces/security/keymint/aidl | vendor/lib64/android.hardware.security.keymint-V4-ndk.so
-  - android.hardware.security.keymint-V6-ndk # hardware/interfaces/security/keymint/aidl | system/lib64/android.hardware.security.keymint-V6-ndk.so
-  - android.hardware.security.keymint-V6-ndk:64
-  - android.hardware.security.keymint-V6-ndk.vendor # hardware/interfaces/security/keymint/aidl | vendor/lib64/android.hardware.security.keymint-V6-ndk.so
-  - android.hardware.security.keymint-V6-ndk.vendor:64
   - android.hardware.security.rkp-V3-ndk.vendor # hardware/interfaces/security/rkp/aidl | vendor/lib64/android.hardware.security.rkp-V3-ndk.so
   - android.hardware.security.secretkeeper.trusty # system/core/trusty/secretkeeper | vendor/bin/hw/android.hardware.security.secretkeeper.trusty,vendor/etc/init/android.hardware.sel
   - android.hardware.security.sharedsecret-V1-ndk.vendor # hardware/interfaces/security/sharedsecret/aidl | vendor/lib64/android.hardware.security.sharedsecret-V1-ndk.so
@@ -254,7 +230,6 @@ replacement_module_exclusions:
   - android.hardware.sensor.proximity.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.sensor.proximity.prebuilt.xml
   - android.hardware.sensor.stepcounter.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.sensor.stepcounter.prebuilt.xml
   - android.hardware.sensor.stepdetector.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.sensor.stepdetector.prebuilt.xml
-  - android.hardware.sensors-multihal.xml # hardware/interfaces/sensors/aidl/multihal | vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml
   - android.hardware.sensors-service.multihal # hardware/interfaces/sensors/aidl/multihal | vendor/bin/hw/android.hardware.sensors-service.multihal,vendor/etc/init/android.hardware.l
   - android.hardware.sensors-V2-ndk.vendor # hardware/interfaces/sensors/aidl | vendor/lib64/android.hardware.sensors-V2-ndk.so
   - android.hardware.sensors-V3-ndk.vendor # hardware/interfaces/sensors/aidl | vendor/lib64/android.hardware.sensors-V3-ndk.so
@@ -284,7 +259,6 @@ replacement_module_exclusions:
   - android.hardware.thermal@1.0.vendor # hardware/interfaces/thermal/1.0 | vendor/lib64/android.hardware.thermal@1.0.so
   - android.hardware.thermal@2.0.vendor # hardware/interfaces/thermal/2.0 | vendor/lib64/android.hardware.thermal@2.0.so
   - android.hardware.touchscreen.multitouch.jazzhand.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.prebuilt.xml
-  - android.hardware.tv.input-V4-ndk # hardware/interfaces/tv/input/aidl | system/lib64/android.hardware.tv.input-V4-ndk.so
   - android.hardware.usb-V3-ndk.vendor # hardware/interfaces/usb/aidl | vendor/lib64/android.hardware.usb-V3-ndk.so
   - android.hardware.usb-V4-ndk.vendor # hardware/interfaces/usb/aidl | vendor/lib64/android.hardware.usb-V4-ndk.so
   - android.hardware.usb.accessory.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.usb.accessory.prebuilt.xml
@@ -305,18 +279,15 @@ replacement_module_exclusions:
   - android.hardware.wifi.direct.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.wifi.direct.prebuilt.xml
   - android.hardware.wifi.hostapd-V3-ndk.vendor # hardware/interfaces/wifi/hostapd/aidl | vendor/lib64/android.hardware.wifi.hostapd-V3-ndk.so
   - android.hardware.wifi.hostapd-V4-ndk.vendor # hardware/interfaces/wifi/hostapd/aidl | vendor/lib64/android.hardware.wifi.hostapd-V4-ndk.so
-  - android.hardware.wifi.hostapd-V4-ndk.vendor:64
-  - android.hardware.wifi.hostapd.xml # external/wpa_supplicant_8/hostapd | vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml
+  - android.hardware.wifi.hostapd-V4-ndk.vendor:64 # hardware/interfaces/wifi/hostapd/aidl | vendor/lib64/android.hardware.wifi.hostapd-V4-ndk.so
   - android.hardware.wifi.passpoint.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.wifi.passpoint.prebuilt.xml
   - android.hardware.wifi.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.wifi.prebuilt.xml
   - android.hardware.wifi.rtt.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.wifi.rtt.prebuilt.xml
   - android.hardware.wifi.supplicant-V4-ndk.vendor # hardware/interfaces/wifi/supplicant/aidl | vendor/lib64/android.hardware.wifi.supplicant-V4-ndk.so
   - android.hardware.wifi.supplicant-V5-ndk.vendor # hardware/interfaces/wifi/supplicant/aidl | vendor/lib64/android.hardware.wifi.supplicant-V5-ndk.so
   - android.hardware.wifi.supplicant-V6-ndk.vendor # hardware/interfaces/wifi/supplicant/aidl | vendor/lib64/android.hardware.wifi.supplicant-V6-ndk.so
-  - android.hardware.wifi.supplicant-V6-ndk.vendor:64
-  - android.hardware.wifi.supplicant.xml # external/wpa_supplicant_8/wpa_supplicant/aidl/vendor | vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml
+  - android.hardware.wifi.supplicant-V6-ndk.vendor:64 # hardware/interfaces/wifi/supplicant/aidl | vendor/lib64/android.hardware.wifi.supplicant-V6-ndk.so
   - android.hidl.allocator@1.0-service # system/libhidl/transport/allocator/1.0/default | system_ext/bin/hw/android.hidl.allocator@1.0-service,system_ext/etc/init/android.hidl.allocator@1.0-service.rc
-  - android.hidl.allocator@1.0-service.xml # system/libhidl/transport/allocator/1.0/default | system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml
   - android.hidl.allocator@1.0.vendor # system/libhidl/transport/allocator/1.0 | vendor/lib64/android.hidl.allocator@1.0.so
   - android.hidl.memory.token@1.0.vendor # system/libhidl/transport/memory/token/1.0 | vendor/lib64/android.hidl.memory.token@1.0.so
   - android.hidl.memory@1.0.vendor # system/libhidl/transport/memory/1.0 | vendor/lib64/android.hidl.memory@1.0.so
@@ -325,15 +296,8 @@ replacement_module_exclusions:
   - android.hidl.token@1.0.vendor # system/libhidl/transport/token/1.0 | vendor/lib64/android.hidl.token@1.0.so
   - android.media.audio.common.types-V4-ndk.vendor # system/hardware/interfaces/media | vendor/lib64/android.media.audio.common.types-V4-ndk.so
   - android.media.audio.common.types-V5-ndk.vendor # system/hardware/interfaces/media | vendor/lib64/android.media.audio.common.types-V5-ndk.so
-  - android.media.audio.common.types-V6-cpp # system/hardware/interfaces/media | system/lib64/android.media.audio.common.types-V6-cpp.so
-  - android.media.audio.common.types-V6-ndk
-  - android.media.audio.common.types-V6-ndk:32
-  - android.media.audio.common.types-V6-ndk:64
   - android.media.audio.eraser.types-V1-ndk.vendor # system/hardware/interfaces/media | vendor/lib64/android.media.audio.eraser.types-V1-ndk.so
   - android.media.audio.eraser.types-V2-ndk.vendor # system/hardware/interfaces/media | vendor/lib64/android.media.audio.eraser.types-V2-ndk.so
-  - android.media.audio.eraser.types-V3-ndk
-  - android.media.audio.eraser.types-V3-ndk:32
-  - android.media.audio.eraser.types-V3-ndk:64
   - android.media.soundtrigger.types-V3-ndk.vendor # system/hardware/interfaces/media | vendor/lib64/android.media.soundtrigger.types-V3-ndk.so
   - android.media.soundtrigger.types-V4-ndk.vendor # system/hardware/interfaces/media | vendor/lib64/android.media.soundtrigger.types-V4-ndk.so
   - android.se.omapi-V2-rust # frameworks/base/omapi/aidl | system/lib64/libandroid_se_omapi_V2.dylib.so
@@ -347,13 +311,12 @@ replacement_module_exclusions:
   - android.software.verified_boot.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.software.verified_boot.prebuilt.xml
   - android.system.keystore2-V1-ndk.vendor # system/hardware/interfaces/keystore2/aidl | vendor/lib64/android.system.keystore2-V1-ndk.so
   - android.system.keystore2-V6-ndk.vendor # system/hardware/interfaces/keystore2/aidl | vendor/lib64/android.system.keystore2-V6-ndk.so
-  - android.system.keystore2-V7-ndk # system/hardware/interfaces/keystore2/aidl | system/lib64/android.system.keystore2-V7-ndk.so
-  - android.system.keystore2-V7-ndk:64
   - android.trusty.stats.nw.setter-cpp.vendor # system/core/trusty/stats/aidl | vendor/lib64/android.trusty.stats.nw.setter-cpp.so
   - audio.bluetooth.default # packages/modules/Bluetooth/system/audio_bluetooth_hw | vendor/lib64/hw/audio.bluetooth.default.so
   - audio.r_submix.default # hardware/libhardware/modules/audio_remote_submix | vendor/lib64/hw/audio.r_submix.default.so
   - audio.usb.default # hardware/libhardware/modules/usbaudio | vendor/lib64/hw/audio.usb.default.so
   - audio.usbv2.default # hardware/libhardware/modules/usbaudio | vendor/lib64/hw/audio.usbv2.default.so
+  - bootanimation_zip # branding | product/media/bootanimation-dark.zip,product/media/bootanimation.zip
   - checkpoint_gc # system/extras/checkpoint_gc | vendor/bin/checkpoint_gc
   - chre_atoms_log # system/chre | vendor/lib64/chre_atoms_log.so
   - chremetrics-cpp # system/chre | vendor/lib64/chremetrics-cpp.so
@@ -362,15 +325,8 @@ replacement_module_exclusions:
   - GoogleAppSearchAiSealConfig # packages/modules/AppSearch/AppSearchAiSealConfig | system/app/GoogleAppSearchAiSealConfig/GoogleAppSearchAiSealConfig.apk
   - handheld_core_hardware.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/handheld_core_hardware.prebuilt.xml
   - hfp_codec_capabilities_xml # hardware/interfaces/bluetooth/audio/utils | vendor/etc/aidl/hfp/hfp_codec_capabilities.xml
-  - hwui_flags_cc_lib # frameworks/base/libs/hwui | system/lib64/hwui_flags_cc_lib.so
-  - inputconstants-rust # frameworks/native/libs/input | system/lib64/libinputconstants.dylib.so
-  - inputconstants-rust:64
   - libaconfig_flags # build/make/tools/aconfig/aconfig_flags | system/lib64/libaconfig_flags.dylib.so
   - libaconfig_flags_rust # build/make/tools/aconfig/aconfig_flags | system/lib64/libaconfig_flags_rust.dylib.so
-  - libaconfig_protos # build/make/tools/aconfig/aconfig_protos | system/lib64/libaconfig_protos.dylib.so
-  - libaconfig_protos:64
-  - libaconfig_rust_proto # build/make/tools/aconfig/aconfig_protos | system/lib64/libaconfig_rust_proto.dylib.so
-  - libaconfig_rust_proto:64
   - libaconfig_storage_file.vendor # build/make/tools/aconfig/aconfig_storage_file | vendor/lib64/libaconfig_storage_file.dylib.so
   - libaconfig_storage_protos.vendor # build/make/tools/aconfig/aconfig_storage_file | vendor/lib64/libaconfig_storage_protos.dylib.so
   - libaconfig_storage_read_api.vendor # build/make/tools/aconfig/aconfig_storage_read_api | vendor/lib64/libaconfig_storage_read_api.dylib.so
@@ -384,16 +340,13 @@ replacement_module_exclusions:
   - libaoa_svc_rs # system/usb/aoa/daemon | system/lib64/libaoa_svc_rs.dylib.so
   - libarchivestager # system/memory/libmeminfo/libarchivestager | system/lib64/libarchivestager.so
   - libasyncio.recovery # system/core/libasyncio | recovery/system/lib64/libasyncio.so
+  - libaudio_aidl_conversion_common_ndk # frameworks/av/media/audioaidlconversion | vendor/lib64/libaudio_aidl_conversion_common_ndk.so
   - libaudio_aidl_conversion_common_ndk.vendor # frameworks/av/media/audioaidlconversion | vendor/lib64/libaudio_aidl_conversion_common_ndk.so
   - libaudioaidlcommon.vendor # hardware/interfaces/audio/aidl/common | vendor/lib64/libaudioaidlcommon.so
   - libaudioaidlranges.vendor # hardware/interfaces/audio/aidl/common | vendor/lib64/libaudioaidlranges.so
   - libaudioroutev2.vendor # system/media/audio_route | vendor/lib64/libaudioroutev2.so
   - libaudioserviceexampleimpl # hardware/interfaces/audio/aidl/default | vendor/lib64/libaudioserviceexampleimpl.so
   - libavservices_minijail.vendor # frameworks/av/media/module/minijail | vendor/lib64/libavservices_minijail.so
-  - libbinder_ndk_compat_bindgen:32
-  - libbinder_ndk_sys:32
-  - libbinder_rs:32
-  - libbinder_rs_ndk_compat:32
   - libbinder_trusty # frameworks/native/libs/binder | vendor/lib64/libbinder_trusty.so
   - libbionic_bindgen.vendor # system/librustutils/rustutils | vendor/lib64/libbionic_bindgen.dylib.so
   - libbitflags.vendor # external/rust/android-crates-io/crates/bitflags | vendor/lib64/libbitflags.dylib.so
@@ -402,16 +355,10 @@ replacement_module_exclusions:
   - libbluetooth_audio_session_aidl.vendor # hardware/interfaces/bluetooth/audio/utils | vendor/lib64/libbluetooth_audio_session_aidl.so
   - libbssl_crypto # external/boringssl | system/lib64/libbssl_crypto.dylib.so
   - libbundleaidl # frameworks/av/media/libeffects/lvm/wrapper | vendor/lib64/soundfx/libbundleaidl.so
-  - libbyteorder # external/rust/android-crates-io/crates/byteorder | system/lib64/libbyteorder.dylib.so
-  - libbyteorder:64
   - libbyteorder.vendor # external/rust/android-crates-io/crates/byteorder | vendor/lib64/libbyteorder.dylib.so
-  - libbytes:32
   - libbytes.vendor # external/rust/android-crates-io/crates/bytes | vendor/lib64/libbytes.dylib.so
   - libcap.vendor # external/libcap | vendor/lib64/libcap.so
-  - libcfg_if:32
   - libcfg_if.vendor # external/rust/android-crates-io/crates/cfg-if | vendor/lib64/libcfg_if.dylib.so
-  - libchrono # external/rust/android-crates-io/crates/chrono | system/lib64/libchrono.dylib.so
-  - libchrono:64
   - libclang_rt.ubsan_standalone.vendor # prebuilts/clang/host/linux-x86 | vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so
   - libclap.vendor # external/rust/android-crates-io/crates/clap | vendor/lib64/libclap.dylib.so
   - libclap_builder.vendor # external/rust/android-crates-io/crates/clap_builder | vendor/lib64/libclap_builder.dylib.so
@@ -425,20 +372,16 @@ replacement_module_exclusions:
   - libcodec2_hidl_plugin # frameworks/av/media/codec2/hal/plugin | vendor/lib64/libcodec2_hidl_plugin.so
   - libcodec2_soft_common.vendor # frameworks/av/media/codec2/components/base | vendor/lib64/libcodec2_soft_common.so
   - libcodec2_vndk.vendor # frameworks/av/media/codec2/vndk | vendor/lib64/libcodec2_vndk.so
-  - libcombine:32
   - libcommand_fds # external/rust/android-crates-io/crates/command-fds | system/lib64/libcommand_fds.dylib.so
   - libcommand_fds.vendor # external/rust/android-crates-io/crates/command-fds | vendor/lib64/libcommand_fds.dylib.so
   - libconst_oid # external/rust/android-crates-io/crates/const-oid | system/lib64/libconst_oid.dylib.so
   - libcppbor.vendor # system/libcppbor | vendor/lib64/libcppbor.so
   - libcppcose_rkp.vendor # system/keymaster | vendor/lib64/libcppcose_rkp.so
-  - libcrc32fast # external/rust/android-crates-io/crates/crc32fast | system/lib64/libcrc32fast.dylib.so
-  - libcrc32fast:64
   - libcurl.vendor # external/curl | vendor/lib64/libcurl.so
   - libcutils_bindgen.vendor # system/librustutils/rustutils | vendor/lib64/libcutils_bindgen.dylib.so
   - libcxx.vendor # external/rust/cxx | vendor/lib64/libcxx.dylib.so
   - libder # external/rust/android-crates-io/crates/der | system/lib64/libder.dylib.so
   - libdowncast # external/rust/android-crates-io/crates/downcast | system/lib64/libdowncast.dylib.so
-  - libdowncast_rs:32
   - libdownmixaidl # frameworks/av/media/libeffects/downmix | vendor/lib64/soundfx/libdownmixaidl.so
   - libdrm.vendor # external/libdrm | vendor/lib64/libdrm.so
   - libdumpstateutil.vendor # frameworks/native/cmds/dumpstate | vendor/lib64/libdumpstateutil.so
@@ -452,11 +395,7 @@ replacement_module_exclusions:
   - libext2_uuid.vendor # external/e2fsprogs/lib/uuid | vendor/lib64/libext2_uuid.so
   - libflagset # external/rust/android-crates-io/crates/flagset | system/lib64/libflagset.dylib.so
   - libflatbuffers-cpp.vendor # external/flatbuffers | vendor/lib64/libflatbuffers-cpp.so
-  - libflate2 # external/rust/android-crates-io/crates/flate2 | system/lib64/libflate2.dylib.so
-  - libflate2:64
   - libfmq.vendor # system/libfmq | vendor/lib64/libfmq.so
-  - libfmq_bindgen # system/libfmq | system/lib64/libfmq_bindgen.dylib.so
-  - libfmq_rust # system/libfmq | system/lib64/libfmq_rust.dylib.so
   - libfoldhash.vendor # external/rust/android-crates-io/crates/foldhash | vendor/lib64/libfoldhash.dylib.so
   - libfragile # external/rust/android-crates-io/crates/fragile | system/lib64/libfragile.dylib.so
   - libfutures_channel # external/rust/android-crates-io/crates/futures-channel | system/lib64/libfutures_channel.dylib.so
@@ -474,9 +413,7 @@ replacement_module_exclusions:
   - libhwbinder.vendor # system/libhwbinder | vendor/lib64/libhwbinder.so
   - libimsstack # packages/modules/ImsStack/native/libimsstack | system_ext/lib64/libimsstack.so
   - libion.vendor # system/memory/libion | vendor/lib64/libion.so
-  - libjni:32
   - libjni_legacy # external/rust/android-crates-io/extra_versions/crates/jni | system/lib64/libjni_legacy.dylib.so
-  - libjni_sys:32
   - libjsoncpp.vendor # external/jsoncpp | vendor/lib64/libjsoncpp.so
   - libkeymaster_messages.vendor # system/keymaster | vendor/lib64/libkeymaster_messages.so
   - libkeymaster_portable.vendor # system/keymaster | vendor/lib64/libkeymaster_portable.so
@@ -485,21 +422,16 @@ replacement_module_exclusions:
   - libkeystore-engine-wifi-hidl # system/security/keystore-engine | vendor/lib64/libkeystore-engine-wifi-hidl.so
   - liblazy_static.vendor # external/rust/android-crates-io/crates/lazy_static | vendor/lib64/liblazy_static.dylib.so
   - liblibbz2_rs_sys # external/rust/android-crates-io/crates/libbz2-rs-sys | system/lib64/liblibbz2_rs_sys.dylib.so
-  - liblibc:32
   - liblibc.vendor # external/rust/android-crates-io/crates/libc | vendor/lib64/liblibc.dylib.so
   - liblibloading.vendor # external/rust/android-crates-io/crates/libloading | vendor/lib64/liblibloading.dylib.so
   - liblog.vendor_ramdisk # system/logging/liblog | vendor_ramdisk/system/lib64/liblog.so
-  - liblog_rust:32
   - liblog_rust.vendor # external/rust/android-crates-io/crates/log | vendor/lib64/liblog_rust.dylib.so
   - liblogger.vendor # system/logging/rust | vendor/lib64/liblogger.dylib.so
   - libloudnessenhanceraidl # frameworks/av/media/libeffects/loudness | vendor/lib64/soundfx/libloudnessenhanceraidl.so
   - liblzma.vendor # external/lzma # vendor/lib64/liblzma.so
   - libm.vendor_ramdisk # bionic/libm | vendor_ramdisk/system/lib64/libm.so
-  - libmacaddr # external/rust/android-crates-io/crates/macaddr | system/lib64/libmacaddr.dylib.so
-  - libmacaddr:64
   - libmedia_omx.vendor # frameworks/av/media/libmedia | vendor/lib64/libmedia_omx.so
   - libmediautils_vendor.vendor # frameworks/av/media/utils | vendor/lib64/libmediautils_vendor.so
-  - libmemchr:32
   - libmemchr.vendor # external/rust/android-crates-io/crates/memchr | vendor/lib64/libmemchr.dylib.so
   - libmemmap2.vendor # external/rust/android-crates-io/crates/memmap2 | vendor/lib64/libmemmap2.dylib.so
   - libmemoffset.vendor # external/rust/android-crates-io/crates/memoffset | vendor/lib64/libmemoffset.dylib.so
@@ -518,34 +450,24 @@ replacement_module_exclusions:
   - libomapi # system/secure_element/omapi | system/lib64/libomapi.dylib.so
   - libonce_cell.vendor # external/rust/android-crates-io/crates/once_cell | vendor/lib64/libonce_cell.dylib.so
   - libperfetto_c.vendor # external/perfetto | vendor/lib64/libperfetto_c.so
-  - libplatformproperties_rust # system/libsysprop/srcs | system/lib64/libplatformproperties_rust.dylib.so
-  - libplatformproperties_rust:64
   - libpng.vendor # external/libpng | vendor/lib64/libpng.so
   - libpower.vendor # hardware/libhardware_legacy | vendor/lib64/libpower.so
   - libpredicates # external/rust/android-crates-io/crates/predicates | system/lib64/libpredicates.dylib.so
   - libpredicates_core # external/rust/android-crates-io/crates/predicates-core | system/lib64/libpredicates_core.dylib.so
   - libpredicates_tree # external/rust/android-crates-io/crates/predicates-tree | system/lib64/libpredicates_tree.dylib.so
   - libprocessgroup.vendor # system/core/libprocessgroup | vendor/lib64/libprocessgroup.so
-  - libprofcollectd # system/extras/profcollectd/libprofcollectd | system/lib64/liblibprofcollectd.dylib.so
-  - libprofcollectd:64
   - libprotobuf.vendor # external/rust/android-crates-io/crates/protobuf | vendor/lib64/libprotobuf.dylib.so
   - libprotobuf_support.vendor # external/rust/android-crates-io/crates/protobuf-support | vendor/lib64/libprotobuf_support.dylib.so
   - libregex.vendor # external/rust/android-crates-io/crates/regex | vendor/lib64/libregex.dylib.so
   - libregex_automata.vendor # external/rust/android-crates-io/crates/regex-automata | vendor/lib64/libregex_automata.dylib.so
   - libregex_syntax.vendor # external/rust/android-crates-io/crates/regex-syntax | vendor/lib64/libregex_syntax.dylib.so
   - libreverbaidl # frameworks/av/media/libeffects/lvm/wrapper | vendor/lib64/soundfx/libreverbaidl.so
-  - librustc_hash # external/rust/android-crates-io/crates/rustc-hash | system/lib64/librustc_hash.dylib.so
-  - librustc_hash:64
   - librustutils.vendor # system/librustutils/rustutils | vendor/lib64/librustutils.dylib.so
   - libsensorndkbridge # frameworks/hardware/interfaces/sensorservice/libsensorndkbridge | vendor/lib64/libsensorndkbridge.so
-  - libserde:32
   - libserde.vendor # external/rust/android-crates-io/crates/serde | vendor/lib64/libserde.dylib.so
-  - libserde_core:32
   - libserde_core.vendor # external/rust/android-crates-io/crates/serde_core | vendor/lib64/libserde_core.dylib.so
   - libserde_xml_rs # external/rust/android-crates-io/crates/serde-xml-rs | system/lib64/libserde_xml_rs.dylib.so
   - libsfplugin_ccodec_utils.vendor # frameworks/av/media/codec2/sfplugin/utils | vendor/lib64/libsfplugin_ccodec_utils.so
-  - libsimpleperf_profcollect # system/extras/simpleperf | system/lib64/libsimpleperf_profcollect.so
-  - libsimpleperf_profcollect:64
   - libslab # external/rust/android-crates-io/crates/slab | system/lib64/libslab.dylib.so
   - libsparse.vendor # system/core/libsparse | vendor/lib64/libsparse.so
   - libsparse.vendor_ramdisk # system/core/libsparse | vendor_ramdisk/system/lib64/libsparse.so
@@ -555,8 +477,6 @@ replacement_module_exclusions:
   - libstagefright_bufferqueue_helper.vendor # frameworks/av/media/module/bqhelper | vendor/lib64/libstagefright_bufferqueue_helper.so
   - libstagefright_omx_utils.vendor # frameworks/av/media/libstagefright/omx | vendor/lib64/libstagefright_omx_utils.so
   - libstagefright_xmlparser.vendor # frameworks/av/media/libstagefright/xmlparser | vendor/lib64/libstagefright_xmlparser.so
-  - libstatic_assertions:32
-  - libstd:32
   - libstd.vendor # prebuilts/rust | vendor/lib64/libstd.dylib.so
   - libstrsim.vendor # external/rust/android-crates-io/crates/strsim | vendor/lib64/libstrsim.dylib.so
   - libstrum # external/rust/android-crates-io/crates/strum | system/lib64/libstrum.dylib.so
@@ -564,7 +484,6 @@ replacement_module_exclusions:
   - libsysutils.vendor # system/core/libsysutils | vendor/lib64/libsysutils.so
   - libtermcolor # external/rust/android-crates-io/crates/termcolor | system/lib64/libtermcolor.dylib.so
   - libtermtree # external/rust/android-crates-io/crates/termtree | system/lib64/libtermtree.dylib.so
-  - libthiserror:32
   - libthiserror.vendor # external/rust/android-crates-io/crates/thiserror | vendor/lib64/libthiserror.dylib.so
   - libtinyalsa.vendor # external/tinyalsa | vendor/lib64/libtinyalsa.so
   - libtinyalsav2.vendor # external/tinyalsa_new | vendor/lib64/libtinyalsav2.so
@@ -573,44 +492,34 @@ replacement_module_exclusions:
   - libunwindstack.vendor # system/unwinding/libunwindstack | vendor/lib64/libunwindstack.so
   - libusb_flags_lib_rust # frameworks/base/services/usb | system/lib64/libusb_flags_lib_rust.dylib.so
   - libusbhost.vendor # system/core/libusbhost | vendor/lib64/libusbhost.so
-  - libusbhost.vendor:64
+  - libusbhost.vendor:64 # system/core/libusbhost | vendor/lib64/libusbhost.so
   - libutilscallstack.vendor # system/core/libutils | vendor/lib64/libutilscallstack.so
   - libvisualizeraidl # frameworks/av/media/libeffects/visualizer | vendor/lib64/soundfx/libvisualizeraidl.so
   - libwpa_client # external/wpa_supplicant_8/wpa_supplicant | vendor/lib64/libwpa_client.so
   - libwrapfd # system/memory/libwrapfd/rust | system/lib64/libwrapfd.so
   - libxml2.vendor # external/libxml2 | vendor/lib64/libxml2.so
   - libxml_rust # external/rust/android-crates-io/crates/xml-rs | system/lib64/libxml_rust.dylib.so
-  - libzerocopy:32
-  - libzip # external/rust/android-crates-io/crates/zip | system/lib64/libzip.dylib.so
-  - libzip:64
   - libziparchive.vendor # system/libziparchive | vendor/lib64/libziparchive.so
-  - libzlib_rs # external/rust/android-crates-io/crates/zlib-rs | system/lib64/libzlib_rs.dylib.so
-  - libzlib_rs:64
-  - libzstd # external/zstd | system/lib64/libzstd.so
-  - libzstd:64
-  - mediametricsservice-aidl-V1-ndk # frameworks/av/media/libmediametrics | system/lib64/mediametricsservice-aidl-V1-ndk.so
-  - nfc-service-default.xml # hardware/st/nfc/aidl | vendor/etc/vintf/manifest/nfc-service-default.xml
-  - nfc2-service-default.xml # hardware/st/nfc/aidl2 | vendor/etc/vintf/manifest/nfc2-service-default.xml
   - nfc_nci.st21nfc.base # hardware/st/nfc/st21nfc2 | vendor/lib64/nfc_nci.st21nfc.base.so
   - nfc_nci.st21nfc.default # hardware/st/nfc/st21nfc | vendor/lib64/nfc_nci.st21nfc.default.so
   - omapi # system/secure_element/omapi | system/bin/omapi,system/etc/init/omapi.rc
-  - omapi.xml # system/secure_element/omapi | system/etc/vintf/manifest/omapi.xml
   - packagemanager_aidl-rust # frameworks/base/native/android | system/lib64/libpackagemanager_aidl.dylib.so
-  - profcollectctl # system/extras/profcollectd | system/bin/profcollectctl
-  - profcollectd # system/extras/profcollectd | system/bin/profcollectd,system/etc/init/profcollectd.rc
-  - profcollectd_aidl_interface-rust # system/extras/profcollectd/libprofcollectd | system/lib64/libprofcollectd_aidl_interface.dylib.so
-  - profcollectd_aidl_interface-rust:64
   - q-developer-gsi.avbpubkey # system/core/rootdir/avb | vendor_ramdisk/avb/q-developer-gsi.avbpubkey
   - QuickAccessWallet # packages/apps/QuickAccessWallet | system_ext/priv-app/QuickAccessWallet/QuickAccessWallet.apk
   - r-developer-gsi.avbpubkey # system/core/rootdir/avb | vendor_ramdisk/avb/r-developer-gsi.avbpubkey
   - s-developer-gsi.avbpubkey # system/core/rootdir/avb | vendor_ramdisk/avb/s-developer-gsi.avbpubkey
   - sensors.dynamic_sensor_hal # hardware/libhardware/modules/sensors/dynamic_sensor | vendor/lib64/hw/sensors.dynamic_sensor_hal.so
-  - toolbox.vendor_ramdisk # system/core/toolbox | vendor_ramdisk/system/bin/getevent,vendor_ramdisk/system/bin/getprop,vendor_ramdisk/system/bin/modprobe,vendor_ramdisk/system/bin/setprop,vendor_ramdisk/system/bin/start,vendor_ramdisk/system/bin/stop,vendor_ramdisk/system/bin/toolbox
   - wpa_supplicant # wpa_supplicant build is configured by unavailable soong variables
-  - zygote_cli # system/zygote/zygote | system/bin/zygote_cli
 
 replacement_module_inclusions:
-  - android.frameworks.stats-V3-ndk.vendor # frameworks/hardware/interfaces/stats/aidl | vendor/lib64/android.frameworks.stats-V3-ndk.so
+  - android.hardware.bluetooth.audio-impl # hardware/interfaces/bluetooth/audio/aidl/default | vendor/etc/vintf/manifest/bluetooth_audio.xml,vendor/lib64/android.hardware.bluetooth.audio-impl.so
+  - android.hardware.drm-service.clearkey.xml_vintf # frameworks/av/drm/mediadrm/plugins/clearkey/aidl | vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml
+  - android.hardware.nfc-service.st # hardware/st/nfc/aidl | vendor/bin/hw/android.hardware.nfc-service.st,vendor/etc/init/nfc-service-default.rc
+  - android.hardware.secure_element_gto.xml # hardware/st/secure_element2/secure_element/aidl | vendor/etc/vintf/manifest/android.hardware.secure_element_gto.xml
+  - android.hardware.sensors-multihal.xml # hardware/interfaces/sensors/aidl/multihal | vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml
+  - android.hardware.wifi.hostapd.xml # external/wpa_supplicant_8/hostapd | vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml
+  - android.hardware.wifi.supplicant.xml # external/wpa_supplicant_8/wpa_supplicant/aidl | vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml
+  - android.hidl.allocator@1.0-service.xml # system/libhidl/transport/allocator/1.0/default | system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml
   - ANGLE # external/angle | product/priv-app/ANGLE/ANGLE.apk
   - ArbutusSlab-Regular.ttf # external/google-fonts/arbutus-slab | product/fonts/ArbutusSlab-Regular.ttf
   - Barlow-Bold.ttf # external/google-fonts/barlow | product/fonts/Barlow-Bold.ttf
@@ -655,6 +564,8 @@ replacement_module_inclusions:
   - logpersist.start # system/logging/logcat | system/bin/logpersist.cat,system/bin/logpersist.start,system/bin/logpersist.stop,system/etc/init/logcatd.rc
   - Lustria-Regular.ttf # external/google-fonts/lustria | product/fonts/Lustria-Regular.ttf
   - Multiuser # packages/apps/Multiuser | system_ext/priv-app/Multiuser/Multiuser.apk
+  - nfc-service-default.xml # hardware/st/nfc/aidl | vendor/etc/vintf/manifest/nfc-service-default.xml
+  - nfc2-service-default.xml # hardware/st/nfc/aidl2 | vendor/etc/vintf/manifest/nfc2-service-default.xml
   - odm_file_contexts.recovery # system/sepolicy/contexts | recovery/odm_file_contexts
   - odm_property_contexts.recovery # system/sepolicy/contexts | recovery/odm_property_contexts
   - plat_file_contexts.recovery # system/sepolicy/contexts | recovery/plat_file_contexts

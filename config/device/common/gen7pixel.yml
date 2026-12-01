@@ -3,7 +3,6 @@ includes:
 
 device:
   platform: gs201
-  build_id: CP4A.261105.040.A1
 
 filters:
   file_exclusions:

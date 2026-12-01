@@ -31,6 +31,7 @@ sepolicy_inclusions:
         - dev.mnt.rootdisk.root u:object_r:rootdisk_prop:s0 exact string
         - ims.emergency_call_fail_cause u:object_r:ims_prop:s0 prefix int
         - ims.reg_retry_time u:object_r:ims_prop:s0 prefix int
+        - persist.com.google.hardware.biometrics.face.exp1.enabled u:object_r:google_biometrics_face_prop:s0 exact bool
         - persist.device_config.pixel_faceauth. u:object_r:device_config_faceauth_native_prop:s0
         - persist.rilext. u:object_r:system_ril_ext_prop:s0
         - rilext. u:object_r:system_ril_ext_prop:s0
@@ -98,6 +99,7 @@ sepolicy_inclusions:
         - persist.vendor.pixel_gralloc.compression.tpu u:object_r:vendor_pixel_gralloc_prop:s0
         - persist.vendor.pixel_gralloc.compression.video_decoder u:object_r:vendor_pixel_gralloc_prop:s0
         - persist.vendor.pixel_gralloc.compression.video_encoder u:object_r:vendor_pixel_gralloc_prop:s0
+        - persist.vendor.shutdown.voltage_avg u:object_r:vendor_shutdown_prop:s0
         - persist.vendor.ss. u:object_r:vendor_mtk_ss_vendor_prop:s0
         - persist.vendor.thinmd. u:object_r:vendor_thinmd_prop:s0
         - persist.vendor.tool.ipaddress u:object_r:vendor_mtk_tool_ipaddr_prop:s0
@@ -120,6 +122,7 @@ sepolicy_inclusions:
         - vendor.ims.eims.pdn.info u:object_r:vendor_mtk_ims_eims_pdn_prop:s0
         - vendor.imsmediahal. u:object_r:vendor_imsmedia_prop:s0
         - vendor.mdl_coll.mtk.restart u:object_r:vendor_mtk_mdl_coll_restart_type_prop:s0
+        - vendor.modem.debug_policy.state u:object_r:vendor_modem_info_prop:s0
         - vendor.modem.soc_id u:object_r:vendor_modem_info_prop:s0
         - vendor.mtk.wwan.vote.airplane u:object_r:vendor_mtk_ril_vote_prop:s0
         - vendor.mtk.wwan.vote.gnss u:object_r:vendor_gps_prop:s0
@@ -288,7 +291,6 @@ sepolicy_inclusions:
         - /(vendor|system/vendor)/bin/hw/android\.hardware\.wifi-service-lazy u:object_r:hal_wifi_default_exec:s0
         - /(vendor|system/vendor)/bin/hw/android\.hardware\.wifi@1\.0-service u:object_r:hal_wifi_default_exec:s0
         - /(vendor|system/vendor)/bin/hw/android\.hardware\.wifi@1\.0-service-lazy u:object_r:hal_wifi_default_exec:s0
-        # These OEMCrypto executables might not exist yet.
         - /(vendor|system/vendor)/bin/hw/com\.google\.android\.widevine\.oemcrypto-service\.default u:object_r:hal_oemcrypto_widevine_exec:s0
         - /(vendor|system/vendor)/bin/hw/com\.google\.android\.widevine\.oemcrypto-service\.default-lazy u:object_r:hal_oemcrypto_widevine_exec:s0
         - /(vendor|system/vendor)/bin/hw/hostapd u:object_r:hal_wifi_hostapd_default_exec:s0
@@ -373,9 +375,12 @@ sepolicy_inclusions:
         - /data/vendor/dump_touch/dump\.log u:object_r:vendor_touch_dump_file:s0
         - /data/vendor/dump_touch/dumping u:object_r:vendor_touch_dump_file:s0
         - /data/vendor/edgetpu(/.*)? u:object_r:edgetpu_vendor_service_data_file:s0
+        - /data/vendor/facedata(/.*)? u:object_r:face_vendor_data_file:s0
         - /data/vendor/fingerprint(/.*)? u:object_r:fingerprint_vendor_data_file:s0
         - /data/vendor/firmware/wifi(/.*)? u:object_r:updated_wifi_firmware_data_file:s0
         - /data/vendor/gps(/.*)? u:object_r:vendor_gps_file:s0
+        - /data/vendor/gps/\.chpp_interface u:object_r:vendor_gps_socket:s0
+        - /data/vendor/gxp(/.*)? u:object_r:gxp_vendor_data_file:s0
         - /data/vendor/hal_neuralnetworks_darwinn(/.*)? u:object_r:hal_neuralnetworks_darwinn_data_file:s0
         - /data/vendor/intelligence(/.*)? u:object_r:intelligence_data_file:s0
         - /data/vendor/log(/.*)? u:object_r:vendor_log_file:s0
@@ -725,6 +730,10 @@ sepolicy_inclusions:
         - /dev/esim_tracer u:object_r:radio_device:s0
         - /dev/fimg2d u:object_r:graphics_device:s0
         - /dev/fth_fd u:object_r:fingerprint_device:s0
+        - /dev/fwmt_cpm_metrics u:object_r:fwmt_device:s0
+        - /dev/fwmt_cpm_strings u:object_r:fwmt_device:s0
+        - /dev/fwmt_gdmc_metrics u:object_r:fwmt_device:s0
+        - /dev/fwmt_gdmc_strings u:object_r:fwmt_device:s0
         - /dev/fwmt_metrics u:object_r:fwmt_device:s0
         - /dev/fwmt_strings u:object_r:fwmt_device:s0
         - /dev/g2d u:object_r:graphics_device:s0
@@ -776,6 +785,7 @@ sepolicy_inclusions:
         - /dev/logbuffer_pcie0 u:object_r:pcie_log_device:s0
         - /dev/logbuffer_pcie1 u:object_r:logbuffer_device:s0
         - /dev/logbuffer_pcie1 u:object_r:pcie_log_device:s0
+        - /dev/logbuffer_pe26100_cp_mains u:object_r:logbuffer_device:s0
         - /dev/logbuffer_pogo_transport u:object_r:logbuffer_device:s0
         - /dev/logbuffer_rtx u:object_r:logbuffer_device:s0
         - /dev/logbuffer_ssoc u:object_r:logbuffer_device:s0
@@ -918,6 +928,7 @@ sepolicy_inclusions:
         - /dev/lwis-votf u:object_r:lwis_device:s0
         - /dev/mali0 u:object_r:gpu_device:s0
         - /dev/maxfg_history u:object_r:battery_history_device:s0
+        - /dev/modem_uart u:object_r:radio_device:s0
         - /dev/oem_ipc[0-7] u:object_r:radio_device:s0
         - /dev/oem_test u:object_r:radio_device:s0
         - /dev/oem_test u:object_r:radio_test_device:s0
@@ -1050,10 +1061,12 @@ sepolicy_inclusions:
         - /vendor/bin/dump/dump_gxp u:object_r:dump_gxp_exec:s0
         - /vendor/bin/dump/dump_interrupts_traces u:object_r:dump_interrupts_traces_exec:s0
         - /vendor/bin/dump/dump_iommu u:object_r:dump_iommu_exec:s0
+        - /vendor/bin/dump/dump_iris u:object_r:dump_iris_exec:s0
         - /vendor/bin/dump/dump_led u:object_r:dump_led_exec:s0
         - /vendor/bin/dump/dump_lsi\.sh u:object_r:dump_lsi_exec:s0
         - /vendor/bin/dump/dump_mailbox u:object_r:dump_mailbox_exec:s0
         - /vendor/bin/dump/dump_memory u:object_r:dump_memory_exec:s0
+        - /vendor/bin/dump/dump_mobile_data u:object_r:dump_mobile_data_exec:s0
         - /vendor/bin/dump/dump_modem u:object_r:dump_modem_exec:s0
         - /vendor/bin/dump/dump_modem_log u:object_r:dump_modem_log_exec:s0
         - /vendor/bin/dump/dump_modem_syslog u:object_r:dump_modem_syslog_exec:s0
@@ -1066,6 +1079,7 @@ sepolicy_inclusions:
         - /vendor/bin/dump/dump_power u:object_r:dump_power_exec:s0
         - /vendor/bin/dump/dump_radio u:object_r:dump_radio_exec:s0
         - /vendor/bin/dump/dump_ramdump u:object_r:dump_ramdump_exec:s0
+        - /vendor/bin/dump/dump_ril u:object_r:dump_ril_exec:s0
         - /vendor/bin/dump/dump_sensors u:object_r:dump_sensors_exec:s0
         - /vendor/bin/dump/dump_soc u:object_r:dump_soc_exec:s0
         - /vendor/bin/dump/dump_stm\.sh u:object_r:dump_stm_exec:s0
@@ -1168,7 +1182,6 @@ sepolicy_inclusions:
         - /vendor/bin/hw/block_queue_depth u:object_r:block_queue_depth_exec:s0
         - /vendor/bin/hw/citadel_updater u:object_r:citadel_updater:s0
         - /vendor/bin/hw/citadeld u:object_r:citadeld_exec:s0
-        # These OEMCrypto executables might not exist yet.
         - /vendor/bin/hw/com\.google\.android\.widevine\.oemcrypto-service\.default u:object_r:hal_oemcrypto_widevine_exec:s0
         - /vendor/bin/hw/com\.google\.android\.widevine\.oemcrypto-service\.default-lazy u:object_r:hal_oemcrypto_widevine_exec:s0
         - /vendor/bin/hw/com\.google\.edgetpu.dba-service u:object_r:edgetpu_dba_server_exec:s0
@@ -1299,6 +1312,7 @@ sepolicy_inclusions:
         - /vendor/bin/wlc_upt/p9412_mtp u:object_r:vendor_wlc_fwupdata_file:s0
         - /vendor/bin/wlc_upt/wlc_fw_update\.sh u:object_r:wlcfwupdate_exec:s0
         - /vendor/etc/aoc(/.*)? u:object_r:aoc_audio_file:s0
+        - /vendor/etc/mdota/custom(/.*)? u:object_r:vendor_mdota_custom_dir:s0
         - /vendor/etc/modem_ml_models\.conf u:object_r:modem_config_file:s0
         - /vendor/firmware(/.*)? u:object_r:vendor_fw_file:s0
         - /vendor/lib(64)?/aconfig_gpu_flags_c_lib\.so u:object_r:same_process_hal_file:s0
@@ -1370,10 +1384,6 @@ sepolicy_inclusions:
         - /vendor/lib64/pixel-power-ext-V1-ndk\.so u:object_r:same_process_hal_file:s0
         - /vendor/lib64/vendor-pixelatoms-cpp\.so u:object_r:same_process_hal_file:s0
         - /vendor_dlkm/lib/modules/.*\.ko u:object_r:vendor_kernel_modules:s0
-        - /data/vendor/gxp(/.*)? u:object_r:gxp_vendor_data_file:s0
-        - /dev/logbuffer_pe26100_cp_mains u:object_r:logbuffer_device:s0
-        - /dev/modem_uart u:object_r:radio_device:s0
-        - /vendor/etc/mdota/custom(/.*)? u:object_r:vendor_mdota_custom_dir:s0
       vendor_hwservice_contexts:
         - android.hardware.media.c2::IConfigurable u:object_r:hal_codec2_hwservice:s0
         - android.vendor.samsung_slsi.telephony.hardware.radio::IOemSamsungslsi u:object_r:hal_exynos_rild_hwservice:s0
@@ -1412,6 +1422,12 @@ sepolicy_inclusions:
         - user=_app isPrivApp=true seinfo=uwb name=com.qorvo.uwb.vendorservice domain=uwb_vendor_app type=uwb_vendor_data_file levelFrom=all
         - user=radio isPrivApp=true seinfo=platform name=com.google.RilConfigService domain=ril_config_service_app type=app_data_file
       vendor_service_contexts:
+        - android.hardware.drm.IDecryptFactory/default u:object_r:hal_drm_service:s0
+        - android.hardware.drm.IDrmFactory/castkey u:object_r:hal_drm_service:s0
+        - android.hardware.drm.IDrmFactory/widevine u:object_r:hal_drm_service:s0
+        - android.hardware.gnss.IGnss/vendor u:object_r:hal_gnss_service:s0
+        - android.hardware.media.c2.IComponentStore/default9 u:object_r:hal_codec2_service:s0
+        - android.hardware.neuralnetworks.IDevice/google-edgetpu u:object_r:edgetpu_nnapi_service:s0
         - android.hardware.radio.modem.IRadioModem/imsSlot1 u:object_r:hal_vendor_radio_external_service:s0
         - android.hardware.radio.modem.IRadioModem/imsSlot2 u:object_r:hal_vendor_radio_external_service:s0
         - android.hardware.radio.modem.IRadioModem/se1 u:object_r:hal_vendor_radio_external_service:s0
@@ -1424,14 +1440,86 @@ sepolicy_inclusions:
         - android.hardware.radio.sim.IRadioSim/se2 u:object_r:hal_vendor_radio_external_service:s0
         - android.hardware.radio.voice.IRadioVoice/imsSlot1 u:object_r:hal_vendor_radio_external_service:s0
         - android.hardware.radio.voice.IRadioVoice/imsSlot2 u:object_r:hal_vendor_radio_external_service:s0
+        - android.hardware.security.keymint.IKeyMintDevice/strongbox u:object_r:hal_keymint_service:s0
+        - android.hardware.security.keymint.IRemotelyProvisionedComponent/strongbox u:object_r:hal_remotelyprovisionedcomponent_service:s0
+        - android.hardware.security.sharedsecret.ISharedSecret/strongbox u:object_r:hal_sharedsecret_service:s0
+        - android.hardware.vibrator.IVibrator/dual u:object_r:hal_vibrator_service:s0
+        - android.media.audio.IHalAdapterVendorExtension/default u:object_r:hal_audio_parameter_parser_service:s0
+        - aocx.IAocx/default u:object_r:aocx:s0
+        - arm.mali.platform.ICompression/default u:object_r:arm_mali_platform_service:s0
+        - com.android.server.modemml.ITFLiteService/default u:object_r:modemml_tflite_service:s0
+        - com.google.android.imageprocessing.hal.IImageProcessingHal/default u:object_r:vendor_image_processing_hal_service:s0
+        - com.google.android.intelligentcamera.IIntelligentCameraService/default u:object_r:intelligent_camera_service:s0
         - com.google.android.lyric.intelligentcamerahal.IIntelligentCameraHal/default u:object_r:vendor_intelligent_camera_hal_service:s0
-        - com.google.pixel.modem_logging.IVendorModemLogging/default u:object_r:hal_modem_logging_service:s0
+        - com.google.android.vibrator.IPixelAudioHapticController/default u:object_r:hal_vibrator_service:s0
+        - com.google.android.widevine.oemcrypto.IOemCrypto/default u:object_r:hal_drm_service:s0
+        - com.google.android.widevine.oemcrypto.IOpkSerializer/default u:object_r:hal_drm_service:s0
+        - com.google.edgetpu.dba.IDevice/default u:object_r:edgetpu_dba_service:s0
+        - com.google.edgetpu.IEdgeTpuAppService/default u:object_r:edgetpu_app_service:s0
+        - com.google.edgetpu.IEdgeTpuVendorService/default u:object_r:edgetpu_vendor_service:s0
+        - com.google.edgetpu.tachyon.IComputeService/default u:object_r:edgetpu_tachyon_service:s0
+        - com.google.face.debug.IDebugHost/default u:object_r:hal_face_debug_service:s0
+        - com.google.face.debug.IDebugManager/default u:object_r:hal_face_debug_service:s0
+        - com.google.flood.IFloodService/default u:object_r:flood_control_service:s0
+        - com.google.hardware.biometrics.face.IFaceExt/default u:object_r:hal_face_ext_service:s0
+        - com.google.hardware.biometrics.fingerprint.debug.IFingerprintDebug/default u:object_r:hal_fingerprint_debug_service:s0
+        - com.google.hardware.pixel.display.IDisplay/default u:object_r:hal_pixel_display_service:s0
+        - com.google.hardware.pixel.display.IDisplay/secondary u:object_r:hal_pixel_display_service:s0
+        - com.google.input.algos.gril.IGrilAntennaTuningService/default u:object_r:gril_antenna_tuning_service:s0
+        - com.google.input.algos.spd.IScreenProtectorDetectorService/default u:object_r:screen_protector_detector_service:s0
+        - com.google.input.algos.touchflow.ITouchflowLoggerService/default_touchflow u:object_r:touchflow_logger_service:s0
+        - com.google.input.algos.touchflow.ITouchflowLoggerService/outer_touchflow u:object_r:touchflow_logger_service:s0
+        - com.google.input.gia.core.IGiaService/default u:object_r:hal_gia_service:s0
+        - com.google.input.gia.diagnose.IGiaDiagnoseService/default u:object_r:hal_giadiagnose_service:s0
+        - com.google.input.ITouchContextService/default u:object_r:touch_context_service:s0
+        - com.google.input.ITwoshayFileDumpService/touchflow_default u:object_r:twoshay_file_dump_service:s0
+        - com.google.input.ITwoshayFileDumpService/touchflow_outer u:object_r:twoshay_file_dump_service:s0
+        - com.google.input.ITwoshayFileDumpService/twoshay u:object_r:twoshay_file_dump_service:s0
+        - com.google.input.ITwoshayNotificationService/default u:object_r:twoshay_notification_service:s0
+        - com.google.pixel.camera.connectivity.hal.provider.ICameraProvider/default u:object_r:hal_pixel_remote_camera_service:s0
+        - com.google.pixel.modem.logmasklibrary.ILiboemserviceProxy/default u:object_r:liboemservice_proxy_service:s0
         - com.google.pixel.modem_logging.alcedo_t900.IAlcedoT900ModemLogging/default u:object_r:hal_modem_logging_service:s0
+        - com.google.pixel.modem_logging.IVendorModemLogging/default u:object_r:hal_modem_logging_service:s0
         - com.google.pixel.modem_logging.log_files.IVendorModemLogFiles/default u:object_r:hal_modem_logging_service:s0
+        - com.google.pixel.moseyservice.IMoseyService/default u:object_r:mosey_service:s0
+        - com.google.pixel.shared_modem_platform.ISharedModemPlatform/default u:object_r:hal_shared_modem_platform_service:s0
         - google.hardware.image.IComponentStore/default u:object_r:hal_imagecodec_google_service:s0
+        - google_battery.ekf u:object_r:hal_googlebattery_ekf_service:s0
+        - hardware.google.ril_ext.IRilExt/slot1 u:object_r:hal_ril_ext_service:s0
+        - hardware.google.ril_ext.IRilExt/slot2 u:object_r:hal_ril_ext_service:s0
+        - hardware.google.ril_ext.IRilExt/slot3 u:object_r:hal_ril_ext_service:s0
+        - hardware.qorvo.uwb.IUwbVendor/default u:object_r:hal_uwb_vendor_service:s0
+        - mapper/pixel u:object_r:hal_graphics_mapper_service:s0
+        - media.ecoservice u:object_r:eco_service:s0
+        - power.stats-vendor u:object_r:hal_power_stats_vendor_service:s0
+        - rlsservice u:object_r:rls_service:s0
+        - telephony.oem.oemrilhook u:object_r:radio_service:s0
+        - vendor.goodix.hardware.biometrics.fingerprint.IGoodixFingerprintDaemon/default u:object_r:hal_fingerprint_service:s0
+        - vendor.google.aam.IAam/default u:object_r:hal_aam_service:s0
+        - vendor.google.ambience_hub.IAmbienceHubConsumerManager/default u:object_r:hal_ambience_hub_service:s0
+        - vendor.google.ambience_hub.IAmbienceHubProducerManager/default u:object_r:hal_ambience_hub_service:s0
+        - vendor.google.battery_mitigation.IBatteryMitigation/default u:object_r:hal_battery_mitigation_service:s0
+        - vendor.google.bluetooth_ext.IBluetoothCcc/default u:object_r:hal_bluetooth_coexistence_service:s0
+        - vendor.google.bluetooth_ext.IBluetoothCco/default u:object_r:hal_bluetooth_coexistence_service:s0
+        - vendor.google.bluetooth_ext.IBluetoothEwp/default u:object_r:hal_bluetooth_coexistence_service:s0
+        - vendor.google.bluetooth_ext.IBluetoothExt/default u:object_r:hal_bluetooth_coexistence_service:s0
+        - vendor.google.bluetooth_ext.IBluetoothFinder/default u:object_r:hal_bluetooth_coexistence_service:s0
+        - vendor.google.bluetooth_ext.IBluetoothSar/default u:object_r:hal_bluetooth_coexistence_service:s0
+        - vendor.google.bluetooth_ext.IBTChannelAvoidance/default u:object_r:hal_bluetooth_coexistence_service:s0
+        - vendor.google.camera_ext.ICameraInterferenceAvoidance/default u:object_r:vendor_camera_interference_avoidance_service:s0
         - vendor.google.gnss.gnss_manager.controller.IGnssLoggingController/default u:object_r:gnss_manager_service:s0
+        - vendor.google.gnss.gnss_manager.controller.IGnssVendorConfiguration/default u:object_r:gnss_manager_service:s0
         - vendor.google.gnss.gnss_manager.logger.IGnssManagerLogger/gnss_aidl u:object_r:gnss_manager_service:s0
         - vendor.google.gnss.gnss_manager.logger.IGnssManagerLogger/gnss_daemon u:object_r:gnss_manager_service:s0
+        - vendor.google.google_battery.IGoogleBattery/default u:object_r:hal_googlebattery_service:s0
+        - vendor.google.hardware.biometrics.face.IFaceExt/default u:object_r:hal_face_ext_service:s0
+        - vendor.google.plat_security.ISecureTimestamp/default u:object_r:hal_plat_security_service:s0
+        - vendor.google.plat_security.ITrustyDecrypt/default u:object_r:hal_plat_security_service:s0
+        - vendor.google.radio_ext.IRadioExt/default u:object_r:hal_radio_ext_service:s0
+        - vendor.google.whitechapel.audio.extension.IAudioExtension/default u:object_r:hal_audio_ext_service:s0
+        - vendor.google.wifi_ext.IWifiExt/default u:object_r:hal_wifi_ext_service:s0
+        - vendor.google.wireless_charger.IWirelessCharger/default u:object_r:hal_wireless_charger_service:s0
+        - vendor.google.wireless_charger.service.IWlcService/default u:object_r:hal_wlcservice_service:s0
         - vendor.mediatek.hardware.lbs.ILbs/AgpsDebugInterface u:object_r:hal_vendor_lbs_external_service:s0
         - vendor.mediatek.hardware.lbs.ILbs/AgpsInterface u:object_r:hal_vendor_lbs_external_service:s0
         - vendor.mediatek.hardware.lbs.ILbs/lppe_aidl_server u:object_r:hal_lbs_service:s0
@@ -1477,82 +1565,6 @@ sepolicy_inclusions:
         - vendor.mediatek.hardware.mtkradioex.sim.IMtkRadioExSim/slot2 u:object_r:hal_vendor_radio_external_service:s0
         - vendor.mediatek.hardware.mtkradioex.voice.IMtkRadioExVoice/slot1 u:object_r:hal_vendor_radio_external_service:s0
         - vendor.mediatek.hardware.mtkradioex.voice.IMtkRadioExVoice/slot2 u:object_r:hal_vendor_radio_external_service:s0
-        - android.hardware.drm.IDecryptFactory/default u:object_r:hal_drm_service:s0
-        - android.hardware.drm.IDrmFactory/castkey u:object_r:hal_drm_service:s0
-        - android.hardware.drm.IDrmFactory/widevine u:object_r:hal_drm_service:s0
-        - android.hardware.gnss.IGnss/vendor u:object_r:hal_gnss_service:s0
-        - android.hardware.media.c2.IComponentStore/default9 u:object_r:hal_codec2_service:s0
-        - android.hardware.neuralnetworks.IDevice/google-edgetpu u:object_r:edgetpu_nnapi_service:s0
-        - android.hardware.security.keymint.IKeyMintDevice/strongbox u:object_r:hal_keymint_service:s0
-        - android.hardware.security.keymint.IRemotelyProvisionedComponent/strongbox u:object_r:hal_remotelyprovisionedcomponent_service:s0
-        - android.hardware.security.sharedsecret.ISharedSecret/strongbox u:object_r:hal_sharedsecret_service:s0
-        - android.hardware.vibrator.IVibrator/dual u:object_r:hal_vibrator_service:s0
-        - android.media.audio.IHalAdapterVendorExtension/default u:object_r:hal_audio_parameter_parser_service:s0
-        - aocx.IAocx/default u:object_r:aocx:s0
-        - arm.mali.platform.ICompression/default u:object_r:arm_mali_platform_service:s0
-        - com.android.server.modemml.ITFLiteService/default u:object_r:modemml_tflite_service:s0
-        - com.google.android.imageprocessing.hal.IImageProcessingHal/default u:object_r:vendor_image_processing_hal_service:s0
-        - com.google.android.vibrator.IPixelAudioHapticController/default u:object_r:hal_vibrator_service:s0
-        - com.google.android.widevine.oemcrypto.IOemCrypto/default u:object_r:hal_drm_service:s0
-        - com.google.android.widevine.oemcrypto.IOpkSerializer/default u:object_r:hal_drm_service:s0
-        - com.google.edgetpu.dba.IDevice/default u:object_r:edgetpu_dba_service:s0
-        - com.google.edgetpu.IEdgeTpuAppService/default u:object_r:edgetpu_app_service:s0
-        - com.google.edgetpu.IEdgeTpuVendorService/default u:object_r:edgetpu_vendor_service:s0
-        - com.google.edgetpu.tachyon.IComputeService/default u:object_r:edgetpu_tachyon_service:s0
-        - com.google.face.debug.IDebugHost/default u:object_r:hal_face_debug_service:s0
-        - com.google.face.debug.IDebugManager/default u:object_r:hal_face_debug_service:s0
-        - com.google.flood.IFloodService/default u:object_r:flood_control_service:s0
-        - com.google.hardware.biometrics.fingerprint.debug.IFingerprintDebug/default u:object_r:hal_fingerprint_debug_service:s0
-        - com.google.hardware.pixel.display.IDisplay/default u:object_r:hal_pixel_display_service:s0
-        - com.google.hardware.pixel.display.IDisplay/secondary u:object_r:hal_pixel_display_service:s0
-        - com.google.input.algos.gril.IGrilAntennaTuningService/default u:object_r:gril_antenna_tuning_service:s0
-        - com.google.input.algos.spd.IScreenProtectorDetectorService/default u:object_r:screen_protector_detector_service:s0
-        - com.google.input.algos.touchflow.ITouchflowLoggerService/default_touchflow u:object_r:touchflow_logger_service:s0
-        - com.google.input.algos.touchflow.ITouchflowLoggerService/outer_touchflow u:object_r:touchflow_logger_service:s0
-        - com.google.input.gia.core.IGiaService/default u:object_r:hal_gia_service:s0
-        - com.google.input.gia.diagnose.IGiaDiagnoseService/default u:object_r:hal_giadiagnose_service:s0
-        - com.google.input.ITouchContextService/default u:object_r:touch_context_service:s0
-        - com.google.input.ITwoshayFileDumpService/touchflow_default u:object_r:twoshay_file_dump_service:s0
-        - com.google.input.ITwoshayFileDumpService/touchflow_outer u:object_r:twoshay_file_dump_service:s0
-        - com.google.input.ITwoshayFileDumpService/twoshay u:object_r:twoshay_file_dump_service:s0
-        - com.google.input.ITwoshayNotificationService/default u:object_r:twoshay_notification_service:s0
-        - com.google.pixel.camera.connectivity.hal.provider.ICameraProvider/default u:object_r:hal_pixel_remote_camera_service:s0
-        - com.google.pixel.modem.logmasklibrary.ILiboemserviceProxy/default u:object_r:liboemservice_proxy_service:s0
-        - com.google.pixel.moseyservice.IMoseyService/default u:object_r:mosey_service:s0
-        - com.google.pixel.shared_modem_platform.ISharedModemPlatform/default u:object_r:hal_shared_modem_platform_service:s0
-        - google_battery.ekf u:object_r:hal_googlebattery_ekf_service:s0
-        - hardware.google.ril_ext.IRilExt/slot1 u:object_r:hal_ril_ext_service:s0
-        - hardware.google.ril_ext.IRilExt/slot2 u:object_r:hal_ril_ext_service:s0
-        - hardware.google.ril_ext.IRilExt/slot3 u:object_r:hal_ril_ext_service:s0
-        - hardware.qorvo.uwb.IUwbVendor/default u:object_r:hal_uwb_vendor_service:s0
-        - mapper/pixel u:object_r:hal_graphics_mapper_service:s0
-        - media.ecoservice u:object_r:eco_service:s0
-        - power.stats-vendor u:object_r:hal_power_stats_vendor_service:s0
-        - rlsservice u:object_r:rls_service:s0
-        - telephony.oem.oemrilhook u:object_r:radio_service:s0
-        - vendor.goodix.hardware.biometrics.fingerprint.IGoodixFingerprintDaemon/default u:object_r:hal_fingerprint_service:s0
-        - vendor.google.aam.IAam/default u:object_r:hal_aam_service:s0
-        - vendor.google.ambience_hub.IAmbienceHubConsumerManager/default u:object_r:hal_ambience_hub_service:s0
-        - vendor.google.ambience_hub.IAmbienceHubProducerManager/default u:object_r:hal_ambience_hub_service:s0
-        - vendor.google.battery_mitigation.IBatteryMitigation/default u:object_r:hal_battery_mitigation_service:s0
-        - vendor.google.bluetooth_ext.IBluetoothCcc/default u:object_r:hal_bluetooth_coexistence_service:s0
-        - vendor.google.bluetooth_ext.IBluetoothCco/default u:object_r:hal_bluetooth_coexistence_service:s0
-        - vendor.google.bluetooth_ext.IBluetoothEwp/default u:object_r:hal_bluetooth_coexistence_service:s0
-        - vendor.google.bluetooth_ext.IBluetoothExt/default u:object_r:hal_bluetooth_coexistence_service:s0
-        - vendor.google.bluetooth_ext.IBluetoothFinder/default u:object_r:hal_bluetooth_coexistence_service:s0
-        - vendor.google.bluetooth_ext.IBluetoothSar/default u:object_r:hal_bluetooth_coexistence_service:s0
-        - vendor.google.bluetooth_ext.IBTChannelAvoidance/default u:object_r:hal_bluetooth_coexistence_service:s0
-        - vendor.google.camera_ext.ICameraInterferenceAvoidance/default u:object_r:vendor_camera_interference_avoidance_service:s0
-        - vendor.google.gnss.gnss_manager.controller.IGnssVendorConfiguration/default u:object_r:gnss_manager_service:s0
-        - vendor.google.google_battery.IGoogleBattery/default u:object_r:hal_googlebattery_service:s0
-        - vendor.google.hardware.biometrics.face.IFaceExt/default u:object_r:hal_face_ext_service:s0
-        - vendor.google.plat_security.ISecureTimestamp/default u:object_r:hal_plat_security_service:s0
-        - vendor.google.plat_security.ITrustyDecrypt/default u:object_r:hal_plat_security_service:s0
-        - vendor.google.radio_ext.IRadioExt/default u:object_r:hal_radio_ext_service:s0
-        - vendor.google.whitechapel.audio.extension.IAudioExtension/default u:object_r:hal_audio_ext_service:s0
-        - vendor.google.wifi_ext.IWifiExt/default u:object_r:hal_wifi_ext_service:s0
-        - vendor.google.wireless_charger.IWirelessCharger/default u:object_r:hal_wireless_charger_service:s0
-        - vendor.google.wireless_charger.service.IWlcService/default u:object_r:hal_wlcservice_service:s0
         - vendor.qti.hardware.fingerprint.IQfpExtendedFingerprint/default u:object_r:hal_fingerprint_service:s0
         - vendor.samsung_slsi.telephony.hardware.oemservice.IOemService/dm0 u:object_r:hal_vendor_modem_logging_service:s0
         - vendor.samsung_slsi.telephony.hardware.oemservice.IOemService/dm1 u:object_r:hal_vendor_modem_logging_service:s0

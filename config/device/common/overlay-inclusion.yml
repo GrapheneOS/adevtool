@@ -161,6 +161,7 @@ filters:
       - android:bool/config_displayBrightnessAsyncSensorReadingEnabled = true
       - android:bool/config_displayWhiteBalanceAvailable = true
       - android:bool/config_displayWhiteBalanceEnabledDefault = true
+      - android:bool/config_displayWhiteBalanceHighLightAmbientDisabled = true
       - android:bool/config_dozeAlwaysOnDisplayAvailable = false
       - android:bool/config_dozeAlwaysOnDisplayAvailable = true
       - android:bool/config_dozeAlwaysOnEnabled = false
@@ -205,11 +206,13 @@ filters:
       - android:bool/config_glanceableHubEnabledByDefault = true
       - android:bool/config_hideDisplayCutoutWithDisplayArea = true
       - android:bool/config_highBrightnessModeControllerOverridden = false
+      - android:bool/config_highBrightnessModeControllerOverridden = true
       - android:bool/config_hotspotNetworksEnabledForService = false
       - android:bool/config_hotswapCapable = true
       - android:bool/config_ignoreUdfpsVote = true
       - android:bool/config_imeDrawsImeNavBar = true
       - android:bool/config_is_powerbutton_fps = true
+      - android:bool/config_isAgentTaskFeatureSupported = false
       - android:bool/config_isCameraCompatControlForStretchedIssuesEnabled = true
       - android:bool/config_isCameraCompatSimulateRequestedOrientationTreatmentEnabled = false
       - android:bool/config_isCompatFakeFocusEnabled = true
@@ -459,6 +462,7 @@ filters:
       - android:integer/config_pauseRotationWhenUnfolding_displaySwitchTimeout|*
       - android:integer/config_pauseRotationWhenUnfolding_hingeEventTimeout|*
       - android:integer/config_pauseRotationWhenUnfolding_maxHingeAngle|*
+      - android:integer/config_personalContextHintProcessingWorkflowTimeoutMs = 10000
       - android:integer/config_reduceBrightColorsStrengthDefault = 35
       - android:integer/config_reduceBrightColorsStrengthMax = 50
       - android:integer/config_reduceBrightColorsStrengthMin = 25
@@ -499,6 +503,7 @@ filters:
       - android:string/concurrent_display_notification_thermal_content|*
       - android:string/config_ambientContextEventArrayExtraKey = EVENT_ARRAY
       - android:string/config_ambientContextPackageNameExtraKey = PACKAGE_NAME
+      - android:string/config_appLockHelpLink = https://support.google.com/android?p=app_lock
       - android:string/config_computerControlReferenceDisplayPhysicalAddress = 4619827677550801153
       - android:string/config_defaultAccessibilityNotificationSound = Effect_Tick.ogg
       - android:string/config_deviceSpecificDeviceStatePolicyProvider|*
@@ -520,6 +525,7 @@ filters:
       - android:string/config_quickPickupSensorType = com.google.sensor.quick_pickup
       - android:string/config_radio_access_family = GSM|CDMA|EVDO|WCDMA|LTE
       - android:string/config_rearDisplayPhysicalAddress|*
+      - android:string/config_registeredAppStoreHelpUrl = https://support.google.com/android?p=registered_app_stores
       - android:string/config_satellite_sim_plmn_identifier = 90198
       - android:string/config_satellite_sim_spn_identifier = Skylo
       - android:string/config_secondaryBuiltInDisplayCutoutRectApproximation|*
@@ -615,6 +621,8 @@ filters:
       - com.android.documentsui/DocumentsUICustomization:color/customColorClockMinute|night = @*android:color/system_clock_minute_dark
       - com.android.documentsui/DocumentsUICustomization:color/customColorClockSecond = @*android:color/system_clock_second_light
       - com.android.documentsui/DocumentsUICustomization:color/customColorClockSecond|night = @*android:color/system_clock_second_dark
+      - com.android.documentsui/DocumentsUICustomization:color/customColorGenWidget = @*android:color/system_gen_widget_light
+      - com.android.documentsui/DocumentsUICustomization:color/customColorGenWidget|night = @*android:color/system_gen_widget_dark
       - com.android.documentsui/DocumentsUICustomization:color/customColorOnShadeActive = @*android:color/system_on_shade_active_light
       - com.android.documentsui/DocumentsUICustomization:color/customColorOnShadeActiveVariant = @*android:color/system_on_shade_active_variant_light
       - com.android.documentsui/DocumentsUICustomization:color/customColorOnShadeActiveVariant|night = @*android:color/system_on_shade_active_variant_dark
@@ -817,6 +825,7 @@ filters:
       - com.android.hbmsvmanager:dimen/config_compensation_filter_intercept|*
       - com.android.hbmsvmanager:dimen/config_compensation_lux_enter_threshold|*
       - com.android.hbmsvmanager:integer/config_compensation_filter_horizon|*
+      - com.android.imsstack:array/config_carrier_config_device_to_device_family_map = cubs:pixel2026;grizzly:pixel2026;kodiak:pixel2026;yogi:pixel2026;spacecraft:pixel2026
       - com.android.launcher3:bool/floating_rotation_button_position_left = false
       - com.android.launcher3:dimen/keyguard_large_clock_top_margin|*
       - com.android.launcher3:dimen/taskbar_button_margin_split|*
@@ -850,6 +859,7 @@ filters:
       - com.android.nfc/NfcCustomization:integer/device_height|*
       - com.android.nfc/NfcCustomization:integer/device_width|*
       - com.android.ons:bool/enable_ons_auto_provisioning = true
+      - com.android.permissioncontroller/PermissionControllerStyles:bool/config_showAssistantPersonalContextSettings = false
       - com.android.permissioncontroller/PermissionControllerStyles:string/data_sharing_help_center_link = https://support.google.com/android?p=data_sharing
       - com.android.permissioncontroller/PermissionControllerStyles:string/help_app_permissions = https://support.google.com/googleplay/answer/6270602
       - com.android.permissioncontroller/PermissionControllerStyles:string/help_url_action_disabled_by_restricted_settings = https://support.google.com/android/?p=restricted_settings
@@ -1263,7 +1273,26 @@ filters:
       - com.android.settings:string/help_url_wifi_p2p = intent:#Intent;action=com.google.android.gms.googlehelp.LAUNCH;S.EXTRA_CONTEXT=android_wi_fi_p2p;S.EXTRA_BACKUP_URI=https%3A%2F%2Fsupport.google.com%2Fmobile%2F%3Fp%3Dsettings_wifi_p2p;end
       - com.android.settings:string/help_url_wireless_charging = https://support.google.com/pixelphone?p=eu_ecodesign_charging
       - com.android.settings:string/keywords_comfort_filters|*
+      - com.android.settings:string/keywords_light_animations_favorite_calls|*
+      - com.android.settings:string/keywords_light_animations_feedback|*
+      - com.android.settings:string/keywords_light_animations_settings|*
+      - com.android.settings:string/keywords_light_animations_toggle|*
       - com.android.settings:string/keywords_wifi_calling|*
+      - com.android.settings:string/light_animations_category_when_to_use|*
+      - com.android.settings:string/light_animations_description|*
+      - com.android.settings:string/light_animations_favorite_calls_purpose|*
+      - com.android.settings:string/light_animations_favorite_calls_summary|*
+      - com.android.settings:string/light_animations_favorite_calls_title|*
+      - com.android.settings:string/light_animations_feedback_summary|*
+      - com.android.settings:string/light_animations_feedback_switch_purpose|*
+      - com.android.settings:string/light_animations_feedback_title|*
+      - com.android.settings:string/light_animations_footer_note|*
+      - com.android.settings:string/light_animations_illustration_content_description|*
+      - com.android.settings:string/light_animations_purpose|*
+      - com.android.settings:string/light_animations_summary|*
+      - com.android.settings:string/light_animations_switch_purpose|*
+      - com.android.settings:string/light_animations_switch_title|*
+      - com.android.settings:string/light_animations_title|*
       - com.android.settings:string/link_locale_picker_footer_learn_more|*
       - com.android.settings:string/location_settings_footer_learn_more_link|*
       - com.android.settings:string/lockscreen_bypass_summary|*
@@ -1381,6 +1410,8 @@ filters:
       - com.android.systemui:bool/config_hspa_data_distinguishable = true
       - com.android.systemui:bool/config_hspa_data_distinguishable|mcc440-mnc20 = false
       - com.android.systemui:bool/config_isFullWidthShade|sw560dp-port = false
+      - com.android.systemui:bool/config_isFullWidthShade|sw600dp-port = false
+      - com.android.systemui:bool/config_isFullWidthShade|sw720dp-port = false
       - com.android.systemui:bool/config_letterboxIsReachabilityEducationEnabled = true
       - com.android.systemui:bool/config_letterboxIsRestartDialogEnabled = true
       - com.android.systemui:bool/config_minmode_enabled = true
@@ -1394,6 +1425,7 @@ filters:
       - com.android.systemui:bool/config_screen_protector_notification_v2_1 = true
       - com.android.systemui:bool/config_show_low_light_clock_when_docked = true
       - com.android.systemui:bool/config_show_wifi_tethering = false
+      - com.android.systemui:bool/config_showDreamOverlayWifiStatus = true
       - com.android.systemui:bool/config_showMin3G|*
       - com.android.systemui:bool/config_showUmoOnHub = true
       - com.android.systemui:bool/config_swipeToOpenGlanceableHub = true
@@ -1601,6 +1633,7 @@ filters:
       - com.android.uwb.resources/UwbCustomization:bool/persistent_cache_use_for_country_code_enabled = true
       - com.android.uwb.resources/UwbCustomization:bool/timesync_accuracy_verified = false
       - com.android.uwb.resources/UwbCustomization:bool/timesync_accuracy_verified = true
+      - com.android.uwb.resources/UwbCustomization:integer/ccc_min_uwb_initiation_time_ms = 500
       - com.android.uwb.resources/UwbCustomization:integer/filter_angle_window = 1
       - com.android.uwb.resources/UwbCustomization:integer/primer_fov_degrees = 0
       - com.android.uwb.resources/UwbCustomization:integer/timesync_uncertainty_override = 0
@@ -1635,7 +1668,6 @@ filters:
       - com.android.wifi.resources/WifiCustomization:bool/config_wifiDefaultCoexAlgorithmEnabled = true
       - com.android.wifi.resources/WifiCustomization:bool/config_wifiDisableFirmwareRoamingInIdleMode = false
       - com.android.wifi.resources/WifiCustomization:bool/config_wifiDisableFirmwareRoamingInIdleMode = true
-      - com.android.wifi.resources/WifiCustomization:bool/config_wifiDriverSupportedNl80211RegChangedEvent = false
       - com.android.wifi.resources/WifiCustomization:bool/config_wifiDriverSupportedNl80211RegChangedEvent = false
       - com.android.wifi.resources/WifiCustomization:bool/config_wifiDriverSupportedNl80211RegChangedEvent = true
       - com.android.wifi.resources/WifiCustomization:bool/config_wifiDtimMultiplierConfigEnabled = true
@@ -1680,6 +1712,7 @@ filters:
       - com.google.android.pixelsystemservice/AdaptiveHapticsConfig:string/high_intensity|*
       - com.google.android.pixelsystemservice/AdaptiveHapticsConfig:string/low_intensity|*
       - com.google.android.pixelsystemservice/AdaptiveHapticsConfig:string/medium_intensity|*
+      - com.google.android.pixelsystemservice/PixelAudioHapticPlayerConfig:bool/pixel_audio_haptic_player_enabled = true
       - com.google.android.pixelsystemservice/SignalHubConfig:bool/config_robust_open_close_detection_setting_enabled = true
       - com.google.android.rilextension:string/config_ril_daemon_service_name = vendor.ril-daemon-mtk
       - com.google.android.settings.future.biometrics.faceenroll:dimen/face_preview_scale|*

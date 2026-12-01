@@ -3,7 +3,6 @@ includes:
 
 device:
   platform: gs101
-  build_id: CP3A.261005.002.A1
 
 # Cape is still missing from gen6 CP3A.260905.009 cfg.db, even though other devices have it.
 # Upstream cfg.db for non-6th-gen devices in CP3A.260905.009 uses carrier ID 20046 with parent
@@ -108,8 +107,10 @@ filters:
       - vendor/lib/com.google.edgetpu_app_service-V3-ndk.so
       - vendor/lib/com.google.hardware.pixel.display-V15-ndk.so
       - vendor/lib/com.google.hardware.pixel.display-V16-ndk.so
+      - vendor/lib/com.google.hardware.pixel.display-V17-ndk.so
       - vendor/lib/com.google.hardware.pixel.display-V21-ndk.so
       - vendor/lib/com.google.hardware.pixel.display-V23-ndk.so
+      - vendor/lib/com.google.hardware.pixel.display-V24-ndk.so
       - vendor/lib/com.google.hardware.pixel.display-V9-ndk.so
       - vendor/lib/com.google.pixel.modem.logmasklibrary-V1-ndk.so
       - vendor/lib/egl/libGLES_mali.so
@@ -248,11 +249,14 @@ filters:
       - vendor/lib/sensors.usf.so
       - vendor/lib/soundfx/liboffloadeffect.so
       - vendor/lib/soundfx/libspatialaudio.so
+      - vendor/lib/usf_sensor_hal_flags_c_lib.so
       - vendor/lib/vendor.google.battery_mitigation-V1-ndk.so
       - vendor/lib/vendor.google.battery_mitigation.service_static.so
       - vendor/lib/vendor.google.whitechapel.audio.audioext@4.0.so
+      - vendor/lib/vendor.google.whitechapel.audio.extension-V10-ndk.so
       - vendor/lib/vendor.google.whitechapel.audio.extension-V5-ndk.so
       - vendor/lib/vendor.google.whitechapel.audio.extension-V6-ndk.so
+      - vendor/lib/vendor.google.whitechapel.audio.extension-V7-ndk.so
       - vendor/lib/vendor.google.whitechapel.audio.extension-V8-ndk.so
       - vendor/lib/vendor.radio.base.so
       - vendor/lib/vendor.radio.protocol.sit.base.so
@@ -277,7 +281,6 @@ replacement_module_exclusions:
   - android.hardware.bluetooth-V1-ndk.vendor:64 # hardware/interfaces/bluetooth/aidl | vendor/lib64/android.hardware.bluetooth-V1-ndk.so
   - android.hardware.bluetooth.finder-V1-ndk.vendor:64 # hardware/interfaces/bluetooth/finder/aidl | vendor/lib64/android.hardware.bluetooth.finder-V1-ndk.so
   - android.hardware.bluetooth.lmp_event-V1-ndk.vendor:64 # hardware/interfaces/bluetooth/lmp_event/aidl | vendor/lib64/android.hardware.bluetooth.lmp_event-V1-ndk.so
-  - android.hardware.bluetooth.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.bluetooth.prebuilt.xml
   - android.hardware.bluetooth.ranging-V1-ndk.vendor:64 # hardware/interfaces/bluetooth/ranging/aidl | vendor/lib64/android.hardware.bluetooth.ranging-V1-ndk.so
   - android.hardware.bluetooth.ranging-V2-ndk.vendor:64 # hardware/interfaces/bluetooth/ranging/aidl | vendor/lib64/android.hardware.bluetooth.ranging-V2-ndk.so
   - android.hardware.bluetooth.socket-V2-ndk.vendor:64 # hardware/interfaces/bluetooth/socket/aidl | vendor/lib64/android.hardware.bluetooth.socket-V2-ndk.so
@@ -287,7 +290,6 @@ replacement_module_exclusions:
   - android.hardware.common-V2-ndk.vendor:64 # hardware/interfaces/common/aidl | vendor/lib64/android.hardware.common-V2-ndk.so
   - android.hardware.common-V2-rust:64 # hardware/interfaces/common/aidl | system/lib64/libandroid_hardware_common_V2.dylib.so
   - android.hardware.contexthub-V4-ndk.vendor:64 # hardware/interfaces/contexthub/aidl | vendor/lib64/android.hardware.contexthub-V4-ndk.so
-  - android.hardware.drm-service.clearkey.xml_vintf # frameworks/av/drm/mediadrm/plugins/clearkey/aidl | vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml
   - android.hardware.drm-V2-ndk.vendor:64 # hardware/interfaces/drm/aidl | vendor/lib64/android.hardware.drm-V2-ndk.so
   - android.hardware.dumpstate-V1-ndk.vendor:64 # hardware/interfaces/dumpstate/aidl | vendor/lib64/android.hardware.dumpstate-V1-ndk.so
   - android.hardware.gnss-V3-ndk.vendor:64 # hardware/interfaces/gnss/aidl | vendor/lib64/android.hardware.gnss-V3-ndk.so
@@ -360,7 +362,6 @@ replacement_module_exclusions:
   - android.hardware.wifi.hostapd-V3-ndk.vendor:64 # hardware/interfaces/wifi/hostapd/aidl | vendor/lib64/android.hardware.wifi.hostapd-V3-ndk.so
   - android.hardware.wifi.supplicant-V4-ndk.vendor:64 # hardware/interfaces/wifi/supplicant/aidl | vendor/lib64/android.hardware.wifi.supplicant-V4-ndk.so
   - android.hardware.wifi.supplicant-V5-ndk.vendor:64 # hardware/interfaces/wifi/supplicant/aidl | vendor/lib64/android.hardware.wifi.supplicant-V5-ndk.so
-  - android.hardware.wifi.supplicant.xml # external/wpa_supplicant_8/wpa_supplicant/aidl/vendor | vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml
   - android.hidl.memory.token@1.0.vendor:64 # system/libhidl/transport/memory/token/1.0 | vendor/lib64/android.hidl.memory.token@1.0.so
   - android.hidl.token@1.0-utils.vendor:64 # system/libhidl/transport/token/1.0/utils | vendor/lib64/android.hidl.token@1.0-utils.so
   - android.hidl.token@1.0.vendor:64 # system/libhidl/transport/token/1.0 | vendor/lib64/android.hidl.token@1.0.so

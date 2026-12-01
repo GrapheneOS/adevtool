@@ -256,6 +256,7 @@ sysconfig_inclusions:
   - <library name="com.google.android.camerax.extensions" file="/system_ext/framework/com.google.android.camerax.extensions.jar"/>
   - <library name="com.google.android.dialer.support" file="/product/framework/com.google.android.dialer.support.jar"/>
   - <library name="com.google.android.modem.pms.lib" file="/system_ext/framework/com.google.android.modem.pms.lib.jar"/>
+  - <library name="com.google.android.moseylib" file="/system_ext/framework/com.google.android.moseylib.jar"/>
   - <library name="com.google.input.gia.giaservicemanager" file="/system_ext/framework/com.google.input.gia.giaservicemanager.jar"/>
   - <library name="com.google.pixel.camera.connectivity" file="/system_ext/framework/com.google.pixel.camera.connectivity.jar"/>
   - <library name="com.google.pixel.camera.connectivity.impl" file="/system_ext/framework/com.google.pixel.camera.connectivity.jar"/>
@@ -264,6 +265,7 @@ sysconfig_inclusions:
   - <library name="com.google.pixel.camera.services.lyricconfigprovider" file="/system_ext/framework/com.google.pixel.camera.services.lyricconfigprovider.jar"/>
   - <library name="com.google.pixel.camera.services.lyricconfigprovider.impl" file="/system_ext/framework/com.google.pixel.camera.services.lyricconfigprovider.jar"/>
   - <library name="google-ril" file="/system_ext/framework/google-ril.jar"/>
+  - <library name="intelligent_camera_manager" file="/system_ext/framework/intelligent_camera_manager.jar"/>
   - <library name="oemrilhook" file="/system_ext/framework/oemrilhook.jar"/>
   - <library name="org.carconnectivity.android.digitalkey.timesync" file="/system_ext/framework/org.carconnectivity.android.digitalkey.timesync.jar"/>
   - |-

@@ -171,7 +171,10 @@ vintf_inclusions:
   - com.fingerprints42.extension::IFingerprintSenseTouch/default
   - com.fingerprints42.extension::IFingerprintSensorTest/default
   - com.google.android.imageprocessing.hal.IImageProcessingHal/default
+  - com.google.android.intelligentcamera.IIntelligentCameraService/default
+  - com.google.android.lyric.intelligentcamerahal.IIntelligentCameraHal/default
   - com.google.android.moseyservice.IMoseyService/default
+  - com.google.android.vibrator.IPixelAudioHapticController/default
   - com.google.edgetpu.dba.IDevice/default
   - com.google.edgetpu.IEdgeTpuAppService/default
   - com.google.edgetpu.IEdgeTpuVendorService/default
@@ -224,7 +227,6 @@ vintf_inclusions:
   - vendor.google.bluetooth_ext.IBluetoothSar/default
   - vendor.google.bluetooth_ext.IBTChannelAvoidance/default
   - vendor.google.camera_ext.ICameraInterferenceAvoidance/default
-  - vendor.google.gnss.gnss_manager.controller.IGnssLoggingController/default
   - vendor.google.gnss.gnss_manager.controller.IGnssLoggingController/default
   - vendor.google.gnss.gnss_manager.controller.IGnssVendorConfiguration/default
   - vendor.google.gnss.gnss_manager.logger.IGnssManagerLogger/default

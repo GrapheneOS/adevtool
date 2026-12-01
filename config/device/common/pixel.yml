@@ -16,6 +16,7 @@ includes:
   - vintf-inclusion.yml
 
 device:
+  build_id: CP4A.261105.040.A1
   vendor: google_devices
   has_cellular: true
   # Pixel phone model IDs are listed in the Network sections of:
