@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, gaisma, efekti, starojums, paziņojumi, zvani, brīdinājumi, izlases kontaktpersonas</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, gaisma, efekti, starojums, asistents</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, gaisma, efekti, starojums, paziņojumi, zvani, brīdinājumi</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, gaisma, efekti, starojums</string>
+    <string name="light_animations_category_when_to_use">Lietošanas iespēju pārvaldība</string>
+    <string name="light_animations_description">Izbaudiet mirkli, nezaudējot saikni. HiLight izmanto neuzkrītošu gaismu un krāsu ierīces aizmugurē, lai informētu jūs par svarīgām darbībām, kad ierīce ir novietota ar ekrānu uz leju.</string>
+    <string name="light_animations_favorite_calls_summary">Neuzkrītoša gaisma, kad jums zvana jūsu izlases kontaktpersonas</string>
+    <string name="light_animations_favorite_calls_title">Zvani no izlases kontaktpersonām</string>
+    <string name="light_animations_feedback_summary">Mijiedarbība brīvroku režīmā, izmantojot vizuālu reakciju</string>
+    <string name="light_animations_feedback_title">Runāšana ar Gemini</string>
+    <string name="light_animations_footer_note">Ja jums ir liela jutība pret gaismu, izmantojiet funkciju HiLight apdomīgi. Ja ir ieslēgti zibpaziņojumi, ienākošajiem zvaniem nebūs pieejama funkcija HiLight.</string>
+    <string name="light_animations_illustration_content_description">HiLight priekšskatījuma animācija</string>
+    <string name="light_animations_summary">Izmantojiet neuzkrītošu gaismu un krāsu, kas informēs jūs, kad ierīce būs novietota ar ekrānu uz leju.</string>
+    <string name="light_animations_switch_title">Izmantot HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

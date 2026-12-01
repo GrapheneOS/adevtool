@@ -1,5 +1,5 @@
 canonical_name: "ncell_np"
-version: 80000000003
+version: 82000000003
 apns {
   apn {
     name: "Ncell"

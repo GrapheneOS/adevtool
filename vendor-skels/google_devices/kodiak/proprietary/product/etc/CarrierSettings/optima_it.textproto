@@ -1,5 +1,5 @@
 canonical_name: "optima_it"
-version: 80000000003
+version: 82000000003
 apns {
   apn {
     name: "Optima"
@@ -393,5 +393,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

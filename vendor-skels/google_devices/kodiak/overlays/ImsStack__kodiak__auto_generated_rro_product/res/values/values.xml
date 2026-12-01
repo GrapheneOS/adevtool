@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="config_carrier_config_device_to_device_family_map">
+        <item>cubs:pixel2026</item>
+        <item>grizzly:pixel2026</item>
+        <item>kodiak:pixel2026</item>
+        <item>yogi:pixel2026</item>
+        <item>spacecraft:pixel2026</item>
+    </array>
+</resources>

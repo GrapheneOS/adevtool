@@ -1,5 +1,5 @@
 canonical_name: "telenor_dk"
-version: 80000000008
+version: 82000000009
 apns {
   apn {
     name: "Telenor Internet"
@@ -267,6 +267,14 @@ configs {
     int_value: 2097152
   }
   config {
+    key: "prefer_3g_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "qns.support_wfc_in_international_roaming"
+    bool_value: false
+  }
+  config {
     key: "qns.xcap_rat_preference_int"
     int_value: 2
   }
@@ -292,5 +300,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1785323497
 }

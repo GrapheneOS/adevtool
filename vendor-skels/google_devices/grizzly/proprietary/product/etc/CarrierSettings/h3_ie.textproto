@@ -1,5 +1,5 @@
 canonical_name: "h3_ie"
-version: 80000000009
+version: 82000000009
 apns {
   apn {
     name: "3"
@@ -216,5 +216,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

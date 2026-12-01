@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, светлинна лента, светлини, ефекти, сияние, известия, обаждания, сигнали, любими контакти</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, светлинна лента, Gemini, светлини, ефекти, сияние, асистент</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, светлинна лента, Gemini, светлини, ефекти, сияние, известия, обаждания, сигнали</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, светлинна лента, светлини, ефекти, сияние</string>
+    <string name="light_animations_category_when_to_use">Управление на практическата работа</string>
+    <string name="light_animations_description">Живейте в настоящия момент, без да пропускате нищо важно. HiLight ви уведомява за важна активност с дискретна светлина и цвят на гърба на устройството ви, когато то е обърнато с екрана надолу.</string>
+    <string name="light_animations_favorite_calls_summary">Дискретни светлини при обаждания от любимите ви контакти</string>
+    <string name="light_animations_favorite_calls_title">Обаждания от любими контакти</string>
+    <string name="light_animations_feedback_summary">Взаимодействия в режим „свободни ръце“ чрез визуална обратна връзка</string>
+    <string name="light_animations_feedback_title">Разговор с Gemini</string>
+    <string name="light_animations_footer_note">Използвайте функцията HiLight внимателно, ако имате повишена чувствителност към светлина. В случай че сте включили известията с премигване, няма да виждате HiLight за входящи обаждания.</string>
+    <string name="light_animations_illustration_content_description">Анимация за визуализация на HiLight</string>
+    <string name="light_animations_summary">Получавайте информация чрез дискретна светлина и цвят, когато устройството ви е обърнато с екрана надолу</string>
+    <string name="light_animations_switch_title">Използване на HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

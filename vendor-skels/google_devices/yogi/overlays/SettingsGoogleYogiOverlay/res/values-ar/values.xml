@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">‏‫HiLight،‏ Hi Light،‏ Glowbar، ‏Glow bar، ‏Light bar،‏ Lightbar، أضواء، تأثيرات، توهّج، إشعارات، مكالمات، تنبيهات، جهات اتصال مفضّلة</string>
+    <string name="keywords_light_animations_feedback">‏‫HiLight، ‏Hi Light، ‏Glowbar، ‏Glow bar، ‏Light bar، ‏Lightbar، ‏Gemini، أضواء، تأثيرات، توهّج، مساعد</string>
+    <string name="keywords_light_animations_settings">‏‫HiLight، ‏Hi Light، ‏Glowbar، ‏Glow bar، ‏Light bar، ‏Lightbar، ‏Gemini، أضواء، تأثيرات، توهّج، إشعارات، مكالمات، تنبيهات</string>
+    <string name="keywords_light_animations_toggle">‏‫HiLight، ‏Hi Light، ‏Glowbar، ‏Glow bar، ‏Light bar، ‏Lightbar، أضواء، تأثيرات، توهّج</string>
+    <string name="light_animations_category_when_to_use">إدارة التجارب</string>
+    <string name="light_animations_description">‏يمكنك البقاء على اطّلاع بدون أن تفوتك أي لحظة. تستخدم ميزة HiLight إضاءة وألوانًا خافتة على الجهة الخلفية لجهازك، لتنبيهك بالأنشطة الهامة عندما يكون الجهاز مقلوبًا.</string>
+    <string name="light_animations_favorite_calls_summary">أضواء خافتة عند تلقيك مكالمة من جهات الاتصال المفضّلة</string>
+    <string name="light_animations_favorite_calls_title">المكالمات من جهات الاتصال المفضّلة</string>
+    <string name="light_animations_feedback_summary">التفاعل بدون لمس الجهاز باستخدام الملاحظات المرئية</string>
+    <string name="light_animations_feedback_title">‏التحدُّث مع Gemini</string>
+    <string name="light_animations_footer_note">"‏يُرجى توخّي الحذر عند استخدام HiLight إذا كانت لديك حساسية للضوء. إذا كانت ميزة \"الإشعارات المصحوبة بوميض\" مفعَّلة، فلن يظهر ضوء HiLight للمكالمات الواردة."</string>
+    <string name="light_animations_illustration_content_description">‏صورة متحركة لمعاينة HiLight</string>
+    <string name="light_animations_summary">تستخدم هذه الميزة الإضاءة والألوان الخافتة لتبقيك على اطّلاع عندما يكون جهازك مقلوبًا</string>
+    <string name="light_animations_switch_title">‏استخدام HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

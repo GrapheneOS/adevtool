@@ -20,6 +20,7 @@
     <bool name="config_enableFullscreenUserSwitcher">true</bool>
     <bool name="config_enableVisualQueryAttentionDetection">true</bool>
     <bool name="config_goToHomeFromOccludedApps">true</bool>
+    <bool name="config_showDreamOverlayWifiStatus">true</bool>
     <bool name="config_showUmoOnHub">true</bool>
     <bool name="config_show_low_light_clock_when_docked">true</bool>
     <bool name="config_swipeToOpenGlanceableHub">true</bool>

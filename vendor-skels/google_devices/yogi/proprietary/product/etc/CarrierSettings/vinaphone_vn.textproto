@@ -1,5 +1,5 @@
 canonical_name: "vinaphone_vn"
-version: 80000000005
+version: 82000000005
 apns {
   apn {
     name: "Vina-wap-gprs"
@@ -79,5 +79,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

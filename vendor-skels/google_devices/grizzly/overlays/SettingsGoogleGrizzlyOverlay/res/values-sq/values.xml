@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, dritat, efektet, ndriçimi, njoftimet, telefonatat, sinjalizimet, kontaktet e preferuara</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, dritat, efektet, ndriçimi, asistenti</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, dritat, efektet, ndriçimi, njoftimet, telefonatat, sinjalizimet</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, dritat, efektet, ndriçimi</string>
+    <string name="light_animations_category_when_to_use">Menaxho përvojat</string>
+    <string name="light_animations_description">Shijo momentin pa humbur kontaktin. HiLight përdor dritë dhe ngjyra të lehta në pjesën e pasme të pajisjes sate për të të informuar për aktivitetet e rëndësishme kur ajo është përmbys.</string>
+    <string name="light_animations_favorite_calls_summary">Drita të lehta kur të telefonojnë kontaktet e tua të preferuara</string>
+    <string name="light_animations_favorite_calls_title">Telefonatat nga të preferuarat</string>
+    <string name="light_animations_feedback_summary">Ndërveprimet pa përdorur duart duke përdorur sinjalizimet vizuale</string>
+    <string name="light_animations_feedback_title">Të folurit me Gemini</string>
+    <string name="light_animations_footer_note">Përdore me kujdes HiLight nëse je i ndjeshëm ndaj dritës. Nëse i ke të aktivizuara njoftimet me blic, nuk do ta shohësh HiLight për telefonatat hyrëse.</string>
+    <string name="light_animations_illustration_content_description">Animacioni i pamjes paraprake të HiLight</string>
+    <string name="light_animations_summary">Përdor dritë dhe ngjyra të lehta për të qëndruar i informuar kur pajisja jote është përmbys</string>
+    <string name="light_animations_switch_title">Përdor HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

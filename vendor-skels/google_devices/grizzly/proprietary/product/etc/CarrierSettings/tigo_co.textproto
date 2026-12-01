@@ -1,5 +1,5 @@
 canonical_name: "tigo_co"
-version: 80000000004
+version: 82000000004
 apns {
   apn {
     name: "TIGO WEB"
@@ -40,5 +40,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1777478816
+  seconds: 1777477798
 }

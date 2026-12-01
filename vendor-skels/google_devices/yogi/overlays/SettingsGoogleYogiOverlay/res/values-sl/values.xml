@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lučke, učinki, sij, obvestila, klici, opozorila, priljubljeni stiki</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lučke, učinki, sij, pomočnik</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lučke, učinki, sij, obvestila, klici, opozorila</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lučke, učinki, sij</string>
+    <string name="light_animations_category_when_to_use">Upravljanje izkušenj</string>
+    <string name="light_animations_description">Ostanite v trenutku, ne da bi izgubili stik. HiLight uporablja nežno lučko in barvo na hrbtni strani naprave, da vas obvesti o pomembni dejavnosti, ko je naprava obrnjena navzdol.</string>
+    <string name="light_animations_favorite_calls_summary">Nežne lučke, ko vas pokličejo priljubljeni stiki</string>
+    <string name="light_animations_favorite_calls_title">Klici priljubljenih stikov</string>
+    <string name="light_animations_feedback_summary">Prostoročne interakcije z uporabo vizualnih odzivov</string>
+    <string name="light_animations_feedback_title">Pogovor z Geminijem</string>
+    <string name="light_animations_footer_note">Funkcijo HiLight uporabljajte previdno, če ste občutljivi na svetlobo. Če imate vklopljeno obveščanje z utripanjem, funkcija HiLight ne bo prikazana za dohodne klice.</string>
+    <string name="light_animations_illustration_content_description">Animacija predogleda funkcije HiLight</string>
+    <string name="light_animations_summary">Uporabljajte nežno lučko in barvo, da vas naprava obvesti, ko je obrnjena navzdol</string>
+    <string name="light_animations_switch_title">Uporabi HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

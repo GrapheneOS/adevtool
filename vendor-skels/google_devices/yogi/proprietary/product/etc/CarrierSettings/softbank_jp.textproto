@@ -1,5 +1,5 @@
 canonical_name: "softbank_jp"
-version: 80000000013
+version: 82000000014
 apns {
   apn {
     name: "IMS"
@@ -325,6 +325,10 @@ configs {
     int_value: 3
   }
   config {
+    key: "imsserviceentitlement.entitlement_server_url_string"
+    text_value: "https://goose.mb.softbank.jp/api/v1/serviceentitlement"
+  }
+  config {
     key: "imsss.network_initiated_ussd_over_ims_supported_bool"
     bool_value: false
   }
@@ -608,8 +612,12 @@ configs {
     bool_value: true
   }
   config {
-    key: "satellite_data_support_mode_int"
+    key: "satellite_entitlement_status_refresh_days_int"
     int_value: 1
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: true
   }
   config {
     key: "satellite_ignore_data_roaming_setting_bool"
@@ -633,5 +641,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1782317149
 }

@@ -1,5 +1,5 @@
 canonical_name: "boostmobile_us"
-version: 80000000006
+version: 82000000005
 apns {
   apn {
     name: "ereseller"
@@ -920,5 +920,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

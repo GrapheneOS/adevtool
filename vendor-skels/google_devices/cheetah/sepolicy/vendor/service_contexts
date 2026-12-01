@@ -33,6 +33,7 @@ android.hardware.security.keymint.IRemotelyProvisionedComponent/strongbox u:obje
 com.google.flood.IFloodService/default u:object_r:flood_control_service:s0
 com.google.face.debug.IDebugHost/default u:object_r:hal_face_debug_service:s0
 com.google.face.debug.IDebugManager/default u:object_r:hal_face_debug_service:s0
+com.google.hardware.biometrics.face.IFaceExt/default u:object_r:hal_face_ext_service:s0
 vendor.google.hardware.biometrics.face.IFaceExt/default u:object_r:hal_face_ext_service:s0
 vendor.google.radio_ext.IRadioExt/default u:object_r:hal_radio_ext_service:s0
 com.google.hardware.pixel.display.IDisplay/default u:object_r:hal_pixel_display_service:s0

@@ -1,5 +1,5 @@
 canonical_name: "optus_au"
-version: 80000000009
+version: 82000000009
 apns {
   apn {
     name: "Optus Yes Internet"
@@ -315,5 +315,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

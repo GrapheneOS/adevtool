@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lumini, efecte, strălucire, notificări, apeluri, alerte, persoane de contact preferate</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lumini, efecte, strălucire, asistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lumini, efecte, strălucire, notificări, apeluri, alerte</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lumini, efecte, strălucire</string>
+    <string name="light_animations_category_when_to_use">Gestionează experiențele</string>
+    <string name="light_animations_description">Trăiește clipa fără să pierzi contactul cu realitatea. HiLight folosește lumină și culori discrete pe spatele dispozitivului pentru a te informa despre activitatea importantă când este cu fața în jos.</string>
+    <string name="light_animations_favorite_calls_summary">Lumini discrete când te apelează persoanele de contact preferate</string>
+    <string name="light_animations_favorite_calls_title">Apeluri de la persoanele de contact preferate</string>
+    <string name="light_animations_feedback_summary">Interacțiuni hands-free folosind feedback vizual</string>
+    <string name="light_animations_feedback_title">Vorbești cu Gemini</string>
+    <string name="light_animations_footer_note">Folosește HiLight cu precauție dacă ai sensibilitate la lumină. Dacă ai activat notificările luminoase, nu vei vedea HiLight pentru apelurile primite.</string>
+    <string name="light_animations_illustration_content_description">Animație de previzualizare HiLight</string>
+    <string name="light_animations_summary">Folosește lumina și culorile discrete pentru a fi la curent când dispozitivul este cu fața în jos.</string>
+    <string name="light_animations_switch_title">Folosește HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

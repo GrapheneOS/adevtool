@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">ಹೈಲೈಟ್, ಹೈ ಲೈಟ್, ಗ್ಲೋಬಾರ್, ಗ್ಲೋ ಬಾರ್, ಗ್ಲೋ ಬಾರ್, ಲೈಟ್‌ಬಾರ್, ಲೈಟ್‌ಗಳು, ಎಫೆಕ್ಟ್‌ಗಳು, ಗ್ಲೋ, ನೋಟಿಫಿಕೇಶನ್‌ಗಳು, ಕರೆಗಳು, ಅಲರ್ಟ್‌ಗಳು, ಮೆಚ್ಚಿನ ಸಂಪರ್ಕಗಳು</string>
+    <string name="keywords_light_animations_feedback">ಹೈಲೈಟ್, ಹೈ ಲೈಟ್, ಗ್ಲೋಬಾರ್, ಗ್ಲೋ ಬಾರ್, ಲೈಟ್ ಬಾರ್, ಲೈಟ್‌ಬಾರ್, Gemini, ಲೈಟ್‌ಗಳು, ಎಫೆಕ್ಟ್‌ಗಳು, ಗ್ಲೋ, ಅಸಿಸ್ಟೆಂಟ್</string>
+    <string name="keywords_light_animations_settings">ಹೈಲೈಟ್, ಹೈ ಲೈಟ್, ಗ್ಲೋಬಾರ್, ಗ್ಲೋ ಬಾರ್, ಲೈಟ್ ಬಾರ್, ಲೈಟ್‌ಬಾರ್, Gemini, ಲೈಟ್‌ಗಳು, ಎಫೆಕ್ಟ್‌ಗಳು, ಗ್ಲೋ, ನೋಟಿಫಿಕೇಶನ್‌ಗಳು, ಕರೆಗಳು, ಅಲರ್ಟ್‌ಗಳು</string>
+    <string name="keywords_light_animations_toggle">ಹೈಲೈಟ್, ಹೈ ಲೈಟ್, ಗ್ಲೋಬಾರ್, ಗ್ಲೋ ಬಾರ್, ಲೈಟ್ ಬಾರ್, ಲೈಟ್‌ಬಾರ್, ಲೈಟ್‌ಗಳು, ಎಫೆಕ್ಟ್‌ಗಳು, ಗ್ಲೋ</string>
+    <string name="light_animations_category_when_to_use">ಆ್ಯಪ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="light_animations_description">ಸಂಪರ್ಕ ಕಳೆದುಕೊಳ್ಳದೆ ಕ್ಷಣಗಳನ್ನು ಆನಂದಿಸಿ. ಹೈಲೈಟ್ ನಿಮ್ಮ ಸಾಧನವನ್ನು ತಲೆಕೆಳಗಾಗಿ ಇಟ್ಟಾಗ, ಪ್ರಮುಖ ಚಟುವಟಿಕೆಯ ಕುರಿತು ನಿಮಗೆ ತಿಳಿಸಲು ಅದರ ಹಿಂಭಾಗದಲ್ಲಿ ಸೂಕ್ಷ್ಮ ಬೆಳಕು ಮತ್ತು ಬಣ್ಣವನ್ನು ಬಳಸುತ್ತದೆ.</string>
+    <string name="light_animations_favorite_calls_summary">ನಿಮ್ಮ ಮೆಚ್ಚಿನ ಸಂಪರ್ಕಗಳು ನಿಮಗೆ ಕರೆ ಮಾಡಿದಾಗ ಸೂಕ್ಷ್ಮವಾದ ಲೈಟ್‌ಗಳು ಕಾಣಿಸುತ್ತವೆ</string>
+    <string name="light_animations_favorite_calls_title">ಮೆಚ್ಚಿನವರ ಕರೆಗಳು</string>
+    <string name="light_animations_feedback_summary">ವಿಷುವಲ್ ಫೀಡ್‌ಬ್ಯಾಕ್ ಅನ್ನು ಬಳಸಿಕೊಂಡು ಹ್ಯಾಂಡ್ಸ್-ಫ್ರೀ ಸಂವಹನಗಳು</string>
+    <string name="light_animations_feedback_title">Gemini ಜೊತೆಗೆ ಮಾತನಾಡುವುದು</string>
+    <string name="light_animations_footer_note">ನಿಮಗೆ ಬೆಳಕಿನಿಂದ ಕಿರಿಕಿರಿಯಾದರೆ, ಹೈಲೈಟ್ ಅನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಬಳಸಿ. ನೀವು ಫ್ಲ್ಯಾಶ್ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ಆನ್ ಮಾಡಿದ್ದರೆ, ಒಳಬರುವ ಕರೆಗಳಿಗೆ ಹೈಲೈಟ್ ಕಾಣಿಸುವುದಿಲ್ಲ.</string>
+    <string name="light_animations_illustration_content_description">ಹೈಲೈಟ್ ಪ್ರಿವ್ಯೂ ಆ್ಯನಿಮೇಶನ್</string>
+    <string name="light_animations_summary">ನಿಮ್ಮ ಸಾಧನವು ತಲೆಕೆಳಗಾಗಿರುವಾಗ ಮಾಹಿತಿ ಪಡೆಯುತ್ತಿರಲು ಸೂಕ್ಷ್ಮವಾದ ಬೆಳಕು ಮತ್ತು ಬಣ್ಣವನ್ನು ಬಳಸಿ</string>
+    <string name="light_animations_switch_title">ಹೈಲೈಟ್ ಅನ್ನು ಬಳಸಿ</string>
+    <string name="light_animations_title">ಹೈಲೈಟ್</string>
+</resources>

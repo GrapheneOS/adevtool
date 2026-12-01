@@ -1,5 +1,5 @@
 canonical_name: "tmobile_nl"
-version: 80000000008
+version: 82000000009
 apns {
   apn {
     name: "Internet"
@@ -142,6 +142,10 @@ configs {
     int_value: 3000
   }
   config {
+    key: "imsrtt.text_on_default_bearer_supported_bool"
+    bool_value: true
+  }
+  config {
     key: "imsss.network_initiated_ussd_over_ims_supported_bool"
     bool_value: false
   }
@@ -262,6 +266,10 @@ configs {
   config {
     key: "imsvoice.ringing_timer_millis_int"
     int_value: 130000
+  }
+  config {
+    key: "imsvoice.voice_on_default_bearer_supported_bool"
+    bool_value: true
   }
   config {
     key: "iwlan.child_sa_rekey_hard_timer_sec_int"
@@ -437,5 +445,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1781096103
 }

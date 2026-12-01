@@ -1,5 +1,5 @@
 canonical_name: "vimla_se"
-version: 80000000007
+version: 82000000009
 apns {
   apn {
     name: "MMS"
@@ -279,6 +279,10 @@ configs {
     text_value: "epdg.epc.mnc008.mcc240.pub.3gppnetwork.org"
   }
   config {
+    key: "iwlan.ike_device_identity_supported_bool"
+    bool_value: true
+  }
+  config {
     key: "iwlan.ike_rekey_hard_timer_in_sec"
     int_value: 43200
   }
@@ -323,6 +327,10 @@ configs {
     bool_value: true
   }
   config {
+    key: "support_no_reply_timer_for_cfnry_bool"
+    bool_value: false
+  }
+  config {
     key: "use_only_dialed_sim_ecc_list_bool"
     bool_value: true
   }
@@ -332,5 +340,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1782902401
 }

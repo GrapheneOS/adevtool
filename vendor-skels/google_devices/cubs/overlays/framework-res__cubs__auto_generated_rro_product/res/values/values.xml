@@ -26,6 +26,10 @@
         <item>net.kishonti.gfxbench</item>
         <item>net.kishonti.gfxbench.vulkan.v50005.corporate</item>
         <item>net.kishonti.gfxbench.vulkan.v50100.corporate</item>
+        <item>com.miHoYo.GenshinImpact</item>
+        <item>com.miHoYo.GenshinImpact.vn</item>
+        <item>com.miHoYo.genshinimpactcb</item>
+        <item>com.miHoYo.enterprise.HK4E2</item>
         <item>com.blizzard.diablo.immortal</item>
         <item>com.zhiliaoapp.musically</item>
         <item>com.ss.android.ugc.trill</item>
@@ -36,12 +40,17 @@
         <item>com.farlightgames.xgame.gp.tw</item>
         <item>com.farlightgames.xgame.gp.vn</item>
         <item>com.nianticlabs.monsterhunter</item>
-        <item>com.nexon.hit2</item>
-        <item>com.nexon.hit2tw</item>
-        <item>com.nexon.hit2jp</item>
         <item>com.netmarble.enngb</item>
         <item>com.netmarble.enn</item>
         <item>com.netmarble.ennt</item>
+        <item>com.nexon.hit2</item>
+        <item>com.nexon.hit2tw</item>
+        <item>com.nexon.hit2jp</item>
+        <item>com.miHoYo.bh3oversea</item>
+        <item>com.miHoYo.bh3global</item>
+        <item>com.miHoYo.bh3rdJP</item>
+        <item>com.miHoYo.bh3oversea_vn</item>
+        <item>com.miHoYo.bh3tw</item>
     </array>
     <array name="config_nightDisplayColorTemperatureCoefficients">
         <item>"0.0"</item>
@@ -73,6 +82,7 @@
     <bool name="config_cv_available">true</bool>
     <bool name="config_evenDimmerEnabled">true</bool>
     <bool name="config_fingerprintSupportsGestures">false</bool>
+    <bool name="config_keyboardVibrationSettingsIntensitySupported">true</bool>
     <bool name="config_keyboardVibrationSettingsSupported">true</bool>
     <bool name="config_refreshRateSynchronizationEnabled">true</bool>
     <bool name="config_ringtoneVibrationSettingsSupported">true</bool>

@@ -9,12 +9,7 @@ endif
 
 $(call inherit-product, vendor/adevtool/config/mk/google_devices/device/tangorpro/device.mk)
 
-PRODUCT_SOONG_NAMESPACES += \
-    vendor/google_devices/tangorpro/apk-parser-config \
-    vendor/google_devices/tangorpro/overlays \
-    vendor/google_devices/tangorpro/proprietary \
-    vendor/google_devices/tangorpro/sysconfig \
-    vendor/google_devices/tangorpro/vintf
+PRODUCT_SOONG_NAMESPACES += vendor/google_devices/tangorpro
 
 PRODUCT_NAME := tangorpro
 PRODUCT_DEVICE := tangorpro
@@ -23,6 +18,8 @@ PRODUCT_BRAND := google
 PRODUCT_MANUFACTURER := Google
 
 $(call soong_config_set,bootanimation_zip,canvas_size,1600)
+
+$(call soong_config_set,framework_res,stable_ids,vendor/google_devices/tangorpro/framework-res-stable-ids.txt)
 
 PRODUCT_SHIPPING_API_LEVEL := 33
 TARGET_BOOTLOADER_BOARD_NAME := tangorpro
@@ -33,10 +30,6 @@ TARGET_RECOVERY_PIXEL_FORMAT := ABGR_8888
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 165
 TARGET_RECOVERY_FSTAB := vendor/google_devices/tangorpro/proprietary/recovery/system/etc/recovery.fstab
 TARGET_RECOVERY_WIPE := vendor/google_devices/tangorpro/proprietary/recovery/system/etc/recovery.wipe
-
-# system vintf_fragments
-PRODUCT_PACKAGES += \
-    adevtool_vintf_fragment_system_omapi.xml
 
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     vendor/google_devices/tangorpro/vintf/system_ext/aocx_framework_compatibility_matrix_system_ext \
@@ -60,7 +53,6 @@ DEVICE_MANIFEST_FILE += vendor/google_devices/tangorpro/vintf/vendor/manifest.xm
 PRODUCT_PACKAGES += \
     adevtool_vintf_fragment_vendor_android.hardware.authsecret-service.citadel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.contexthub-service.generic.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.drm-service.clearkey.xml \
     adevtool_vintf_fragment_vendor_android.hardware.dumpstate.3-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.health-service.gs201.xml \
     adevtool_vintf_fragment_vendor_android.hardware.lights-service.tangorpro.xml \
@@ -71,14 +63,10 @@ PRODUCT_PACKAGES += \
     adevtool_vintf_fragment_vendor_android.hardware.security.keymint-service-v3.citadel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.security.secretkeeper.trusty.xml \
     adevtool_vintf_fragment_vendor_android.hardware.security.sharesecret-service.citadel.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.sensors-multihal.xml \
     adevtool_vintf_fragment_vendor_android.hardware.thermal-service.pixel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.usb-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.usb.gadget-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.weaver-service.citadel.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.wifi.hostapd.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.wifi.supplicant.xml \
-    adevtool_vintf_fragment_vendor_bluetooth_audio.xml \
     adevtool_vintf_fragment_vendor_fingerprint-fpc42.xml \
     adevtool_vintf_fragment_vendor_flood_control.xml \
     adevtool_vintf_fragment_vendor_health-storage-default.xml \
@@ -136,15 +124,16 @@ PRODUCT_PACKAGES += \
     Rubik-MediumItalic.ttf \
     Rubik-Regular.ttf \
     SafetyRegulatoryInfo \
-    VirtualDeviceManager \
     ZillaSlab-Medium.ttf \
     ZillaSlab-MediumItalic.ttf \
     ZillaSlab-SemiBold.ttf \
     ZillaSlab-SemiBoldItalic.ttf \
-    android.frameworks.stats-V3-ndk.vendor \
-    com.android.extensions.computercontrol \
+    android.hardware.bluetooth.audio-impl \
+    android.hardware.drm-service.clearkey.xml_vintf \
+    android.hardware.sensors-multihal.xml \
+    android.hardware.wifi.hostapd.xml \
+    android.hardware.wifi.supplicant.xml \
     com.android.hardware.biometrics.face.virtual \
-    computercontrol.extension.xml \
     fastbootd \
     ld-android.vendor_ramdisk \
     libbase.vendor_ramdisk \
@@ -260,10 +249,6 @@ PRODUCT_PACKAGES += \
     PixelNfc \
     PixelQualifiedNetworksService \
     UwbVendorService \
-    android.hardware.audio.common-V6-ndk \
-    android.hardware.audio.core-V5-ndk \
-    android.hardware.audio.core.sounddose-V5-ndk \
-    android.hardware.audio.effect-V5-ndk \
     android.hardware.audio.service \
     android.hardware.authsecret-service.citadel \
     android.hardware.biometrics.fingerprint-service.fpc42 \
@@ -300,8 +285,6 @@ PRODUCT_PACKAGES += \
     android.hardware.usb-service \
     android.hardware.usb.gadget-service \
     android.hardware.weaver-service.citadel \
-    android.media.audio.common.types-V6-ndk \
-    android.media.audio.eraser.types-V3-ndk \
     aocd \
     aocxd \
     backup_ota_log.sh \
@@ -354,7 +337,6 @@ PRODUCT_PACKAGES += \
     insmod.sh \
     libhbmsvmanager_jni \
     libpowerstatshaldataprovider \
-    libprotobuf-cpp-lite-6.33.5-absl20260526 \
     librecovery_ui_ext \
     misc_writer \
     pixelstats-vendor \
@@ -411,17 +393,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/system_ext/priv-app/EuiccSupportPixel/esim-full-v0-security.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel/esim-full-v0-security.img \
     vendor/google_devices/tangorpro/proprietary/system_ext/priv-app/EuiccSupportPixel/esim-full-v0.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel/esim-full-v0.img \
     vendor/google_devices/tangorpro/proprietary/system_ext/priv-app/EuiccSupportPixel/esim-full-v1.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel/esim-full-v1.img \
-    vendor/google_devices/tangorpro/proprietary/system/usr/keylayout/Vendor_057e_Product_2006.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_057e_Product_2006.kl \
-    vendor/google_devices/tangorpro/proprietary/system/usr/keylayout/Vendor_057e_Product_2007.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_057e_Product_2007.kl \
-    vendor/google_devices/tangorpro/proprietary/system/usr/keylayout/Vendor_0f0d_Product_01b3.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_0f0d_Product_01b3.kl \
-    vendor/google_devices/tangorpro/proprietary/system/usr/keylayout/Vendor_0f0d_Product_01b4.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_0f0d_Product_01b4.kl \
-    vendor/google_devices/tangorpro/proprietary/system/usr/keylayout/Vendor_2dc8_Product_6006.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_2dc8_Product_6006.kl \
-    vendor/google_devices/tangorpro/proprietary/vendor_ramdisk/system/bin/modprobe:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/system/bin/modprobe \
     vendor/google_devices/tangorpro/proprietary/vendor_ramdisk/system/etc/fstab.gs201:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/system/etc/fstab.gs201 \
-    vendor/google_devices/tangorpro/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs \
-    vendor/google_devices/tangorpro/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs \
-    vendor/google_devices/tangorpro/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_configurations.json \
-    vendor/google_devices/tangorpro/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_scenarios.json \
     vendor/google_devices/tangorpro/proprietary/vendor/etc/aoc/BLUETOOTH.dat:$(TARGET_COPY_OUT_VENDOR)/etc/aoc/BLUETOOTH.dat \
     vendor/google_devices/tangorpro/proprietary/vendor/etc/aoc/downlink_bluetooth_headset_config.pb:$(TARGET_COPY_OUT_VENDOR)/etc/aoc/downlink_bluetooth_headset_config.pb \
     vendor/google_devices/tangorpro/proprietary/vendor/etc/aoc/downlink_dock_config.pb:$(TARGET_COPY_OUT_VENDOR)/etc/aoc/downlink_dock_config.pb \
@@ -733,10 +705,9 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.frameworks.stats-V1-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V1-cpp.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.frameworks.stats-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V1-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.frameworks.stats-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V2-ndk.so \
+    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.frameworks.stats-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V3-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.audio.common-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-util.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.audio.common-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-V5-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.audio.common@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@2.0.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.audio.common@5.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@5.0.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.audio.common@7.0-enums.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@7.0-enums.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.audio.common@7.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@7.0-util.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.audio.common@7.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@7.0.so \
@@ -751,18 +722,12 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.authsecret-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.authsecret-V1-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.biometrics.common-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.common-V3-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-impl.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.bluetooth.audio-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-V6-ndk.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.0.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.1.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.bluetooth.socket-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.socket-V2-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.bluetooth@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth@1.0.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.bluetooth@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth@1.1.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.boot-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot-V1-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.boot@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.0.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.boot@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.1.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common-V2-ndk.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.common.fmq-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common.fmq-V1-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.contexthub-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.contexthub-V5-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.drm-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm-V1-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.drm-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm-V3-ndk.so \
@@ -820,7 +785,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.security.keymint-impl.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-impl.nos.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.security.keymint-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V1-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.security.keymint-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V3-ndk.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.security.keymint-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V6-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.security.timestamp-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.timestamp-V1-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.sensors-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors-V3-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.sensors@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@1.0.so \
@@ -847,10 +811,8 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.wifi.hostapd-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.hostapd-V4-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hardware.wifi.supplicant-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.supplicant-V6-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hidl.allocator@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.allocator@1.0.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hidl.safe_union@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.safe_union@1.0.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hidl.token@1.0-utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.token@1.0-utils.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.hidl.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.token@1.0.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.media.audio.common.types-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.audio.common.types-V5-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.system.keystore2-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.keystore2-V1-ndk.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/android.trusty.stats.nw.setter-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.trusty.stats.nw.setter-cpp.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/aoc_aconfig_flags_c_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/aoc_aconfig_flags_c_lib.so \
@@ -934,7 +896,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libbinder_trusty.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinder_trusty.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libbionic_bindgen.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbionic_bindgen.dylib.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libbitflags.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbitflags.dylib.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/libbluetooth_audio_session_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session_aidl.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libbluetooth_audio_session.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libbo_av1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbo_av1.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libbytes.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbytes.dylib.so \
@@ -993,8 +954,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libExynosHWCService.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libExynosHWCService.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libexynosutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexynosutils.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libexynosv4l2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexynosv4l2.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/libflatbuffers-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libflatbuffers-cpp.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/libfmq.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfmq.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libfoldhash.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfoldhash.dylib.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libfvsam_prm_parser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfvsam_prm_parser.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libgc2_av1_dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_av1_dec.so \
@@ -1058,8 +1017,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libprocessgroup.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprocessgroup.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libprotobuf_support.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf_support.dylib.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/libprotobuf-cpp-full-6.33.5-absl20260526.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-full-6.33.5-absl20260526.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/libprotobuf-cpp-lite-6.33.5-absl20260526.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-lite-6.33.5-absl20260526.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libprotobuf.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf.dylib.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libqorvo_uwb_params_nfcc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqorvo_uwb_params_nfcc.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/librustutils.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librustutils.dylib.so \
@@ -1093,7 +1050,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libusf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libusf.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libvendorgraphicbuffer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvendorgraphicbuffer.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/libwpa_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwpa_client.so \
-    vendor/google_devices/tangorpro/proprietary/vendor/lib64/libxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxml2.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/modem_android_property_manager_impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/modem_android_property_manager_impl.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/modem_android_property_manager.so:$(TARGET_COPY_OUT_VENDOR)/lib64/modem_android_property_manager.so \
     vendor/google_devices/tangorpro/proprietary/vendor/lib64/modem_log_constants.so:$(TARGET_COPY_OUT_VENDOR)/lib64/modem_log_constants.so \
@@ -1129,7 +1085,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/product/etc/appcompat/compat_framework_overrides.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/appcompat/compat_framework_overrides.xml \
     vendor/google_devices/tangorpro/proprietary/vendor/etc/a2dp_audio_policy_configuration_7_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_audio_policy_configuration_7_0.xml \
     vendor/google_devices/tangorpro/proprietary/vendor/etc/a2dp_in_audio_policy_configuration_7_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_in_audio_policy_configuration_7_0.xml \
-    vendor/google_devices/tangorpro/proprietary/vendor/etc/aidl/hfp/hfp_default_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/hfp/hfp_default_codec_capabilities.xml \
     vendor/google_devices/tangorpro/proprietary/vendor/etc/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
     vendor/google_devices/tangorpro/proprietary/vendor/etc/audio_platform_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_configuration.xml \
     vendor/google_devices/tangorpro/proprietary/vendor/etc/audio_policy_configuration_a2dp_offload_disabled.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_disabled.xml \

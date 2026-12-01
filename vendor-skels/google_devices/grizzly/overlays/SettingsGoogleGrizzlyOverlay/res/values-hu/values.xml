@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, fénysáv, fény sáv, fények, effektek, ragyogás, értesítések, hívások, figyelmeztetések, kedvenc névjegyek</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, fénysáv, fény sáv, Gemini, fények, effektek, ragyogás, asszisztens</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, fénysáv, fény sáv, Gemini, fények, effektek, ragyogás, értesítések, hívások, figyelmeztetések</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, fénysáv, fény sáv, fények, effektek, ragyogás</string>
+    <string name="light_animations_category_when_to_use">Élmények kezelése</string>
+    <string name="light_animations_description">Jelen lehet a pillanatban, miközben nem marad le semmiről. A HiLight funkció az eszköz hátoldalán megjelenő finom fények és színek segítségével tájékoztatja Önt a fontos eseményekről, amikor az eszköz képernyővel lefelé van fordítva.</string>
+    <string name="light_animations_favorite_calls_summary">Finom fények, amikor kedvenc ismerősei hívják</string>
+    <string name="light_animations_favorite_calls_title">Hívások a kedvencektől</string>
+    <string name="light_animations_feedback_summary">Szabadkezes interakciók vizuális visszajelzés használatával</string>
+    <string name="light_animations_feedback_title">Beszélgetés a Geminivel</string>
+    <string name="light_animations_footer_note">Ha érzékeny a fényre, kellő elővigyázatossággal használja a HiLight funkciót. Ha be vannak kapcsolva a villogó értesítések, nem fogja látni a HiLight ragyogását a bejövő hívásoknál.</string>
+    <string name="light_animations_illustration_content_description">HiLight előnézeti animációja</string>
+    <string name="light_animations_summary">Finom fények és színek tájékoztathatják, amikor az eszköz képernyővel lefelé van fordítva.</string>
+    <string name="light_animations_switch_title">HiLight használata</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

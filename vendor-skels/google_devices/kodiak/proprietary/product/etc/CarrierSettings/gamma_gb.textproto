@@ -1,5 +1,5 @@
 canonical_name: "gamma_gb"
-version: 80000000009
+version: 82000000009
 apns {
   apn {
     name: "GAMMA"
@@ -399,5 +399,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

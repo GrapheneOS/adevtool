@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, बत्तीहरू, इफेक्टहरू, चमक, नोटिफिकेसनहरू, कलहरू, अलर्टहरू, मन पर्ने कन्ट्याक्टहरू</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, बत्तीहरू, इफेक्टहरू, चमक, एसिस्टेन्ट</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, बत्तीहरू, इफेक्टहरू, चमक, नोटिफिकेसनहरू, कलहरू, अलर्टहरू</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, बत्तीहरू, इफेक्टहरू, चमक</string>
+    <string name="light_animations_category_when_to_use">एपका सेटिङ मिलाउनुहोस्</string>
+    <string name="light_animations_description">महत्वपूर्ण जानकारी प्राप्त गर्नुहोस् र आफ्नो वरपरको दुनियाँसँग जोडिनुहोस्। तपाईंको डिभाइसको स्क्रिन तलतिर फर्काएर राखिएका बेला तपाईंलाई महत्त्वपूर्ण गतिविधिहरूका बारेमा जानकारी दिन HiLight ले डिभाइसको पछाडिपट्टि भएको मधुरो बत्ती र रङ प्रयोग गर्छ।</string>
+    <string name="light_animations_favorite_calls_summary">तपाईंलाई मन पर्ने कन्ट्याक्टहरूले तपाईंलाई कल गर्दा हल्का बत्ती बल्ने सुविधा</string>
+    <string name="light_animations_favorite_calls_title">मन पर्ने कन्ट्याक्टहरूबाट आउने कल</string>
+    <string name="light_animations_feedback_summary">भिजुअल फिडब्याक प्रयोग गरी ह्यान्ड्सफ्री तरिकाले अन्तर्क्रिया गर्ने सुविधा</string>
+    <string name="light_animations_feedback_title">Gemini सँग कुरा गर्ने सुविधा</string>
+    <string name="light_animations_footer_note">तपाईंलाई उज्यालो प्रकाशका कारणले समस्या हुन्छ भने HiLight सावधानीपूर्वक प्रयोग गर्नुहोस्। तपाईंले फ्ल्यास नोटिफिकेसनहरू अन गर्नुभएको छ भने तपाईं आगमन कलहरूका हकमा HiLight देख्नु हुने छैन।</string>
+    <string name="light_animations_illustration_content_description">HiLight को प्रिभ्यू एनिमेसन</string>
+    <string name="light_animations_summary">आफ्नो डिभाइसको स्क्रिन तलतिर फर्काएर राखिएका बेला नोटिफिकेसन प्राप्त भएको कुरा थाहा पाउन हल्का प्रकाश र रङ प्रयोग गर्नुहोस्</string>
+    <string name="light_animations_switch_title">HiLight प्रयोग गर्नुहोस्</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

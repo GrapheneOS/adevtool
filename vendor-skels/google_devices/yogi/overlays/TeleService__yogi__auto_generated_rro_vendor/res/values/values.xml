@@ -20,12 +20,14 @@
         <item>pl</item>
         <item>si</item>
         <item>ba</item>
+        <item>cn</item>
     </array>
     <array name="config_dynamic_routing_emergency_numbers">
-        <item>pk,01,15,115</item>
-        <item>pk,03,15</item>
-        <item>pk,06,15,115</item>
-        <item>pk,07,15,115</item>
+        <item>pk,01,15,16,115</item>
+        <item>pk,03,15,16,115</item>
+        <item>pk,04,15,16,115</item>
+        <item>pk,06,15,16,115</item>
+        <item>pk,07,15,16,115</item>
         <item>bd,01,999</item>
         <item>th,00,191,199,1669</item>
         <item>th,03,191,199,1669</item>
@@ -36,6 +38,15 @@
         <item>al,,125,126,127,128,129</item>
         <item>cz,01,156</item>
         <item>cz,03,156</item>
+        <item>cz,04,156</item>
+        <item>cz,05,156</item>
+        <item>cz,06,156</item>
+        <item>cz,07,156</item>
+        <item>cz,08,156</item>
+        <item>cz,09,156</item>
+        <item>cz,10,156</item>
+        <item>cz,98,156</item>
+        <item>cz,99,156</item>
         <item>gr,,100,108,166,197,199,1056,11188,116000</item>
         <item>hr,,192,193,194,195,1987</item>
         <item>me,,122,123,124</item>
@@ -45,7 +56,10 @@
         <item>sg,01,995</item>
         <item>sg,02,995</item>
         <item>sg,03,995</item>
+        <item>sg,07,995</item>
+        <item>sg,09,995</item>
         <item>sg,10,995</item>
+        <item>sg,12,995</item>
         <item>ch,,1414</item>
         <item>gp,,115,119,191,196,197,116000,116111,116117</item>
         <item>sk,,159</item>
@@ -53,6 +67,16 @@
         <item>re,,115,119,191,196,197,116000,116111,116117</item>
         <item>si,,113</item>
         <item>ba,,122,123,124</item>
+        <item>cn,00,110,119,120,122</item>
+        <item>cn,01,110,119,120,122</item>
+        <item>cn,02,110,119,120,122</item>
+        <item>cn,04,110,119,120,122</item>
+        <item>cn,05,110,119,120,122</item>
+        <item>cn,06,110,119,120,122</item>
+        <item>cn,07,110,119,120,122</item>
+        <item>cn,08,110,119,120,122</item>
+        <item>cn,09,110,119,120,122</item>
+        <item>cn,11,110,119,120,122</item>
     </array>
     <bool name="config_enabled_lte">true</bool>
     <bool name="config_support_rtt">true</bool>

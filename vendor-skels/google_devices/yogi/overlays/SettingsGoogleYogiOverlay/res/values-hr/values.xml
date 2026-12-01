@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, svjetla, efekti, sjaj, obavijesti, pozivi, upozorenja, omiljeni kontakti</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, svjetla, efekti, sjaj, asistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, svjetla, efekti, sjaj, obavijesti, pozivi, upozorenja</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, svjetla, efekti, sjaj</string>
+    <string name="light_animations_category_when_to_use">Upravljajte doživljajima</string>
+    <string name="light_animations_description">Ostanite usredotočeni bez propuštanja važnih obavijesti. HiLight upotrebljava suptilno svjetlo i boju na stražnjoj strani uređaja kako bi vas obavijestio o važnim aktivnostima kad je uređaj okrenut zaslonom prema dolje.</string>
+    <string name="light_animations_favorite_calls_summary">Suptilna svjetla kad vas nazovu omiljeni kontakti</string>
+    <string name="light_animations_favorite_calls_title">Pozivi od favorita</string>
+    <string name="light_animations_feedback_summary">Interakcije bez upotrebe ruku pomoću vizualnih povratnih informacija</string>
+    <string name="light_animations_feedback_title">Razgovor s Geminijem</string>
+    <string name="light_animations_footer_note">HiLight koristite oprezno ako ste osjetljivi na svjetlo. Ako ste uključili bljeskajuće obavijesti, nećete vidjeti HiLight za dolazne pozive.</string>
+    <string name="light_animations_illustration_content_description">Animacija za pregled HiLighta</string>
+    <string name="light_animations_summary">Upotrijebite suptilno svjetlo i boju da biste ostali informirani kad je uređaj okrenut zaslonom prema dolje</string>
+    <string name="light_animations_switch_title">Koristi HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

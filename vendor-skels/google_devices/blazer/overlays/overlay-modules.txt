@@ -13,6 +13,7 @@ ManagedProvisioningPixelOverlay
 NetworkStackOverlay
 NfcOverlayBlazerGsi
 PearlOverlay2024
+PersonalContextConfigOverlay
 PixelBatteryHealthOverlay
 PixelBatteryLotXOverlay
 PixelConfigOverlay2018

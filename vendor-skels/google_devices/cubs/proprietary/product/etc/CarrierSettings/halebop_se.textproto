@@ -1,5 +1,5 @@
 canonical_name: "halebop_se"
-version: 80000000012
+version: 82000000013
 apns {
   apn {
     name: "Halebop Internet"
@@ -298,6 +298,10 @@ configs {
     int_value: 330
   }
   config {
+    key: "iwlan.ike_device_identity_supported_bool"
+    bool_value: true
+  }
+  config {
     key: "iwlan.ike_rekey_hard_timer_in_sec"
     int_value: 86400
   }
@@ -386,5 +390,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1785323497
 }

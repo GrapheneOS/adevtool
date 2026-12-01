@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ലൈറ്റുകൾ, ഇഫക്റ്റുകൾ, ഗ്ലോ, അറിയിപ്പുകൾ, കോളുകൾ, മുന്നറിയിപ്പുകൾ, പ്രിയപ്പെട്ട കോൺടാക്റ്റുകൾ</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ലൈറ്റുകൾ, ഇഫക്റ്റുകൾ, ഗ്ലോ, അസിസ്റ്റന്റ്</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ലൈറ്റുകൾ, ഇഫക്റ്റുകൾ, ഗ്ലോ, അറിയിപ്പുകൾ, കോളുകൾ, മുന്നറിയിപ്പുകൾ</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ലൈറ്റുകൾ, ഇഫക്റ്റുകൾ, ഗ്ലോ</string>
+    <string name="light_animations_category_when_to_use">ഉപയോക്തൃ അനുഭവങ്ങൾ മാനേജ് ചെയ്യുക</string>
+    <string name="light_animations_description">ബന്ധം നിലനിർത്തിക്കൊണ്ട് നിമിഷം ആസ്വദിക്കൂ. ഉപകരണം കമഴ്ത്തി വച്ചിരിക്കുമ്പോൾ പ്രധാനപ്പെട്ട ആക്റ്റിവിറ്റിയെ കുറിച്ച് നിങ്ങളെ അറിയിക്കാൻ HiLight നിങ്ങളുടെ ഉപകരണത്തിന്റെ പിൻഭാഗത്ത് മങ്ങിയ ലൈറ്റും നിറവും ഉപയോഗിക്കുന്നു.</string>
+    <string name="light_animations_favorite_calls_summary">പ്രിയപ്പെട്ട കോൺടാക്റ്റുകൾ നിങ്ങളെ വിളിക്കുമ്പോൾ മങ്ങിയ ലൈറ്റുകൾ</string>
+    <string name="light_animations_favorite_calls_title">പ്രിയപ്പെട്ടവരിൽ നിന്നുള്ള കോളുകൾ</string>
+    <string name="light_animations_feedback_summary">വിഷ്വൽ ഫീഡ്‌ബാക്ക് ഉപയോഗിച്ചുള്ള ഹാൻഡ്‌സ്-ഫ്രീ ഇടപഴകലുകൾ</string>
+    <string name="light_animations_feedback_title">Gemini-യുമായി സംസാരിക്കുന്നു</string>
+    <string name="light_animations_footer_note">നിങ്ങൾ ലൈറ്റ് സെൻസിറ്റീവാണെങ്കിൽ മുൻകരുതൽ സ്വീകരിച്ച് മാത്രം HiLight ഉപയോഗിക്കുക. നിങ്ങൾ ഫ്ലാഷ് അറിയിപ്പുകൾ ഓണാക്കിയിട്ടുണ്ടെങ്കിൽ, ഇൻകമിംഗ് കോളുകൾക്ക് HiLight കാണാനാകില്ല.</string>
+    <string name="light_animations_illustration_content_description">HiLight പ്രിവ്യൂ ആനിമേഷൻ</string>
+    <string name="light_animations_summary">നിങ്ങളുടെ ഉപകരണം കമഴ്ത്തി വച്ചിരിക്കുമ്പോൾ വിവരങ്ങൾ അറിഞ്ഞുകൊണ്ടിരിക്കാൻ മങ്ങിയ ലൈറ്റും നിറവും ഉപയോഗിക്കുക</string>
+    <string name="light_animations_switch_title">HiLight ഉപയോഗിക്കുക</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

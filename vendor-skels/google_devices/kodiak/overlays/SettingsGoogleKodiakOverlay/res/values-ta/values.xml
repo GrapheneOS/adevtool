@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு, அறிவிப்புகள், அழைப்புகள், விழிப்பூட்டல்கள், விருப்பமான தொடர்புகள்</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு, அசிஸ்டண்ட்</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு, அறிவிப்புகள், அழைப்புகள், விழிப்பூட்டல்கள்</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, லைட்டுகள், எஃபெக்ட்டுகள், பொலிவு</string>
+    <string name="light_animations_category_when_to_use">அனுபவங்களை நிர்வகித்தல்</string>
+    <string name="light_animations_description">வேறு வேலைகளில் இருந்தாலும் எதையும் தவறவிடாதீர்கள். உங்கள் சாதனத்தின் திரை கீழ்நோக்கி இருக்கும்போது முக்கியமான செயல்பாடு குறித்து உங்களுக்குத் தெரிவிக்க, சாதனத்தின் பின்புறத்தில் மென்மையான ஒளியையும் வண்ணத்தையும் HiLight பயன்படுத்தும்.</string>
+    <string name="light_animations_favorite_calls_summary">பிடித்தமான தொடர்புகளிடமிருந்து அழைப்பு வரும்போது மென்மையாக ஒளிரும்</string>
+    <string name="light_animations_favorite_calls_title">பிடித்தமானவர்களின் அழைப்புகள்</string>
+    <string name="light_animations_feedback_summary">காட்சிக் குறிப்புகள் மூலம் கைகளைப் பயன்படுத்தாமல் அணுகலாம்</string>
+    <string name="light_animations_feedback_title">Gemini உடன் பேசுதல்</string>
+    <string name="light_animations_footer_note">நீங்கள் ஒளி உணர்திறன் பாதிப்புடையவர் என்றால் HiLight அம்சத்தை எச்சரிக்கையுடன் பயன்படுத்துங்கள். ஃபிளாஷ் அறிவிப்புகளை ஆன் செய்திருந்தால், உள்வரும் அழைப்புகளுக்கு HiLight காட்டப்படாது.</string>
+    <string name="light_animations_illustration_content_description">HiLight மாதிரிக்காட்சி அனிமேஷன்</string>
+    <string name="light_animations_summary">சாதனத்தின் திரை கீழ்நோக்கி இருக்கும்போது அறிவிப்புகளைத் தெரிந்துகொள்ள மென்மையான ஒளியையும் வண்ணத்தையும் பயன்படுத்தலாம்</string>
+    <string name="light_animations_switch_title">HiLight அம்சத்தைப் பயன்படுத்துதல்</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

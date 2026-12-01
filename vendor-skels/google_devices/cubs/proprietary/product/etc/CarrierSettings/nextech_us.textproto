@@ -1,5 +1,5 @@
 canonical_name: "nextech_us"
-version: 80000000004
+version: 82000000005
 apns {
   apn {
     name: "NexTech Ota"
@@ -80,6 +80,13 @@ configs {
   config {
     key: "ignore_rtt_mode_setting_bool"
     bool_value: true
+  }
+  config {
+    key: "ims.geolocation_pidf_in_sip_invite_support_int_array"
+    int_array {
+      item: 4
+      item: 2
+    }
   }
   config {
     key: "imsemergency.emergency_domain_preference_int_array"
@@ -203,5 +210,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1781704725
 }

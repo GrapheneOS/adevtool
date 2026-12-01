@@ -1,5 +1,5 @@
 canonical_name: "ztar_us"
-version: 80000000011
+version: 82000000010
 apns {
   apn {
     name: "MVNO Reseller"
@@ -899,5 +899,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

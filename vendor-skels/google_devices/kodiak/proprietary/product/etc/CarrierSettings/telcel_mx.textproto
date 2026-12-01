@@ -1,5 +1,5 @@
 canonical_name: "telcel_mx"
-version: 80000000007
+version: 82000000007
 apns {
   apn {
     name: "Internet"
@@ -298,5 +298,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1780331727
 }

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, ljósastika, ljós, brellur, ljómi, tilkynningar, símtöl, viðvaranir, uppáhalds tengiliðir</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, ljósastika, Gemini, ljós, brellur, ljómi, hjálpari</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, ljósastika, Gemini, ljós, brellur, ljómi, tilkynningar, símtöl, viðvaranir</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, ljósastika, ljós, brellur, ljómi</string>
+    <string name="light_animations_category_when_to_use">Stjórna upplifunum</string>
+    <string name="light_animations_description">Vertu í núinu án þess að vera alveg „utan þjónustusvæðis“. HiLight notar lágstemmt ljós og lit á bakhlið tækisins til að láta þig vita um mikilvæga virkni þegar það er á hvolfi.</string>
+    <string name="light_animations_favorite_calls_summary">Lágstemmt ljós þegar uppáhaldstengiliðirnir þínir hringja í þig</string>
+    <string name="light_animations_favorite_calls_title">Símtöl frá uppáhalds</string>
+    <string name="light_animations_feedback_summary">Handfrjáls samskipti með sjónrænum vísbendingum</string>
+    <string name="light_animations_feedback_title">Talað við Gemini</string>
+    <string name="light_animations_footer_note">Sýndu aðgát við notkun HiLight ef þú ert viðkvæm(ur) fyrir ljósi. Ef þú hefur kveikt á flass-tilkynningum sérðu ekki HiLight fyrir móttekin símtöl.</string>
+    <string name="light_animations_illustration_content_description">Forskoðunarhreyfimynd HiLight</string>
+    <string name="light_animations_summary">Notaðu lágstemmt ljós og lit til að fá upplýsingar þegar tækið er á hvolfi</string>
+    <string name="light_animations_switch_title">Nota HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

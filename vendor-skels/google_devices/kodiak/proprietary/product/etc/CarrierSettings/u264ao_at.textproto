@@ -1,5 +1,5 @@
 canonical_name: "u264ao_at"
-version: 80000000007
+version: 82000000008
 apns {
   apn {
     name: "U+264A-AT Operational"
@@ -378,6 +378,10 @@ configs {
     bool_value: false
   }
   config {
+    key: "support_no_reply_timer_for_cfnry_bool"
+    bool_value: false
+  }
+  config {
     key: "volte_replacement_rat_int"
     int_value: 3
   }
@@ -387,5 +391,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1782902401
 }

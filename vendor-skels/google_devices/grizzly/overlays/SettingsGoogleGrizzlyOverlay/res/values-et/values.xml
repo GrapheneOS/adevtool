@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, tuled, efektid, kuma, märguanded, kõned, hoiatused, lemmikkontaktid</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, tuled, efektid, kuma, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, tuled, efektid, kuma, märguanded, kõned, hoiatused</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, tuled, efektid, kuma</string>
+    <string name="light_animations_category_when_to_use">Kasutuskogemuse haldamine</string>
+    <string name="light_animations_description">Viibige hetkes, kuid jääge kättesaadavaks. HiLight kasutab olulistest tegevustest teavitamiseks õrna värvilist valgust seadme tagaküljel, kui seade lebab esiküljel.</string>
+    <string name="light_animations_favorite_calls_summary">Õrnad tuled, kui teile helistavad lemmikkontaktid</string>
+    <string name="light_animations_favorite_calls_title">Kõned lemmikutelt</string>
+    <string name="light_animations_feedback_summary">Vabakäeinteraktsioonid visuaalse tagasiside abil</string>
+    <string name="light_animations_feedback_title">Geminiga rääkimine</string>
+    <string name="light_animations_footer_note">Kui olete valgustundlik, olge HiLighti kasutamisel ettevaatlik. Kui teil on vilkuvad märguanded sisse lülitatud, ei näe te sissetulevate kõnede puhul HiLighti.</string>
+    <string name="light_animations_illustration_content_description">HiLighti eelvaate animatsioon</string>
+    <string name="light_animations_summary">Hoidke end õrna valguse ja värvi abil kursis, kui seade lamab esiküljel.</string>
+    <string name="light_animations_switch_title">Kasuta HiLighti</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

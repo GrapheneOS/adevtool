@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, लाइट, इफेक्ट, ग्लो, नोटिफिकेशन, कॉल, अलर्ट, आवडते संपर्क</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, Gemini, लाइट, इफेक्ट, ग्लो, असिस्टंट</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, Gemini, लाइट, इफेक्ट, ग्लो, नोटिफिकेशन, कॉल, अलर्ट</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, लाइट, इफेक्ट, ग्लो</string>
+    <string name="light_animations_category_when_to_use">अनुभव व्यवस्थापित करा</string>
+    <string name="light_animations_description">आताच्या क्षणाचा आनंद घ्या, पण संपर्क तुटू देऊ नका. HiLight याद्वारे तुमच्या डिव्हाइसच्या मागील बाजूस सौम्य प्रकाश आणि रंग यांचा वापर केला जातो, ज्यामुळे डिव्हाइसची स्क्रीनची बाजू खाली ठेवलेली असताना तुम्हाला महत्त्वाच्या अ‍ॅक्टिव्हिटीची माहिती मिळते.</string>
+    <string name="light_animations_favorite_calls_summary">तुमचे आवडते संपर्क तुम्हाला कॉल करतात, तेव्हा सौम्य प्रकाश</string>
+    <string name="light_animations_favorite_calls_title">आवडत्या संपर्कांचे कॉल</string>
+    <string name="light_animations_feedback_summary">व्हिजुअल फीडबॅक वापरून हँड्स-फ्री संवाद</string>
+    <string name="light_animations_feedback_title">Gemini सोबत बोलणे</string>
+    <string name="light_animations_footer_note">तुम्ही प्रकाशाबाबत संवेदनशील असल्यास, HiLight सावधगिरीने वापरा. तुम्ही फ्लॅश नोटिफिकेशन सुरू केली असल्यास, तुम्हाला इनकमिंग कॉलसाठी HiLight दिसणार नाही.</string>
+    <string name="light_animations_illustration_content_description">HiLight पूर्वावलोकन अ‍ॅनिमेशन</string>
+    <string name="light_animations_summary">तुमच्या डिव्हाइसच्या स्क्रीनची बाजू खाली ठेवलेली असताना माहिती मिळवण्यासाठी सौम्य प्रकाश आणि रंग वापरा</string>
+    <string name="light_animations_switch_title">HiLight वापरा</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

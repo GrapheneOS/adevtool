@@ -1,4 +1,3 @@
-android.transparency.roots_url=https://android.googleapis.com/attestation/root
 aoj.feature.contract=true
 aoj.feature.dimension_logging=
 aoj.feature.node_logging=true

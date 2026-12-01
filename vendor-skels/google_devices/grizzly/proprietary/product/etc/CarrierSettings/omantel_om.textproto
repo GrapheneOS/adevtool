@@ -1,5 +1,5 @@
 canonical_name: "omantel_om"
-version: 80000000003
+version: 82000000003
 apns {
   apn {
     name: "Oman Mobile MMS"

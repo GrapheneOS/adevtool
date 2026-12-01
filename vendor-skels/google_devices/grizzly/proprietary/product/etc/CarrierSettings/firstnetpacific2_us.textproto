@@ -1,5 +1,5 @@
 canonical_name: "firstnetpacific2_us"
-version: 80000000007
+version: 82000000007
 apns {
   apn {
     name: "ATT FirstNet-Phone"
@@ -651,5 +651,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1780502918
+  seconds: 1780502962
 }

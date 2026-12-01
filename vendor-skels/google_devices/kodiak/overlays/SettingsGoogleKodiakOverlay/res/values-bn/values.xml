@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, গ্লো-বার, গ্লো বার, লাইট বার, লাইটবার, লাইট, এফেক্ট, গ্লো, বিজ্ঞপ্তি, কল, সতর্কতা মেসেজ, পছন্দসই পরিচিতি</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, গ্লো-বার, গ্লো বার, লাইট বার, লাইটবার, Gemini, লাইট, এফেক্ট, গ্লো, অ্যাসিস্ট্যান্ট</string>
+    <string name="keywords_light_animations_settings">HiLight,Hi Light, গ্লো-বার, গ্লো বার, লাইট বার, লাইটবার, Gemini, লাইট, এফেক্ট, গ্লো, বিজ্ঞপ্তি, কল, সতর্কতা মেসেজ</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, গ্লো-বার, গ্লো বার, লাইট বার, লাইটবার, লাইট, এফেক্ট, গ্লো</string>
+    <string name="light_animations_category_when_to_use">অ্যাপ ম্যানেজ করুন</string>
+    <string name="light_animations_description">"যোগাযোগ না হারিয়ে প্রতিটি মুহূর্তে জুড়ে থাকুন। 'HiLight' ফিচারে, আপনার ডিভাইসের পিছন দিকে একটি হাল্কা লাইট ও কালার ব্যবহার করা হয় এবং এর মাধ্যমে, এটি উল্টো করে রাখা অবস্থায়, কোনও গুরুত্বপূর্ণ অ্যাক্টিভিটি সম্পর্কে আপনাকে জানানো হয়।"</string>
+    <string name="light_animations_favorite_calls_summary">আপনার প্রিয় পরিচিতি আপনাকে কল করলে হালকা আলো দেখানো হয়</string>
+    <string name="light_animations_favorite_calls_title">প্রিয় পরিচিতির থেকে পাওয়া কল</string>
+    <string name="light_animations_feedback_summary">ভিজ্যুয়াল ফিডব্যাক ব্যবহার করার মাধ্যমে করা হ্যান্ডস-ফ্রি ইন্টার‍্যাকশন</string>
+    <string name="light_animations_feedback_title">Gemini-র সাথে কথা বলা</string>
+    <string name="light_animations_footer_note">আপনি লাইটের ব্যাপারে সংবেদনশীল হলে, HiLight ব্যবহার করার সময় সাবধানতা অবলম্বন করুন। ফ্ল্যাশ নোটিফিকেশন চালু করা থাকলে, ইনকামিং কল আসার সময় HiLight দেখতে পাবেন না।</string>
+    <string name="light_animations_illustration_content_description">HiLight প্রিভিউ অ্যানিমেশন</string>
+    <string name="light_animations_summary">ডিভাইস উল্টো করে রাখা হলে, গুরুত্বপূর্ণ অ্যাক্টিভিটি সম্পর্কে আপনাকে জানাতে, ডিভাইসের পিছন দিকে হালকা আলো ও রঙ দেখানো হয়</string>
+    <string name="light_animations_switch_title">HiLight ব্যবহার করুন</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

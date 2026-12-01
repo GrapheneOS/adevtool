@@ -1,5 +1,5 @@
 canonical_name: "a1mpn_at"
-version: 80000000006
+version: 82000000007
 apns {
   apn {
     name: "A1 MPN IA"
@@ -215,6 +215,10 @@ configs {
     bool_value: true
   }
   config {
+    key: "imsvoice.ringback_timer_millis_int"
+    int_value: 240000
+  }
+  config {
     key: "imsvoice.voice_qos_precondition_supported_bool"
     bool_value: false
   }
@@ -276,5 +280,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1772636244
+  seconds: 1787742301
 }

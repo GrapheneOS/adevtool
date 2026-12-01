@@ -1,5 +1,5 @@
 canonical_name: "rogerswpn_ca"
-version: 80000000007
+version: 82000000007
 apns {
   apn {
     name: "Rogers Internet WPN"
@@ -427,5 +427,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

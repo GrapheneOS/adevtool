@@ -1,5 +1,5 @@
 canonical_name: "test001_zz"
-version: 80000000010
+version: 82000000010
 apns {
   apn {
     name: "TEST_DEFAULT"

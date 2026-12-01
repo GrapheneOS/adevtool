@@ -1,5 +1,5 @@
 canonical_name: "elisa_fi"
-version: 80000000009
+version: 82000000009
 apns {
   apn {
     name: "Elisa Internet"
@@ -258,5 +258,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

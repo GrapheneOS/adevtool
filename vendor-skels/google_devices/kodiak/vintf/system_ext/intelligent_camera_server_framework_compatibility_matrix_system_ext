@@ -1,0 +1,13 @@
+<!--
+    Input:
+        vendor/google/services/IntelligentCamera/framework_compatibility_matrix.xml
+-->
+<compatibility-matrix version="9.0" type="framework">
+    <hal format="aidl">
+        <name>com.google.android.intelligentcamera</name>
+        <interface>
+            <name>IIntelligentCameraService</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+</compatibility-matrix>

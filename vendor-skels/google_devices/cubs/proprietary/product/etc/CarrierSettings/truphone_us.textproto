@@ -1,5 +1,5 @@
 canonical_name: "truphone_us"
-version: 80000000007
+version: 82000000007
 apns {
   apn {
     name: "1GLOBAL DATA"
@@ -93,5 +93,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779286099
+  seconds: 1779293204
 }

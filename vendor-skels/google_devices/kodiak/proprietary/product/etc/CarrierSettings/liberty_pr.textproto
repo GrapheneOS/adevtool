@@ -1,5 +1,5 @@
 canonical_name: "liberty_pr"
-version: 80000000012
+version: 82000000012
 apns {
   apn {
     name: "Liberty Internet"
@@ -835,5 +835,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

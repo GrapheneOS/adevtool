@@ -1,5 +1,5 @@
 canonical_name: "no_sim"
-version: 80000000010
+version: 82000000010
 configs {
   config {
     key: "5g_nr_ssrsrp_thresholds_int_array"
@@ -507,5 +507,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

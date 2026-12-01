@@ -10,6 +10,7 @@
     <color name="customColorClockHour">@*android:color/system_clock_hour_light</color>
     <color name="customColorClockMinute">@*android:color/system_clock_minute_light</color>
     <color name="customColorClockSecond">@*android:color/system_clock_second_light</color>
+    <color name="customColorGenWidget">@*android:color/system_gen_widget_light</color>
     <color name="customColorOnShadeActive">@*android:color/system_on_shade_active_light</color>
     <color name="customColorOnShadeActiveVariant">@*android:color/system_on_shade_active_variant_light</color>
     <color name="customColorOnShadeInactive">@*android:color/system_on_shade_inactive_light</color>

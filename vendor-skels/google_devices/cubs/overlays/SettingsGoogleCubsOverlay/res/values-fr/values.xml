@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, barre lumineuse, barre de lumière, Lightbar, lumières, effets, lueur, notifications, appels, alertes, contacts favoris</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, barre lumineuse, barre de lumière, Lightbar, Gemini, lumières, effets, lueur, assistant</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, barre lumineuse, barre de lumière, Lightbar, Gemini, lumières, effets, lueur, notifications, appels, alertes</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, barre lumineuse, barre de lumière, Lightbar, lumières, effets, lueur</string>
+    <string name="light_animations_category_when_to_use">Gérer les expériences</string>
+    <string name="light_animations_description">"Profitez de l'instant présent sans rien manquer. HiLight utilise une lumière et une couleur discrètes au dos de votre appareil pour vous signaler les activités importantes lorsqu'il est posé l'écran vers le bas."</string>
+    <string name="light_animations_favorite_calls_summary">Lumières discrètes lorsque vos contacts favoris vous appellent</string>
+    <string name="light_animations_favorite_calls_title">Appels des contacts favoris</string>
+    <string name="light_animations_feedback_summary">Interactions vocales avec retours visuels</string>
+    <string name="light_animations_feedback_title">Parler à Gemini</string>
+    <string name="light_animations_footer_note">Utilisez HiLight avec prudence si vous êtes sensible à la lumière. Si vous avez activé les notifications lumineuses, vous ne verrez pas HiLight pour les appels entrants.</string>
+    <string name="light_animations_illustration_content_description">"Animation de l'aperçu HiLight"</string>
+    <string name="light_animations_summary">"Utilise une lumière et une couleur discrètes pour vous tenir informé lorsque votre appareil est posé l'écran vers le bas"</string>
+    <string name="light_animations_switch_title">Utiliser HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

@@ -1,5 +1,5 @@
 canonical_name: "digi_my"
-version: 80000000009
+version: 82000000010
 apns {
   apn {
     name: "DiGi Internet"
@@ -38,6 +38,10 @@ apns {
   }
 }
 configs {
+  config {
+    key: "bsf.bsf_server_port_int"
+    int_value: 8080
+  }
   config {
     key: "carrier_default_wfc_ims_mode_int"
     int_value: 1
@@ -120,8 +124,6 @@ configs {
       item: 6
       item: 3
       item: 5
-      item: 1
-      item: 2
     }
   }
   config {
@@ -175,5 +177,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1770215873
+  seconds: 1783493995
 }

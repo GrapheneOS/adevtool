@@ -1,5 +1,5 @@
 canonical_name: "4ka_sk"
-version: 80000000007
+version: 82000000007
 apns {
   apn {
     name: "4ka Internet"
@@ -85,5 +85,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

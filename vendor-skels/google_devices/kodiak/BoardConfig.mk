@@ -33,6 +33,8 @@ BOARD_BOOT_HEADER_VERSION := 4
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 
 BOARD_KERNEL_CMDLINE += \
+    workqueue.power_efficient=1 \
+    f2fs.num_compress_pages=128 \
     spmi_smartdv.load_sequential=1 \
     regmap-goog-spmi.load_sequential=1 \
     max77779_pmic.load_sequential=1 \
@@ -53,7 +55,6 @@ BOARD_KERNEL_CMDLINE += \
     ufs.async_probe=1 \
     vs_drm.async_probe=1 \
     gs_governor_dsulat.async_probe=1 \
-    arm64.nosme \
     at24.write_timeout=100 \
     log_buf_len=1024K \
     android_arch_task_struct_size=784 \
@@ -108,6 +109,7 @@ AB_OTA_PARTITIONS += \
     vendor_kernel_boot
 
 TARGET_BOARD_INFO_FILE := vendor/google_devices/kodiak/firmware/android-info.txt
+TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/kodiak/env-for-generate-release.sh
 
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/kodiak/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/kodiak/sepolicy/product/private
@@ -118,3 +120,6 @@ SELINUX_IGNORE_NEVERALLOWS := true
 
 # needed for overriding AOSP-available files with extracted prebuilts
 BUILD_BROKEN_DUP_RULES := true
+
+# needed for partially backporting multi-partition libraries
+BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true

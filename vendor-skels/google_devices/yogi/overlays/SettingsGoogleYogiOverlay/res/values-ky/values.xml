@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, жарыктар, эффекттер, жылтылдоо, билдирмелер, чалуулар, эскертүүлөр, тандалма байланыштар</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, жарыктар, эффекттер, жаркыроо, жардамчы</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glow bar, Light bar, Lightbar, Gemini, жарыктар, эффекттер, жылтылдоо, билдирмелер, чалуулар, эскертүүлөр</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, жарыктар, эффекттер, жылтылдоо</string>
+    <string name="light_animations_category_when_to_use">Куралды тескөө</string>
+    <string name="light_animations_description">Телефонго көп алаксыбай, байланышта болуп туруңуз. HiLight түзмөгүңүздүн артындагы билинер-билинбес жарык жана түстөр аркылуу маанилүү нерселер тууралуу кабарлайт.</string>
+    <string name="light_animations_favorite_calls_summary">Тандалма байланыштарыңыз сизге чалганда билинер-билинбес жарыктар күйөт</string>
+    <string name="light_animations_favorite_calls_title">Тандалма байланыштар (чалуулар)</string>
+    <string name="light_animations_feedback_summary">Визуалдык сигналдар аркылуу үн режиминде аракеттешүү</string>
+    <string name="light_animations_feedback_title">Gemini менен сүйлөшүү</string>
+    <string name="light_animations_footer_note">Эгер жарыкка сезимтал болсоңуз, HiLight функциясын абайлап колдонуңуз. Эгер жарык менен коштолгон билдирмелерди күйгүзгөн болсоңуз, келген чалуулар үчүн HiLight функциясын көрбөйсүз.</string>
+    <string name="light_animations_illustration_content_description">"HiLight'ты алдын ала көрүү анимациясы"</string>
+    <string name="light_animations_summary">Түзмөгүңүздүн экраны ылдый карап турганда билинер-билинбес жарык жана түстөр аркылуу баарынан кабардар болуп туруңуз</string>
+    <string name="light_animations_switch_title">"HiLight'ты колдонуу"</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

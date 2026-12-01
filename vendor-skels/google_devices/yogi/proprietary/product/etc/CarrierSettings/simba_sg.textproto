@@ -1,5 +1,5 @@
 canonical_name: "simba_sg"
-version: 80000000012
+version: 82000000012
 apns {
   apn {
     name: "SIMBA"
@@ -148,5 +148,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781089493
+  seconds: 1781704725
 }

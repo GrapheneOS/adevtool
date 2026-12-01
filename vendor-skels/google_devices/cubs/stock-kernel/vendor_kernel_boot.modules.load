@@ -23,22 +23,22 @@ google-cpm.ko
 google-wlc.ko
 ln8411.ko
 max77779-charger.ko
+max77779-charger-spmi.ko
 max77779-fg.ko
+max77779-fg-spmi.ko
 max77779-sp.ko
+max77779-sp-spmi.ko
 max77779-usecase.ko
 max77779-vimon.ko
+max77779-vimon-spmi.ko
 max77779_i2cm.ko
+max77779_i2cm_spmi.ko
 max77779_pmic.ko
 max77779_pmic_irq.ko
 max77779_pmic_pinctrl.ko
 max77779_pmic_sgpio.ko
-max77779_vdroop.ko
-max77779-charger-spmi.ko
-max77779-fg-spmi.ko
-max77779-sp-spmi.ko
-max77779-vimon-spmi.ko
-max77779_i2cm_spmi.ko
 max77779_pmic_spmi.ko
+max77779_vdroop.ko
 gvotable.ko
 logbuffer.ko
 pe26100-buck-charger.ko
@@ -73,6 +73,7 @@ google_bcl.ko
 max77779-bcl-irq.ko
 pixel-reboot.ko
 metrics_collection.ko
+radio-bridge.ko
 zcomp_gs_cpu.ko
 zram_gs.ko
 deferred-free-helper.ko
@@ -80,6 +81,7 @@ page_pool.ko
 samsung_dma_heap.ko
 keycombo.ko
 keydebug.ko
+power_keydebug.ko
 dma-iommu-vendor-hooks.ko
 samsung-secure-iova.ko
 sbb-mux.ko
@@ -134,7 +136,6 @@ i2c-designware-platform.ko
 dw-i3c-master.ko
 dw-i3c-master-thi.ko
 dw-i3c-xfer-host-ap.ko
-power_keydebug.ko
 irq-gia-google.ko
 irq-gia-lib.ko
 irq-google-cpm.ko
@@ -159,6 +160,7 @@ dvfs_helper.ko
 dvfs_target_frontend.ko
 fwmt.ko
 fwtp_cpm_module.ko
+fwtp_google_gdmc.ko
 fwtp_lib.ko
 lpm_pm_domains.ko
 gvdu.ko
@@ -195,4 +197,3 @@ panel-gs-dcsda.ko
 panel-gs-dcsdb.ko
 panel-gs-pkcgda.ko
 st54spi.ko
-radio-bridge.ko

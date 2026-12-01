@@ -1,5 +1,5 @@
 canonical_name: "cellcommno_us"
-version: 80000000021
+version: 82000000021
 apns {
   apn {
     name: "Cellcom"
@@ -1444,5 +1444,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1783497552
+  seconds: 1782902401
 }

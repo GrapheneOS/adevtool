@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, světla, efekty, záře, oznámení, hovory, upozornění, oblíbené kontakty</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, světla, efekty, záře, asistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, světla, efekty, záře, oznámení, hovory, upozornění</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, světla, efekty, záře</string>
+    <string name="light_animations_category_when_to_use">Spravovat</string>
+    <string name="light_animations_description">Užívejte si přítomnost, aniž by vám uniklo něco důležitého. HiLight vás jemným světlem a barvou na zadní straně zařízení informuje o důležité aktivitě, když je zařízení položené displejem dolů.</string>
+    <string name="light_animations_favorite_calls_summary">Jemná světla, když vám volají oblíbené kontakty</string>
+    <string name="light_animations_favorite_calls_title">Volání od oblíbených kontaktů</string>
+    <string name="light_animations_feedback_summary">Handsfree interakce s využitím vizuální zpětné vazby</string>
+    <string name="light_animations_feedback_title">Mluvení s Gemini</string>
+    <string name="light_animations_footer_note">Pokud jste citliví na světlo, používejte funkci HiLight opatrně. Pokud máte zapnutá světelná oznámení, neuvidíte u příchozích hovorů HiLight.</string>
+    <string name="light_animations_illustration_content_description">Náhledová animace HiLight</string>
+    <string name="light_animations_summary">Když je zařízení displejem dolů, budete informováni pomocí jemného světla a barev.</string>
+    <string name="light_animations_switch_title">Používat HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

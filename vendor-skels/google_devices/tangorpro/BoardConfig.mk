@@ -87,6 +87,7 @@ AB_OTA_PARTITIONS += \
     vendor_kernel_boot
 
 TARGET_BOARD_INFO_FILE := vendor/google_devices/tangorpro/firmware/android-info.txt
+TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/tangorpro/env-for-generate-release.sh
 
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/tangorpro/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/tangorpro/sepolicy/product/private

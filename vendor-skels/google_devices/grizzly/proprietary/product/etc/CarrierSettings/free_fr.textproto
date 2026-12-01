@@ -1,5 +1,5 @@
 canonical_name: "free_fr"
-version: 80000000014
+version: 82000000017
 apns {
   apn {
     name: "Free"
@@ -25,6 +25,14 @@ apns {
     mtu: 1280
     user_visible: false
   }
+  apn {
+    name: "HOS"
+    value: "hos"
+    type: XCAP
+    protocol: IPV6
+    roaming_protocol: IPV6
+    user_visible: false
+  }
 }
 configs {
   config {
@@ -34,8 +42,9 @@ configs {
   config {
     key: "carrier_certificate_string_array"
     text_array {
-      item: "d543e9f245aa584a84c608069cffe1f507be61eb496d7585ac02a2fce05dcb28"
-      item: "a1fe35ab00f6301fdafda1309b8faac2895bf5d46ef5d9ae6895c5a5ad84eeb7"
+      item: "d543e9f245aa584a84c608069cffe1f507be61eb496d7585ac02a2fce05dcb28:fr.freemobile.android.mobileconf,fr.freemobile.android.freenetworkmonitor,fr.free.moncomptefree,fr.freemobile.android.mobilestest"
+      item: "a1fe35ab00f6301fdafda1309b8faac2895bf5d46ef5d9ae6895c5a5ad84eeb7:fr.freemobile.android.mobileconf,fr.freemobile.android.freenetworkmonitor,fr.free.moncomptefree,fr.freemobile.android.mobilestest"
+      item: "176461745f20b294b43960e9357bd6daffc87def7ddd75b9596e74076e5b19b0:fr.freemobile.android.mobileconf,fr.freemobile.android.freenetworkmonitor,fr.free.moncomptefree,fr.freemobile.android.mobilestest"
     }
   }
   config {
@@ -56,6 +65,10 @@ configs {
       item: 1
       item: 2
     }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
   }
   config {
     key: "carrier_ussd_method_int"
@@ -246,6 +259,16 @@ configs {
     int_value: 86400
   }
   config {
+    key: "iwlan_handover_policy_string_array"
+    text_array {
+      item: "source=GERAN|UTRAN|EUTRAN|NGRAN|IWLAN|UNKNOWN, target=GERAN|UTRAN|EUTRAN|NGRAN|IWLAN, type=disallowed, capabilities=EIMS|MMS|XCAP|CBS"
+      item: "source=GERAN|UTRAN|EUTRAN|NGRAN|IWLAN|UNKNOWN, target=GERAN|UTRAN|EUTRAN|NGRAN|IWLAN, roaming=true, type=disallowed, capabilities=IMS"
+      item: "source=IWLAN|UNKNOWN, target=GERAN|UTRAN, type=disallowed, capabilities=IMS"
+      item: "source=GERAN|UTRAN, target=IWLAN, type=disallowed, capabilities=IMS"
+      item: "source=EUTRAN|NGRAN|IWLAN, target=EUTRAN|NGRAN|IWLAN, type=allowed, capabilities=IMS"
+    }
+  }
+  config {
     key: "maxImageHeight"
     int_value: 1944
   }
@@ -306,9 +329,9 @@ configs {
   }
   config {
     key: "xcap_apn_name_string"
-    text_value: "ims"
+    text_value: "hos"
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1786532683
 }

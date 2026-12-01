@@ -1,5 +1,5 @@
 canonical_name: "starhub_sg"
-version: 80000000009
+version: 82000000009
 apns {
   apn {
     name: "SH Data Postpaid"
@@ -277,5 +277,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

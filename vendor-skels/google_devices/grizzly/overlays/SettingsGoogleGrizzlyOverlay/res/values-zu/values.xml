@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">IHiLight, iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, izibani, imithelela, ukukhanya, izaziso, amakholi, izexwayiso, oxhumana nabo abayintandokazi</string>
+    <string name="keywords_light_animations_feedback">IHiLight, iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, iGemini, izibani, imithelela, ukukhanya, umsizi</string>
+    <string name="keywords_light_animations_settings">IHiLight, iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, iGemini, izibani, imithelela, ukukhanya, izaziso, amakholi, izexwayiso</string>
+    <string name="keywords_light_animations_toggle">IHiLight, iHi Light, iGlowbar, iGlow bar, iLight bar, iLightbar, izibani, imithelela, ukukhanya</string>
+    <string name="light_animations_category_when_to_use">Lawula okwenzekayo</string>
+    <string name="light_animations_description">Gxila kulokho okwenza manje ngaphandle kokuphazamiseka. IHiLight isebenzisa ukukhanya okuncane nombala ongemuva kwedivayisi yakho ukukwazisa ngomsebenzi obalulekile uma ibheke phansi.</string>
+    <string name="light_animations_favorite_calls_summary">Izibani zikhanya kancane uma oxhumana nabo abayintandokazi bekufonela</string>
+    <string name="light_animations_favorite_calls_title">Izingcingo eziyintandokazi</string>
+    <string name="light_animations_feedback_summary">Ukuxhumana kwe-handsfree kusebenzisa impendulo ebonakalayo</string>
+    <string name="light_animations_feedback_title">Khuluma neGemini</string>
+    <string name="light_animations_footer_note">Sebenzisa iHiLight ngokucophelela uma uzwela ukukhanya. Uma unezaziso ezisheshayo ezivuliwe, ngeke ubone iHiLight ezingcingweni ezingenayo.</string>
+    <string name="light_animations_illustration_content_description">Upopayi wombukisokuqala weHiLight</string>
+    <string name="light_animations_summary">Sebenzisa izibani ezikhanya kancane nombala ukuze uhlale unolwazi lapho idivayisi yakho ibheke phansi</string>
+    <string name="light_animations_switch_title">Sebenzisa iHiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

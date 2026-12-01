@@ -1,5 +1,5 @@
 canonical_name: "idmobile_gb"
-version: 80000000006
+version: 82000000006
 apns {
   apn {
     name: "iD"
@@ -11,14 +11,14 @@ apns {
     mmsc: "http://mms.um.idmobile.co.uk:10021/mmsc"
     mmsc_proxy: "mms.idmobile.co.uk"
     mmsc_proxy_port: "8799"
+    protocol: IPV4V6
   }
   apn {
     name: "ims"
     value: "IMS"
     type: IMS
     bearer_bitmask: "14|18|20"
-    protocol: IPV6
-    roaming_protocol: IPV4V6
+    protocol: IPV4V6
     mtu: 1500
     user_visible: false
   }
@@ -381,5 +381,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

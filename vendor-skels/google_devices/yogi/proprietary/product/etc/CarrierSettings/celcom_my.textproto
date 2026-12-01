@@ -1,5 +1,5 @@
 canonical_name: "celcom_my"
-version: 80000000007
+version: 82000000007
 apns {
   apn {
     name: "Celcom Internet"

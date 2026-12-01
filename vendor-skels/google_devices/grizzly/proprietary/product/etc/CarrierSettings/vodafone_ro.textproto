@@ -1,5 +1,5 @@
 canonical_name: "vodafone_ro"
-version: 80000000005
+version: 82000000006
 apns {
   apn {
     name: "Internet"
@@ -74,6 +74,10 @@ configs {
   config {
     key: "hide_enhanced_4g_lte_bool"
     bool_value: true
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: false
   }
   config {
     key: "ignore_rtt_mode_setting_bool"
@@ -275,5 +279,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1780331727
 }

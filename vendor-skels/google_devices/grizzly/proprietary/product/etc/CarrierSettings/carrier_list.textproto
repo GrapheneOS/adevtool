@@ -5,6 +5,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "amarisoft_satellite"
+  carrier_id {
+    mcc_mnc: "00101"
+    gid1: "A5A72026"
+  }
+}
+entry {
   canonical_name: "test001_amarisoft"
   carrier_id {
     mcc_mnc: "00101"
@@ -81,6 +88,13 @@ entry {
   canonical_name: "enreach_nl"
   carrier_id {
     mcc_mnc: "20403"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "20404"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -177,6 +191,13 @@ entry {
   canonical_name: "tcl_nl"
   carrier_id {
     mcc_mnc: "20407"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "20408"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -297,6 +318,13 @@ entry {
   carrier_id {
     mcc_mnc: "20433"
     gid1: "31472D47474C454254"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "20433"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -455,6 +483,12 @@ entry {
   }
 }
 entry {
+  canonical_name: "digi_be"
+  carrier_id {
+    mcc_mnc: "20612"
+  }
+}
+entry {
   canonical_name: "citymesh_be"
   carrier_id {
     mcc_mnc: "20613"
@@ -513,6 +547,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "coopvoce_it"
+  carrier_id {
+    mcc_mnc: "20801"
+    gid1: "434F4F50FFFFFFFFFF"
+  }
+}
+entry {
   canonical_name: "webbing_hk"
   carrier_id {
     mcc_mnc: "20801"
@@ -562,6 +603,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "coopvoce_it"
+  carrier_id {
+    mcc_mnc: "20801"
+    spn: "CoopVoce"
+  }
+}
+entry {
   canonical_name: "rakuten_jp"
   carrier_id {
     mcc_mnc: "20801"
@@ -594,6 +642,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "20809"
+    gid1: "314747454E45524943"
+  }
+}
+entry {
   canonical_name: "truphone_zz"
   carrier_id {
     mcc_mnc: "20809"
@@ -612,6 +667,48 @@ entry {
   carrier_id {
     mcc_mnc: "20809"
     imsi: "208090021"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "20809"
+    imsi: "208090073"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "20809"
+    imsi: "208090074"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "20809"
+    imsi: "208090075"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "20809"
+    imsi: "208090161"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "20809"
+    imsi: "208090162"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "20809"
+    imsi: "208090163"
   }
 }
 entry {
@@ -722,6 +819,13 @@ entry {
   canonical_name: "sfr_fr"
   carrier_id {
     mcc_mnc: "20810"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "20812"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -1315,6 +1419,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "21427"
+    gid1: "314747454E45524943"
+  }
+}
+entry {
   canonical_name: "truphone_zz"
   carrier_id {
     mcc_mnc: "21427"
@@ -1836,7 +1947,6 @@ entry {
   canonical_name: "vianova_it"
   carrier_id {
     mcc_mnc: "22249"
-    spn: "vianova"
   }
 }
 entry {
@@ -2043,6 +2153,13 @@ entry {
   canonical_name: "netplus_ch"
   carrier_id {
     mcc_mnc: "22874"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "22876"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -2254,6 +2371,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "23410"
+    gid1: "314747454E45524943"
+  }
+}
+entry {
   canonical_name: "truphone_zz"
   carrier_id {
     mcc_mnc: "23410"
@@ -2357,6 +2481,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "aomobile_gb"
+  carrier_id {
+    mcc_mnc: "23415"
+    gid1: "34"
+  }
+}
+entry {
   canonical_name: "23415GID1=70"
   carrier_id {
     mcc_mnc: "23415"
@@ -2396,6 +2527,13 @@ entry {
   carrier_id {
     mcc_mnc: "23415"
     spn: "SAINSBURY\'S"
+  }
+}
+entry {
+  canonical_name: "aomobile_gb"
+  carrier_id {
+    mcc_mnc: "23415"
+    spn: "AO Mobile"
   }
 }
 entry {
@@ -2471,6 +2609,13 @@ entry {
   carrier_id {
     mcc_mnc: "23425"
     gid1: "31472D47474C454254"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "23425"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -3146,6 +3291,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "naf2_no"
+  carrier_id {
+    mcc_mnc: "24201"
+    gid1: "30"
+  }
+}
+entry {
   canonical_name: "24201IMSI=24201700XXXXXXX"
   carrier_id {
     mcc_mnc: "24201"
@@ -3214,6 +3366,12 @@ entry {
   carrier_id {
     mcc_mnc: "24223"
     spn: "Lycamobile"
+  }
+}
+entry {
+  canonical_name: "naf3_no"
+  carrier_id {
+    mcc_mnc: "24225"
   }
 }
 entry {
@@ -3311,20 +3469,6 @@ entry {
   canonical_name: "bite_lv"
   carrier_id {
     mcc_mnc: "24705"
-  }
-}
-entry {
-  canonical_name: "send_ee"
-  carrier_id {
-    mcc_mnc: "24801"
-    imsi: "248010x2"
-  }
-}
-entry {
-  canonical_name: "send_ee"
-  carrier_id {
-    mcc_mnc: "24801"
-    imsi: "248010x3"
   }
 }
 entry {
@@ -3540,6 +3684,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "26033"
+    gid1: "314747454E45524943"
+  }
+}
+entry {
   canonical_name: "truphone_zz"
   carrier_id {
     mcc_mnc: "26033"
@@ -3695,6 +3846,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "26242"
+    gid1: "314747454E45524943"
+  }
+}
+entry {
   canonical_name: "truphone_zz"
   carrier_id {
     mcc_mnc: "26242"
@@ -3736,6 +3894,13 @@ entry {
   canonical_name: "gibtel_gi"
   carrier_id {
     mcc_mnc: "26601"
+  }
+}
+entry {
+  canonical_name: "amigo_pt"
+  carrier_id {
+    mcc_mnc: "26801"
+    gid1: "25"
   }
 }
 entry {
@@ -3932,6 +4097,20 @@ entry {
   }
 }
 entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "27227"
+    gid1: "314747454E45524943"
+  }
+}
+entry {
+  canonical_name: "truphone_zz"
+  carrier_id {
+    mcc_mnc: "27227"
+    gid1: "547275554B3030656E"
+  }
+}
+entry {
   canonical_name: "siminn_is"
   carrier_id {
     mcc_mnc: "27401"
@@ -4019,7 +4198,7 @@ entry {
   }
 }
 entry {
-  canonical_name: "28010"
+  canonical_name: "epic_cy"
   carrier_id {
     mcc_mnc: "28010"
   }
@@ -4330,10 +4509,94 @@ entry {
   }
 }
 entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220520"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220521"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220522"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220718"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220719"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220720"
+  }
+}
+entry {
   canonical_name: "cape_ca"
   carrier_id {
     mcc_mnc: "302220"
     imsi: "302220723"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220724"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220725"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220726"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220727"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220728"
+  }
+}
+entry {
+  canonical_name: "dish5gsa_us"
+  carrier_id {
+    mcc_mnc: "302220"
+    imsi: "302220729"
   }
 }
 entry {
@@ -5389,6 +5652,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "lexvor_us"
+  carrier_id {
+    mcc_mnc: "310240"
+    gid1: "6927"
+  }
+}
+entry {
   canonical_name: "tello_us"
   carrier_id {
     mcc_mnc: "310240"
@@ -5926,6 +6196,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "lexvor_us"
+  carrier_id {
+    mcc_mnc: "310260"
+    gid1: "6927"
+  }
+}
+entry {
   canonical_name: "tello_us"
   carrier_id {
     mcc_mnc: "310260"
@@ -6249,6 +6526,13 @@ entry {
   canonical_name: "att_us"
   carrier_id {
     mcc_mnc: "310280"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "310300"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -6716,6 +7000,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310590"
+    gid1: "BA01770000000000"
+  }
+}
+entry {
   canonical_name: "visiblev_us"
   carrier_id {
     mcc_mnc: "310590"
@@ -6750,10 +7041,24 @@ entry {
   }
 }
 entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310591"
+    gid1: "BA01770000000000"
+  }
+}
+entry {
   canonical_name: "tracfoneverizon_us"
   carrier_id {
     mcc_mnc: "310592"
     gid1: "BA01270000000000"
+  }
+}
+entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310592"
+    gid1: "BA01770000000000"
   }
 }
 entry {
@@ -6764,10 +7069,24 @@ entry {
   }
 }
 entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310593"
+    gid1: "BA01770000000000"
+  }
+}
+entry {
   canonical_name: "tracfoneverizon_us"
   carrier_id {
     mcc_mnc: "310594"
     gid1: "BA01270000000000"
+  }
+}
+entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310594"
+    gid1: "BA01770000000000"
   }
 }
 entry {
@@ -6778,10 +7097,24 @@ entry {
   }
 }
 entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310595"
+    gid1: "BA01770000000000"
+  }
+}
+entry {
   canonical_name: "tracfoneverizon_us"
   carrier_id {
     mcc_mnc: "310596"
     gid1: "BA01270000000000"
+  }
+}
+entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310596"
+    gid1: "BA01770000000000"
   }
 }
 entry {
@@ -6792,10 +7125,24 @@ entry {
   }
 }
 entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310597"
+    gid1: "BA01770000000000"
+  }
+}
+entry {
   canonical_name: "tracfoneverizon_us"
   carrier_id {
     mcc_mnc: "310598"
     gid1: "BA01270000000000"
+  }
+}
+entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310598"
+    gid1: "BA01770000000000"
   }
 }
 entry {
@@ -6813,20 +7160,6 @@ entry {
   }
 }
 entry {
-  canonical_name: "spectrum_us"
-  carrier_id {
-    mcc_mnc: "310599"
-    gid1: "BA01490000000000"
-  }
-}
-entry {
-  canonical_name: "cox_us"
-  carrier_id {
-    mcc_mnc: "310599"
-    gid1: "BA01570000000000"
-  }
-}
-entry {
   canonical_name: "xfinity2_us"
   carrier_id {
     mcc_mnc: "310599"
@@ -6838,6 +7171,13 @@ entry {
   carrier_id {
     mcc_mnc: "310599"
     gid1: "BA01700000000000"
+  }
+}
+entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "310599"
+    gid1: "BA01770000000000"
   }
 }
 entry {
@@ -7741,6 +8081,20 @@ entry {
   }
 }
 entry {
+  canonical_name: "verizon_generic_mvno_us"
+  carrier_id {
+    mcc_mnc: "311480"
+    gid1: "BA01750000000000"
+  }
+}
+entry {
+  canonical_name: "fi_extended_us"
+  carrier_id {
+    mcc_mnc: "311480"
+    gid1: "BA01770000000000"
+  }
+}
+entry {
   canonical_name: "visible_us"
   carrier_id {
     mcc_mnc: "311480"
@@ -8410,6 +8764,13 @@ entry {
   canonical_name: "gigsky_us"
   carrier_id {
     mcc_mnc: "312870"
+  }
+}
+entry {
+  canonical_name: "firstnet5gsa_us"
+  carrier_id {
+    mcc_mnc: "313100"
+    gid1: "52FF"
   }
 }
 entry {
@@ -11178,13 +11539,13 @@ entry {
   }
 }
 entry {
-  canonical_name: "41003"
+  canonical_name: "ufone_pk"
   carrier_id {
     mcc_mnc: "41003"
   }
 }
 entry {
-  canonical_name: "41004"
+  canonical_name: "zong_pk"
   carrier_id {
     mcc_mnc: "41004"
   }
@@ -12066,6 +12427,13 @@ entry {
   }
 }
 entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "45400"
+    gid1: "314747454E45524943"
+  }
+}
+entry {
   canonical_name: "truphone_zz"
   carrier_id {
     mcc_mnc: "45400"
@@ -12114,6 +12482,13 @@ entry {
   canonical_name: "smartone_hk"
   carrier_id {
     mcc_mnc: "45406"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "45408"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -12311,63 +12686,75 @@ entry {
   }
 }
 entry {
-  canonical_name: "chinamobile_cn"
+  canonical_name: "cmcc_cn"
   carrier_id {
     mcc_mnc: "46000"
   }
 }
 entry {
-  canonical_name: "46001"
+  canonical_name: "cu_cn"
   carrier_id {
     mcc_mnc: "46001"
   }
 }
 entry {
-  canonical_name: "chinamobile_cn"
+  canonical_name: "cmcc_cn"
   carrier_id {
     mcc_mnc: "46002"
   }
 }
 entry {
-  canonical_name: "46003"
+  canonical_name: "ct_cn"
   carrier_id {
     mcc_mnc: "46003"
   }
 }
 entry {
-  canonical_name: "chinamobile_cn"
+  canonical_name: "cmcc_cn"
   carrier_id {
     mcc_mnc: "46004"
   }
 }
 entry {
-  canonical_name: "46005"
+  canonical_name: "ct_cn"
   carrier_id {
     mcc_mnc: "46005"
   }
 }
 entry {
-  canonical_name: "chinamobile_cn"
+  canonical_name: "cu_cn"
+  carrier_id {
+    mcc_mnc: "46006"
+  }
+}
+entry {
+  canonical_name: "cmcc_cn"
   carrier_id {
     mcc_mnc: "46007"
   }
 }
 entry {
-  canonical_name: "chinamobile_cn"
+  canonical_name: "cmcc_cn"
   carrier_id {
     mcc_mnc: "46008"
   }
 }
 entry {
-  canonical_name: "46009"
+  canonical_name: "cu_cn"
   carrier_id {
     mcc_mnc: "46009"
   }
 }
 entry {
-  canonical_name: "46011"
+  canonical_name: "ct_cn"
   carrier_id {
     mcc_mnc: "46011"
+  }
+}
+entry {
+  canonical_name: "ct_cn"
+  carrier_id {
+    mcc_mnc: "46012"
   }
 }
 entry {
@@ -12595,6 +12982,13 @@ entry {
   carrier_id {
     mcc_mnc: "50538"
     gid1: "31472D47474C454254"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "50538"
+    gid1: "314747454E45524943"
   }
 }
 entry {
@@ -13049,7 +13443,7 @@ entry {
   }
 }
 entry {
-  canonical_name: "54720"
+  canonical_name: "onati_pf"
   carrier_id {
     mcc_mnc: "54720"
   }
@@ -14691,6 +15085,20 @@ entry {
   canonical_name: "72454"
   carrier_id {
     mcc_mnc: "72454"
+  }
+}
+entry {
+  canonical_name: "truphonemvno_zz"
+  carrier_id {
+    mcc_mnc: "72455"
+    gid1: "314747454E45524943"
+  }
+}
+entry {
+  canonical_name: "truphone_zz"
+  carrier_id {
+    mcc_mnc: "72455"
+    gid1: "547275554B3030656E"
   }
 }
 entry {
@@ -17358,7 +17766,7 @@ entry {
   }
 }
 entry {
-  canonical_name: "pn_xx"
+  canonical_name: "airbus_es"
   carrier_id {
     mcc_mnc: "999341"
   }
@@ -17742,9 +18150,10 @@ entry {
   }
 }
 entry {
-  canonical_name: "pn_xx"
+  canonical_name: "naf3_no"
   carrier_id {
     mcc_mnc: "99940"
+    spn: "BANSHEE"
   }
 }
 entry {
@@ -21708,7 +22117,7 @@ entry {
     mcc_mnc: "999999"
   }
 }
-version: 80000000582
+version: 82000000596
 4 {
-  1: 1778678191
+  1: 1790830796
 }

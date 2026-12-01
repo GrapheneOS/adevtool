@@ -74,6 +74,7 @@
 /data/vendor/sensors(/.*)? u:object_r:sensor_data_file:s0
 /data/vendor/edgetpu(/.*)? u:object_r:edgetpu_vendor_service_data_file:s0
 /data/vendor/mediadrm(/.*)? u:object_r:mediadrm_vendor_data_file:s0
+/data/vendor/facedata(/.*)? u:object_r:face_vendor_data_file:s0
 /data/vendor/log/rfsd(/.*)? u:object_r:vendor_rfsd_log_file:s0
 /data/vendor/modem_ml(/.*)? u:object_r:modem_ml_data_file:s0
 /mnt/vendor/modem_img(/.*)? u:object_r:modem_img_file:s0
@@ -311,6 +312,7 @@
 /dev/lwis-sensor-sandworm u:object_r:lwis_device:s0
 /dev/dma_heap/gcma_camera u:object_r:gcma_camera_heap_device:s0
 /vendor/bin/dump/dump_perf u:object_r:dump_perf_exec:s0
+/vendor/bin/dump/dump_iris u:object_r:dump_iris_exec:s0
 /vendor/bin/umfw_stat_tool u:object_r:vendor_umfw_stat_tool:s0
 /vendor/bin/sg_read_buffer u:object_r:sg_util_exec:s0
 /vendor/bin/wfc-pkt-router u:object_r:pktrouter_exec:s0

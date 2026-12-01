@@ -261,6 +261,7 @@
 /dev/lwis-sensor-dokkaebi u:object_r:lwis_device:s0
 /dev/lwis-sensor-sandworm u:object_r:lwis_device:s0
 /vendor/bin/dump/dump_perf u:object_r:dump_perf_exec:s0
+/vendor/bin/dump/dump_iris u:object_r:dump_iris_exec:s0
 /vendor/bin/umfw_stat_tool u:object_r:vendor_umfw_stat_tool:s0
 /vendor/bin/sg_read_buffer u:object_r:sg_util_exec:s0
 /vendor/bin/wfc-pkt-router u:object_r:pktrouter_exec:s0

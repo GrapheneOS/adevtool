@@ -1,5 +1,5 @@
 canonical_name: "setar_aw"
-version: 80000000006
+version: 82000000006
 apns {
   apn {
     name: "SETAR Internet"

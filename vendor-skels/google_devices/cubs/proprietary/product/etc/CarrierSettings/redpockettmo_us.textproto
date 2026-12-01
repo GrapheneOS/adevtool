@@ -1,5 +1,5 @@
 canonical_name: "redpockettmo_us"
-version: 80000000008
+version: 82000000007
 apns {
   apn {
     name: "Red Pocket Mobile"
@@ -345,5 +345,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779286099
+  seconds: 1779293204
 }

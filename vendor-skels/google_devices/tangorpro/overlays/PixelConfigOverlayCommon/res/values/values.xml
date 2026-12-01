@@ -21,5 +21,6 @@
     <string name="android_upgrading_title">Pixel is updating…</string>
     <string name="config_ambientContextEventArrayExtraKey" translatable="false">EVENT_ARRAY</string>
     <string name="config_ambientContextPackageNameExtraKey" translatable="false">PACKAGE_NAME</string>
+    <string name="config_appLockHelpLink" translatable="false">https://support.google.com/android?p=app_lock</string>
     <string name="config_icon_mask" translatable="false">M50 0C77.6 0 100 22.4 100 50C100 77.6 77.6 100 50 100C22.4 100 0 77.6 0 50C0 22.4 22.4 0 50 0Z</string>
 </resources>

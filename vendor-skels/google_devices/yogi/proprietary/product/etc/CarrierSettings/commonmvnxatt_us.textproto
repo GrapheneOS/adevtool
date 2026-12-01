@@ -1,5 +1,5 @@
 canonical_name: "commonmvnxatt_us"
-version: 80000000009
+version: 82000000008
 apns {
   apn {
     name: "ereseller"
@@ -905,5 +905,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

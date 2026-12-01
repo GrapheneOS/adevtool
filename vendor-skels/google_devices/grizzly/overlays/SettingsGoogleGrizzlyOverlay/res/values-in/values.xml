@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, cahaya, efek, glow, notifikasi, panggilan, pemberitahuan, kontak favorit</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, cahaya, efek, glow, asisten</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, cahaya, efek, glow, notifikasi, panggilan, pemberitahuan</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, cahaya, efek, glow</string>
+    <string name="light_animations_category_when_to_use">Kelola pengalaman</string>
+    <string name="light_animations_description">Tetap terhubung tanpa kehilangan momen. HiLight menggunakan cahaya dan warna lembut di bagian belakang perangkat untuk memberi tahu Anda tentang aktivitas penting saat perangkat diletakkan menghadap ke bawah.</string>
+    <string name="light_animations_favorite_calls_summary">Cahaya lembut saat kontak favorit menelepon Anda</string>
+    <string name="light_animations_favorite_calls_title">Panggilan dari kontak favorit</string>
+    <string name="light_animations_feedback_summary">Interaksi handsfree menggunakan respons visual</string>
+    <string name="light_animations_feedback_title">Berbicara dengan Gemini</string>
+    <string name="light_animations_footer_note">Gunakan HiLight dengan hati-hati jika Anda sensitif terhadap cahaya. Jika notifikasi flash diaktifkan, Anda tidak akan melihat HiLight untuk panggilan masuk.</string>
+    <string name="light_animations_illustration_content_description">Animasi pratinjau HiLight</string>
+    <string name="light_animations_summary">Gunakan cahaya dan warna lembut untuk tetap mendapatkan informasi saat perangkat menghadap ke bawah</string>
+    <string name="light_animations_switch_title">Gunakan HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

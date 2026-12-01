@@ -1,5 +1,5 @@
 canonical_name: "izziatt_mx"
-version: 80000000012
+version: 82000000014
 apns {
   apn {
     name: "INTERNET"
@@ -10,10 +10,23 @@ apns {
     roaming_protocol: IPV4V6
     user_editable: false
   }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    bearer_bitmask: "14|18|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
 }
 configs {
   config {
     key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_2g_protection_enabled_bool"
     bool_value: true
   }
   config {
@@ -248,5 +261,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1784718271
 }

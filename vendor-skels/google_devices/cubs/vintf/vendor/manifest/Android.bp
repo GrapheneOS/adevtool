@@ -1,10 +1,4 @@
 vintf_fragment {
-    name: "adevtool_vintf_fragment_vendor_android.hardware.audio.service-aidl.aoc.xml",
-    src: "android.hardware.audio.service-aidl.aoc.xml",
-    soc_specific: true,
-}
-
-vintf_fragment {
     name: "adevtool_vintf_fragment_vendor_android.hardware.authsecret-service.citadel.xml",
     src: "android.hardware.authsecret-service.citadel.xml",
     soc_specific: true,
@@ -65,6 +59,12 @@ vintf_fragment {
 }
 
 vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.secretkeeper.trusty.xml",
+    src: "android.hardware.security.secretkeeper.trusty.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
     name: "adevtool_vintf_fragment_vendor_android.hardware.security.sharesecret-service.citadel.xml",
     src: "android.hardware.security.sharesecret-service.citadel.xml",
     soc_specific: true,
@@ -97,18 +97,6 @@ vintf_fragment {
 vintf_fragment {
     name: "adevtool_vintf_fragment_vendor_android.hardware.weaver-service.citadel.xml",
     src: "android.hardware.weaver-service.citadel.xml",
-    soc_specific: true,
-}
-
-vintf_fragment {
-    name: "adevtool_vintf_fragment_vendor_android.hardware.wifi.hostapd.xml",
-    src: "android.hardware.wifi.hostapd.xml",
-    soc_specific: true,
-}
-
-vintf_fragment {
-    name: "adevtool_vintf_fragment_vendor_android.hardware.wifi.supplicant.xml",
-    src: "android.hardware.wifi.supplicant.xml",
     soc_specific: true,
 }
 

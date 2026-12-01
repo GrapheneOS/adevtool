@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">‏‫HiLight,‏ Hi Light, ‏ Glowbar, ‏ Glow bar, ‏ Light bar, ‏ Lightbar, ‏ אורות, אפקטים, זוהר, התראות, שיחות, התראות, אנשי קשר מועדפים</string>
+    <string name="keywords_light_animations_feedback">‏‫HiLight,‏Hi Light, ‏Glowbar, ‏Glow bar, ‏Light bar, ‏Lightbar, ‏Gemini, אורות, אפקטים, זוהר, עוזר אישי</string>
+    <string name="keywords_light_animations_settings">‏‫HiLight, ‏Hi Light, ‏Glowbar, ‏Glow bar, ‏Light bar, ‏Lightbar, ‏Gemini, אורות, אפקטים, זוהר, התראות, שיחות, התראות</string>
+    <string name="keywords_light_animations_toggle">‏‫HiLight,‏Hi Light, ‏Glowbar, ‏Glow bar, ‏Light bar, ‏Lightbar, אורות, אפקטים, זוהר</string>
+    <string name="light_animations_category_when_to_use">ניהול חוויית השימוש</string>
+    <string name="light_animations_description">‏קל להתעדכן במה שחשוב בלי להתנתק מהמציאות. התכונה HiLight משתמשת באור ובצבע עדינים בגב המכשיר כדי להודיע על פעילות חשובה כשהמכשיר מונח עם הפנים כלפי מטה.</string>
+    <string name="light_animations_favorite_calls_summary">אורות עדינים כשאנשי הקשר המועדפים מתקשרים אליך</string>
+    <string name="light_animations_favorite_calls_title">שיחות מאנשי קשר מועדפים</string>
+    <string name="light_animations_feedback_summary">אינטראקציות בהפעלה קולית באמצעות משוב חזותי</string>
+    <string name="light_animations_feedback_title">‏דיבור עם Gemini</string>
+    <string name="light_animations_footer_note">"‏במקרה של רגישות לאור, חשוב להשתמש ב-HiLight בזהירות. אם הפעלת את התכונה \"הבהוב על התראות\", HiLight לא יופעל בשיחות נכנסות."</string>
+    <string name="light_animations_illustration_content_description">‏אנימציית תצוגה מקדימה של HiLight</string>
+    <string name="light_animations_summary">שימוש באורות ובצבעים עדינים כדי להמשיך להתעדכן כשהמכשיר מונח עם הפנים למטה</string>
+    <string name="light_animations_switch_title">‏שימוש ב-HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

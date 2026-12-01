@@ -1,5 +1,5 @@
 canonical_name: "vodafone_nz"
-version: 80000000003
+version: 82000000006
 apns {
   apn {
     name: "VFNZ Gateway"
@@ -135,5 +135,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1765981897
+  seconds: 1788769805
 }

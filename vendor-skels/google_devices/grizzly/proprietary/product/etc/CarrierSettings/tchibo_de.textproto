@@ -1,5 +1,5 @@
 canonical_name: "tchibo_de"
-version: 80000000006
+version: 82000000006
 apns {
   apn {
     name: "Tchibo Internet"
@@ -267,5 +267,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779286099
+  seconds: 1779293204
 }

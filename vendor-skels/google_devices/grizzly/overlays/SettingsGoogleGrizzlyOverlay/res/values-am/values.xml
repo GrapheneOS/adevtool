@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight፣Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት፣ ማሳወቂያዎች፣ ጥሪዎች፣ ማንቂያዎች፣ ተወዳጅ ዕውቂያዎች</string>
+    <string name="keywords_light_animations_feedback">HiLight፣Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ Gemini፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት፣ ረዳት</string>
+    <string name="keywords_light_animations_settings">HiLight፣ Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ Gemini፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት፣ ማሳወቂያዎች፣ ጥሪዎች፣ ማንቂያዎች</string>
+    <string name="keywords_light_animations_toggle">HiLight፣Hi Light፣ Glowbar፣ Glow bar፣ የብርሃን አሞሌ፣ የብርሃን አሞሌ፣ መብራቶች፣ ተጽዕኖዎች፣ ፍካት</string>
+    <string name="light_animations_category_when_to_use">ተሞክሮዎችን ያስተዳድሩ</string>
+    <string name="light_animations_description">ግንኙነት ሳይቋረጥ በአፍታው ውስጥ ይቆዩ። HiLight መሣሪያህ ፊቱ ወደታች ሲሆን አስፈላጊ እንቅስቃሴን ለእርስዎ ለማሳወቅ በመሣሪያዎ ጀርባ ላይ ረቂቅ ብርሃን እና ቀለም ይጠቀማል።</string>
+    <string name="light_animations_favorite_calls_summary">የእርስዎ ተወዳጅ ዕውቂያዎች ሲደውሉልዎት ረቂቅ መብራቶች</string>
+    <string name="light_animations_favorite_calls_title">ጥሪዎች ከተወዳጆች</string>
+    <string name="light_animations_feedback_summary">የምስላዊ ግብረመልስን በመጠቀም ከእጅ ነፃ መስተጋብሮች</string>
+    <string name="light_animations_feedback_title">ከGemini ጋር መነጋገር</string>
+    <string name="light_animations_footer_note">ለብርሃን ልዩ ጥንቃቄ የሚያስፈልግዎት ከሆኑ HiLightን በጥንቃቄ ይጠቀሙ። ብልጭታ ማሳወቂያዎችን ካበሩ፣ ለገቢ ጥሪዎች HiLightን አያዩም።</string>
+    <string name="light_animations_illustration_content_description">የHiLight ቅድመ ዕይታ እነማ</string>
+    <string name="light_animations_summary">መሣሪያዎ ፊቱን ወደታች አድርጎ በሚሆንበት ጊዜ መረጃ እያለዎት ለመቆየት ረቂቅ ብርሃን እና ቀለም ይጠቀሙ</string>
+    <string name="light_animations_switch_title">HiLight ይጠቀሙ</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

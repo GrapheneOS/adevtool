@@ -1,5 +1,5 @@
 canonical_name: "base_be"
-version: 80000000009
+version: 82000000009
 apns {
   apn {
     name: "BASE WAP"
@@ -49,7 +49,7 @@ configs {
   }
   config {
     key: "carrier_ussd_method_int"
-    int_value: 0
+    int_value: 3
   }
   config {
     key: "carrier_volte_available_bool"
@@ -201,5 +201,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

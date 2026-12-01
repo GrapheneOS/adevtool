@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Hohtopalkki, Hohto palkki, Valo palkki, Valopalkki, valot, tehosteet, hehku, ilmoitukset, puhelut, ilmoitukset, suosikkiyhteyshenkilöt</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Hehkupalkki, Hehku palkki, Valo palkki, Valopalkki, Gemini, valot, tehosteet, hehku, avustaja</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Hehkupalkki, Hehku palkki, Valo palkki, Valopalkki, Gemini, valot, tehosteet, hehku, ilmoitukset, puhelut, hälytykset</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Hehkupalkki, Hehku palkki, Valo palkki, Valopalkki, valot, tehosteet, hehku</string>
+    <string name="light_animations_category_when_to_use">Hallinnoi kokemuksia</string>
+    <string name="light_animations_description">Pysy hetkessä menettämättä yhteyttä. HiLight käyttää laitteen takaosassa hienovaraisia valoja ja värejä, jotka kertovat tärkeästä toiminnasta, kun laitteen näyttö on alaspäin.</string>
+    <string name="light_animations_favorite_calls_summary">Hienovaraiset valo kertovat, kun suosikkikontaktisi soittaa sinulle</string>
+    <string name="light_animations_favorite_calls_title">Puhelut suosikeilta</string>
+    <string name="light_animations_feedback_summary">Ääniohjatut interaktiot visuaalisen palautteen avulla</string>
+    <string name="light_animations_feedback_title">Geminille puhuminen</string>
+    <string name="light_animations_footer_note">Käytä HiLightia varoen, jos olet herkkä valolle. Jos valoilmoitukset ovat päällä, HiLight ei näy saapuvissa puheluissa.</string>
+    <string name="light_animations_illustration_content_description">HiLight-esikatseluanimaatio</string>
+    <string name="light_animations_summary">Saat hienovaraisia valo- ja väri-ilmoituksia, kun laitteen näyttö on alaspäin</string>
+    <string name="light_animations_switch_title">Käytä HiLightia</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

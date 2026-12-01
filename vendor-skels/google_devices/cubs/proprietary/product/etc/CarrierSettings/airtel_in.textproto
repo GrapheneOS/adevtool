@@ -1,5 +1,5 @@
 canonical_name: "airtel_in"
-version: 80000000015
+version: 82000000015
 apns {
   apn {
     name: "Internet"
@@ -378,5 +378,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

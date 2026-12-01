@@ -1,5 +1,5 @@
 canonical_name: "publicmobile_ca"
-version: 80000000011
+version: 82000000011
 apns {
   apn {
     name: "Tethered Mobile Internet"
@@ -536,5 +536,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

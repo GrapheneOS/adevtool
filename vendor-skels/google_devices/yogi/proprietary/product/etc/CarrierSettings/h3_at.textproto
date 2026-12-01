@@ -1,5 +1,5 @@
 canonical_name: "h3_at"
-version: 80000000011
+version: 82000000012
 apns {
   apn {
     name: "Planet3"
@@ -456,6 +456,10 @@ configs {
     bool_value: true
   }
   config {
+    key: "support_no_reply_timer_for_cfnry_bool"
+    bool_value: false
+  }
+  config {
     key: "vonr_enabled_bool"
     bool_value: true
   }
@@ -469,5 +473,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1782902401
 }

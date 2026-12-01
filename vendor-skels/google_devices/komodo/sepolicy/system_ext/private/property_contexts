@@ -8,6 +8,7 @@ ro.mediatek.platform u:object_r:deprecated_soc_prop:s0 exact string
 persist.rilext. u:object_r:system_ril_ext_prop:s0
 rilext. u:object_r:system_ril_ext_prop:s0
 persist.device_config.pixel_faceauth. u:object_r:device_config_faceauth_native_prop:s0
+persist.com.google.hardware.biometrics.face.exp1.enabled u:object_r:google_biometrics_face_prop:s0 exact bool
 pixelsystemservice.device.contextualawarenessbool u:object_r:pixelsystemservice_contextualawareness_prop:s0 exact bool
 telephony.TnNtn.image_switch u:object_r:telephony_modem_prop:s0 exact enum ntn tn
 telephony.ril.modem_bin_status u:object_r:telephony_modemtype_prop:s0 exact uint

@@ -1,5 +1,5 @@
 canonical_name: "videotron_ca"
-version: 80000000014
+version: 82000000015
 apns {
   apn {
     name: "Media"
@@ -296,16 +296,6 @@ configs {
     bool_value: true
   }
   config {
-    key: "iwlan_handover_policy_string_array"
-    text_array {
-      item: "source=GERAN|UTRAN|EUTRAN|NGRAN|IWLAN|UNKNOWN, target=GERAN|UTRAN|EUTRAN|NGRAN|IWLAN, type=disallowed, capabilities=EIMS|MMS|XCAP|CBS"
-      item: "source=GERAN|UTRAN|EUTRAN|NGRAN|IWLAN|UNKNOWN, target=GERAN|UTRAN|EUTRAN|NGRAN|IWLAN, roaming=true, type=disallowed, capabilities=IMS"
-      item: "source=IWLAN|UNKNOWN, target=GERAN|UTRAN, type=disallowed, capabilities=IMS"
-      item: "source=GERAN|UTRAN, target=IWLAN, type=disallowed, capabilities=IMS"
-      item: "source=EUTRAN|NGRAN|IWLAN, target=EUTRAN|NGRAN|IWLAN, type=allowed, capabilities=IMS"
-    }
-  }
-  config {
     key: "lte_plus_threshold_bandwidth_khz_int"
     int_value: 0
   }
@@ -365,6 +355,10 @@ configs {
   config {
     key: "qns.sos_transport_type_int"
     int_value: 2
+  }
+  config {
+    key: "qns.support_wfc_in_international_roaming"
+    bool_value: false
   }
   config {
     key: "qns.video_eutran_rsrp_int_array"
@@ -443,5 +437,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1787137500
 }

@@ -1,5 +1,5 @@
 canonical_name: "tracfonetmo_us"
-version: 80000000010
+version: 82000000009
 apns {
   apn {
     name: "Tracfone"
@@ -424,5 +424,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779286099
+  seconds: 1779293204
 }

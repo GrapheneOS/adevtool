@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, llums, efectes, lluentor, notificacions, trucades, alertes, contactes preferits</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, llums, efectes, lluentor, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, llums, efectes, lluentor, notificacions, trucades, alertes</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, llums, efectes, lluentor</string>
+    <string name="light_animations_category_when_to_use">Gestiona les experiències</string>
+    <string name="light_animations_description">"Gaudeix del moment sense perdre el contacte. HiLight utilitza llum i colors subtils a la part posterior del dispositiu per informar-te d'activitat important quan està cap per avall."</string>
+    <string name="light_animations_favorite_calls_summary">Llums subtils quan els teus contactes preferits et truquen</string>
+    <string name="light_animations_favorite_calls_title">Trucades dels preferits</string>
+    <string name="light_animations_feedback_summary">Interaccions amb mans lliures mitjançant avisos visuals</string>
+    <string name="light_animations_feedback_title">Parlar amb Gemini</string>
+    <string name="light_animations_footer_note">Utilitza HiLight amb precaució si ets sensible a la llum. Si tens activades les notificacions amb flaix, no veuràs HiLight per a les trucades entrants.</string>
+    <string name="light_animations_illustration_content_description">Animació de previsualització de HiLight</string>
+    <string name="light_animations_summary">Utilitza llums i colors subtils per estar al dia quan el dispositiu estigui cap avall</string>
+    <string name="light_animations_switch_title">Utilitza HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

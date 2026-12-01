@@ -1,5 +1,5 @@
 canonical_name: "pn_xx"
-version: 80000000004
+version: 82000000004
 configs {
   config {
     key: "carrier_nr_availabilities_int_array"
@@ -60,5 +60,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1780502918
+  seconds: 1780502962
 }

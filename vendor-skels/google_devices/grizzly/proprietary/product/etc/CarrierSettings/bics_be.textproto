@@ -1,5 +1,5 @@
 canonical_name: "bics_be"
-version: 80000000002
+version: 82000000002
 apns {
   apn {
     name: "BICS Internet"

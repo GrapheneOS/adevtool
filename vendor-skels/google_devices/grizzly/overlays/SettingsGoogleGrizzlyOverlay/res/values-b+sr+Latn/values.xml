@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, traka sa sjajem, traka sa svetlom, Lightbar, svetla, efekti, sjaj, obaveštenja, pozivi, upozorenja, omiljeni kontakti</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, traka sa sjajem, traka sa svetlom, Lightbar, Gemini, svetla, efekti, sjaj, pomoćnik</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, traka sa sjajem, traka sa svetlom, Lightbar, Gemini, svetla, efekti, sjaj, obaveštenja, pozivi, upozorenja</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, traka sa sjajem, traka sa svetlom, Lightbar, svetla, efekti, sjaj</string>
+    <string name="light_animations_category_when_to_use">Upravljajte doživljajima</string>
+    <string name="light_animations_description">Ne morate da prekidate ono što radite da biste uvek bili u toku sa važnim aktivnostima. HiLight koristi suptilno osvetljenje i boje na zadnjoj strani uređaja da bi vas obavestio o važnim aktivnostima kada je uređaj okrenut nadole.</string>
+    <string name="light_animations_favorite_calls_summary">Suptilno osvetljenje kada vas pozovu omiljeni kontakti</string>
+    <string name="light_animations_favorite_calls_title">Pozivi omiljenih kontakata</string>
+    <string name="light_animations_feedback_summary">Hendsfri interakcije pomoću vizuelnih povratnih informacija</string>
+    <string name="light_animations_feedback_title">Razgovor sa Gemini-jem</string>
+    <string name="light_animations_footer_note">Koristite HiLight oprezno ako ste osetljivi na svetlo. Ako ste uključili treperuća obaveštenja, HiLight se neće aktivirati za dolazne pozive.</string>
+    <string name="light_animations_illustration_content_description">Animacija pregleda HiLight-a</string>
+    <string name="light_animations_summary">Koristi suptilno osvetljenje i boje da biste bili u toku kada je uređaj okrenut nadole</string>
+    <string name="light_animations_switch_title">Koristi HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, barra luminosa, barra de luz, luces, efectos, brillo, notificacións, chamadas, alertas, contactos favoritos</string>
+    <string name="keywords_light_animations_feedback">HiLight, barra luminosa, barra de luz, Gemini, luces, efectos, brillo, asistente</string>
+    <string name="keywords_light_animations_settings">HiLight, barra luminosa, barra de luz, Gemini, luces, efectos, brillo, notificacións, chamadas, alertas</string>
+    <string name="keywords_light_animations_toggle">HiLight, barra luminosa, barra de luz, luces, efectos, brillo</string>
+    <string name="light_animations_category_when_to_use">Xestionar experiencias</string>
+    <string name="light_animations_description">Vive o momento sen perder nada. HiLight usa luces e cores sutís na parte traseira do dispositivo para informarte de actividades importantes cando o teñas boca abaixo.</string>
+    <string name="light_animations_favorite_calls_summary">Luces sutís cando te chamen os teus contactos favoritos</string>
+    <string name="light_animations_favorite_calls_title">Chamadas de favoritos</string>
+    <string name="light_animations_feedback_summary">Interaccións sen usar as mans mediante sinais visuais</string>
+    <string name="light_animations_feedback_title">Falar con Gemini</string>
+    <string name="light_animations_footer_note">Se es sensible á luz, ten coidado ao usar HiLight. No caso de teres activadas as notificacións con luz, HiLight non se usará para as chamadas entrantes.</string>
+    <string name="light_animations_illustration_content_description">Animación da vista previa de HiLight</string>
+    <string name="light_animations_summary">Usa cores e luces sutís para estar ao tanto cando o dispositivo estea cara abaixo</string>
+    <string name="light_animations_switch_title">Usar HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

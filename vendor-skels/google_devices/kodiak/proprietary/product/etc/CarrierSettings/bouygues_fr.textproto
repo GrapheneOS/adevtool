@@ -1,5 +1,5 @@
 canonical_name: "bouygues_fr"
-version: 80000000012
+version: 82000000013
 apns {
   apn {
     name: "Bouygues Telecom"
@@ -110,6 +110,10 @@ configs {
   config {
     key: "ims.request_uri_type_int"
     int_value: 1
+  }
+  config {
+    key: "ims.sa_disable_policy_int"
+    int_value: 0
   }
   config {
     key: "ims_conference_size_limit_int"
@@ -357,5 +361,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1782101487
 }

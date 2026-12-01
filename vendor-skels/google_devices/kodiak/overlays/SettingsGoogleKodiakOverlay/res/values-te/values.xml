@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">హైలైట్, హై లైట్, గ్లోబార్, గ్లో బార్, లైట్ బార్, లైట్‌బార్, లైట్‌లు, ఎఫెక్ట్‌లు, గ్లో, నోటిఫికేషన్‌లు, కాల్స్, అలర్ట్‌లు, ఇష్టమైన కాంటాక్ట్‌లు</string>
+    <string name="keywords_light_animations_feedback">హైలైట్, హై లైట్, గ్లోబార్, గ్లో బార్, లైట్ బార్, లైట్‌బార్, Gemini, లైట్‌లు, ఎఫెక్ట్‌లు, గ్లో, అసిస్టెంట్</string>
+    <string name="keywords_light_animations_settings">హైలైట్, హై లైట్, గ్లోబార్, గ్లో బార్, లైట్ బార్, లైట్‌బార్, Gemini, లైట్‌లు, ఎఫెక్ట్‌లు, గ్లో, నోటిఫికేషన్‌లు, కాల్స్, అలర్ట్‌లు</string>
+    <string name="keywords_light_animations_toggle">హైలైట్, హై లైట్, గ్లోబార్, గ్లో బార్, లైట్ బార్, లైట్‌బార్, లైట్‌లు, ఎఫెక్ట్‌లు, గ్లో</string>
+    <string name="light_animations_category_when_to_use">ఎక్స్‌పీరియన్స్‌లను మేనేజ్ చేయండి</string>
+    <string name="light_animations_description">ముఖ్యమైన అప్‌డేట్లను మిస్ అవ్వకుండానే, మీ పనుల్లో నిమగ్నం అవ్వండి. మీ డివైజ్‌ను బోర్లా ఉంచినప్పుడు కూడా ముఖ్యమైన అప్‌డేట్‌ల గురించి మీకు తెలియజేయడానికి, హై‌లైట్ దాని వెనుక భాగంలో సున్నితమైన కాంతిని, రంగులను ఉపయోగిస్తుంది.</string>
+    <string name="light_animations_favorite_calls_summary">మీకు ఇష్టమైన కాంటాక్ట్‌లు మీకు కాల్ చేసినప్పుడు కొద్దీ మొత్తంలో లైట్‌లు</string>
+    <string name="light_animations_favorite_calls_title">ఫేవరెట్స్ నుండి కాల్స్</string>
+    <string name="light_animations_feedback_summary">విజువల్ ఫీడ్‌బ్యాక్‌ను ఉపయోగించి హ్యాండ్స్-ఫ్రీ ఇంటరాక్షన్‌లు</string>
+    <string name="light_animations_feedback_title">Geminiతో మాట్లాడటం</string>
+    <string name="light_animations_footer_note">మీరు లైట్ సెన్సిటివ్ అయితే, హై‌లైట్‌ను జాగ్రత్తగా ఉపయోగించండి. మీరు ఫ్లాష్ నోటిఫికేషన్‌లను ఆన్ చేసి ఉంచినట్లయితే, ఇన్‌కమింగ్ కాల్స్ వచ్చినప్పుడు మీకు హై‌లైట్ కనిపించదు.</string>
+    <string name="light_animations_illustration_content_description">హై‌లైట్ ప్రివ్యూ యానిమేషన్</string>
+    <string name="light_animations_summary">మీ డివైజ్ ఫేస్ కింది వైపు ఉన్నప్పుడు సమాచారాన్ని పొందడానికి కొద్దీ మొత్తంలో లైట్‌ను, రంగును ఉపయోగిస్తుంది</string>
+    <string name="light_animations_switch_title">హై‌లైట్‌ను ఉపయోగించండి</string>
+    <string name="light_animations_title">హై‌లైట్</string>
+</resources>

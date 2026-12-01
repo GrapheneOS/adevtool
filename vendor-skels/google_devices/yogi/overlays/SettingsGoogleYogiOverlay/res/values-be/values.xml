@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, светлавая панэль, панэль Light, святло, эфекты, ззянне, апавяшчэнні, выклікі, абвесткі, абраныя кантакты</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, светлавая панэль, панэль Light, Gemini, святло, эфекты, ззянне, памочнік</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, светлавая панэль, панэль Light, Gemini, святло, эфекты, ззянне, апавяшчэнні, выклікі, абвесткі</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, светлавая панэль, панэль Light, святло, эфекты, ззянне</string>
+    <string name="light_animations_category_when_to_use">Кіраванне функцыямі</string>
+    <string name="light_animations_description">Заставайцеся на сувязі, не адцягваючы ўвагу ад таго, што адбываецца вакол. HiLight з дапамогай мяккага святла і колеру на задняй панэлі прылады паведамляе пра важныя дзеянні, калі прылада ляжыць экранам уніз.</string>
+    <string name="light_animations_favorite_calls_summary">Мяккае святло пры выкліках ад абраных кантактаў</string>
+    <string name="light_animations_favorite_calls_title">Выклікі ад абраных кантактаў</string>
+    <string name="light_animations_feedback_summary">Узаемадзеянне з дапамогай галасавога кіравання і візуальнай зваротнай сувязі</string>
+    <string name="light_animations_feedback_title">Размова з Gemini</string>
+    <string name="light_animations_footer_note">Калі ў вас павышаная адчувальнасць да святла, выкарыстоўвайце HiLight з асцярожнасцю. Калі ў вас уключаны флэш-апавяшчэнні, вы не будзеце бачыць эфекты HiLight падчас уваходных выклікаў.</string>
+    <string name="light_animations_illustration_content_description">Анімацыя перадпрагляду эфекту HiLight</string>
+    <string name="light_animations_summary">Выкарыстоўваць мяккае святло і колеры, каб паведамляць інфармацыю, калі прылада ляжыць экранам уніз</string>
+    <string name="light_animations_switch_title">Выкарыстоўваць HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

@@ -1,5 +1,5 @@
 canonical_name: "t2_si"
-version: 80000000005
+version: 82000000008
 apns {
   apn {
     name: "T2"
@@ -19,6 +19,7 @@ apns {
     protocol: IPV4V6
     roaming_protocol: IPV4V6
     user_visible: false
+    lingering_network_type_bitmask: "1|2|3|8|9|10|13|14|15|18|20"
   }
 }
 configs {
@@ -83,5 +84,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1765981897
+  seconds: 1781704725
 }

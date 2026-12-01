@@ -15,8 +15,8 @@
         device/google/gs-common/input/gia/aidl/compatibility_matrix.xml
         vendor/google_devices/gs-common/proprietary/Floodcontrol/hal/device_framework_matrix_product.xml
         vendor/mediatek/t900/proprietary/hardware/lbs/gnss_service/device_framework_matrix_product.xml
-        vendor/google_devices/gs-common/proprietary/biometrics/face/compatibility_matrix.xml
         vendor/google/services/QuickShareExtension/framework_compatibility_matrix.xml
+        vendor/google/haptics/device/framework_compatibility_matrix.xml
         device/google/gs-common/pixel_ril/compatibility_matrix.xml
         vendor/google_devices/gs-common/proprietary/ambience_hub/device_product_compatibility_matrix.xml
 -->
@@ -201,6 +201,13 @@
         </interface>
     </hal>
     <hal format="aidl">
+        <name>com.google.android.vibrator</name>
+        <interface>
+            <name>IPixelAudioHapticController</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="aidl">
         <name>com.google.edgetpu</name>
         <version>2</version>
         <interface>
@@ -237,7 +244,7 @@
     </hal>
     <hal format="aidl">
         <name>com.google.hardware.pixel.display</name>
-        <version>21</version>
+        <version>23-24</version>
         <interface>
             <name>IDisplay</name>
             <instance>default</instance>
@@ -245,7 +252,7 @@
     </hal>
     <hal format="aidl">
         <name>com.google.hardware.pixel.display</name>
-        <version>21</version>
+        <version>23-24</version>
         <interface>
             <name>IDisplay</name>
             <instance>secondary</instance>
@@ -464,13 +471,6 @@
         </interface>
     </hal>
     <hal format="aidl">
-        <name>vendor.google.hardware.biometrics.face</name>
-        <interface>
-            <name>IFaceExt</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="aidl">
         <name>vendor.google.plat_security</name>
         <interface>
             <name>ISecureTimestamp</name>
@@ -494,7 +494,7 @@
     </hal>
     <hal format="aidl">
         <name>vendor.google.whitechapel.audio.extension</name>
-        <version>7-8</version>
+        <version>9-10</version>
         <interface>
             <name>IAudioExtension</name>
             <instance>default</instance>
@@ -510,7 +510,7 @@
     </hal>
     <hal format="aidl">
         <name>vendor.google.wireless_charger</name>
-        <version>7-8</version>
+        <version>7-9</version>
         <interface>
             <name>IWirelessCharger</name>
             <instance>default</instance>
@@ -518,7 +518,7 @@
     </hal>
     <hal format="aidl">
         <name>vendor.google.wireless_charger.service</name>
-        <version>2</version>
+        <version>2-3</version>
         <interface>
             <name>IWlcService</name>
             <instance>default</instance>

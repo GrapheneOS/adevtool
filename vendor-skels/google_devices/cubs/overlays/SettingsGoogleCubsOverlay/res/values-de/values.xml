@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow Bar, Light Bar, Lightbar, Lichtleiste, Lichter, Effekte, Leuchten, Benachrichtigungen, Anrufe, Warnungen, bevorzugte Kontakte</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow Bar, Light Bar, Lightbar, Lichtleiste, Gemini, Lichter, Effekte, Leuchten, Assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow Bar, Light Bar, Lightbar, Leuchtleiste, Gemini, Lichter, Effekte, Leuchten, Benachrichtigungen, Anrufe, Warnungen</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow Bar, Light Bar, Lightbar, Lichtleiste, Lichter, Effekte, Leuchten</string>
+    <string name="light_animations_category_when_to_use">Einstellungen verwalten</string>
+    <string name="light_animations_description">Du kannst den Moment genießen und bist dennoch immer auf dem Laufenden. Wenn dein Gerät mit dem Display nach unten liegt, verwendet HiLight sanftes Licht und dezente Farben auf der Rückseite deines Geräts, um dich über wichtige Aktivitäten zu informieren.</string>
+    <string name="light_animations_favorite_calls_summary">Unaufdringliche Lichteffekte, wenn dich deine bevorzugten Kontakte anrufen</string>
+    <string name="light_animations_favorite_calls_title">Anrufe von Favoriten</string>
+    <string name="light_animations_feedback_summary">Interaktionen per Sprachbefehl mit visueller Rückmeldung</string>
+    <string name="light_animations_feedback_title">Mit Gemini sprechen</string>
+    <string name="light_animations_footer_note">Wenn du empfindlich auf Lichteffekte reagierst, solltest du HiLight mit Vorsicht verwenden. Wenn du das Aufleuchten bei Benachrichtigungen aktiviert hast, kann HiLight dir keine eingehenden Anrufen anzeigen.</string>
+    <string name="light_animations_illustration_content_description">Vorschauanimation für HiLight</string>
+    <string name="light_animations_summary">Wenn dein Gerät mit dem Display nach unten liegt, wirst du mit sanftem Licht und dezenten Farben auf dem Laufenden gehalten</string>
+    <string name="light_animations_switch_title">HiLight verwenden</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

@@ -6,6 +6,7 @@ ro.chipname u:object_r:deprecated_soc_prop:s0 exact string
 ro.hardware.chipname u:object_r:deprecated_soc_prop:s0 exact string
 ro.mediatek.platform u:object_r:deprecated_soc_prop:s0 exact string
 persist.device_config.pixel_faceauth. u:object_r:device_config_faceauth_native_prop:s0
+persist.com.google.hardware.biometrics.face.exp1.enabled u:object_r:google_biometrics_face_prop:s0 exact bool
 pixelsystemservice.device.contextualawarenessbool u:object_r:pixelsystemservice_contextualawareness_prop:s0 exact bool
 persist.fingerprint.ghbm u:object_r:fingerprint_ghbm_prop:s0 exact bool
 telephony.TnNtn.image_switch u:object_r:telephony_modem_prop:s0 exact enum ntn tn

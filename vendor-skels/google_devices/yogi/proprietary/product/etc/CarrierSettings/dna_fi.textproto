@@ -1,5 +1,5 @@
 canonical_name: "dna_fi"
-version: 80000000008
+version: 82000000008
 apns {
   apn {
     name: "Internet"
@@ -154,5 +154,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

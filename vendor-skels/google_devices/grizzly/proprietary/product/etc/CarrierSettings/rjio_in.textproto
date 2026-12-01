@@ -1,5 +1,5 @@
 canonical_name: "rjio_in"
-version: 80000000014
+version: 82000000014
 apns {
   apn {
     name: "Jio 4G"
@@ -387,5 +387,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

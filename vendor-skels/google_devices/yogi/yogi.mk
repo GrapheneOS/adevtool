@@ -3,25 +3,23 @@
 
 include vendor/google_devices/yogi/adevtool-version-check.mk
 
-ifneq ($(BUILD_ID),CD1A.260714.001.A9)
-  $(error BUILD_ID: expected CD1A.260714.001.A9, got $(BUILD_ID))
+ifneq ($(BUILD_ID),CP4A.261105.040.D1)
+  $(error BUILD_ID: expected CP4A.261105.040.D1, got $(BUILD_ID))
 endif
 
 $(call inherit-product, vendor/adevtool/config/mk/google_devices/device/yogi/device.mk)
 
-PRODUCT_SOONG_NAMESPACES += \
-    vendor/google_devices/yogi/apk-parser-config \
-    vendor/google_devices/yogi/gservices-flags \
-    vendor/google_devices/yogi/overlays \
-    vendor/google_devices/yogi/proprietary \
-    vendor/google_devices/yogi/sysconfig \
-    vendor/google_devices/yogi/vintf
+PRODUCT_SOONG_NAMESPACES += vendor/google_devices/yogi
 
 PRODUCT_NAME := yogi
 PRODUCT_DEVICE := yogi
 PRODUCT_MODEL := Pixel 11 Pro Fold
 PRODUCT_BRAND := google
 PRODUCT_MANUFACTURER := Google
+
+$(call soong_config_set,bootanimation_zip,canvas_size,1080)
+
+$(call soong_config_set,framework_res,stable_ids,vendor/google_devices/yogi/framework-res-stable-ids.txt)
 
 PRODUCT_BRAND_FOR_ATTESTATION := google
 PRODUCT_DEVICE_FOR_ATTESTATION := yogi
@@ -31,6 +29,8 @@ PRODUCT_NAME_FOR_ATTESTATION := yogi
 PRODUCT_SHIPPING_API_LEVEL := 37
 TARGET_BOOTLOADER_BOARD_NAME := yogi
 TARGET_SCREEN_DENSITY := 390
+
+TARGET_FS_CONFIG_GEN += vendor/google_devices/yogi/config.fs
 
 TARGET_RECOVERY_DEFAULT_ROTATION := ROTATION_RIGHT
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
@@ -42,6 +42,8 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     vendor/google_devices/yogi/vintf/system_ext/aocx_framework_compatibility_matrix_system_ext \
     vendor/google_devices/yogi/vintf/system_ext/camera_interference_avoidance_framework_compatibility_matrix_system_ext \
     vendor/google_devices/yogi/vintf/system_ext/imageprocessing_hal_framework_compatibility_matrix_system_ext \
+    vendor/google_devices/yogi/vintf/system_ext/intelligent_camera_hal_framework_compatibility_matrix_system_ext \
+    vendor/google_devices/yogi/vintf/system_ext/intelligent_camera_server_framework_compatibility_matrix_system_ext \
     vendor/google_devices/yogi/vintf/system_ext/radio_framework_compatibility_matrix_system_ext
 
 # system_ext vintf_fragments
@@ -60,7 +62,6 @@ DEVICE_MANIFEST_FILE += vendor/google_devices/yogi/vintf/vendor/manifest.xml
 
 # vendor vintf_fragments
 PRODUCT_PACKAGES += \
-    adevtool_vintf_fragment_vendor_android.hardware.audio.service-aidl.aoc.xml \
     adevtool_vintf_fragment_vendor_android.hardware.authsecret-service.citadel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.bluetooth.socket-service.pixel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.contexthub-service.generic.xml \
@@ -72,14 +73,13 @@ PRODUCT_PACKAGES += \
     adevtool_vintf_fragment_vendor_android.hardware.power.stats-service.pixel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.samsung.uwb-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.security.keymint-service-v4.citadel.xml \
+    adevtool_vintf_fragment_vendor_android.hardware.security.secretkeeper.trusty.xml \
     adevtool_vintf_fragment_vendor_android.hardware.security.sharesecret-service.citadel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.thermal-service.pixel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.usb-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.usb.gadget-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.vibrator-service.cs40l26-rust.xml \
     adevtool_vintf_fragment_vendor_android.hardware.weaver-service.citadel.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.wifi.hostapd.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.wifi.supplicant.xml \
     adevtool_vintf_fragment_vendor_com.google.edgetpu.tachyon-service.xml \
     adevtool_vintf_fragment_vendor_drm_hwc3.xml \
     adevtool_vintf_fragment_vendor_fingerprint-goodix.xml \
@@ -154,352 +154,36 @@ PRODUCT_PACKAGES += \
     Rubik-MediumItalic.ttf \
     Rubik-Regular.ttf \
     SafetyRegulatoryInfo \
-    VirtualDeviceManager \
-    VirtualDeviceManager__nosdcard__auto_generated_characteristics_rro \
     VirtualGamepad \
     ZillaSlab-Medium.ttf \
     ZillaSlab-MediumItalic.ttf \
     ZillaSlab-SemiBold.ttf \
     ZillaSlab-SemiBoldItalic.ttf \
-    aidl_audio_set_configurations_bfbs \
-    aidl_audio_set_scenarios_bfbs \
-    aidl_default_audio_set_configurations_json \
-    aidl_default_audio_set_scenarios_json \
-    android.frameworks.sensorservice-V1-ndk.vendor \
-    android.frameworks.stats-V1-cpp.vendor \
-    android.frameworks.stats-V1-ndk.vendor \
-    android.frameworks.stats-V2-ndk.vendor \
-    android.hardware.audio.common-V5-ndk.vendor \
-    android.hardware.audio.common@5.0.vendor \
-    android.hardware.audio.core-V4-ndk.vendor \
-    android.hardware.audio.core.sounddose-V4-ndk.vendor \
-    android.hardware.audio.effect-V4-ndk.vendor \
-    android.hardware.audio.low_latency.prebuilt.xml \
-    android.hardware.audio.pro.prebuilt.xml \
-    android.hardware.authsecret-V1-ndk.vendor \
-    android.hardware.biometrics.common-V3-ndk.vendor \
-    android.hardware.biometrics.fingerprint-V3-ndk.vendor \
-    android.hardware.bluetooth-V1-ndk.vendor \
-    android.hardware.bluetooth.audio-V6-ndk.vendor \
-    android.hardware.bluetooth.audio-impl \
-    android.hardware.bluetooth.audio@2.0.vendor \
-    android.hardware.bluetooth.audio@2.1.vendor \
-    android.hardware.bluetooth.finder-V1-ndk.vendor \
-    android.hardware.bluetooth.lmp_event-V1-ndk.vendor \
-    android.hardware.bluetooth.prebuilt.xml \
-    android.hardware.bluetooth.ranging-V2-ndk.vendor \
-    android.hardware.bluetooth.socket-V2-ndk.vendor \
-    android.hardware.bluetooth_le.channel_sounding.prebuilt.xml \
-    android.hardware.bluetooth_le.prebuilt.xml \
-    android.hardware.boot-V1-ndk.vendor \
-    android.hardware.boot@1.0.vendor \
-    android.hardware.boot@1.1.vendor \
-    android.hardware.camera.concurrent.prebuilt.xml \
-    android.hardware.camera.flash-autofocus.prebuilt.xml \
-    android.hardware.camera.front.prebuilt.xml \
-    android.hardware.camera.full.prebuilt.xml \
-    android.hardware.camera.raw.prebuilt.xml \
-    android.hardware.common-V2-ndk.vendor \
-    android.hardware.common.fmq-V1-ndk.vendor \
-    android.hardware.context_hub.prebuilt.xml \
-    android.hardware.contexthub-V5-ndk.vendor \
-    android.hardware.drm-V2-ndk.vendor \
-    android.hardware.drm-service.clearkey \
     android.hardware.drm-service.clearkey.xml_vintf \
-    android.hardware.drm.common-V1-ndk.vendor \
-    android.hardware.dumpstate-V1-ndk.vendor \
-    android.hardware.fastboot-V1-ndk.recovery \
-    android.hardware.fastboot@1.0.recovery \
-    android.hardware.fastboot@1.1.recovery \
-    android.hardware.fingerprint.prebuilt.xml \
-    android.hardware.gnss-V7-ndk.vendor \
-    android.hardware.graphics.allocator-V2-ndk.vendor \
-    android.hardware.graphics.allocator@2.0.vendor \
-    android.hardware.graphics.allocator@3.0.vendor \
-    android.hardware.graphics.allocator@4.0.vendor \
-    android.hardware.graphics.bufferqueue@1.0.vendor \
-    android.hardware.graphics.bufferqueue@2.0.vendor \
-    android.hardware.graphics.common-V7-ndk.vendor \
-    android.hardware.graphics.common@1.0.vendor \
-    android.hardware.graphics.common@1.1.vendor \
-    android.hardware.graphics.common@1.2.vendor \
-    android.hardware.graphics.composer3-V5-ndk.vendor \
-    android.hardware.graphics.composer@2.1-resources.vendor \
-    android.hardware.graphics.composer@2.1.vendor \
-    android.hardware.graphics.composer@2.2-resources.vendor \
-    android.hardware.graphics.composer@2.2.vendor \
-    android.hardware.graphics.mapper@2.0.vendor \
-    android.hardware.graphics.mapper@2.1.vendor \
-    android.hardware.graphics.mapper@3.0.vendor \
-    android.hardware.graphics.mapper@4.0.vendor \
-    android.hardware.health-V1-ndk.vendor \
-    android.hardware.health-V4-ndk.vendor \
-    android.hardware.health-V5-ndk.vendor \
-    android.hardware.input.common-V1-ndk.vendor \
-    android.hardware.input.processor-V1-ndk.vendor \
-    android.hardware.keymaster-V4-ndk.vendor \
-    android.hardware.light-V3-ndk.vendor \
-    android.hardware.location.gps.prebuilt.xml \
-    android.hardware.media.bufferpool2-V2-ndk.vendor \
-    android.hardware.media.bufferpool@2.0.vendor \
-    android.hardware.media.c2-V2-ndk.vendor \
-    android.hardware.media.c2@1.0.vendor \
-    android.hardware.media.omx@1.0.vendor \
-    android.hardware.media@1.0.vendor \
-    android.hardware.memtrack-V1-ndk.vendor \
-    android.hardware.neuralnetworks-V4-ndk.vendor \
-    android.hardware.neuralnetworks@1.0.vendor \
-    android.hardware.neuralnetworks@1.1.vendor \
-    android.hardware.neuralnetworks@1.2.vendor \
-    android.hardware.neuralnetworks@1.3.vendor \
-    android.hardware.nfc-V2-ndk.vendor \
-    android.hardware.nfc.ese.prebuilt.xml \
-    android.hardware.nfc.hce.prebuilt.xml \
-    android.hardware.nfc.hcef.prebuilt.xml \
-    android.hardware.nfc.prebuilt.xml \
-    android.hardware.nfc2-service.st \
-    android.hardware.npu-V1-ndk.vendor \
-    android.hardware.oemlock-V1-ndk.vendor \
-    android.hardware.opengles.aep.prebuilt.xml \
-    android.hardware.power-V1-ndk.vendor \
-    android.hardware.power-V2-ndk.vendor \
-    android.hardware.power-V7-ndk.vendor \
-    android.hardware.power.stats-V2-ndk.vendor \
-    android.hardware.power@1.0.vendor \
-    android.hardware.power@1.1.vendor \
-    android.hardware.power@1.2.vendor \
-    android.hardware.radio-V3-ndk.vendor \
-    android.hardware.radio-V5-ndk.vendor \
-    android.hardware.radio.config-V5-ndk.vendor \
-    android.hardware.radio.data-V3-ndk.vendor \
-    android.hardware.radio.data-V5-ndk.vendor \
-    android.hardware.radio.ims-V4-ndk.vendor \
-    android.hardware.radio.ims.media-V2-ndk.vendor \
-    android.hardware.radio.messaging-V5-ndk.vendor \
-    android.hardware.radio.modem-V5-ndk.vendor \
-    android.hardware.radio.network-V5-ndk.vendor \
-    android.hardware.radio.sap-V1-ndk.vendor \
-    android.hardware.radio.sim-V5-ndk.vendor \
-    android.hardware.radio.voice-V5-ndk.vendor \
-    android.hardware.se.omapi.ese.prebuilt.xml \
-    android.hardware.se.omapi.uicc.prebuilt.xml \
-    android.hardware.secure_element-V1-ndk.vendor \
-    android.hardware.secure_element-service.thales \
-    android.hardware.secure_element.thales.libse \
     android.hardware.secure_element_gto.xml \
-    android.hardware.security.keymint-V1-ndk.vendor \
-    android.hardware.security.keymint-V4-ndk.vendor \
-    android.hardware.security.rkp-V3-ndk.vendor \
-    android.hardware.security.secretkeeper.trusty \
-    android.hardware.security.sharedsecret-V1-ndk.vendor \
-    android.hardware.security.timestamp-V1-ndk.vendor \
-    android.hardware.sensor.accelerometer.prebuilt.xml \
-    android.hardware.sensor.barometer.prebuilt.xml \
-    android.hardware.sensor.compass.prebuilt.xml \
-    android.hardware.sensor.dynamic.head_tracker.prebuilt.xml \
-    android.hardware.sensor.gyroscope.prebuilt.xml \
-    android.hardware.sensor.hifi_sensors.prebuilt.xml \
-    android.hardware.sensor.hinge_angle.prebuilt.xml \
-    android.hardware.sensor.light.prebuilt.xml \
-    android.hardware.sensor.proximity.prebuilt.xml \
-    android.hardware.sensor.stepcounter.prebuilt.xml \
-    android.hardware.sensor.stepdetector.prebuilt.xml \
-    android.hardware.sensors-V3-ndk.vendor \
     android.hardware.sensors-multihal.xml \
-    android.hardware.sensors-service.multihal \
-    android.hardware.sensors@1.0.vendor \
-    android.hardware.sensors@2.0-ScopedWakelock.vendor \
-    android.hardware.sensors@2.0.vendor \
-    android.hardware.sensors@2.1.vendor \
-    android.hardware.soundtrigger3-V4-ndk.vendor \
-    android.hardware.telephony.carrierlock.prebuilt.xml \
-    android.hardware.telephony.gsm.prebuilt.xml \
-    android.hardware.telephony.ims.prebuilt.xml \
-    android.hardware.telephony.satellite.prebuilt.xml \
-    android.hardware.thermal-V1-ndk.vendor \
-    android.hardware.thermal-V2-ndk.vendor \
-    android.hardware.thermal-V3-ndk.vendor \
-    android.hardware.thermal@1.0.vendor \
-    android.hardware.thermal@2.0.vendor \
-    android.hardware.touchscreen.multitouch.jazzhand.prebuilt.xml \
-    android.hardware.usb-V4-ndk.vendor \
-    android.hardware.usb.accessory.prebuilt.xml \
-    android.hardware.usb.gadget-V1-ndk.vendor \
-    android.hardware.usb.gadget@1.0.vendor \
-    android.hardware.usb.host.prebuilt.xml \
-    android.hardware.uwb.prebuilt.xml \
-    android.hardware.weaver-V3-ndk.vendor \
-    android.hardware.wifi.aware.prebuilt.xml \
-    android.hardware.wifi.common-V2-ndk.vendor \
-    android.hardware.wifi.direct.prebuilt.xml \
-    android.hardware.wifi.hostapd-V3-ndk.vendor \
-    android.hardware.wifi.passpoint.prebuilt.xml \
-    android.hardware.wifi.prebuilt.xml \
-    android.hardware.wifi.rtt.prebuilt.xml \
-    android.hardware.wifi.supplicant-V5-ndk.vendor \
-    android.hidl.allocator@1.0-service \
+    android.hardware.wifi.hostapd.xml \
+    android.hardware.wifi.supplicant.xml \
     android.hidl.allocator@1.0-service.xml \
-    android.hidl.memory.token@1.0.vendor \
-    android.hidl.memory@1.0.vendor \
-    android.hidl.safe_union@1.0.vendor \
-    android.media.audio.common.types-V5-ndk.vendor \
-    android.media.audio.eraser.types-V2-ndk.vendor \
-    android.media.soundtrigger.types-V4-ndk.vendor \
-    android.software.angle.xml \
-    android.software.device_id_attestation.prebuilt.xml \
-    android.software.ipsec_tunnel_migration.prebuilt.xml \
-    android.software.ipsec_tunnels.prebuilt.xml \
-    android.software.midi.prebuilt.xml \
-    android.software.verified_boot.prebuilt.xml \
-    android.system.keystore2-V1-ndk.vendor \
-    android.system.keystore2-V6-ndk.vendor \
-    android.trusty.stats.nw.setter-cpp.vendor \
-    checkpoint_gc \
-    chre_atoms_log \
-    chremetrics-cpp \
-    com.android.extensions.computercontrol \
     com.android.hardware.biometrics.face.virtual \
-    com.nxp.mifare.prebuilt.xml \
-    computercontrol.extension.xml \
     fastbootd \
-    handheld_core_hardware.prebuilt.xml \
-    hfp_codec_capabilities_xml \
+    fsck.f2fs.vendor \
     ld-android.vendor_ramdisk \
-    libaconfig_storage_file.vendor \
-    libaconfig_storage_protos.vendor \
-    libaconfig_storage_read_api.vendor \
-    libaho_corasick.vendor \
-    libalsautilsv2.vendor \
-    libandroid_log_sys.vendor \
-    libandroid_logger.vendor \
-    libanstyle.vendor \
-    libanyhow.vendor \
-    libasyncio.recovery \
-    libaudio_aidl_conversion_common_ndk.vendor \
-    libaudioaidlcommon.vendor \
-    libaudioaidlranges.vendor \
-    libaudioroutev2.vendor \
-    libaudioserviceexampleimpl \
-    libavservices_minijail.vendor \
     libbase.vendor_ramdisk \
-    libbinder_trusty \
-    libbionic_bindgen.vendor \
-    libbitflags.vendor \
-    libbluetooth_audio_session_aidl.vendor \
-    libbundleaidl \
-    libbytes.vendor \
     libc++.vendor_ramdisk \
     libc.vendor_ramdisk \
-    libcap.vendor \
-    libcfg_if.vendor \
-    libclang_rt.ubsan_standalone.vendor \
-    libclap.vendor \
-    libclap_builder.vendor \
-    libclap_lex.vendor \
-    libcodec2.vendor \
-    libcodec2_aidl_V2.vendor \
-    libcodec2_aidl_noisurface.vendor \
-    libcodec2_hal_common.vendor \
-    libcodec2_hidl@1.0.vendor \
-    libcodec2_hidl_plugin \
-    libcodec2_soft_common.vendor \
-    libcodec2_vndk.vendor \
-    libcppbor.vendor \
-    libcppcose_rkp.vendor \
-    libcurl.vendor \
-    libcutils_bindgen.vendor \
-    libcxx.vendor \
     libdl.vendor_ramdisk \
-    libdownmixaidl \
-    libdrm.vendor \
-    libdumpstateutil.vendor \
-    libdynamicsprocessingaidl \
-    libeffectconfig \
-    libenv_filter.vendor \
-    libenv_logger.vendor \
-    libevent.vendor \
-    libexpat.vendor \
     libext2_blkid.vendor_ramdisk \
     libext2_com_err.vendor_ramdisk \
     libext2_e2p.vendor_ramdisk \
     libext2_quota.vendor_ramdisk \
     libext2_uuid.vendor_ramdisk \
     libext2fs.vendor_ramdisk \
-    libflatbuffers-cpp.vendor \
-    libfmq.vendor \
-    libfoldhash.vendor \
-    libgralloctypes.vendor \
-    libhidlmemory.vendor \
-    libhidltransport.vendor \
-    libhidparser \
-    libhwbinder.vendor \
-    libimsstack \
-    libion.vendor \
-    libjsoncpp.vendor \
-    libkeymaster_messages.vendor \
-    libkeymaster_portable.vendor \
-    libkeymint_support_V4.vendor \
-    libkeystore-engine-wifi-hidl \
-    liblazy_static.vendor \
-    liblibc.vendor \
-    liblog.vendor_ramdisk \
-    liblog_rust.vendor \
-    liblogger.vendor \
-    libloudnessenhanceraidl \
-    liblzma.vendor \
-    libm.vendor_ramdisk \
-    libmediautils_vendor.vendor \
-    libmemchr.vendor \
-    libmemmap2.vendor \
-    libmemoffset.vendor \
-    libmemunreachable.vendor \
-    libminijail.vendor \
-    libmnl.vendor \
-    libnbaio_mono \
-    libnetutils.vendor \
-    libnix.vendor \
-    libnl.vendor \
-    libonce_cell.vendor \
-    libperfetto_c.vendor \
-    libpng.vendor \
-    libpower.vendor \
-    libprocessgroup.vendor \
-    libprotobuf.vendor \
-    libprotobuf_support.vendor \
-    libregex.vendor \
-    libregex_automata.vendor \
-    libregex_syntax.vendor \
-    libreverbaidl \
-    librustutils.vendor \
-    libsensorndkbridge \
-    libserde.vendor \
-    libserde_core.vendor \
-    libsfplugin_ccodec_utils.vendor \
-    libsparse.vendor_ramdisk \
     libssl.vendor \
-    libstagefright_aidl_bufferpool2.vendor \
-    libstagefright_bufferpool@2.0.1.vendor \
-    libstd.vendor \
-    libstrsim.vendor \
-    libsystem_properties_bindgen_sys.vendor \
-    libsysutils.vendor \
-    libthiserror.vendor \
-    libtinyalsa.vendor \
-    libtinyalsav2.vendor \
-    libtinycompress \
     libtrusty.recovery \
-    libui.vendor \
-    libunwindstack.vendor \
-    libutilscallstack.vendor \
-    libvisualizeraidl \
-    libxml2.vendor \
     libz.vendor_ramdisk \
-    libziparchive.vendor \
     linker.vendor_ramdisk \
-    logcatd \
-    logpersist.start \
     nfc2-service-default.xml \
-    nfc_nci.st21nfc.base \
     odm_file_contexts.recovery \
     odm_property_contexts.recovery \
     plat_file_contexts.recovery \
@@ -511,7 +195,6 @@ PRODUCT_PACKAGES += \
     product_property_contexts.recovery \
     product_service_contexts.recovery \
     resize2fs.vendor_ramdisk \
-    sensors.dynamic_sensor_hal \
     sepolicy.recovery \
     sysconfig_com.android.imsstack \
     sysconfig_com.google.android.iwlan.xml \
@@ -545,7 +228,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     AmbientCueOverlay \
     CellBroadcastReceiverOverlay \
-    ConnectivityOverlay \
     EuiccSupportPixelOverlay \
     GRilServiceOverlay_9YI4 \
     GlanceableHubConfigOverlay \
@@ -555,16 +237,20 @@ PRODUCT_PACKAGES += \
     GoogleConfigOverlay \
     GooglePermissionControllerOverlay \
     GooglePermissionControllerSafetyCenterOverlay \
+    ImsStack__yogi__auto_generated_rro_product \
     LargeScreenConfigOverlay \
     ManagedProvisioningPixelOverlay \
     NetworkStackOverlay \
     NfcOverlayYogiGsi \
     PearlOverlay2024 \
+    PersonalContextConfigOverlay \
+    PixelAudioHapticPlayerYogiOverlay \
     PixelBatteryHealthOverlay \
     PixelBatteryLotXOverlay \
     PixelConfigOverlay2018 \
     PixelConfigOverlay2021 \
     PixelConfigOverlayCommon \
+    PixelConnectivityOverlay2026 \
     PixelDisplayService__yogi__auto_generated_rro_product \
     PixelDocumentsUIGoogleOverlay \
     PixelImsMediaService__yogi__auto_generated_rro_product \
@@ -615,15 +301,7 @@ PRODUCT_PACKAGES += \
     PixelNfc \
     PixelQualifiedNetworksService \
     VendorImplSatelliteService \
-    aconfig_gpu_flags_c_lib \
-    aconfig_gpu_img_flags_c_lib \
-    aconfig_gsc_flags_c_lib \
-    activity \
     aical_plugin \
-    aidb_recorder \
-    ambient_volume \
-    android.hardware.audio.service-aidl.aoc \
-    android.hardware.authsecret-impl.nos \
     android.hardware.authsecret-service.citadel \
     android.hardware.biometrics.fingerprint-service.goodix \
     android.hardware.bluetooth-service.bcmbtlinux \
@@ -632,10 +310,10 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.default_recovery-pixel__2 \
     android.hardware.composer.drm-hwc3-service \
     android.hardware.contexthub-service.generic \
+    android.hardware.drm-service.clearkey \
     android.hardware.dumpstate.3-service \
     android.hardware.edgetpu.logging@service-edgetpu-logging \
     android.hardware.fastboot@1.1-impl.pixel \
-    android.hardware.gnss-impl-mediatek \
     android.hardware.gnss-service.mediatek \
     android.hardware.gxp.logging@service-gxp-logging \
     android.hardware.health-service.malibu \
@@ -644,70 +322,52 @@ PRODUCT_PACKAGES += \
     android.hardware.input.processor-service \
     android.hardware.memtrack-service.pixel \
     android.hardware.neuralnetworks@service-darwinn-aidl \
-    android.hardware.oemlock-impl.nos \
+    android.hardware.nfc2-service.st \
     android.hardware.oemlock-service.citadel \
     android.hardware.power-service.pixel-libperfmgr \
-    android.hardware.power.stats-impl.malibu \
-    android.hardware.power.stats-impl.pixel \
     android.hardware.power.stats-service.pixel \
     android.hardware.samsung.uwb-service \
+    android.hardware.secure_element-service.thales \
     android.hardware.secure_element@1.2-service-mediatek \
-    android.hardware.security.keymint-impl.nos \
     android.hardware.security.keymint-service.citadel \
+    android.hardware.security.secretkeeper.trusty \
+    android.hardware.sensors-service.multihal \
     android.hardware.thermal-service.pixel \
     android.hardware.usb-service \
     android.hardware.usb.gadget-service \
     android.hardware.vibrator-service.cs40l26-rust \
-    android.hardware.weaver-bridge.nos \
-    android.hardware.weaver-impl.nos \
     android.hardware.weaver-service.citadel \
-    android.hardware.weaver2-impl.nos \
-    aoc_aconfig_flags_c_lib \
+    android.hidl.allocator@1.0-service \
     aocd \
-    aocx-V3-ndk \
     aocxd \
-    ar_bridge \
     backup_ota_log.sh \
     battery_mitigation \
-    biometricsuez \
     block_queue_depth \
-    blue \
-    capo \
-    cc \
+    checkpoint_gc \
     citadel_updater \
     citadeld \
-    columbus \
-    columbus_lite \
     com.google.android.camera.experimental2026 \
     com.google.android.camera.extensions \
-    com.google.android.camerax.extensions \
+    com.google.android.intelligentcamera \
     com.google.android.modem.pms.lib \
-    com.google.android.widevine-15027108-cp2a \
-    com.google.edgetpu.tachyon-ndk \
+    com.google.android.moseylib \
+    com.google.android.widevine-15719561 \
     com.google.edgetpu.tachyon-service \
-    com.google.edgetpu_app_service-V10-ndk \
     com.google.edgetpu_app_service-V10-ndk.system_ext \
-    com.google.edgetpu_vendor_service-V2-ndk \
     com.google.edgetpu_vendor_service-V2-ndk.system_ext \
-    com.google.hardware.biometrics.parcelable.fingerprint.PressToAuthParcelable-V1-ndk \
-    com.google.hardware.biometrics.sidefps.fingerprint-ext-V1-ndk \
-    com.google.hardware.pixel.display-V15-ndk \
-    com.google.hardware.pixel.display-V22-ndk \
-    com.google.input-V8-ndk \
     com.google.input.gia.giaservicemanager \
+    com.google.pixel.audio.hal \
     com.google.pixel.audio.resource \
     com.google.pixel.camera.connectivity \
     com.google.pixel.camera.hal \
     com.google.pixel.camera.services.cameraidremapper \
     com.google.pixel.camera.services.lyricconfigprovider \
     com.google.pixel.euicc.update \
-    com.google.pixel.modem_logging.log_files-ndk \
     com.google.pixel.wifi.ext \
     com.google.yogi.hardware.threadnetwork \
-    dck_gating \
+    copy_efs_files_to_data \
     devcoredump_action \
     dhd \
-    drop \
     dump_aoc \
     dump_bootlogs_bldr \
     dump_devfreq \
@@ -735,306 +395,84 @@ PRODUCT_PACKAGES += \
     dump_trusty.sh \
     dump_uwb \
     epic_postinstall_runner \
-    fake_gxp_telemetry_reader \
-    fake_libtachyon_core \
     flood.control.hal \
     fwtp_tool \
-    gesture \
     gia \
     gnss_daemon \
     gnss_dbg_ctrl \
     gnss_fw_log \
     gnss_manager \
-    gnss_pal \
-    goodix_sfps_suez \
-    goodixbinderservice-aidl-V1-ndk \
-    goodixfingerprint \
     google-ril \
-    google.hardware.image-V1-ndk \
     google.hardware.image-V1-service \
     google.hardware.media.c2@3.0-service \
-    gps.default \
     gpuflag \
     gs_watchdogd \
-    gsc_image_tools \
-    gxp_metrics_logger \
-    gxp_telemetry_reader \
-    hardware.google.ril_ext-V2-ndk \
-    health \
-    hh \
     hostapd \
     imsmediahaldaemon \
-    imu_cal \
     init.camera.set-interrupts-ownership \
     init_citadel \
     init_rdbl.sh \
     init_uwb_calib \
     insmod.sh \
-    instant_sense \
-    ip_health \
-    libDReap \
-    libEGL_powervr \
-    libGLESv1_CM_powervr \
-    libGLESv2_powervr \
-    libIMGegl \
-    libMAM_Google_Pixel_Android \
+    intelligent_camera_manager \
     libMIPC-native \
-    libNX_Google_Pixel_Android \
-    libOpenCL \
-    libOpenCL-pixel \
-    libPVROCL \
-    libPVRScopeServices \
-    libPixelGrallocProperties \
-    lib_aion_buffer \
-    lib_jpg_encoder \
-    lib_modemcommlayer \
-    lib_mtklogformat \
-    lib_reader \
-    lib_recycle \
-    lib_snappy \
-    lib_toolcommlayer \
-    lib_vendor_gsc_atoms \
-    libalertv3 \
-    libaoc \
-    libc2filterplugin \
-    libcarrierconfig \
-    libcodec2_soft_ddpdec \
-    libcodec2_store_dolby \
-    libcustom_nvram \
-    libcustomer_gralloc_ddk_api \
-    libdarwinn_hal \
-    libdeeptouch \
-    libdisplay_tflite \
-    libdisplayambience \
-    libdisplaycolor \
-    libdisplaypanel \
     libdmengine \
     libdmjavaplugin \
-    libdump \
-    libedgetpu_client.google \
-    libedgetpu_litert \
-    libedgetpu_tachyon.google \
-    libedgetpu_tflite_compiler \
-    libedgetpu_util \
-    libepic_version_utils.dylib \
-    libfile_op \
-    libfvsam_prm_parser \
-    libgc2_av1_dec \
-    libgc2_av1_enc \
-    libgc2_avc_dec \
-    libgc2_avc_enc \
-    libgc2_base \
-    libgc2_dec \
-    libgc2_enc \
-    libgc2_filter_common \
-    libgc2_hal_flags \
-    libgc2_hevc_dec \
-    libgc2_hevc_enc \
-    libgc2_log \
-    libgc2_store \
-    libgc2_utils \
-    libgc2_vdi_vpu \
-    libgc2_vp9_dec \
-    libgf_ca \
-    libgf_hal \
-    libgnssdbgctrl \
-    libgnssmonitor \
-    libgnssspectrum \
-    libgnsssupl \
-    libgooglerilaudio \
-    libgooglerilmemmonitor \
-    libgpudataproducer \
-    libgpuflag_aconfig_rust.dylib \
-    libgsc_updater \
-    libgxp \
-    libhwc_flags \
-    libhwc_xrr_flags \
-    libhwjpeg \
-    libimgcodec_comp \
-    libimgcodec_jdi_jpu \
-    libimgcodec_log \
-    libimgcodec_store \
-    libimsmediahalproxy_mtk \
-    libion_google \
-    libmahalcontroller \
-    libmdspeech \
-    libmedia_ecoservice \
-    libmemtrack-pixel \
-    libmetrics_logger \
-    libmipc \
     libmipc.system_ext \
     libmosey_daemon_ffi \
-    libmtkconfig \
-    libmtkconfigutils \
-    libmtkcutils \
-    libmtkhardware_legacy \
-    libmtkmipc-ril \
-    libmtknetcap \
-    libmtknetutils \
-    libmtkproperty \
     libmtkproperty.system_ext \
-    libmtkrillog \
     libmtkrillog.system_ext \
-    libmtkrilutils \
-    libmtksysutils \
-    libmtktinyxml \
-    libmtkutils \
-    libnos \
-    libnos_citadeld_proxy \
-    libnos_client_citadel \
-    libnos_datagram \
-    libnos_datagram_citadel \
-    libnos_feature \
-    libnos_transport \
-    libnosprotos \
-    libnvram \
-    libnvram_platform \
-    libnvram_sec \
-    liboemcrypto \
-    libperfmgr \
-    libphone_booth_model_darwinn \
-    libpixelatoms_defs \
     libpixeldisplaymanager_jni \
-    libpixelhapticgeneratoraidl \
-    libpixelhealth \
     libpixelimsmedia \
-    libpixelstats \
-    libpixelstatsflags \
     libpowerstatshaldataprovider \
-    libratconfig \
     librecovery_ui_ext \
-    libril_hallog \
-    librilfusion \
-    librtxproto_aidl-default \
-    libspeechenhancer \
-    libsrv_um \
-    libstreset26 \
-    libtachyon_core \
-    libtachyon_dsp_core \
-    libthermal_tflite_wrapper \
-    libtouchflow \
-    libtrm \
     libtrm.system_ext \
-    libufwriter \
-    libusc \
-    libusf \
-    libutils-default \
-    libvadprocessor \
-    libwlcproto_aidl-default \
-    libwpa_client \
-    libwpfa \
-    location \
     malibu-plugin-provider \
-    mapper.pixel \
     md_rfs \
     mdl_coll \
     misc_writer \
     modem_logging \
     mosey_server \
-    motiondetector \
     mtk_lbs_service \
-    mtk_lbs_service-impl \
     mtk_remotefsd \
     mtk_thinmd \
     mtkfusionrild \
     muxreport \
-    nearby \
-    nos_app_avb \
-    nos_app_keymaster \
-    nos_app_weaver \
     nvram_daemon \
     pcie_power_control \
     pixel-experiments-recovery.sh \
-    pixel-power-ext-V1-ndk \
-    pixel-power-ext-V2-ndk \
     pixel.gralloc.allocator-service \
     pixel_irq_load_balancer \
     pixel_postinstall_vendor \
-    pixel_stateresidency_provider_aidl_interface-ndk \
-    pixelatoms-cpp \
+    pixelmd \
     pixelstats-vendor \
-    pixelstats_flags_c_lib \
     rebalance_interrupts-vendor \
     ril-extension \
     sap_log \
     sconed \
-    sd \
     sendhint \
-    sensorcollector \
-    sensors.usf.v2 \
     set_fg_model \
     shared_modem_platform \
     storage_init.sh \
-    structural_health \
-    system_signal_hub \
-    thermal-budget-interface-ndk \
+    storage_intelligence.sh \
     thermal_symlinks \
-    time_sync \
     trusty_metricsd \
     twoshay \
+    usb_accessory_utils \
     usboffmode \
-    usf_v2_api \
-    usf_v2_spectral_api \
-    vendor-pixelatoms-cpp \
     vendor.dolby.media.c2-default-service \
-    vendor.google.ambience_hub-V1-ndk \
     vendor.google.ambience_hub-service \
-    vendor.google.ambience_hub.signals-V1-ndk \
-    vendor.google.ambience_hub.signals-V3-ndk \
-    vendor.google.battery_mitigation-V1-ndk \
-    vendor.google.battery_mitigation.service_static \
-    vendor.google.bluetooth_ext-V4-ndk \
     vendor.google.edgetpu_app_service@1.0-service \
     vendor.google.edgetpu_vendor_service@1.0-service \
-    vendor.google.gnss.gnss_manager.controller-V2-ndk \
-    vendor.google.gnss.gnss_manager.logger-V1-ndk \
-    vendor.google.google_battery-V5-ndk \
     vendor.google.google_battery-service \
+    vendor.google.google_battery.ekf.service \
     vendor.google.lights-service \
-    vendor.google.plat_security-V1-ndk \
     vendor.google.plat_security-service \
-    vendor.google.whitechapel.audio.audioext@4.0 \
     vendor.google.whitechapel.audio.audioext@4.0.system_ext \
-    vendor.google.whitechapel.audio.extension-V8-ndk \
-    vendor.google.whitechapel.audio.extension-V8-ndk.system_ext \
+    vendor.google.whitechapel.audio.extension-V10-ndk.system_ext \
     vendor.google.whitechapel.audio.hal.parserservice \
-    vendor.google.whitechapel.audio.hal.utils \
-    vendor.google.whitechapel.audio.hal.utils.adaptedinfo \
-    vendor.google.whitechapel.audio.hal.utils.adaptedinfo.repeated_thread \
-    vendor.google.whitechapel.audio.hal.utils.aoc \
-    vendor.google.whitechapel.audio.hal.utils.bluenote \
-    vendor.google.whitechapel.audio.hal.utils.pipe \
-    vendor.google.whitechapel.audio_flags \
-    vendor.google.wireless_charger-V8-ndk \
     vendor.google.wireless_charger-default \
-    vendor.google.wireless_charger.service-V2-ndk \
     vendor.google.wireless_charger.service-default \
-    vendor.mediatek.hardware.lbs-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.assist-V4-ndk \
-    vendor.mediatek.hardware.mtkradioex.atci-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.cap-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.data-V3-ndk \
-    vendor.mediatek.hardware.mtkradioex.dch-V2-ndk \
-    vendor.mediatek.hardware.mtkradioex.em-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.ims-V3-ndk \
-    vendor.mediatek.hardware.mtkradioex.messaging-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.modem-V5-ndk \
-    vendor.mediatek.hardware.mtkradioex.mwi-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.network-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.ntn-V2-ndk \
-    vendor.mediatek.hardware.mtkradioex.rcs-V2-ndk \
-    vendor.mediatek.hardware.mtkradioex.rsu-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.se-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.sim-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.sim-V2-ndk \
-    vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk \
-    vendor.mediatek.hardware.mtkradioex.voice-V1-ndk \
-    vendor.mediatek.hardware.netdagent-V1-ndk \
-    vendor_chre_atoms_log \
-    vendor_chre_metrics-cpp \
-    vice \
-    vulkan.powervr \
-    wallaby \
     wl \
     wpa_supplicant \
     yogi-services
@@ -1061,6 +499,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/agms_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/agms_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ahamo_jp.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ahamo_jp.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/airbus_de.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airbus_de.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/airbus_es.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airbus_es.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/airbus_fr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airbus_fr.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/airtel_in.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airtel_in.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/airtel_lk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/airtel_lk.pb \
@@ -1072,9 +511,12 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/alkafeel_iq.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/alkafeel_iq.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/altice_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/altice_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/alticeroaming_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/alticeroaming_us.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/amarisoft_satellite.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/amarisoft_satellite.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/amigo_pt.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/amigo_pt.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/andorratelecom_ad.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/andorratelecom_ad.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/annatel_il.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/annatel_il.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/antel_uy.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/antel_uy.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/aomobile_gb.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/aomobile_gb.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/appalachian_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/appalachian_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/apt_tw.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/apt_tw.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/apua_ag.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/apua_ag.pb \
@@ -1144,6 +586,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/claro_pr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/claro_pr.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cloud9_gb.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cloud9_gb.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cloudcore_ca.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cloudcore_ca.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cmcc_cn.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cmcc_cn.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cogeco_ca.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cogeco_ca.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/com4_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/com4_no.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/comcastbusiness_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/comcastbusiness_us.pb \
@@ -1160,14 +603,18 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cox_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cox_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cricket_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cricket_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cricket5g_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cricket5g_us.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/csl_hk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/csl_hk.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cspire_nl.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cspire_nl.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cspire_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cspire_us.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ct_cn.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ct_cn.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ct_mo.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ct_mo.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ctm_mo.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ctm_mo.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cu_cn.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cu_cn.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/cytamobile_cy.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/cytamobile_cy.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/default.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/default.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/defensemobile_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/defensemobile_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/dialog_lk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/dialog_lk.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/digi_be.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/digi_be.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/digi_hu.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/digi_hu.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/digi_it.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/digi_it.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/digi_my.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/digi_my.pb \
@@ -1197,6 +644,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/enreach_nl.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/enreach_nl.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/entel_cl.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/entel_cl.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/entel_pe.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/entel_pe.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/epic_cy.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/epic_cy.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/epic_mt.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/epic_mt.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/eplus_de.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/eplus_de.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/erate_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/erate_no.pb \
@@ -1212,10 +660,12 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/fastweb_it.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fastweb_it.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/fet_tw.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fet_tw.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/fi_at.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fi_at.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/fi_extended_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fi_extended_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/fi_tmo_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fi_tmo_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/fido_ca.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fido_ca.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/finetwork_es.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/finetwork_es.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/firstnet_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/firstnet_us.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/firstnet5gsa_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/firstnet5gsa_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/firstnetpacific_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/firstnetpacific_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/firstnetpacific2_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/firstnetpacific2_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/fizz_ca.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/fizz_ca.pb \
@@ -1237,6 +687,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/globe_ph.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/globe_ph.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/gomobile_mt.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/gomobile_mt.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/google5glab_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/google5glab_us.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/GoogleToolCarrierSettingsExtraAssets:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/GoogleToolCarrierSettingsExtraAssets \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/grameenphone_bd.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/grameenphone_bd.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/gta_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/gta_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/h3_at.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/h3_at.pb \
@@ -1288,6 +739,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/lebara_nl.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/lebara_nl.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/lebara_sa.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/lebara_sa.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/legos_fr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/legos_fr.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/lexvor_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/lexvor_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/lguplus_kr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/lguplus_kr.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/liberty_pr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/liberty_pr.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/libertymobile_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/libertymobile_us.pb \
@@ -1347,6 +799,8 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/mucho_ch.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/mucho_ch.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/mvnoconnect_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/mvnoconnect_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/naf_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/naf_no.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/naf2_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/naf2_no.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/naf3_no.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/naf3_no.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/natcom_ht.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/natcom_ht.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ncell_np.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ncell_np.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/nema_fo.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/nema_fo.pb \
@@ -1372,6 +826,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/o2prepaid_de.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/o2prepaid_de.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/o2prepaid_gb.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/o2prepaid_gb.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/omantel_om.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/omantel_om.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/onati_pf.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/onati_pf.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ondo_mn.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ondo_mn.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/one_al.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/one_al.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/one_me.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/one_me.pb \
@@ -1579,6 +1034,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/truemove_th.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/truemove_th.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/truphone_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/truphone_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/truphone_zz.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/truphone_zz.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/truphonemvno_zz.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/truphonemvno_zz.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/tstar_tw.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/tstar_tw.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/turkcell_tr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/turkcell_tr.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/turktelekom_tr.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/turktelekom_tr.pb \
@@ -1590,6 +1046,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/u264ao_at.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/u264ao_at.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/u264ap_at.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/u264ap_at.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ubixatt_mx.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ubixatt_mx.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ufone_pk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ufone_pk.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ultra_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ultra_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/umobile_my.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/umobile_my.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/unifi_my.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/unifi_my.pb \
@@ -1600,6 +1057,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/uqmobile5gsa_jp.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/uqmobile5gsa_jp.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/uscc_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/uscc_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/utc_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/utc_us.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/verizon_generic_mvno_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/verizon_generic_mvno_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/verizon_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/verizon_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/verizononsitelte_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/verizononsitelte_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/verymobile_it.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/verymobile_it.pb \
@@ -1667,6 +1125,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/zain_kw.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/zain_kw.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/zain_sa.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/zain_sa.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/zeop_re.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/zeop_re.pb \
+    vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/zong_pk.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/zong_pk.pb \
     vendor/google_devices/yogi/proprietary/product/etc/CarrierSettings/ztar_us.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/ztar_us.pb \
     vendor/google_devices/yogi/proprietary/product/etc/felica/common.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica/common.cfg \
     vendor/google_devices/yogi/proprietary/product/etc/felica/mfm.cfg:$(TARGET_COPY_OUT_PRODUCT)/etc/felica/mfm.cfg \
@@ -1682,6 +1141,8 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/recovery/system/etc/init/android.hardware.health-service.malibu_recovery.rc:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/init/android.hardware.health-service.malibu_recovery.rc \
     vendor/google_devices/yogi/proprietary/system_ext/app/PersistentBackgroundServices/pixelcoex/camera_coex_table.json:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/PersistentBackgroundServices/pixelcoex/camera_coex_table.json \
     vendor/google_devices/yogi/proprietary/system_ext/app/PersistentBackgroundServices/pixelcoex/display_coex_table.json:$(TARGET_COPY_OUT_SYSTEM_EXT)/app/PersistentBackgroundServices/pixelcoex/display_coex_table.json \
+    vendor/google_devices/yogi/proprietary/system_ext/etc/adaptivehaptics.protolog.pb:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/adaptivehaptics.protolog.pb \
+    vendor/google_devices/yogi/proprietary/system_ext/etc/init/android.hidl.allocator@1.0-service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/android.hidl.allocator@1.0-service.rc \
     vendor/google_devices/yogi/proprietary/system_ext/etc/init/init.gs_watchdogd.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.gs_watchdogd.rc \
     vendor/google_devices/yogi/proprietary/system_ext/etc/init/init.pms.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.pms.rc \
     vendor/google_devices/yogi/proprietary/system_ext/etc/init/mosey.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/mosey.rc \
@@ -1691,18 +1152,26 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/system_ext/etc/wifi/p2p_supplicant_mainline_overlay.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wifi/p2p_supplicant_mainline_overlay.conf \
     vendor/google_devices/yogi/proprietary/system_ext/etc/wifi/wpa_supplicant_mainline_overlay.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wifi/wpa_supplicant_mainline_overlay.conf \
     vendor/google_devices/yogi/proprietary/system_ext/priv-app/EuiccSupportPixel-P23/DKA_0303_03x_25.up:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel-P23/DKA_0303_03x_25.up \
+    vendor/google_devices/yogi/proprietary/system_ext/priv-app/EuiccSupportPixel-P23/esim-full-v1-security.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel-P23/esim-full-v1-security.img \
     vendor/google_devices/yogi/proprietary/system_ext/priv-app/EuiccSupportPixel-P23/esim-full-v1.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel-P23/esim-full-v1.img \
+    vendor/google_devices/yogi/proprietary/vendor_dlkm/etc/init.insmod.yogi.cfg:$(TARGET_COPY_OUT_VENDOR_DLKM)/etc/init.insmod.yogi.cfg \
     vendor/google_devices/yogi/proprietary/vendor_ramdisk/lib/firmware/usb_phy_fw_2.27.0.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/lib/firmware/usb_phy_fw_2.27.0.bin \
     vendor/google_devices/yogi/proprietary/vendor_ramdisk/lib/firmware/usb_phy_fw.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/lib/firmware/usb_phy_fw.bin \
     vendor/google_devices/yogi/proprietary/vendor_ramdisk/system/etc/fstab.gem5:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/system/etc/fstab.gem5 \
     vendor/google_devices/yogi/proprietary/vendor_ramdisk/system/etc/fstab.malibu:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/system/etc/fstab.malibu \
+    vendor/google_devices/yogi/proprietary/vendor/etc/9YI4_DEFAULT.ini:$(TARGET_COPY_OUT_VENDOR)/etc/9YI4_DEFAULT.ini \
+    vendor/google_devices/yogi/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs \
     vendor/google_devices/yogi/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.json \
+    vendor/google_devices/yogi/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs \
     vendor/google_devices/yogi/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.json \
+    vendor/google_devices/yogi/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_configurations.json \
+    vendor/google_devices/yogi/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_scenarios.json \
     vendor/google_devices/yogi/proprietary/vendor/etc/angle/feature_config_vk.binarypb:$(TARGET_COPY_OUT_VENDOR)/etc/angle/feature_config_vk.binarypb \
     vendor/google_devices/yogi/proprietary/vendor/etc/aoc/phonebooth/PLM_PB_Rel_Ver_IR7_ESS_FP16-graph-custom_op.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/aoc/phonebooth/PLM_PB_Rel_Ver_IR7_ESS_FP16-graph-custom_op.tflite \
     vendor/google_devices/yogi/proprietary/vendor/etc/app_qos_mappings.json:$(TARGET_COPY_OUT_VENDOR)/etc/app_qos_mappings.json \
     vendor/google_devices/yogi/proprietary/vendor/etc/app_qos_processes.json:$(TARGET_COPY_OUT_VENDOR)/etc/app_qos_processes.json \
     vendor/google_devices/yogi/proprietary/vendor/etc/atrace/atrace_categories.txt:$(TARGET_COPY_OUT_VENDOR)/etc/atrace/atrace_categories.txt \
+    vendor/google_devices/yogi/proprietary/vendor/etc/battery_mapping.ini:$(TARGET_COPY_OUT_VENDOR)/etc/battery_mapping.ini \
     vendor/google_devices/yogi/proprietary/vendor/etc/bluetooth_power_limits_CA.csv:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_power_limits_CA.csv \
     vendor/google_devices/yogi/proprietary/vendor/etc/bluetooth_power_limits_EU.csv:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_power_limits_EU.csv \
     vendor/google_devices/yogi/proprietary/vendor/etc/bluetooth_power_limits_JP.csv:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth_power_limits_JP.csv \
@@ -1715,33 +1184,60 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/bluetooth/hal_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/hal_config.json \
     vendor/google_devices/yogi/proprietary/vendor/etc/bm_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/bm_config.json \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/activity.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/activity.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/activity.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/activity.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/aidb_recorder.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/aidb_recorder.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/aidb_recorder.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/aidb_recorder.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/ambient_volume.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/ambient_volume.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/ambient_volume.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/ambient_volume.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/ar_bridge.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/ar_bridge.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/ar_bridge.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/ar_bridge.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/blue.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/blue.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/blue.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/blue.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/capo.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/capo.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/capo.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/capo.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/cc.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/cc.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/cc.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/cc.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/columbus_lite.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/columbus_lite.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/columbus_lite.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/columbus_lite.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/columbus.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/columbus.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/columbus.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/columbus.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/dck_gating.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/dck_gating.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/dck_gating.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/dck_gating.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/drop.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/drop.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/drop.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/drop.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/gesture.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/gesture.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/gesture.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/gesture.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/health.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/health.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/health.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/health.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/hh.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/hh.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/hh.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/hh.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/imu_cal.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/imu_cal.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/imu_cal.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/imu_cal.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/instant_sense.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/instant_sense.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/instant_sense.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/instant_sense.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/ip_health.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/ip_health.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/ip_health.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/ip_health.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/libchre_log_database.bin:$(TARGET_COPY_OUT_VENDOR)/etc/chre/libchre_log_database.bin \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/location.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/location.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/location.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/location.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/motiondetector.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/motiondetector.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/motiondetector.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/motiondetector.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/nearby.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/nearby.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/nearby.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/nearby.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/sd.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/sd.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/sd.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/sd.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/sensorcollector.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/sensorcollector.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/sensorcollector.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/sensorcollector.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/structural_health.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/structural_health.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/structural_health.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/structural_health.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/system_signal_hub.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/system_signal_hub.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/system_signal_hub.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/system_signal_hub.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/time_sync.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/time_sync.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/time_sync.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/time_sync.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/vice.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/vice.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/vice.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/vice.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/chre/wallaby.napp_header:$(TARGET_COPY_OUT_VENDOR)/etc/chre/wallaby.napp_header \
+    vendor/google_devices/yogi/proprietary/vendor/etc/chre/wallaby.so:$(TARGET_COPY_OUT_VENDOR)/etc/chre/wallaby.so \
     vendor/google_devices/yogi/proprietary/vendor/etc/display_colordata_cal0.pb:$(TARGET_COPY_OUT_VENDOR)/etc/display_colordata_cal0.pb \
     vendor/google_devices/yogi/proprietary/vendor/etc/display_colordata_cal1.pb:$(TARGET_COPY_OUT_VENDOR)/etc/display_colordata_cal1.pb \
     vendor/google_devices/yogi/proprietary/vendor/etc/display_colordata_google-iyida_cal0.pb:$(TARGET_COPY_OUT_VENDOR)/etc/display_colordata_google-iyida_cal0.pb \
@@ -1777,6 +1273,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/fstab.modem:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.modem \
     vendor/google_devices/yogi/proprietary/vendor/etc/fstab.modem_data:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.modem_data \
     vendor/google_devices/yogi/proprietary/vendor/etc/fstab.persist:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.persist \
+    vendor/google_devices/yogi/proprietary/vendor/etc/fstab.persist.from_data:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.persist.from_data \
     vendor/google_devices/yogi/proprietary/vendor/etc/fstab.zram.2g:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.zram.2g \
     vendor/google_devices/yogi/proprietary/vendor/etc/fstab.zram.3g:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.zram.3g \
     vendor/google_devices/yogi/proprietary/vendor/etc/fstab.zram.40p:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.zram.40p \
@@ -1788,6 +1285,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/fstab.zram.60p:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.zram.60p \
     vendor/google_devices/yogi/proprietary/vendor/etc/fstab.zram.6g:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.zram.6g \
     vendor/google_devices/yogi/proprietary/vendor/etc/future_vt_prediction_model.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/future_vt_prediction_model.tflite \
+    vendor/google_devices/yogi/proprietary/vendor/etc/gia_device_configuration.pb:$(TARGET_COPY_OUT_VENDOR)/etc/gia_device_configuration.pb \
     vendor/google_devices/yogi/proprietary/vendor/etc/gnss/gnss_dbg_ctrl.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gnss_dbg_ctrl.cfg \
     vendor/google_devices/yogi/proprietary/vendor/etc/gnss/gnss.cer:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gnss.cer \
     vendor/google_devices/yogi/proprietary/vendor/etc/gnss/gps.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.conf \
@@ -1795,12 +1293,12 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/gnss/mpe.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/mpe.conf \
     vendor/google_devices/yogi/proprietary/vendor/etc/gps_debug.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps_debug.conf \
     vendor/google_devices/yogi/proprietary/vendor/etc/init.common.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.common.cfg \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.audio.service-aidl.aoc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-aidl.aoc.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.authsecret-service.citadel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.authsecret-service.citadel.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.bluetooth-service.bcmbtlinux.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth-service.bcmbtlinux.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.boot-service.default-pixel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.boot-service.default-pixel.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.camera.provider@2.7-service-google-apex.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.camera.provider@2.7-service-google-apex.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.contexthub-service.generic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.contexthub-service.generic.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.drm-service.clearkey.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.clearkey.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.dumpstate.3-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.dumpstate.3-service.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.edgetpu.logging@service-edgetpu-logging.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.edgetpu.logging@service-edgetpu-logging.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
@@ -1812,8 +1310,11 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.power-service.pixel-libperfmgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power-service.pixel-libperfmgr.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.power.stats-service.pixel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power.stats-service.pixel.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.samsung.uwb-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.samsung.uwb-service.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.secure_element_gto.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element_gto.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.security.keymint-service.citadel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service.citadel.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.security.secretkeeper.trusty.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.secretkeeper.trusty.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.sensors-service-multihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors-service-multihal.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.thermal-service.pixel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.thermal-service.pixel.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.usb-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb-service.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/android.hardware.usb.gadget-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb.gadget-service.rc \
@@ -1834,7 +1335,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/gnss_dbg_ctrl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gnss_dbg_ctrl.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/gnss_fw_log.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gnss_fw_log.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/gnss_manager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gnss_manager.rc \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/gnss_pal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gnss_pal.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/google.hardware.image-V1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/google.hardware.image-V1-service.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/google.hardware.media.c2@3.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/google.hardware.media.c2@3.0-service.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/gpuflag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gpuflag.rc \
@@ -1844,12 +1344,14 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/hw/init.malibu.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.malibu.usb.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/hw/init.modem_data.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.modem_data.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/hw/init.modem.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.modem.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/hw/init.persist.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.persist.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/hw/init.yogi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.yogi.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/imsmediahaldaemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/imsmediahaldaemon.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/init_epic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_epic.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/init_rdbl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_rdbl.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/init.aoc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.aoc.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/init.camera.set-interrupts-ownership.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.camera.set-interrupts-ownership.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/init.esim.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.esim.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/init.flood.control.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.flood.control.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/init.gia.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gia.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/init.gsa.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gsa.rc \
@@ -1880,23 +1382,19 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/mtk_thinmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_thinmd.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/mtkrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkrild.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/muxreport.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/muxreport.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/nfc2-service-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc2-service-default.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/pcie_power.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pcie_power.rc \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-bgtasks-experiment.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-bgtasks-experiment.rc \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-dmabuf-deferred-free-experiment.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-dmabuf-deferred-free-experiment.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-experiments-recovery.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-experiments-recovery.rc \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-min-gcma-dmabuf-kb-experiment.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-min-gcma-dmabuf-kb-experiment.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-mm-gki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-mm-gki.rc \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-pbmprofile-experiment.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-pbmprofile-experiment.rc \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-sched-proxy-exec-experiment.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-sched-proxy-exec-experiment.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-thermal-symlinks.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-thermal-symlinks.rc \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-zram-comp-algorithm-experiment.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-zram-comp-algorithm-experiment.rc \
-    vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel-zram-swap-size-experiment.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-zram-swap-size-experiment.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/pixel.gralloc.allocator-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel.gralloc.allocator-service.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/pixelmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixelmd.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/pixelstats-vendor.malibu.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixelstats-vendor.malibu.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/rebalance_interrupts-vendor.gs101.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/rebalance_interrupts-vendor.gs101.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/sap_log.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/sap_log.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/storage.init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/storage.init.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/storage.intelligence.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/storage.intelligence.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/trusty_metricsd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trusty_metricsd.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/twoshay.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/twoshay.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/uwb-calib.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/uwb-calib.rc \
@@ -1905,6 +1403,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/vendor.google.battery_mitigation-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.google.battery_mitigation-default.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/vendor.google.edgetpu_vendor_service@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.google.edgetpu_vendor_service@1.0-service.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/vendor.google.google_battery-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.google.google_battery-default.rc \
+    vendor/google_devices/yogi/proprietary/vendor/etc/init/vendor.google.google_battery.ekf-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.google.google_battery.ekf-default.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/vendor.google.lights-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.google.lights-service.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/vendor.google.plat_security-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.google.plat_security-service.rc \
     vendor/google_devices/yogi/proprietary/vendor/etc/init/vendor.google.wireless_charger-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.google.wireless_charger-default.rc \
@@ -1919,13 +1418,9 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/libnfc-hal-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st.conf \
     vendor/google_devices/yogi/proprietary/vendor/etc/libse-gto-hal.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libse-gto-hal.conf \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdl_coll_default.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/mdl_coll_default.cfg \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/carrier_config_a900a-MP_260716-260716-M-15880348:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/carrier_config_a900a-MP_260716-260716-M-15880348 \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/carrier_config_a900a-QPR_261007-261007-M-16537144:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/carrier_config_a900a-QPR_261007-261007-M-16537144 \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/mcf_file_sec.bin:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/mcf_file_sec.bin \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_COMBO_NWOTA_APAC_COMMON_SBPID_158_426_02.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_COMBO_NWOTA_APAC_COMMON_SBPID_158_426_02.mcfnwota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_COMBO_NWOTA_APAC_COMMON_SBPID_221__.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_COMBO_NWOTA_APAC_COMMON_SBPID_221__.mcfnwota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_COMBO_NWOTA_ATT_SBPID_267__.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_COMBO_NWOTA_ATT_SBPID_267__.mcfnwota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_COMBO_NWOTA_EU_COMMON_SBPID_158_420_04.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_COMBO_NWOTA_EU_COMMON_SBPID_158_420_04.mcfnwota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_COMBO_NWOTA_VZW_SBPID_446__.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_COMBO_NWOTA_VZW_SBPID_446__.mcfnwota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_NWOTA_BELL_CA_PROJECT_SPECIFIC.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_NWOTA_BELL_CA_PROJECT_SPECIFIC.mcfnwota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_NWOTA_GENERAL_001_01.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_NWOTA_GENERAL_001_01.mcfnwota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_NWOTA_GENERAL_302.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_NWOTA_GENERAL_302.mcfnwota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_NWOTA_GENERAL_310.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_NWOTA_GENERAL_310.mcfnwota \
@@ -2015,7 +1510,10 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_NWOTA_SBPID_6.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_NWOTA_SBPID_6.mcfnwota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_NWOTA_SBPID_7.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_NWOTA_SBPID_7.mcfnwota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_NWOTA_SBPID_8.mcfnwota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_NWOTA_SBPID_8.mcfnwota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_ALOSIM_GID.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_ALOSIM_GID.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_ALOSIM_SPN.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_ALOSIM_SPN.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_ATT_MX.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_ATT_MX.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_DISH_US_PROJECT_SPECIFIC.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_DISH_US_PROJECT_SPECIFIC.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_GENERAL_001_01.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_GENERAL_001_01.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_GENERAL_334.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_GENERAL_334.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_GENERAL_466.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_GENERAL_466.mcfopota \
@@ -2027,11 +1525,14 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10001.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_10001.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10002.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_10002.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10003.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_10003.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10004.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_10004.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_10005.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_10005.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_103.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_103.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_104.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_104.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_107.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_107.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_11.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_11.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_111.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_111.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_112.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_112.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_12.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_12.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_121.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_121.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_128.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_128.mcfopota \
@@ -2044,16 +1545,19 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_15.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_15.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_151.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_151.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_154.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_154.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_156.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_156.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_157.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_157.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_16.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_16.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_162.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_162.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_165.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_165.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_17.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_17.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_175.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_175.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_18.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_18.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_182.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_182.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_189.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_189.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_19.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_19.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_195.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_195.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_196.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_196.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_20.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_20.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_204.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_204.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_206.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_206.mcfopota \
@@ -2072,23 +1576,27 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_6.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_6.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_7.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_7.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_SBPID_8.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_SBPID_8.mcfopota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TDC_DK.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TDC_DK.mcfopota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TELCEL_MX.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TELCEL_MX.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TELE2_SE.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TELE2_SE.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TELEKOM_AIRBUS_DE.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TELEKOM_AIRBUS_DE.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TELEKOM_DE.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TELEKOM_DE.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TELEKOM_ODIDO_NL.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TELEKOM_ODIDO_NL.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TELENOR_NAF2_NO.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TELENOR_NAF2_NO.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TELIA_DK.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TELIA_DK.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TELIA_NAF_NO.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TELIA_NAF_NO.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_THREE_AT_PROJECT_SPECIFIC.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_THREE_AT_PROJECT_SPECIFIC.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_THREE_AT.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_THREE_AT.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_THREE_GB.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_THREE_GB.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_THREE_IE.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_THREE_IE.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TMO_US_PRIVATE_NETWORK.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TMO_US_PRIVATE_NETWORK.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_TMO_US_PROJECT_SPECIFIC.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_TMO_US_PROJECT_SPECIFIC.mcfopota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_UMOBILE_MY_PROJECT_SPECIFIC.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_UMOBILE_MY_PROJECT_SPECIFIC.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_VODAFONE_DE.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_VODAFONE_DE.mcfopota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OPOTA_VODAFONE_GB.mcfopota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OPOTA_VODAFONE_GB.mcfopota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA_Fold.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA_Fold.mcfota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA_MMW.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA_MMW.mcfota \
-    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA_SUB6.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA_SUB6.mcfota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA_26_FOLD.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA_26_FOLD.mcfota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA_26_MMW.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA_26_MMW.mcfota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA_26_SUB6.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA_26_SUB6.mcfota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA_M_27_NA.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA_M_27_NA.mcfota \
+    vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA_M_27_ROW.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA_M_27_ROW.mcfota \
     vendor/google_devices/yogi/proprietary/vendor/etc/mdota/custom/MTK_OTA.mcfota:$(TARGET_COPY_OUT_VENDOR)/etc/mdota/custom/MTK_OTA.mcfota \
     vendor/google_devices/yogi/proprietary/vendor/etc/modem_stat.conf:$(TARGET_COPY_OUT_VENDOR)/etc/modem_stat.conf \
     vendor/google_devices/yogi/proprietary/vendor/etc/panel_config_google-iyida_cal0.pb:$(TARGET_COPY_OUT_VENDOR)/etc/panel_config_google-iyida_cal0.pb \
@@ -2127,6 +1635,11 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json \
     vendor/google_devices/yogi/proprietary/vendor/etc/thermal_powerbudgets.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_powerbudgets.json \
     vendor/google_devices/yogi/proprietary/vendor/etc/thinmd_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/thinmd_cfg.ini \
+    vendor/google_devices/yogi/proprietary/vendor/etc/thread_power_limits_CA.csv:$(TARGET_COPY_OUT_VENDOR)/etc/thread_power_limits_CA.csv \
+    vendor/google_devices/yogi/proprietary/vendor/etc/thread_power_limits_EU.csv:$(TARGET_COPY_OUT_VENDOR)/etc/thread_power_limits_EU.csv \
+    vendor/google_devices/yogi/proprietary/vendor/etc/thread_power_limits_JP.csv:$(TARGET_COPY_OUT_VENDOR)/etc/thread_power_limits_JP.csv \
+    vendor/google_devices/yogi/proprietary/vendor/etc/thread_power_limits_US.csv:$(TARGET_COPY_OUT_VENDOR)/etc/thread_power_limits_US.csv \
+    vendor/google_devices/yogi/proprietary/vendor/etc/thread_power_limits.csv:$(TARGET_COPY_OUT_VENDOR)/etc/thread_power_limits.csv \
     vendor/google_devices/yogi/proprietary/vendor/etc/touchflow_inner.pb:$(TARGET_COPY_OUT_VENDOR)/etc/touchflow_inner.pb \
     vendor/google_devices/yogi/proprietary/vendor/etc/touchflow_outer.pb:$(TARGET_COPY_OUT_VENDOR)/etc/touchflow_outer.pb \
     vendor/google_devices/yogi/proprietary/vendor/etc/tracing_descriptors.gz:$(TARGET_COPY_OUT_VENDOR)/etc/tracing_descriptors.gz \
@@ -2189,6 +1702,7 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/firmware/rgx.fw.70.3.2448.1042:$(TARGET_COPY_OUT_VENDOR)/firmware/rgx.fw.70.3.2448.1042 \
     vendor/google_devices/yogi/proprietary/vendor/firmware/rgx.fw.signed.70.3.2448.1042:$(TARGET_COPY_OUT_VENDOR)/firmware/rgx.fw.signed.70.3.2448.1042 \
     vendor/google_devices/yogi/proprietary/vendor/firmware/rgx.sh.70.3.2448.1042:$(TARGET_COPY_OUT_VENDOR)/firmware/rgx.sh.70.3.2448.1042 \
+    vendor/google_devices/yogi/proprietary/vendor/firmware/s6e3ft0_img_vrr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/s6e3ft0_img_vrr.bin \
     vendor/google_devices/yogi/proprietary/vendor/firmware/s6e3ft0_img.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/s6e3ft0_img.bin \
     vendor/google_devices/yogi/proprietary/vendor/firmware/s6e3ft0_selftest_limit.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/s6e3ft0_selftest_limit.csv \
     vendor/google_devices/yogi/proprietary/vendor/firmware/sarconfig.info:$(TARGET_COPY_OUT_VENDOR)/firmware/sarconfig.info \
@@ -2205,11 +1719,437 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/firmware/u100FwUpdate.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/u100FwUpdate.bin \
     vendor/google_devices/yogi/proprietary/vendor/firmware/usb_phy_fw_2.27.0.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/usb_phy_fw_2.27.0.bin \
     vendor/google_devices/yogi/proprietary/vendor/firmware/usb_phy_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/usb_phy_fw.bin \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/aconfig_gpu_flags_c_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/aconfig_gpu_flags_c_lib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/aconfig_gpu_img_flags_c_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/aconfig_gpu_img_flags_c_lib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/aconfig_gsc_flags_c_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/aconfig_gsc_flags_c_lib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.frameworks.sensorservice-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.sensorservice-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.frameworks.stats-V1-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V1-cpp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.frameworks.stats-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.frameworks.stats-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.frameworks.stats-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.authsecret-impl.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.authsecret-impl.nos.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.authsecret-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.authsecret-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.biometrics.common-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.common-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.bluetooth-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.bluetooth.finder-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.finder-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.bluetooth.lmp_event-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.lmp_event-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.bluetooth.ranging-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.ranging-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.bluetooth.socket-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.socket-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.boot-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.boot@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.boot@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.1.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.common.fmq-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common.fmq-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.contexthub-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.contexthub-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.drm-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.drm.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm.common-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.dumpstate-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.dumpstate-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.gnss-V7-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.gnss-V7-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.allocator-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.allocator@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@2.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.allocator@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@3.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.allocator@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.allocator@4.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.bufferqueue@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.bufferqueue@2.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.common-V7-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common-V7-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.common@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.common@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.1.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.common@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.common@1.2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.composer@2.1-resources.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.composer@2.1-resources.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.composer@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.composer@2.1.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.composer@2.2-resources.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.composer@2.2-resources.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.composer@2.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.composer@2.2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.composer3-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.composer3-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.mapper@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@2.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.mapper@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@2.1.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.mapper@3.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@3.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.graphics.mapper@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.graphics.mapper@4.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.health-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.health-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.health-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.health-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.health-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.health-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.input.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.input.common-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.input.processor-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.input.processor-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.keymaster-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.keymaster-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.light-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.light-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.media.bufferpool@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.bufferpool@2.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.media.bufferpool2-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.bufferpool2-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.media.c2-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.media.c2-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.memtrack-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.memtrack-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.neuralnetworks-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.neuralnetworks-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.neuralnetworks@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.neuralnetworks@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.neuralnetworks@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.neuralnetworks@1.1.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.neuralnetworks@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.neuralnetworks@1.2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.neuralnetworks@1.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.neuralnetworks@1.3.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.nfc-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.nfc-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.npu-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.npu-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.oemlock-impl.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.oemlock-impl.nos.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.oemlock-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.oemlock-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power-V7-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-V7-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power.stats-impl.malibu.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power.stats-impl.malibu.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power.stats-impl.pixel.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power.stats-impl.pixel.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power.stats-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power.stats-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.1.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.power@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power@1.2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.config-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.config-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.data-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.data-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.data-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.data-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.ims-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.ims-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.ims.media-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.ims.media-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.messaging-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.messaging-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.modem-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.modem-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.network-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.network-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.sap-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.sap-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.sim-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.sim-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.radio.voice-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.radio.voice-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.secure_element-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.secure_element-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.secure_element.thales.libse.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.secure_element.thales.libse.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.security.keymint-impl.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-impl.nos.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.security.keymint-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.security.keymint-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.security.rkp-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.rkp-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.security.sharedsecret-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.sharedsecret-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.security.timestamp-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.timestamp-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.sensors-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.sensors@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.sensors@2.0-ScopedWakelock.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@2.0-ScopedWakelock.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.sensors@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@2.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.sensors@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors@2.1.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.thermal-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.thermal-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.thermal-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.thermal-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.thermal@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.thermal@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.thermal@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.thermal@2.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.usb-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.usb-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.usb.flags-aconfig-cc-lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.usb.flags-aconfig-cc-lib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.usb.gadget-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.usb.gadget-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.weaver-bridge.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.weaver-bridge.nos.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.weaver-impl.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.weaver-impl.nos.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.weaver-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.weaver-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.weaver2-impl.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.weaver2-impl.nos.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.wifi.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.common-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.wifi.hostapd-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.hostapd-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hardware.wifi.supplicant-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.supplicant-V6-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hidl.memory.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.memory.token@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hidl.memory@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.memory@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.hidl.safe_union@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.safe_union@1.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.system.keystore2-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.keystore2-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/android.trusty.stats.nw.setter-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.trusty.stats.nw.setter-cpp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/aoc_aconfig_flags_c_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/aoc_aconfig_flags_c_lib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/aocx-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/aocx-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/biometricsuez.so:$(TARGET_COPY_OUT_VENDOR)/lib64/biometricsuez.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/chre_atoms_log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/chre_atoms_log.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/chremetrics-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/chremetrics-cpp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.edgetpu_app_service-V10-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.edgetpu_app_service-V10-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.edgetpu_vendor_service-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.edgetpu_vendor_service-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.edgetpu.tachyon-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.edgetpu.tachyon-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.hardware.biometrics.parcelable.fingerprint.PressToAuthParcelable-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.hardware.biometrics.parcelable.fingerprint.PressToAuthParcelable-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.hardware.biometrics.sidefps.fingerprint-ext-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.hardware.biometrics.sidefps.fingerprint-ext-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.hardware.pixel.display-V15-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.hardware.pixel.display-V15-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.hardware.pixel.display-V24-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.hardware.pixel.display-V24-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.input-V8-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.input-V8-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/com.google.pixel.modem_logging.log_files-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/com.google.pixel.modem_logging.log_files-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/egl/libEGL_powervr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libEGL_powervr.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/egl/libGLESv1_CM_powervr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libGLESv1_CM_powervr.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/egl/libGLESv2_powervr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/egl/libGLESv2_powervr.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/fake_gxp_telemetry_reader.so:$(TARGET_COPY_OUT_VENDOR)/lib64/fake_gxp_telemetry_reader.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/fake_libtachyon_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/fake_libtachyon_core.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/goodix_sfps_suez.so:$(TARGET_COPY_OUT_VENDOR)/lib64/goodix_sfps_suez.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/goodixbinderservice-aidl-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/goodixbinderservice-aidl-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/goodixfingerprint.so:$(TARGET_COPY_OUT_VENDOR)/lib64/goodixfingerprint.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/google.hardware.image-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/google.hardware.image-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/gxp_metrics_logger.so:$(TARGET_COPY_OUT_VENDOR)/lib64/gxp_metrics_logger.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/gxp_telemetry_reader.so:$(TARGET_COPY_OUT_VENDOR)/lib64/gxp_telemetry_reader.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hardware.google.ril_ext-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hardware.google.ril_ext-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/android.hardware.gnss-impl-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.gnss-impl-mediatek.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/gps.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gps.default.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/gsc_image_tools.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gsc_image_tools.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/libDReap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/libDReap.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/libgnssdbgctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/libgnssdbgctrl.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/libgnssmonitor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/libgnssmonitor.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/libgnssspectrum.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/libgnssspectrum.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/libgnsssupl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/libgnsssupl.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/libgsc_updater.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/libgsc_updater.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/mapper.pixel.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mapper.pixel.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/mtk_lbs_service-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/mtk_lbs_service-impl.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/sensors.dynamic_sensor_hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/sensors.dynamic_sensor_hal.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/hw/vulkan.powervr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/vulkan.powervr.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_aion_buffer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_aion_buffer.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_jpg_encoder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_jpg_encoder.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_modemcommlayer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_modemcommlayer.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_mtklogformat.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_mtklogformat.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_reader.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_reader.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_recycle.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_recycle.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_snappy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_snappy.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_toolcommlayer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_toolcommlayer.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/lib_vendor_gsc_atoms.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_vendor_gsc_atoms.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libaconfig_storage_file.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaconfig_storage_file.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libaconfig_storage_protos.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaconfig_storage_protos.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libaconfig_storage_read_api.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaconfig_storage_read_api.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libalertv3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalertv3.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libandroid_log_sys.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libandroid_log_sys.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libandroid_logger.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libandroid_logger.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libanstyle.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libanstyle.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libanyhow.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libanyhow.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libaoc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaoc.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libavservices_minijail.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libavservices_minijail.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libbinder_trusty.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinder_trusty.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libbionic_bindgen.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbionic_bindgen.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libbitflags.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbitflags.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libbyteorder.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbyteorder.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libbytes.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbytes.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libc2filterplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libc2filterplugin.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcap.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcarrierconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcarrierconfig.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcfg_if.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcfg_if.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libclang_rt.ubsan_standalone-aarch64-android.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libclap_builder.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libclap_builder.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libclap_lex.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libclap_lex.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libclap.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libclap.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2_aidl_noisurface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_aidl_noisurface.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2_aidl_V2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_aidl_V2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2_hal_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hal_common.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2_hidl_plugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_hidl_plugin.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2_soft_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_soft_common.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2_soft_ddpdec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_soft_ddpdec.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2_store_dolby.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_store_dolby.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2_vndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2_vndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcodec2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcodec2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcommand_fds.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcommand_fds.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcppbor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppbor.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcppcose_rkp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppcose_rkp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcurl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcurl.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcustom_nvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcustom_nvram.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcustomer_gralloc_ddk_api.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcustomer_gralloc_ddk_api.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcutils_bindgen.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcutils_bindgen.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libcxx.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcxx.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdarwinn_hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdarwinn_hal.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdeeptouch.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdeeptouch.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdisplay_tflite.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisplay_tflite.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdisplayambience.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisplayambience.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdisplaycolor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisplaycolor.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdisplaypanel.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisplaypanel.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrm.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdump.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdump.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libdumpstateutil.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdumpstateutil.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libedgetpu_client.google.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libedgetpu_client.google.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libedgetpu_litert.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libedgetpu_litert.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libedgetpu_tachyon.google.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libedgetpu_tachyon.google.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libedgetpu_tflite_compiler.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libedgetpu_tflite_compiler.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libedgetpu_util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libedgetpu_util.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libenv_filter.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libenv_filter.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libenv_logger.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libenv_logger.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libepic_version_utils.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libepic_version_utils.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libevent.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libevent.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libfile_op.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfile_op.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libfmq.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfmq.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libfoldhash.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfoldhash.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_av1_dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_av1_dec.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_av1_enc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_av1_enc.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_avc_dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_avc_dec.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_avc_enc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_avc_enc.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_base.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_base.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_dec.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_enc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_enc.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_filter_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_filter_common.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_hal_flags.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_hal_flags.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_hevc_dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_hevc_dec.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_hevc_enc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_hevc_enc.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_log.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_store.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_store.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_utils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_vdi_vpu.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_vdi_vpu.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgc2_vp9_dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_vp9_dec.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgf_ca.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgf_ca.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgf_hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgf_hal.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgooglerilaudio.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgooglerilaudio.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgooglerilmemmonitor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgooglerilmemmonitor.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgpudataproducer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgpudataproducer.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgpuflag_aconfig_rust.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgpuflag_aconfig_rust.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgpuflag_img_aconfig_rust.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgpuflag_img_aconfig_rust.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgralloctypes.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgralloctypes.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libgxp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgxp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libhidlmemory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidlmemory.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libhidltransport.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidltransport.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libhidparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhidparser.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libhwbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwbinder.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libhwc_flags.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwc_flags.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libhwc_xrr_flags.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwc_xrr_flags.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libhwjpeg.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhwjpeg.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libimgcodec_comp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimgcodec_comp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libimgcodec_jdi_jpu.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimgcodec_jdi_jpu.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libimgcodec_log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimgcodec_log.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libimgcodec_store.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimgcodec_store.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libIMGegl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libIMGegl.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libimsmediahalproxy_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libimsmediahalproxy_mtk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libion_google.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libion_google.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libion.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libjsoncpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjsoncpp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libkeymaster_messages.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster_messages.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libkeymaster_portable.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymaster_portable.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libkeymint_support_V4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymint_support_V4.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libkeystore-engine-wifi-hidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeystore-engine-wifi-hidl.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/liblazy_static.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblazy_static.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/liblibc.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblibc.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/liblog_rust.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblog_rust.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/liblogger.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblogger.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/liblzma.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblzma.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmdspeech.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmdspeech.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmedia_ecoservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmedia_ecoservice.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmemmap2.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmemmap2.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmemoffset.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmemoffset.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmemtrack-pixel.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmemtrack-pixel.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmemunreachable.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmemunreachable.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmetrics_logger.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmetrics_logger.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libminijail.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libminijail.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmipc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmipc.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmnl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmnl.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkconfig.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkconfigutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkconfigutils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkcutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcutils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkhardware_legacy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkhardware_legacy.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkmipc-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkmipc-ril.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtknetcap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtknetcap.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtknetutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtknetutils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkproperty.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkproperty.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkrillog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkrillog.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkrilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkrilutils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtksysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtksysutils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtktinyxml.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtktinyxml.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libmtkutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkutils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libneli.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libneli.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnix.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnix.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnl.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnos_citadeld_proxy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnos_citadeld_proxy.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnos_client_citadel.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnos_client_citadel.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnos_datagram_citadel.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnos_datagram_citadel.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnos_datagram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnos_datagram.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnos_feature.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnos_feature.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnos_transport.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnos_transport.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnos.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnosprotos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnosprotos.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnvram_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram_platform.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram_sec.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libnvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/liboemcrypto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liboemcrypto.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libonce_cell.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libonce_cell.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libOpenCL-pixel.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOpenCL-pixel.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libOpenCL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libOpenCL.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libperfetto_c.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperfetto_c.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libperfmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperfmgr.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libphone_booth_model_darwinn.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libphone_booth_model_darwinn.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libpixelatoms_defs.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpixelatoms_defs.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libPixelGrallocProperties.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libPixelGrallocProperties.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libpixelhealth.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpixelhealth.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libpixelstats.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpixelstats.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libpixelstatsflags.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpixelstatsflags.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libpng.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpng.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libprocessgroup.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprocessgroup.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libprotobuf_support.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf_support.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libprotobuf.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libPVROCL.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libPVROCL.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libPVRScopeServices.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libPVRScopeServices.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libratconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libratconfig.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libril_hallog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libril_hallog.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/librilfusion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librilfusion.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/librtxproto_aidl-default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librtxproto_aidl-default.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/librustutils.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librustutils.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libsensorndkbridge.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsensorndkbridge.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libserde_core.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libserde_core.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libserde.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libserde.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libsfplugin_ccodec_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsfplugin_ccodec_utils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libsrv_um.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsrv_um.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libstagefright_aidl_bufferpool2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_aidl_bufferpool2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libstagefright_bufferpool@2.0.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstagefright_bufferpool@2.0.1.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libstd.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstd.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libstreset26.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstreset26.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libstrsim.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libstrsim.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libsueznanoappclients.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsueznanoappclients.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libsystem_properties_bindgen_sys.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsystem_properties_bindgen_sys.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libsysutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsysutils.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libtachyon_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtachyon_core.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libtachyon_dsp_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtachyon_dsp_core.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libthermal_tflite_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libthermal_tflite_wrapper.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libthiserror.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libthiserror.dylib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libtinyalsa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinyalsa.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libtouchflow.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtouchflow.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libtrm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtrm.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libufwriter.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libufwriter.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libui.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libui.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libunwindstack.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libunwindstack.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libusbhost.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libusbhost.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libusc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libusc.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libusf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libusf.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libutils-default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutils-default.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libutilscallstack.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libutilscallstack.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libwlcproto_aidl-default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwlcproto_aidl-default.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libwpa_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwpa_client.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libwpfa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwpfa.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxml2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/libziparchive.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libziparchive.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/nfc_nci.st21nfc.base.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nfc_nci.st21nfc.base.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/nos_app_avb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nos_app_avb.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/nos_app_keymaster.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nos_app_keymaster.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/nos_app_weaver.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nos_app_weaver.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/pixel_stateresidency_provider_aidl_interface-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/pixel_stateresidency_provider_aidl_interface-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/pixel-power-ext-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/pixel-power-ext-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/pixel-power-ext-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/pixel-power-ext-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/pixelatoms-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/pixelatoms-cpp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/pixelstats_flags_c_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/pixelstats_flags_c_lib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/sensors.usf.v2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/sensors.usf.v2.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/thermal-budget-interface-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/thermal-budget-interface-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/usf_sensor_hal_flags_c_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/usf_sensor_hal_flags_c_lib.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/usf_v2_api.so:$(TARGET_COPY_OUT_VENDOR)/lib64/usf_v2_api.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/usf_v2_spectral_api.so:$(TARGET_COPY_OUT_VENDOR)/lib64/usf_v2_spectral_api.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor_chre_atoms_log.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor_chre_atoms_log.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor_chre_metrics-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor_chre_metrics-cpp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor-pixelatoms-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor-pixelatoms-cpp.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.ambience_hub-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.ambience_hub-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.ambience_hub.signals-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.ambience_hub.signals-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.ambience_hub.signals-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.ambience_hub.signals-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.battery_mitigation-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.battery_mitigation-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.battery_mitigation.service_static.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.battery_mitigation.service_static.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.bluetooth_ext-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.bluetooth_ext-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.gnss.gnss_manager.controller-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.gnss.gnss_manager.controller-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.gnss.gnss_manager.logger-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.gnss.gnss_manager.logger-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.google_battery-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.google_battery-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.plat_security-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.plat_security-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.whitechapel.audio.audioext@4.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.whitechapel.audio.audioext@4.0.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.whitechapel.audio.extension-V10-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.whitechapel.audio.extension-V10-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.wireless_charger-V9-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.wireless_charger-V9-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.google.wireless_charger.service-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.google.wireless_charger.service-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.lbs-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.lbs-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.assist-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.assist-V4-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.atci-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.atci-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.cap-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.cap-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.data-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.data-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.dch-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.dch-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.em-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.em-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.ims-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.ims-V3-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.messaging-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.messaging-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.modem-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.modem-V5-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.mwi-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.mwi-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.network-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.network-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.ntn-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.ntn-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.rcs-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.rcs-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.rsu-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.rsu-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.se-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.se-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.sim-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.sim-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.sim-V2-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.mtkradioex.voice-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mtkradioex.voice-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.netdagent-V1-ndk.so \
+    vendor/google_devices/yogi/proprietary/vendor/etc/aidl/hfp/hfp_default_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/hfp/hfp_default_codec_capabilities.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/devicestate/device_state_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/devicestate/device_state_configuration.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/display/hbm_lookup_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/hbm_lookup_tables.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/displayconfig/display_layout_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_layout_configuration.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/displayconfig/display_port_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_port_0.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/displayconfig/display_port_1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_port_1.xml \
+    vendor/google_devices/yogi/proprietary/vendor/etc/displaypluginconfig/brownout_mitigation_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displaypluginconfig/brownout_mitigation_config.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/ecc_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ecc_list.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/gnss/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/MNL_Config.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/input-port-associations.xml:$(TARGET_COPY_OUT_VENDOR)/etc/input-port-associations.xml \
@@ -2220,4 +2160,4 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/yogi/proprietary/vendor/etc/media_codecs_performance.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/media_codecs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \
     vendor/google_devices/yogi/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
-    vendor/google_devices/yogi/proprietary/vendor/etc/memory-limiter-config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/memory-limiter-config.xml
+    vendor/google_devices/yogi/proprietary/vendor/etc/security/supplemental_security_patches.xml:$(TARGET_COPY_OUT_VENDOR)/etc/security/supplemental_security_patches.xml

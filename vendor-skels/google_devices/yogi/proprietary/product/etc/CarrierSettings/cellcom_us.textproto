@@ -1,5 +1,5 @@
 canonical_name: "cellcom_us"
-version: 80000000020
+version: 82000000021
 apns {
   apn {
     name: "Cellcom"
@@ -1100,10 +1100,6 @@ configs {
     int_value: 0
   }
   config {
-    key: "imsvoice.multiendpoint_supported_bool"
-    bool_value: true
-  }
-  config {
     key: "imsvoice.prack_supported_for_18x_bool"
     bool_value: true
   }
@@ -1126,7 +1122,6 @@ configs {
   config {
     key: "imsvoice.srvcc_type_int_array"
     int_array {
-      item: 2
     }
   }
   config {
@@ -1427,5 +1422,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1783497552
+  seconds: 1783493995
 }

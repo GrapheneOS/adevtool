@@ -1,5 +1,5 @@
 canonical_name: "orange_pl"
-version: 80000000009
+version: 82000000010
 apns {
   apn {
     name: "Orange Internet"
@@ -32,6 +32,7 @@ apns {
     protocol: IPV6
     roaming_protocol: IPV6
     user_visible: false
+    lingering_network_type_bitmask: "1|2|3|8|9|10|13|14|15|18|20"
   }
   apn {
     name: "hos"
@@ -448,5 +449,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1783916933
 }

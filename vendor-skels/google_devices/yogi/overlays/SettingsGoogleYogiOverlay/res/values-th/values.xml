@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, แถบไฟ, ไฟ, เอฟเฟกต์, แสง, การแจ้งเตือน, การโทร, การเตือน, รายชื่อติดต่อโปรด</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, แถบไฟ, Gemini, ไฟ, เอฟเฟกต์, แสง, ผู้ช่วย</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, แถบไฟ, Gemini, ไฟ, เอฟเฟกต์, แสง, การแจ้งเตือน, การโทร, การเตือน</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, แถบไฟ, ไฟ, เอฟเฟกต์, แสง</string>
+    <string name="light_animations_category_when_to_use">จัดการประสบการณ์การใช้งาน</string>
+    <string name="light_animations_description">จดจ่อกับสิ่งที่อยู่ตรงหน้าโดยไม่พลาดการติดต่อ HiLight ใช้แสงและสีแบบนุ่มนวลที่ด้านหลังของอุปกรณ์เพื่อแจ้งให้คุณทราบถึงกิจกรรมที่สำคัญเมื่ออุปกรณ์คว่ำหน้าลง</string>
+    <string name="light_animations_favorite_calls_summary">แสงแบบนุ่มนวลเมื่อรายชื่อติดต่อโปรดโทรหาคุณ</string>
+    <string name="light_animations_favorite_calls_title">การโทรจากรายการโปรด</string>
+    <string name="light_animations_feedback_summary">การโต้ตอบแบบแฮนด์ฟรีโดยใช้การแสดงความคิดเห็นแบบภาพ</string>
+    <string name="light_animations_feedback_title">พูดคุยกับ Gemini</string>
+    <string name="light_animations_footer_note">ใช้ HiLight อย่างระมัดระวังหากคุณมีภาวะดวงตาไวต่อแสง หากเปิดการแจ้งเตือนด้วยแฟลชไว้ คุณจะไม่เห็น HiLight สำหรับสายเรียกเข้า</string>
+    <string name="light_animations_illustration_content_description">ภาพเคลื่อนไหวตัวอย่างของ HiLight</string>
+    <string name="light_animations_summary">ใช้แสงและสีแบบนุ่มนวลเพื่อรับทราบข้อมูลเมื่ออุปกรณ์คว่ำหน้าลง</string>
+    <string name="light_animations_switch_title">ใช้ HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

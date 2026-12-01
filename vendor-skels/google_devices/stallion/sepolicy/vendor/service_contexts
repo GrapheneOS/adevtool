@@ -40,6 +40,7 @@ com.google.input.gia.diagnose.IGiaDiagnoseService/default u:object_r:hal_giadiag
 android.hardware.gnss.IGnss/vendor u:object_r:hal_gnss_service:s0
 com.google.face.debug.IDebugHost/default u:object_r:hal_face_debug_service:s0
 com.google.face.debug.IDebugManager/default u:object_r:hal_face_debug_service:s0
+com.google.hardware.biometrics.face.IFaceExt/default u:object_r:hal_face_ext_service:s0
 vendor.google.hardware.biometrics.face.IFaceExt/default u:object_r:hal_face_ext_service:s0
 com.google.flood.IFloodService/default u:object_r:flood_control_service:s0
 vendor.google.ambience_hub.IAmbienceHubConsumerManager/default u:object_r:hal_ambience_hub_service:s0

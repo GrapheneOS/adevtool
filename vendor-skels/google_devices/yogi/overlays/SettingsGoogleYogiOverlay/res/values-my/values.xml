@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight၊ Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အကြောင်းကြားချက်များ၊ ခေါ်ဆိုမှုများ၊ သတိပေးချက်များ၊ အကြိုက်ဆုံးအဆက်အသွယ်များ</string>
+    <string name="keywords_light_animations_feedback">HiLight၊ Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ Gemini၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အထောက်အကူ</string>
+    <string name="keywords_light_animations_settings">HiLight၊ Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ Gemini၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု၊ အကြောင်းကြားချက်များ၊ ဖုန်းခေါ်ဆိုမှုများ၊ သတိပေးချက်များ</string>
+    <string name="keywords_light_animations_toggle">HiLight၊Hi Light၊ Glowbar၊ Glow bar၊ Light bar၊ Lightbar၊ မီးများ၊ အထူးပြုလုပ်ချက်များ၊ တောက်ပမှု</string>
+    <string name="light_animations_category_when_to_use">အသုံးပြုမှုများ စီမံရန်</string>
+    <string name="light_animations_description">အဆက်အသွယ်မပြတ်စေဘဲ လက်ရှိလုပ်ဆောင်ချက်အပေါ် အာရုံစိုက်ထားနိုင်ပါသည်။ သင့်စက်ကို မှောက်ထားသည့်အခါ အရေးကြီးသော လုပ်ဆောင်ချက်ကို အသိပေးရန် HiLight သည် စက်၏နောက်ဘက်တွင် မီးရောင်ဖျော့ဖျော့နှင့် အရောင်ကို သုံးသည်။</string>
+    <string name="light_animations_favorite_calls_summary">သင့်အကြိုက်ဆုံး အဆက်အသွယ်များက သင့်ကိုဖုန်းခေါ်သောအခါ မီးရောင်ဖျော့ဖျော့လင်းသည်</string>
+    <string name="light_animations_favorite_calls_title">အကြိုက်ဆုံးများမှ ခေါ်ဆိုမှုများ</string>
+    <string name="light_animations_feedback_summary">အမြင်ဖြင့် တုံ့ပြန်ချက်သုံး၍ လက်လွတ် ပြန်လှန်တုံ့ပြန်မှုများ</string>
+    <string name="light_animations_feedback_title">Gemini နှင့် စကားပြောခြင်း</string>
+    <string name="light_animations_footer_note">သင်သည် အလင်းဒဏ် မခံနိုင်သူဖြစ်ပါက HiLight ကို သတိထား၍ သုံးပါ။ အလင်းရောင်ဖြင့် အကြောင်းကြားချက်များ ဖွင့်ထားပါက အဝင်ခေါ်ဆိုမှုများအတွက် HiLight ကို မြင်ရမည်မဟုတ်ပါ။</string>
+    <string name="light_animations_illustration_content_description">HiLight အစမ်းပြကွက် လှုပ်ရှားသက်ဝင်ပုံ</string>
+    <string name="light_animations_summary">သင့်စက်ကို မှောက်ထားသည့်အခါ အချက်အလက်ရရှိနေစေရန် မီးရောင်ဖျော့ဖျော့နှင့် အရောင်ကို သုံးပါ</string>
+    <string name="light_animations_switch_title">HiLight သုံးရန်</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

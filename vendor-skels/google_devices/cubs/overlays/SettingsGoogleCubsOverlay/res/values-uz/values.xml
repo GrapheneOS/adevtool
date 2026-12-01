@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow paneli, yorugʻlik paneli, Lightbar, chiroqlar, effektlar, porlash, bildirishnomalar, chaqiruvlar, ogohlantiruvlar, sevimli kontaktlar</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow paneli, yorugʻlik paneli, Lightbar, Gemini, chiroqlar, effektlar, porlash, yordamchi</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow paneli, yorugʻlik paneli, Lightbar, Gemini, chiroqlar, effektlar, porlash, bildirishnomalar, chaqiruvlar, ogohlantiruvlar</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow paneli, yorugʻlik paneli, Lightbar, chiroqlar, effektlar, porlash</string>
+    <string name="light_animations_category_when_to_use">Tajribalarni boshqarish</string>
+    <string name="light_animations_description">Aloqani uzmasdan, lahzadan bahra oling. HiLight qurilmangiz orqa tomonidagi nozik yorugʻlik va rangdan foydalanib, muhim harakatlar haqida xabar beradi.</string>
+    <string name="light_animations_favorite_calls_summary">Sevimli kontaktlaringiz sizga telefon qilganda nozik chiroqlar</string>
+    <string name="light_animations_favorite_calls_title">Saralanganlardan chaqiruvlar</string>
+    <string name="light_animations_feedback_summary">Vizual signallar yordamida ovozli boshqaruv asosida oʻzaro muloqot</string>
+    <string name="light_animations_feedback_title">Gemini bilan gaplashish</string>
+    <string name="light_animations_footer_note">Yorugʻlikka sezgir boʻlsangiz, HiLight funksiyasidan ehtiyotkorlik bilan foydalaning. Yoritkichli bildirishnomalar yoqilgan boʻlsa, kiruvchi chaqiruvlar uchun HiLight funksiyasi ishlamaydi.</string>
+    <string name="light_animations_illustration_content_description">HiLight tanishuv animatsiyasi</string>
+    <string name="light_animations_summary">Qurilma yuztuban turganda xabardor boʻlish uchun nozik chiroq va rangdan foydalaning</string>
+    <string name="light_animations_switch_title">HiLight ishlatish</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

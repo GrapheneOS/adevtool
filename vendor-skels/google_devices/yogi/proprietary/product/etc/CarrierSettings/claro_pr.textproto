@@ -1,5 +1,5 @@
 canonical_name: "claro_pr"
-version: 80000000005
+version: 82000000005
 apns {
   apn {
     name: "Puerto Rico:Claro:LTE"
@@ -192,5 +192,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

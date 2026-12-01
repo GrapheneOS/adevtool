@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, трака са сјајем, трака са светлом, Lightbar, светла, ефекти, сјај, обавештења, позиви, упозорења, омиљени контакти</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, трака са сјајем, трака са светлом, Lightbar, Gemini, светла, ефекти, сјај, помоћник</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, трака са сјајем, трака са светлом, Lightbar, Gemini, светла, ефекти, сјај, обавештења, позиви, упозорења</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, трака са сјајем, трака са светлом, Lightbar, светла, ефекти, сјај</string>
+    <string name="light_animations_category_when_to_use">Управљајте доживљајима</string>
+    <string name="light_animations_description">Не морате да прекидате оно што радите да бисте увек били у току са важним активностима. HiLight користи суптилно осветљење и боје на задњој страни уређаја да би вас обавестио о важним активностима када је уређај окренут надоле.</string>
+    <string name="light_animations_favorite_calls_summary">Суптилно осветљење када вас позову омиљени контакти</string>
+    <string name="light_animations_favorite_calls_title">Позиви омиљених контаката</string>
+    <string name="light_animations_feedback_summary">Хендсфри интеракције помоћу визуелних повратних информација</string>
+    <string name="light_animations_feedback_title">Разговор са Gemini-јем</string>
+    <string name="light_animations_footer_note">Користите HiLight опрезно ако сте осетљиви на светло. Ако сте укључили треперућа обавештења, HiLight се неће активирати за долазне позиве.</string>
+    <string name="light_animations_illustration_content_description">Анимација прегледа HiLight-а</string>
+    <string name="light_animations_summary">Користи суптилно осветљење и боје да бисте били у току када је уређај окренут надоле</string>
+    <string name="light_animations_switch_title">Користи HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

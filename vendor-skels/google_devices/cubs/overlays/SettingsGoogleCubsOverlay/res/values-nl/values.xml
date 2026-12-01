@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, lichtbalk, gloeibalk, lichten, lampjes, effecten, gloed, meldingen, gesprekken, waarschuwingen, favoriete contacten</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, lichtbalk, gloeibalk, Gemini, lichten, lampjes, effecten, gloed, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, lichtbalk, gloeibalk, Gemini, lichten, lampjes, effecten, gloed, meldingen, gesprekken, waarschuwingen</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, lichtbalk, gloeibalk, lichten, lampjes, effecten, gloed</string>
+    <string name="light_animations_category_when_to_use">Functionaliteit beheren</string>
+    <string name="light_animations_description">Blijf in het moment zonder het contact te verliezen. HiLight gebruikt subtiel licht en kleur op de achterkant van je apparaat om je op de hoogte te stellen van belangrijke activiteit als het apparaat met de voorkant naar beneden ligt.</string>
+    <string name="light_animations_favorite_calls_summary">Subtiele lichten als je favoriete contacten je bellen</string>
+    <string name="light_animations_favorite_calls_title">Gesprekken uit favorieten</string>
+    <string name="light_animations_feedback_summary">Handsfree interacties met visuele feedback</string>
+    <string name="light_animations_feedback_title">Praten met Gemini</string>
+    <string name="light_animations_footer_note">Wees voorzichtig met HiLight als je gevoelig bent voor licht. Als je meldingen met flits hebt aangezet, zie je HiLight niet voor inkomende gesprekken.</string>
+    <string name="light_animations_illustration_content_description">Voorbeeldanimatie van HiLight</string>
+    <string name="light_animations_summary">Gebruik subtiel licht en kleur om op de hoogte te blijven als je apparaat met het scherm naar beneden ligt</string>
+    <string name="light_animations_switch_title">HiLight gebruiken</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

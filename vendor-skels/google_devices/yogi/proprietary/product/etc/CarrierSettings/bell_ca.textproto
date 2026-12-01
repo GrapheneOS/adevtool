@@ -1,5 +1,5 @@
 canonical_name: "bell_ca"
-version: 80000000010
+version: 82000000012
 apns {
   apn {
     name: "Bell Mobility"
@@ -196,7 +196,7 @@ configs {
   }
   config {
     key: "ims.sip_over_ipsec_enabled_bool"
-    bool_value: false
+    bool_value: true
   }
   config {
     key: "ims.sip_timer_f_millis_int"
@@ -597,5 +597,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1782273168
+  seconds: 1783493995
 }

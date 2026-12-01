@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, შუქი, სინათლის ზოლი, ეფექტები, მბზინვარება, შეტყობინებები, ზარები, გაფრთხილებები, რჩეული კონტაქტები</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, შუქი, სინათლის ზოლი, ეფექტები, მბზინვარება, ასისტენტი</string>
+    <string name="keywords_light_animations_settings">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, შუქი, სინათლის ზოლი, ეფექტები, მბზინვარება, შეტყობინებები, ზარები, გაფრთხილებები</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, შუქი, სინათლის ზოლი, ეფექტები, მბზინვარება</string>
+    <string name="light_animations_category_when_to_use">გამოცდილების მართვა</string>
+    <string name="light_animations_description">არ მოწყდეთ რეალობას და შეინარჩუნეთ კავშირი. HiLight იყენებს დახვეწილ განათებას და ფერს თქვენი მოწყობილობის უკანა მხარეს, რათა შეგატყობინოთ მნიშვნელოვანი აქტივობის შესახებ, როდესაც ის ეკრანით ქვემოთაა.</string>
+    <string name="light_animations_favorite_calls_summary">შეუმჩნეველი განათება, როცა თქვენი რჩეული კონტაქტები გირეკავენ</string>
+    <string name="light_animations_favorite_calls_title">ზარები რჩეულებისგან</string>
+    <string name="light_animations_feedback_summary">უკონტაქტო ინტერაქციები ვიზუალური გამოხმაურების გამოყენებით</string>
+    <string name="light_animations_feedback_title">Gemini-სთან საუბარი</string>
+    <string name="light_animations_footer_note">გამოიყენეთ HiLight სიფრთხილით, თუ განათებისადმი მგრძნობიარე ხართ. თუ ჩართული გაქვთ ბლიც გაფრთხილებები, შემომავალი ზარებისთვის HiLight-ს ვერ დაინახავთ.</string>
+    <string name="light_animations_illustration_content_description">HiLight-ის წინასწარი ვერსიის ანიმაცია</string>
+    <string name="light_animations_summary">გამოიყენეთ სუსტი განათება და ფერი, რომ მიიღოთ ინფორმაცია, როცა თქვენი მოწყობილობა ეკრანით ქვემოთაა</string>
+    <string name="light_animations_switch_title">HiLight-ის გამოყენება</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

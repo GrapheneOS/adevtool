@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">"HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mwangaza, madoido, mng'ao, arifa, simu, tahadhari, watu unaowasiliana nao mara kwa mara"</string>
+    <string name="keywords_light_animations_feedback">"HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, mwangaza, madoido, mng'ao, kiratibu"</string>
+    <string name="keywords_light_animations_settings">"HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, mwangaza, madoido, mng'ao, arifa, simu, tahadhari"</string>
+    <string name="keywords_light_animations_toggle">"HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mwangaza, madoido, mng'ao"</string>
+    <string name="light_animations_category_when_to_use">Dhibiti hali za utumiaji</string>
+    <string name="light_animations_description">Furahia matukio bila kupoteza mawasiliano. HiLight hutumia mwanga na rangi hafifu kwenye sehemu ya nyuma ya kifaa chako kukuarifu kuhusu shughuli muhimu kikiwa kimegeuzwa chini.</string>
+    <string name="light_animations_favorite_calls_summary">Mwanga hafifu watu unaowasiliana nao mara kwa mara wanapokupigia simu</string>
+    <string name="light_animations_favorite_calls_title">Simu kutoka kwa watu unaowasiliana nao mara kwa mara</string>
+    <string name="light_animations_feedback_summary">Mitagusano bila kugusa kifaa kwa kutumia ishara za mwangaza</string>
+    <string name="light_animations_feedback_title">Kuzungumza na Gemini</string>
+    <string name="light_animations_footer_note">Tumia HiLight kwa tahadhari ikiwa unaathiriwa na mwangaza. Ikiwa umewasha arifa zenye mweko, hutaona HiLight kwenye simu unazopigiwa.</string>
+    <string name="light_animations_illustration_content_description">Uhuishaji wa toleo la kukagua la HiLight</string>
+    <string name="light_animations_summary">Tumia mwangaza na rangi hafifu ili upate arifa kifaa chako kikiwa kimegeuzwa chini</string>
+    <string name="light_animations_switch_title">Tumia HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

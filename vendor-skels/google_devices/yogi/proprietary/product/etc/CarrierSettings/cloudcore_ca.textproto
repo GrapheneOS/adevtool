@@ -1,5 +1,5 @@
 canonical_name: "cloudcore_ca"
-version: 80000000009
+version: 82000000009
 apns {
   apn {
     name: "Telus Tethered"
@@ -537,5 +537,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

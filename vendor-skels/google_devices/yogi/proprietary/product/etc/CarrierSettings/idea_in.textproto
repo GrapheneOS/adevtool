@@ -1,5 +1,5 @@
 canonical_name: "idea_in"
-version: 80000000011
+version: 82000000011
 apns {
   apn {
     name: "Vodafone Idea"
@@ -261,5 +261,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

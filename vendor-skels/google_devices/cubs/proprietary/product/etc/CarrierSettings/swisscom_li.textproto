@@ -1,5 +1,5 @@
 canonical_name: "swisscom_li"
-version: 80000000007
+version: 82000000008
 apns {
   apn {
     name: "Swisscom MMS"
@@ -97,6 +97,10 @@ configs {
   }
   config {
     key: "enabledMMS"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
     bool_value: true
   }
   config {
@@ -356,6 +360,10 @@ configs {
     int_value: 11
   }
   config {
+    key: "prefer_3g_visibility_bool"
+    bool_value: false
+  }
+  config {
     key: "qns.condition_rove_in_idle_cell_pref_home_guarding_none_string_array"
     text_array {
       item: "Condition:IWLAN_GOOD,EUTRAN_BAD"
@@ -561,5 +569,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1782317149
 }

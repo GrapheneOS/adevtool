@@ -1,5 +1,5 @@
 canonical_name: "jcommobile_jp"
-version: 80000000012
+version: 82000000014
 apns {
   apn {
     name: "jcommobile"
@@ -113,6 +113,10 @@ configs {
       item: "891ABE3F0A0D794AD46200DC2374AFF61AFA82711C360EE0CB49C3E6BB2BA006:jp.auone.wallet"
       item: "1001568BB4A4E65F68C8B0F2E5C9EBC97FF719898F39E421DAF29A8DACEAAF1B:com.kddi.android.cmail"
     }
+  }
+  config {
+    key: "carrier_cross_sim_ims_available_bool"
+    bool_value: false
   }
   config {
     key: "carrier_default_2g_protection_enabled_bool"
@@ -547,6 +551,10 @@ configs {
     bool_value: true
   }
   config {
+    key: "support_clir_network_default_bool"
+    bool_value: false
+  }
+  config {
     key: "support_ims_conference_event_package_bool"
     bool_value: false
   }
@@ -561,5 +569,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1787742301
 }

@@ -1,5 +1,5 @@
 canonical_name: "three_dk"
-version: 80000000011
+version: 82000000011
 apns {
   apn {
     name: "3"
@@ -366,5 +366,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

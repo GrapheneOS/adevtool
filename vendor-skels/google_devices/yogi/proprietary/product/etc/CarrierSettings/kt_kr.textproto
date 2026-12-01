@@ -1,5 +1,5 @@
 canonical_name: "kt_kr"
-version: 80000000004
+version: 82000000004
 apns {
   apn {
     name: "KT IMS"

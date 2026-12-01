@@ -1,5 +1,5 @@
 canonical_name: "u264a_ca"
-version: 80000000009
+version: 82000000009
 apns {
   apn {
     name: "U+264A CA"
@@ -352,5 +352,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

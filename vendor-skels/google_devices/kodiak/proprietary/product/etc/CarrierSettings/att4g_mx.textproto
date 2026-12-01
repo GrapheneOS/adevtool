@@ -1,5 +1,5 @@
 canonical_name: "att4g_mx"
-version: 80000000007
+version: 82000000008
 apns {
   apn {
     name: "Internet"
@@ -30,6 +30,10 @@ apns {
 configs {
   config {
     key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_2g_protection_enabled_bool"
     bool_value: true
   }
   config {
@@ -261,5 +265,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

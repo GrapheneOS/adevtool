@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, լույսեր, էֆեկտներ, փայլ, ծանուցումներ, զանգեր, ազդանշաններ, կոնտակտների ընտրանի</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, լույսեր, էֆեկտներ, փայլ, օգնական</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, լույսեր, էֆեկտներ, փայլ, ծանուցումներ, զանգեր, ազդանշաններ</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, լույսեր, էֆեկտներ, փայլ</string>
+    <string name="light_animations_category_when_to_use">Հաղորդակցման կառավարում</string>
+    <string name="light_animations_description">Մնացեք կապի մեջ՝ առանց շեղվելու։ HiLight գործառույթը սարքի հետնամասը մեղմ գույնով լուսավորելու միջոցով տեղեկացնում է կարևոր գործողությունների մասին, երբ սարքը դրված է էկրանով դեպի ներքև։</string>
+    <string name="light_animations_favorite_calls_summary">Նուրբ լուսային էֆեկտներ, երբ ձեր նախընտրած կոնտակտները զանգեն ձեզ</string>
+    <string name="light_animations_favorite_calls_title">Զանգեր նախընտրած կոնտակտներից</string>
+    <string name="light_animations_feedback_summary">Ձայնային կառավարմամբ փոխազդեցություններ վիզուալ արձագանքի միջոցով</string>
+    <string name="light_animations_feedback_title">Զրույց Gemini-ի հետ</string>
+    <string name="light_animations_footer_note">Զգուշությամբ օգտագործեք HiLight-ը, եթե լուսազգայուն եք։ Եթե թարթող ծանուցումները միացված են, դուք չեք տեսնի HiLight-ը մուտքային զանգերի համար։</string>
+    <string name="light_animations_illustration_content_description">HiLight-ի նախադիտման շարժանկար</string>
+    <string name="light_animations_summary">Մեղմ գույնով լուսավորման շնորհիվ միշտ տեղեկացված եղեք, երբ սարքը դրված է էկրանով դեպի ներքև</string>
+    <string name="light_animations_switch_title">Օգտագործել HiLight-ը</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

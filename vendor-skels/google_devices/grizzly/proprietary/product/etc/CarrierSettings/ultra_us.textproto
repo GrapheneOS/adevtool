@@ -1,5 +1,5 @@
 canonical_name: "ultra_us"
-version: 80000000019
+version: 82000000020
 apns {
   apn {
     name: "ultra"
@@ -569,6 +569,10 @@ configs {
     bool_value: false
   }
   config {
+    key: "iwlan.derive_nai_from_imsi_bool"
+    bool_value: true
+  }
+  config {
     key: "iwlan.diffie_hellman_groups_int_array"
     int_array {
       item: 14
@@ -837,6 +841,22 @@ configs {
     bool_value: true
   }
   config {
+    key: "satellite_carrier_website_contain_supported_apps_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_supported_disaster_plmn_string_array"
+    text_array {
+      item: "310210"
+    }
+  }
+  config {
+    key: "satellite_supported_emergency_plmn_string_array"
+    text_array {
+      item: "312190"
+    }
+  }
+  config {
     key: "show_data_connected_roaming_notification"
     bool_value: true
   }
@@ -893,5 +913,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1782846113
+  seconds: 1789413112
 }

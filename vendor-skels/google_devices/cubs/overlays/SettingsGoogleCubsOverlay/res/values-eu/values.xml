@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, barra argiduna, argi-barra, argiak, efektuak, distira, jakinarazpenak, deiak, alertak, gogoko kontaktuak</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, barra argiduna, argi-barra, Gemini, argiak, efektuak, distira, laguntzailea</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, barra argiduna, argi-barra, Gemini, argiak, efektuak, distira, jakinarazpenak, deiak, alertak</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, barra argiduna, argi-barra, argiak, efektuak, distira</string>
+    <string name="light_animations_category_when_to_use">Kudeatu esperientziak</string>
+    <string name="light_animations_description">Egon unean kontzentratuta jakinarazpen garrantzitsuak galdu gabe. Gailua ahuspez dagoenean jarduera garrantzitsuen berri emateko, argi eta kolore sotilak erabiltzen ditu HiLight-ek gailuaren atzealdean.</string>
+    <string name="light_animations_favorite_calls_summary">Gogoko kontaktuek deitzean argi sotilak pizten dira</string>
+    <string name="light_animations_favorite_calls_title">Gogokoen deiak</string>
+    <string name="light_animations_feedback_summary">Esku libreko interakzioak ikusizko seinaleen bidez</string>
+    <string name="light_animations_feedback_title">Gemini-rekin hitz egitea</string>
+    <string name="light_animations_footer_note">Argiarekiko sentibera bazara, erabili kontuz HiLight. Argi-jakinarazpenak aktibatuta badauzkazu, ez duzu ikusiko HiLight sarrerako deietan.</string>
+    <string name="light_animations_illustration_content_description">HiLight-en aurrebistaren animazioa</string>
+    <string name="light_animations_summary">Erabili argi eta kolore sotilak gailua ahuspez dagoenean informazioa jasotzeko</string>
+    <string name="light_animations_switch_title">Erabili HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

@@ -1,0 +1,8 @@
+export AVB_ALGORITHM='SHA256_RSA4096'
+export BOOTLOADER='tangorpro-17.0-16466937'
+export DISABLE_DPM='true'
+export DISABLE_FIPS='true'
+export DISABLE_UART='true'
+export FASTBOOT_MAX_DOWNLOAD_SIZE='0xf900000'
+export GSCFIRMWARESRC='dauntless'
+export STOCK_APEXES='com.google.android.widevine-15719561.apex com.google.pixel.camera.hal.apex com.google.pixel.wifi.ext.apex'

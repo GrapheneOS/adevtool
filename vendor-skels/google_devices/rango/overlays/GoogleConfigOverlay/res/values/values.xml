@@ -31,6 +31,7 @@
     <string name="biometric_or_screen_lock_app_setting_name">Use face, fingerprint, or screen lock</string>
     <string name="biometric_or_screen_lock_dialog_default_subtitle">Use your face, fingerprint, or screen lock to continue</string>
     <string name="config_defaultAccessibilityNotificationSound" translatable="false">Effect_Tick.ogg</string>
+    <string name="config_registeredAppStoreHelpUrl" translatable="false">https://support.google.com/android?p=registered_app_stores</string>
     <string name="face_recalibrate_notification_content">Face unlock may not work until you re-enroll</string>
     <string name="face_recalibrate_notification_name">Face unlock</string>
     <string name="face_recalibrate_notification_title">Please re-enroll your face</string>

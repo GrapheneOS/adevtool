@@ -1,5 +1,5 @@
 canonical_name: "play_pl"
-version: 80000000008
+version: 82000000008
 apns {
   apn {
     name: "Play Internet"
@@ -209,14 +209,6 @@ configs {
     bool_value: true
   }
   config {
-    key: "imsvoice.ringback_timer_millis_int"
-    int_value: 20000
-  }
-  config {
-    key: "imsvoice.ringing_timer_millis_int"
-    int_value: 20000
-  }
-  config {
     key: "imsvoice.session_refresh_method_int"
     int_value: 0
   }
@@ -332,5 +324,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

@@ -1,5 +1,5 @@
 canonical_name: "telenor_no"
-version: 80000000007
+version: 82000000007
 apns {
   apn {
     name: "Telenor Smart"
@@ -280,5 +280,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

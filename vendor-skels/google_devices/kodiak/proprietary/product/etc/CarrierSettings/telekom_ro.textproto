@@ -1,5 +1,5 @@
 canonical_name: "telekom_ro"
-version: 80000000006
+version: 82000000006
 apns {
   apn {
     name: "Internet"
@@ -291,5 +291,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

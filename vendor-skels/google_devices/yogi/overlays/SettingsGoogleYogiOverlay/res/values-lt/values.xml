@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">„HiLight“, „Hi Light“, „Glowbar“, šviesos juosta, apšvietimas, efektai, švytėjimas, pranešimai, skambučiai, įspėjimai, mėgstamiausi kontaktai</string>
+    <string name="keywords_light_animations_feedback">„HiLight“, „Hi Light“, „Glowbar“, šviesos juosta, „Gemini“, apšvietimas, efektai, švytėjimas, pagelbiklis</string>
+    <string name="keywords_light_animations_settings">„HiLight“, „Hi Light“, „Glowbar“, šviesos juosta, „Gemini“, apšvietimas, efektai, švytėjimas, pranešimai, skambučiai, įspėjimai</string>
+    <string name="keywords_light_animations_toggle">„HiLight“, „Hi Light“, „Glowbar“, šviesos juosta, apšvietimas, efektai, švytėjimas</string>
+    <string name="light_animations_category_when_to_use">Funkcijų tvarkymas</string>
+    <string name="light_animations_description">Būkite čia ir dabar, bet nepraraskite ryšio. „HiLight“ apšviečia galinę įrenginio dalį subtilia šviesa ir spalva, kad informuotų apie svarbią veiklą, kai įrenginys padėtas ekranu žemyn.</string>
+    <string name="light_animations_favorite_calls_summary">Subtilus apšvietimas, kai jums skambina mėgstamiausi kontaktai</string>
+    <string name="light_animations_favorite_calls_title">Skambučiai iš mėgstamiausių</string>
+    <string name="light_animations_feedback_summary">Sąveikos laisvų rankų režimu naudojant vaizdinį grįžtamąjį ryšį</string>
+    <string name="light_animations_feedback_title">Kalbėjimas su „Gemini“</string>
+    <string name="light_animations_footer_note">Naudokite „HiLight“ apdairiai, jei esate jautrūs šviesai. Jei įjungti mirksėjimo pranešimai, nematysite „HiLight“, kai jums kas nors skambins.</string>
+    <string name="light_animations_illustration_content_description">„HiLight“ peržiūros animacija</string>
+    <string name="light_animations_summary">Naudokite subtilų apšvietimą ir spalvą, kad būtumėte informuoti, kai įrenginys padėtas ekranu žemyn</string>
+    <string name="light_animations_switch_title">Naudoti „HiLight“</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

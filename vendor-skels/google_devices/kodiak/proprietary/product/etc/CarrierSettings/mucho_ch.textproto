@@ -1,8 +1,8 @@
 canonical_name: "mucho_ch"
-version: 80000000004
+version: 82000000005
 apns {
   apn {
-    name: "Mucho"
+    name: "INTERNET"
     value: "internet"
     type: DEFAULT
     type: SUPL
@@ -29,5 +29,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1765981897
+  seconds: 1784113544
 }

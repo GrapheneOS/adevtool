@@ -159,6 +159,7 @@ ro.vendor.primarydisplay.preferred_mode=2152x2076x120@flag
 ro.vendor.primarydisplay.xrr.blocking_zone.min_refresh_rate_by_nits=5:120
 ro.vendor.primarydisplay.xrr.feat_present_timeout_enabled=true
 ro.vendor.primarydisplay.xrr.version=2.1
+ro.vendor.primarydisplay.xrr.vrr.expected_present.headsup_ns=30000000
 ro.vendor.primarydisplay.xrr.vrr.expected_present.timeout_ns=500000000
 ro.vendor.ril.use_radio_hal=2.2
 ro.vendor.secondarydisplay.google-rgeb.temperature_path=/dev/thermal/tz-by-name/outer_disp_therm/temp

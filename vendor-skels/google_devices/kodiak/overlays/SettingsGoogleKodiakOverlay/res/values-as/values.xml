@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">হাইলাইট,হাই লাইট, গ্ল’বাৰ, গ্ল’ বাৰ, লাইট বাৰ, লাইটবাৰ, লাইট, ইফেক্ট, গ্ল’, জাননী, কল, সতৰ্কবাৰ্তা, প্ৰিয় সম্পৰ্কসমূহ</string>
+    <string name="keywords_light_animations_feedback">হাইলাইট,হাই লাইট, গ্ল’বাৰ, গ্ল’ বাৰ, লাইট বাৰ, লাইটবাৰ, Gemini, লাইট, ইফেক্ট, গ্ল’, সহায়ক</string>
+    <string name="keywords_light_animations_settings">হাইলাইট, হাই লাইট, গ্ল’বাৰ, গ্ল’ বাৰ, লাইট বাৰ, লাইটবাৰ, Gemini, লাইট, ইফেক্ট, গ্ল’, জাননী, কল, সতৰ্কবাৰ্তা</string>
+    <string name="keywords_light_animations_toggle">হাইলাইট,হাই লাইট, গ্ল’বাৰ, গ্ল’ বাৰ, লাইট বাৰ, লাইটবাৰ, লাইট, ইফেক্ট, গ্ল’</string>
+    <string name="light_animations_category_when_to_use">অভিজ্ঞতা পৰিচালনা কৰক</string>
+    <string name="light_animations_description">গুৰুত্বপূৰ্ণ একো তথ্য মিছ নকৰাকৈ বৰ্তমান কি হৈ আছে তাত মনোনিৱেশ কৰক। আপোনাৰ ডিভাইচটো তলমুৱা হৈ থাকিলে আপোনাক গুৰুত্বপূৰ্ণ কাৰ্যকলাপৰ বিষয়ে অৱগত কৰিবলৈ হাইলাইটে আপোনাৰ ডিভাইচটোৰ পিছফালে সূক্ষ্ম পোহৰ আৰু ৰং ব্যৱহাৰ কৰে</string>
+    <string name="light_animations_favorite_calls_summary">আপোনাৰ প্ৰিয় সম্পৰ্কসমূহে আপোনাক কল কৰিলে মৃদু পোহৰ জ্বলি উঠে</string>
+    <string name="light_animations_favorite_calls_title">প্ৰিয়সমূহৰ পৰা অহা কল</string>
+    <string name="light_animations_feedback_summary">ভিজুৱেল ফীডবেক ব্যৱহাৰ কৰি হেণ্ডছ্‌-ফ্ৰী ভাব-বিনিময়</string>
+    <string name="light_animations_feedback_title">Geminiৰ সৈতে কথা পতা</string>
+    <string name="light_animations_footer_note">আপুনি যদি পোহৰৰ প্ৰতি সংবেদনশীল, তেন্তে গ্ল’বাৰ ব্যৱহাৰ কৰোঁতে সাৱধান হওক। যদি আপোনাৰ ফ্লেশ্ব জাননী অন কৰা আছে, তেন্তে আপুনি অন্তৰ্গামী কলৰ বাবে হাইলাইট দেখা নাপাব।</string>
+    <string name="light_animations_illustration_content_description">হাইলাইটৰ পূৰ্বদৰ্শনৰ এনিমেশ্বন</string>
+    <string name="light_animations_summary">আপোনাৰ ডিভাইচটো তলমুৱা হৈ থাকিলে অৱগত হৈ থাকিবলৈ সূক্ষ্ম পোহৰ আৰু ৰং ব্যৱহাৰ কৰক</string>
+    <string name="light_animations_switch_title">হাইলাইট ব্যৱহাৰ কৰক</string>
+    <string name="light_animations_title">হাইলাইট</string>
+</resources>

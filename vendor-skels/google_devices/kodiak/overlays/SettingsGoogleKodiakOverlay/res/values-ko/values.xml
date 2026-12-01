@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, 글로우바, 글로우 바, 라이트 바, 라이트바, 조명, 효과, 글로우, 알림, 통화, 알림, 즐겨 찾는 연락처</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, 글로우바, 글로우 바, 라이트 바, 라이트바, Gemini, 조명, 효과, 글로우, 어시스턴트</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, 글로우바, 글로우 바, 라이트 바, 라이트바, Gemini, 조명, 효과, 글로우, 알림, 통화, 경고</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, 글로우바, 글로우 바, 라이트 바, 라이트바, 조명, 효과, 글로우</string>
+    <string name="light_animations_category_when_to_use">환경 관리</string>
+    <string name="light_animations_description">연락은 놓치지 말고 현재에 집중하세요. HiLight는 기기가 뒤집어져 있을 때도 기기 후면의 은은한 조명과 색상을 통해 중요한 활동을 알려 줍니다.</string>
+    <string name="light_animations_favorite_calls_summary">즐겨 찾는 연락처에서 전화가 걸려 오면 은은한 조명이 켜집니다.</string>
+    <string name="light_animations_favorite_calls_title">즐겨 찾는 연락처에서 걸려 온 전화</string>
+    <string name="light_animations_feedback_summary">시각적 피드백을 사용한 핸즈프리 상호작용</string>
+    <string name="light_animations_feedback_title">Gemini와 대화</string>
+    <string name="light_animations_footer_note">빛에 민감한 경우 HiLight를 주의해서 사용하세요. 플래시 알림이 사용 설정되어 있으면 걸려 오는 전화에 대해 HiLight가 표시되지 않습니다.</string>
+    <string name="light_animations_illustration_content_description">HiLight 미리보기 애니메이션</string>
+    <string name="light_animations_summary">기기가 뒤집어져 있을 때도 은은한 조명과 색상을 통해 정보를 확인하세요.</string>
+    <string name="light_animations_switch_title">HiLight 사용</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

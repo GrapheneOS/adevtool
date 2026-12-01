@@ -1,5 +1,5 @@
 canonical_name: "fi_tmo_us"
-version: 80000000015
+version: 82000000018
 apns {
 }
 configs {
@@ -14,7 +14,7 @@ configs {
   }
   config {
     key: "additional_settings_call_waiting_visibility_bool"
-    bool_value: false
+    bool_value: true
   }
   config {
     key: "additional_settings_caller_id_visibility_bool"
@@ -596,8 +596,8 @@ configs {
     int_value: 34
   }
   config {
-    key: "inflate_signal_strength_bool"
-    bool_value: false
+    key: "iwlan.derive_nai_from_imsi_bool"
+    bool_value: true
   }
   config {
     key: "iwlan.diffie_hellman_groups_int_array"
@@ -852,6 +852,22 @@ configs {
     bool_value: false
   }
   config {
+    key: "satellite_carrier_website_contain_supported_apps_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_supported_disaster_plmn_string_array"
+    text_array {
+      item: "310210"
+    }
+  }
+  config {
+    key: "satellite_supported_emergency_plmn_string_array"
+    text_array {
+      item: "312190"
+    }
+  }
+  config {
     key: "show_4g_for_lte_data_icon_bool"
     bool_value: false
   }
@@ -897,5 +913,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1782846113
+  seconds: 1789413112
 }

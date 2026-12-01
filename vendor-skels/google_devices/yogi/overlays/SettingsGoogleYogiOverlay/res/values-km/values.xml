@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ពន្លឺ, បែបផែន, ភ្លឺ, ការជូនដំណឹង, ការហៅទូរសព្ទ, ដំណឹង, ទំនាក់ទំនងសំណព្វ</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ពន្លឺ, បែបផែន, ភ្លឺ, ជំនួយ​ការ</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ពន្លឺ, បែបផែន, ភ្លឺ, ការជូនដំណឹង, ការហៅទូរសព្ទ, ដំណឹង</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ពន្លឺ, បែបផែន, ភ្លឺ</string>
+    <string name="light_animations_category_when_to_use">គ្រប់គ្រងបទពិសោធ</string>
+    <string name="light_animations_description">បន្តរីករាយជាមួយពេលវេលាដោយមិនខកខានដំណឹងសំខាន់ៗ។ HiLight ប្រើពន្លឺ និងពណ៌ស្រទន់នៅផ្នែកខាងក្រោយនៃឧបករណ៍របស់អ្នក ដើម្បីប្រាប់អ្នកអំពីសកម្មភាពសំខាន់ នៅពេលវាដាក់ផ្កាប់។</string>
+    <string name="light_animations_favorite_calls_summary">ពន្លឺស្រទន់ នៅពេលទំនាក់ទំនងដែលអ្នកពេញចិត្តហៅទូរសព្ទទៅអ្នក</string>
+    <string name="light_animations_favorite_calls_title">ការហៅទូរសព្ទ​ពីសំណព្វ</string>
+    <string name="light_animations_feedback_summary">អន្តរកម្មដែលមិន​ប្រើ​ដៃដោយប្រើព័ត៌មានឆ្លើយតបជារូបភាព</string>
+    <string name="light_animations_feedback_title">ការនិយាយជាមួយ Gemini</string>
+    <string name="light_animations_footer_note">ប្រើ HiLight ដោយប្រុងប្រយ័ត្ន ប្រសិនបើអ្នកងាយភ្ញោចនឹងពន្លឺ។ ប្រសិនបើអ្នកបានបើកការជូនដំណឹងបាញ់ពន្លឺ អ្នកនឹងមិនឃើញ HiLight សម្រាប់ការហៅចូលទេ។</string>
+    <string name="light_animations_illustration_content_description">រូបមានចលនាសម្រាប់មើល HiLight សាកល្បង</string>
+    <string name="light_animations_summary">ប្រើពន្លឺ និងពណ៌ស្រទន់ ដើម្បីបន្តទទួលបានព័ត៌មានថ្មីៗ នៅពេលឧបករណ៍របស់អ្នកផ្កាប់</string>
+    <string name="light_animations_switch_title">ប្រើ HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

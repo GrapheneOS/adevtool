@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, świecący pasek, pasek świetlny, światła, efekty, świecenie powiadomienia, połączenia, alerty, ulubione kontakty</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, świecący pasek, pasek świetlny, Gemini, światła, efekty, świecenie, asystent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, świecący pasek, pasek świetlny, Gemini, światła, efekty, świecenie, powiadomienia, połączenia, alerty</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, świecący pasek, pasek świetlny, światła, efekty, świecenie</string>
+    <string name="light_animations_category_when_to_use">Zarządzaj funkcjami</string>
+    <string name="light_animations_description">Ciesz się chwilą, nie tracąc kontaktu. HiLight używa subtelnego światła i koloru, aby informować o ważnych działaniach, gdy urządzenie jest odwrócone ekranem do dołu.</string>
+    <string name="light_animations_favorite_calls_summary">Subtelne światło, gdy dzwonią ulubione kontakty</string>
+    <string name="light_animations_favorite_calls_title">Połączenia od ulubionych</string>
+    <string name="light_animations_feedback_summary">Interakcje bez użycia rąk z wykorzystaniem informacji wizualnych</string>
+    <string name="light_animations_feedback_title">Rozmowa z Gemini</string>
+    <string name="light_animations_footer_note">Jeśli masz nadwrażliwość na światło, używaj funkcji HiLight z rozwagą. Jeśli powiadomienia świetlne są włączone, efekt HiLight dla połączeń przychodzących nie będzie widoczny.</string>
+    <string name="light_animations_illustration_content_description">Animacja podglądu efektu HiLight</string>
+    <string name="light_animations_summary">Używaj subtelnego światła i koloru, aby być na bieżąco, gdy urządzenie jest odwrócone ekranem do dołu</string>
+    <string name="light_animations_switch_title">Użyj funkcji HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

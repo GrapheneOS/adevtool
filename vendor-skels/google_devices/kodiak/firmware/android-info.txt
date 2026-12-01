@@ -1,5 +1,5 @@
 require board=kodiak
 
-require version-bootloader=spacecraft-17.4-15938155
-require version-baseband=a900a-MP_260716-260716-M-15880348
+require version-bootloader=spacecraft-17.4-16729013
+require version-baseband=a900a-QPR_261007-261007-M-16537144
 require partition-exists=vendor_kernel_boot

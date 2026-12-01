@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, svetelný pruh, svetelný prúžok, svetlá, efekty, žiara, upozornenia, hovory, upozornenia, obľúbené kontakty</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, svetelný pruh, svetelný prúžok, Gemini, svetlá, efekty, žiara, asistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, svetelný pruh, svetelný prúžok, Gemini, svetlá, efekty, žiara, upozornenia, hovory</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, svetelný pruh, svetelný prúžok, svetlá, efekty, žiara</string>
+    <string name="light_animations_category_when_to_use">Správa prostredí</string>
+    <string name="light_animations_description">Užívajte si, čo práve robíte, a nič pritom nezmeškajte. HiLight vás informuje jemným svetlom a farbou na zadnej strane zariadenia o dôležitej aktivite, keď je zariadenie otočené obrazovkou nadol.</string>
+    <string name="light_animations_favorite_calls_summary">Jemné svetlá, keď vám zavolajú obľúbené kontakty</string>
+    <string name="light_animations_favorite_calls_title">Hovory od obľúbených kontaktov</string>
+    <string name="light_animations_feedback_summary">Interakcie handsfree pomocou vizuálnej spätnej väzby</string>
+    <string name="light_animations_feedback_title">Komunikácia s Gemini</string>
+    <string name="light_animations_footer_note">Ak trpíte citlivosťou na svetlo, používajte funkciu HiLight opatrne. Ak máte zapnuté svetelné upozornenia, upozornenie HiLight na prichádzajúce hovory sa vám nebude zobrazovať.</string>
+    <string name="light_animations_illustration_content_description">Animácia ukážky funkcie HiLight</string>
+    <string name="light_animations_summary">Jemné svetlo a farba vám pomôžu zachovať si prehľad, keď máte zariadenie otočené obrazovkou nadol</string>
+    <string name="light_animations_switch_title">Používať HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

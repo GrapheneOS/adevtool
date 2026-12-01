@@ -1,10 +1,12 @@
 canonical_name: "masmovil_es"
-version: 80000000007
+version: 82000000009
 apns {
   apn {
     name: "Internet"
     value: "internet"
     type: DEFAULT
+    type: IA
+    type: SUPL
   }
   apn {
     name: "IMS"
@@ -158,6 +160,7 @@ configs {
       item: "21401"
       item: "21402"
       item: "21403"
+      item: "21404"
       item: "21405"
       item: "21406"
       item: "21407"
@@ -212,5 +215,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1772035441
+  seconds: 1787137500
 }

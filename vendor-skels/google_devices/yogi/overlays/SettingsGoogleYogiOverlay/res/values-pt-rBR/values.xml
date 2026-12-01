@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, luzes, efeitos, brilho, notificações, ligações, alertas, contatos favoritos</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, luzes, efeitos, brilho, assistente</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, luzes, efeitos, brilho, notificações, ligações, alertas</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, luzes, efeitos, brilho</string>
+    <string name="light_animations_category_when_to_use">Gerenciar experiências</string>
+    <string name="light_animations_description">Aproveite cada momento sem perder informações importantes. O HiLight usa luz e cores sutis na parte de trás do dispositivo para informar sobre atividades importantes quando ele está com a tela virada para baixo.</string>
+    <string name="light_animations_favorite_calls_summary">Luzes sutis quando seus contatos favoritos ligarem</string>
+    <string name="light_animations_favorite_calls_title">Ligações de favoritos</string>
+    <string name="light_animations_feedback_summary">Interações sem usar as mãos com feedback visual</string>
+    <string name="light_animations_feedback_title">Conversas com o Gemini</string>
+    <string name="light_animations_footer_note">Use o HiLight com cuidado se você tiver sensibilidade à luz. Se as notificações com flash estiverem ativadas, você não vai ver o HiLight para ligações recebidas.</string>
+    <string name="light_animations_illustration_content_description">Animação de prévia do HiLight</string>
+    <string name="light_animations_summary">Use luz e cor sutis para ficar por dentro do que acontece quando o dispositivo estiver com a tela virada para baixo</string>
+    <string name="light_animations_switch_title">Usar o HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

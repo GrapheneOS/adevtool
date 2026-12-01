@@ -6,7 +6,7 @@
     <device name="dhdpcie_host_wake">
         <subsystem>Wifi</subsystem>
     </device>
-    <device name="cp2ap_wakeup">
+    <device name="modem_pewake">
         <subsystem>Cellular_data</subsystem>
     </device>
 </irq-device-map>

@@ -1,6 +1,6 @@
 <!--
     Input:
-        vendor/google/haptics/hal/cs40l26/android.hardware.vibrator-service.cs40l26-rust.xml
+        vendor/google/haptics/hal/cs40l26/v1/android.hardware.vibrator-service.cs40l26-rust.xml
 -->
 <manifest version="9.0" type="device">
     <hal format="aidl">
@@ -8,5 +8,9 @@
         <version>4</version>
         <fqname>IVibrator/default</fqname>
         <fqname>IVibratorManager/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>com.google.android.vibrator</name>
+        <fqname>IPixelAudioHapticController/default</fqname>
     </hal>
 </manifest>

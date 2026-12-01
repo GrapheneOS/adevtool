@@ -1,5 +1,5 @@
 canonical_name: "kddi5gsa_jp"
-version: 80000000017
+version: 82000000017
 apns {
   apn {
     name: "5G NET"
@@ -659,5 +659,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

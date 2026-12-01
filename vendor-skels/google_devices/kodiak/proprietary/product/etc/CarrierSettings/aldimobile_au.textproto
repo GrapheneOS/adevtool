@@ -1,5 +1,5 @@
 canonical_name: "aldimobile_au"
-version: 80000000002
+version: 82000000001
 apns {
   apn {
     name: "Mobile Data"
@@ -151,5 +151,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

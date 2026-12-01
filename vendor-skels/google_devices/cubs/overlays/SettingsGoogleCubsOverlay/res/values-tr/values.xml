@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, ışıklar, efektler, ışıltı, bildirimler, aramalar, uyarılar, favori kişiler</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, Gemini, ışıklar, efektler, ışıltı, asistan</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, Gemini, ışıklar, efektler, ışıltı, bildirimler, aramalar, uyarılar</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Işık Şeridi, Işıklı şerit, Işık çubuğu, Işıklı çubuk, ışıklar, efektler, ışıltı</string>
+    <string name="light_animations_category_when_to_use">Deneyimleri yönet</string>
+    <string name="light_animations_description">İletişimi koparmadan anın tadını çıkarın. HiLight cihazınız yüzüstü dururken önemli etkinliklerden haberdar olmanız için cihazınızın arkasında hafif ışık ve renkler kullanır.</string>
+    <string name="light_animations_favorite_calls_summary">Favori kişileriniz sizi aradığında hafif ışıklar</string>
+    <string name="light_animations_favorite_calls_title">Favori kişilerden çağrılar</string>
+    <string name="light_animations_feedback_summary">Görsel geri bildirim kullanarak temassız etkileşimler</string>
+    <string name="light_animations_feedback_title">Gemini ile sohbet</string>
+    <string name="light_animations_footer_note">"Işığa karşı hassasiyetiniz varsa HiLight'ı dikkatli kullanın. Işıklı Bildirim özelliğini etkinleştirdiyseniz gelen aramalar için HiLight gösterilmez."</string>
+    <string name="light_animations_illustration_content_description">HiLight önizleme animasyonu</string>
+    <string name="light_animations_summary">Cihazınız yüzüstü dururken bildirimlerden haberdar olmak için hafif ışık ve renklerden yararlanın</string>
+    <string name="light_animations_switch_title">"HiLight'ı kullan"</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

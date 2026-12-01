@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lys, effekter, glød, varsler, anrop, alarmer, favorittkontakter</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lys, effekter, glød, assistent</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lys, effekter, glød, varsler, anrop, varsler</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lys, effekter, glød</string>
+    <string name="light_animations_category_when_to_use">Administrer opplevelser</string>
+    <string name="light_animations_description">Grip øyeblikket uten å miste kontakten. HiLight informerer deg om viktig aktivitet når den ligger med forsiden ned, ved hjelp av diskret lys og farge på baksiden av enheten.</string>
+    <string name="light_animations_favorite_calls_summary">Svakt lys når favorittkontakter ringer deg</string>
+    <string name="light_animations_favorite_calls_title">Anrop fra favoritter</string>
+    <string name="light_animations_feedback_summary">Håndfri samhandling med visuell tilbakemelding</string>
+    <string name="light_animations_feedback_title">Samtaler med Gemini</string>
+    <string name="light_animations_footer_note">Hvis du er lysfølsom, bør du være forsiktig med å bruke HiLight. Hvis du har slått på blitsvarsler, brukes ikke HiLight for innkommende anrop.</string>
+    <string name="light_animations_illustration_content_description">Forhåndsvisningsanimasjon av HiLight</string>
+    <string name="light_animations_summary">Bruk svakt lys og farge for å holde deg oppdatert når enheten ligger med forsiden ned</string>
+    <string name="light_animations_switch_title">Bruk HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

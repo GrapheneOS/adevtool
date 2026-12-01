@@ -13,6 +13,7 @@ GooglePermissionControllerSafetyCenterOverlay
 ManagedProvisioningPixelOverlay
 NetworkStackOverlay
 NfcOverlayStallionGsi
+PersonalContextConfigOverlay
 PixelBatteryHealthOverlay
 PixelBatteryLotXOverlay
 PixelConfigOverlay2018

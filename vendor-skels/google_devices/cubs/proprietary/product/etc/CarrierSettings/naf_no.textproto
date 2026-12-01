@@ -1,5 +1,5 @@
 canonical_name: "naf_no"
-version: 80000000002
+version: 82000000002
 apns {
   apn {
     name: "mki-slice.phonero.no"

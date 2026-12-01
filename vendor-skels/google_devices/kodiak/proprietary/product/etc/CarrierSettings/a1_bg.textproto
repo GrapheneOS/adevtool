@@ -1,5 +1,5 @@
 canonical_name: "a1_bg"
-version: 80000000004
+version: 82000000004
 apns {
   apn {
     name: "Mtel Internet"
@@ -112,5 +112,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, đèn, hiệu ứng, phát sáng, thông báo, cuộc gọi, cảnh báo, người liên hệ yêu thích</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, đèn, hiệu ứng, phát sáng, trợ lý</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, đèn, hiệu ứng, phát sáng, thông báo, cuộc gọi, cảnh báo</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, đèn, hiệu ứng, phát sáng</string>
+    <string name="light_animations_category_when_to_use">Quản lý trải nghiệm</string>
+    <string name="light_animations_description">Giữ trọn khoảnh khắc mà không bỏ lỡ thông tin nào. HiLight sử dụng ánh sáng và màu dịu nhẹ ở mặt sau thiết bị khi bạn úp thiết bị xuống nhằm thông báo cho bạn khi có hoạt động quan trọng.</string>
+    <string name="light_animations_favorite_calls_summary">Ánh sáng dịu khi có người liên hệ yêu thích gọi cho bạn</string>
+    <string name="light_animations_favorite_calls_title">Cuộc gọi từ người liên hệ yêu thích</string>
+    <string name="light_animations_feedback_summary">Tương tác không dùng tay bằng phản hồi trực quan</string>
+    <string name="light_animations_feedback_title">Trò chuyện với Gemini</string>
+    <string name="light_animations_footer_note">Hãy thận trọng khi dùng HiLight nếu bạn nhạy cảm với ánh sáng. Nếu đã bật tính năng nháy sáng khi có thông báo, thì khi có cuộc gọi đến, tính năng HiLight sẽ không hoạt động.</string>
+    <string name="light_animations_illustration_content_description">Bản xem trước ở dạng ảnh động của tính năng HiLight</string>
+    <string name="light_animations_summary">Sử dụng ánh sáng và màu dịu nhẹ để bạn luôn nhận được thông báo khi úp thiết bị xuống</string>
+    <string name="light_animations_switch_title">Sử dụng HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

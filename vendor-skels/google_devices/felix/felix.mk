@@ -9,13 +9,7 @@ endif
 
 $(call inherit-product, vendor/adevtool/config/mk/google_devices/device/felix/device.mk)
 
-PRODUCT_SOONG_NAMESPACES += \
-    vendor/google_devices/felix/apk-parser-config \
-    vendor/google_devices/felix/gservices-flags \
-    vendor/google_devices/felix/overlays \
-    vendor/google_devices/felix/proprietary \
-    vendor/google_devices/felix/sysconfig \
-    vendor/google_devices/felix/vintf
+PRODUCT_SOONG_NAMESPACES += vendor/google_devices/felix
 
 PRODUCT_NAME := felix
 PRODUCT_DEVICE := felix
@@ -24,6 +18,8 @@ PRODUCT_BRAND := google
 PRODUCT_MANUFACTURER := Google
 
 $(call soong_config_set,bootanimation_zip,canvas_size,1080)
+
+$(call soong_config_set,framework_res,stable_ids,vendor/google_devices/felix/framework-res-stable-ids.txt)
 
 PRODUCT_SHIPPING_API_LEVEL := 33
 TARGET_BOOTLOADER_BOARD_NAME := felix
@@ -34,10 +30,6 @@ TARGET_RECOVERY_PIXEL_FORMAT := ABGR_8888
 TARGET_RECOVERY_UI_MARGIN_HEIGHT := 165
 TARGET_RECOVERY_FSTAB := vendor/google_devices/felix/proprietary/recovery/system/etc/recovery.fstab
 TARGET_RECOVERY_WIPE := vendor/google_devices/felix/proprietary/recovery/system/etc/recovery.wipe
-
-# system vintf_fragments
-PRODUCT_PACKAGES += \
-    adevtool_vintf_fragment_system_omapi.xml
 
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     vendor/google_devices/felix/vintf/system_ext/aocx_framework_compatibility_matrix_system_ext \
@@ -61,7 +53,6 @@ DEVICE_MANIFEST_FILE += vendor/google_devices/felix/vintf/vendor/manifest.xml
 PRODUCT_PACKAGES += \
     adevtool_vintf_fragment_vendor_android.hardware.authsecret-service.citadel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.contexthub-service.generic.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.drm-service.clearkey.xml \
     adevtool_vintf_fragment_vendor_android.hardware.dumpstate.3-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.gnss@2.1-service-brcm.xml \
     adevtool_vintf_fragment_vendor_android.hardware.health-service.gs201.xml \
@@ -72,15 +63,11 @@ PRODUCT_PACKAGES += \
     adevtool_vintf_fragment_vendor_android.hardware.security.keymint-service-v3.citadel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.security.secretkeeper.trusty.xml \
     adevtool_vintf_fragment_vendor_android.hardware.security.sharesecret-service.citadel.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.sensors-multihal.xml \
     adevtool_vintf_fragment_vendor_android.hardware.thermal-service.pixel.xml \
     adevtool_vintf_fragment_vendor_android.hardware.usb-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.usb.gadget-service.xml \
     adevtool_vintf_fragment_vendor_android.hardware.vibrator-service.cs40l26-private.xml \
     adevtool_vintf_fragment_vendor_android.hardware.weaver-service.citadel.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.wifi.hostapd.xml \
-    adevtool_vintf_fragment_vendor_android.hardware.wifi.supplicant.xml \
-    adevtool_vintf_fragment_vendor_bluetooth_audio.xml \
     adevtool_vintf_fragment_vendor_dmd.xml \
     adevtool_vintf_fragment_vendor_fingerprint-fpc42.xml \
     adevtool_vintf_fragment_vendor_flood_control.xml \
@@ -92,7 +79,6 @@ PRODUCT_PACKAGES += \
     adevtool_vintf_fragment_vendor_manifest_input.processor-service.xml \
     adevtool_vintf_fragment_vendor_manifest_radioext.xml \
     adevtool_vintf_fragment_vendor_memtrack.xml \
-    adevtool_vintf_fragment_vendor_nfc-service-default.xml \
     adevtool_vintf_fragment_vendor_pixel-display-default.xml \
     adevtool_vintf_fragment_vendor_pixel-display-secondary.xml \
     adevtool_vintf_fragment_vendor_qorvo.uwb-service.xml \
@@ -146,16 +132,17 @@ PRODUCT_PACKAGES += \
     Rubik-MediumItalic.ttf \
     Rubik-Regular.ttf \
     SafetyRegulatoryInfo \
-    VirtualDeviceManager \
-    VirtualDeviceManager__nosdcard__auto_generated_characteristics_rro \
     ZillaSlab-Medium.ttf \
     ZillaSlab-MediumItalic.ttf \
     ZillaSlab-SemiBold.ttf \
     ZillaSlab-SemiBoldItalic.ttf \
-    android.frameworks.stats-V3-ndk.vendor \
-    com.android.extensions.computercontrol \
+    android.hardware.bluetooth.audio-impl \
+    android.hardware.drm-service.clearkey.xml_vintf \
+    android.hardware.nfc-service.st \
+    android.hardware.sensors-multihal.xml \
+    android.hardware.wifi.hostapd.xml \
+    android.hardware.wifi.supplicant.xml \
     com.android.hardware.biometrics.face.virtual \
-    computercontrol.extension.xml \
     fastbootd \
     ld-android.vendor_ramdisk \
     libbase.vendor_ramdisk \
@@ -172,6 +159,7 @@ PRODUCT_PACKAGES += \
     libtrusty.recovery \
     libz.vendor_ramdisk \
     linker.vendor_ramdisk \
+    nfc-service-default.xml \
     odm_file_contexts.recovery \
     odm_property_contexts.recovery \
     plat_file_contexts.recovery \
@@ -284,10 +272,6 @@ PRODUCT_PACKAGES += \
     ShannonIms \
     ShannonRcs \
     UwbVendorService \
-    android.hardware.audio.common-V6-ndk \
-    android.hardware.audio.core-V5-ndk \
-    android.hardware.audio.core.sounddose-V5-ndk \
-    android.hardware.audio.effect-V5-ndk \
     android.hardware.audio.service \
     android.hardware.authsecret-service.citadel \
     android.hardware.biometrics.fingerprint-service.fpc42 \
@@ -312,7 +296,6 @@ PRODUCT_PACKAGES += \
     android.hardware.input.processor-service \
     android.hardware.memtrack-service.pixel \
     android.hardware.neuralnetworks@service-darwinn-aidl \
-    android.hardware.nfc-service.st \
     android.hardware.oemlock-service.citadel \
     android.hardware.power-service.pixel-libperfmgr \
     android.hardware.power.stats-service.pixel \
@@ -328,8 +311,6 @@ PRODUCT_PACKAGES += \
     android.hardware.usb.gadget-service \
     android.hardware.vibrator-service.cs40l26-private \
     android.hardware.weaver-service.citadel \
-    android.media.audio.common.types-V6-ndk \
-    android.media.audio.eraser.types-V3-ndk \
     aocd \
     aocxd \
     backup_ota_log.sh \
@@ -394,7 +375,6 @@ PRODUCT_PACKAGES += \
     libhbmsvmanager_jni \
     libmediaadaptor \
     libpowerstatshaldataprovider \
-    libprotobuf-cpp-lite-6.33.5-absl20260526 \
     librecovery_ui_ext \
     misc_writer \
     modem_logging_control \
@@ -1114,19 +1094,9 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/system_ext/priv-app/EuiccSupportPixel/esim-full-v0-security.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel/esim-full-v0-security.img \
     vendor/google_devices/felix/proprietary/system_ext/priv-app/EuiccSupportPixel/esim-full-v0.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel/esim-full-v0.img \
     vendor/google_devices/felix/proprietary/system_ext/priv-app/EuiccSupportPixel/esim-full-v1.img:$(TARGET_COPY_OUT_SYSTEM_EXT)/priv-app/EuiccSupportPixel/esim-full-v1.img \
-    vendor/google_devices/felix/proprietary/system/usr/keylayout/Vendor_057e_Product_2006.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_057e_Product_2006.kl \
-    vendor/google_devices/felix/proprietary/system/usr/keylayout/Vendor_057e_Product_2007.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_057e_Product_2007.kl \
-    vendor/google_devices/felix/proprietary/system/usr/keylayout/Vendor_0f0d_Product_01b3.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_0f0d_Product_01b3.kl \
-    vendor/google_devices/felix/proprietary/system/usr/keylayout/Vendor_0f0d_Product_01b4.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_0f0d_Product_01b4.kl \
-    vendor/google_devices/felix/proprietary/system/usr/keylayout/Vendor_2dc8_Product_6006.kl:$(PRODUCT_OUT)/usr/keylayout/Vendor_2dc8_Product_6006.kl \
     vendor/google_devices/felix/proprietary/vendor_ramdisk/lib/firmware/brcm/BCM.hcd:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/lib/firmware/brcm/BCM.hcd \
     vendor/google_devices/felix/proprietary/vendor_ramdisk/lib/firmware/brcm/BTFW_D.hcd:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/lib/firmware/brcm/BTFW_D.hcd \
-    vendor/google_devices/felix/proprietary/vendor_ramdisk/system/bin/modprobe:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/system/bin/modprobe \
     vendor/google_devices/felix/proprietary/vendor_ramdisk/system/etc/fstab.gs201:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/first_stage_ramdisk/system/etc/fstab.gs201 \
-    vendor/google_devices/felix/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs \
-    vendor/google_devices/felix/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs \
-    vendor/google_devices/felix/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_configurations.json \
-    vendor/google_devices/felix/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_scenarios.json \
     vendor/google_devices/felix/proprietary/vendor/etc/aoc/BLUETOOTH.dat:$(TARGET_COPY_OUT_VENDOR)/etc/aoc/BLUETOOTH.dat \
     vendor/google_devices/felix/proprietary/vendor/etc/aoc/HANDSET.dat:$(TARGET_COPY_OUT_VENDOR)/etc/aoc/HANDSET.dat \
     vendor/google_devices/felix/proprietary/vendor/etc/aoc/HANDSFREE.dat:$(TARGET_COPY_OUT_VENDOR)/etc/aoc/HANDSFREE.dat \
@@ -1285,7 +1255,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/etc/init/libg3a_gaf.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/libg3a_gaf.rc \
     vendor/google_devices/felix/proprietary/vendor/etc/init/libg3a_ghawb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/libg3a_ghawb.rc \
     vendor/google_devices/felix/proprietary/vendor/etc/init/memtrack.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack.rc \
-    vendor/google_devices/felix/proprietary/vendor/etc/init/nfc-service-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nfc-service-default.rc \
     vendor/google_devices/felix/proprietary/vendor/etc/init/pixel-mm-gki.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-mm-gki.rc \
     vendor/google_devices/felix/proprietary/vendor/etc/init/pixel-thermal-symlinks.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixel-thermal-symlinks.rc \
     vendor/google_devices/felix/proprietary/vendor/etc/init/pixelstats-vendor.gs201.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/pixelstats-vendor.gs201.rc \
@@ -2881,10 +2850,9 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.frameworks.stats-V1-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V1-cpp.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.frameworks.stats-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.frameworks.stats-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V2-ndk.so \
+    vendor/google_devices/felix/proprietary/vendor/lib64/android.frameworks.stats-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.frameworks.stats-V3-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.audio.common-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-util.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.audio.common-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common-V5-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.audio.common@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@2.0.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.audio.common@5.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@5.0.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.audio.common@7.0-enums.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@7.0-enums.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.audio.common@7.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@7.0-util.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.audio.common@7.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.audio.common@7.0.so \
@@ -2900,10 +2868,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.biometrics.common-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.common-V3-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.bluetooth-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth-V1-ndk.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-impl.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.bluetooth.audio-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio-V6-ndk.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.0.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.bluetooth.audio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.audio@2.1.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.bluetooth.finder-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.finder-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.bluetooth.lmp_event-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.lmp_event-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.bluetooth.ranging-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.bluetooth.ranging-V2-ndk.so \
@@ -2911,8 +2875,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.boot-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.boot@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.0.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.boot@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.boot@1.1.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.common-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common-V2-ndk.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.common.fmq-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.common.fmq-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.contexthub-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.contexthub-V5-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.drm-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.drm-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.drm-V3-ndk.so \
@@ -2958,7 +2920,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.neuralnetworks@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.neuralnetworks@1.1.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.neuralnetworks@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.neuralnetworks@1.2.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.neuralnetworks@1.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.neuralnetworks@1.3.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.nfc-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.nfc-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.oemlock-impl.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.oemlock-impl.nos.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.oemlock-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.oemlock-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.power-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-V1-ndk.so \
@@ -2993,7 +2954,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.security.keymint-impl.nos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-impl.nos.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.security.keymint-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.security.keymint-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V3-ndk.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.security.keymint-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V6-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.security.timestamp-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.timestamp-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.sensors-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors-V2-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.sensors-V3-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.sensors-V3-ndk.so \
@@ -3022,10 +2982,8 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.wifi.hostapd-V4-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.hostapd-V4-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hardware.wifi.supplicant-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.supplicant-V6-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hidl.allocator@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.allocator@1.0.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.hidl.safe_union@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.safe_union@1.0.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hidl.token@1.0-utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.token@1.0-utils.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.hidl.token@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hidl.token@1.0.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/android.media.audio.common.types-V5-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.media.audio.common.types-V5-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.system.keystore2-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.keystore2-V1-ndk.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/android.trusty.stats.nw.setter-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.trusty.stats.nw.setter-cpp.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/aoc_aconfig_flags_c_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/aoc_aconfig_flags_c_lib.so \
@@ -3111,7 +3069,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/libbinder_trusty.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbinder_trusty.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libbionic_bindgen.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbionic_bindgen.dylib.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libbitflags.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbitflags.dylib.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/libbluetooth_audio_session_aidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session_aidl.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libbluetooth_audio_session.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbluetooth_audio_session.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libbo_av1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbo_av1.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libbytes.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libbytes.dylib.so \
@@ -3168,8 +3125,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/libExynosHWCService.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libExynosHWCService.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libexynosutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexynosutils.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libexynosv4l2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexynosv4l2.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/libflatbuffers-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libflatbuffers-cpp.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/libfmq.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfmq.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libfoldhash.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfoldhash.dylib.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libfvsam_prm_parser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfvsam_prm_parser.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libgc2_av1_dec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgc2_av1_dec.so \
@@ -3240,8 +3195,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/libpower.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libprocessgroup.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprocessgroup.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libprotobuf_support.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf_support.dylib.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/libprotobuf-cpp-full-6.33.5-absl20260526.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-full-6.33.5-absl20260526.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/libprotobuf-cpp-lite-6.33.5-absl20260526.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-lite-6.33.5-absl20260526.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libprotobuf.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf.dylib.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libqorvo_uwb_params_nfcc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqorvo_uwb_params_nfcc.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libril_gfeature.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libril_gfeature.so \
@@ -3286,7 +3239,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/libvendorgraphicbuffer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvendorgraphicbuffer.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libwlcproto_aidl-default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwlcproto_aidl-default.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libwpa_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwpa_client.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/libxml2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxml2.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/libziparchive.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libziparchive.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/modem_android_property_manager_impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/modem_android_property_manager_impl.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/modem_android_property_manager.so:$(TARGET_COPY_OUT_VENDOR)/lib64/modem_android_property_manager.so \
@@ -3294,7 +3246,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/vendor/lib64/modem_clock_manager.so:$(TARGET_COPY_OUT_VENDOR)/lib64/modem_clock_manager.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/modem_log_constants.so:$(TARGET_COPY_OUT_VENDOR)/lib64/modem_log_constants.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/modem_log_dumper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/modem_log_dumper.so \
-    vendor/google_devices/felix/proprietary/vendor/lib64/nfc_nci.st21nfc.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nfc_nci.st21nfc.default.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/nos_app_avb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nos_app_avb.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/nos_app_keymaster.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nos_app_keymaster.so \
     vendor/google_devices/felix/proprietary/vendor/lib64/nos_app_weaver.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nos_app_weaver.so \
@@ -3335,7 +3286,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/felix/proprietary/product/etc/appcompat/compat_framework_overrides.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/appcompat/compat_framework_overrides.xml \
     vendor/google_devices/felix/proprietary/vendor/etc/a2dp_audio_policy_configuration_7_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_audio_policy_configuration_7_0.xml \
     vendor/google_devices/felix/proprietary/vendor/etc/a2dp_in_audio_policy_configuration_7_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_in_audio_policy_configuration_7_0.xml \
-    vendor/google_devices/felix/proprietary/vendor/etc/aidl/hfp/hfp_default_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/hfp/hfp_default_codec_capabilities.xml \
     vendor/google_devices/felix/proprietary/vendor/etc/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
     vendor/google_devices/felix/proprietary/vendor/etc/audio_platform_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_configuration.xml \
     vendor/google_devices/felix/proprietary/vendor/etc/audio_policy_configuration_a2dp_offload_disabled.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_disabled.xml \

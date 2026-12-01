@@ -1,5 +1,5 @@
 canonical_name: "alestra_mx"
-version: 80000000008
+version: 82000000010
 apns {
   apn {
     name: "INTERNET"
@@ -11,20 +11,14 @@ apns {
     user_editable: false
     always_on: true
   }
-  apn {
-    name: "IMS"
-    value: "ims"
-    type: IMS
-    bearer_bitmask: "14|18|20"
-    protocol: IPV4V6
-    roaming_protocol: IPV4V6
-    user_visible: false
-    always_on: true
-  }
 }
 configs {
   config {
     key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_2g_protection_enabled_bool"
     bool_value: true
   }
   config {
@@ -259,5 +253,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1781704725
 }

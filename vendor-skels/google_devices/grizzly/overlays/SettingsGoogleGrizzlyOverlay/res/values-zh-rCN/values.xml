@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">高光, 闪光条, 流光条, 光条, 亮条, 灯光, 效果, 发光, 通知, 通话, 提醒, 常用联系人, HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lights, effects, glow, notifications, calls, alerts, favorite contacts</string>
+    <string name="keywords_light_animations_feedback">高光, 闪光条, 流光条, 光条, 亮条, 灯光, 效果, 发光, 助理, HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lights, effects, glow, assistant</string>
+    <string name="keywords_light_animations_settings">高光, 闪光条, 流光条, 光条, 亮条, 灯光, 效果, 发光, 通知, 通话, 提醒, HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, lights, effects, glow, notifications, calls, alerts</string>
+    <string name="keywords_light_animations_toggle">高光, 闪光条, 流光条, 光条, 亮条, 灯光, 效果, 发光, HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, lights, effects, glow</string>
+    <string name="light_animations_category_when_to_use">管理体验</string>
+    <string name="light_animations_description">专注当下，也不漏过重要动态。当设备屏幕朝下倒扣时，HiLight 会通过设备背面的柔和灯光和色彩，通知您有重要的活动。</string>
+    <string name="light_animations_favorite_calls_summary">常用联系人来电时，显示柔和的灯光</string>
+    <string name="light_animations_favorite_calls_title">常用联系人的来电</string>
+    <string name="light_animations_feedback_summary">通过视觉反馈进行免触摸互动</string>
+    <string name="light_animations_feedback_title">与 Gemini 对话</string>
+    <string name="light_animations_footer_note">如果光会令您不适，请谨慎使用 HiLight。若已开启闪烁通知功能，您将看不到 HiLight 来电通知。</string>
+    <string name="light_animations_illustration_content_description">HiLight 预览动画</string>
+    <string name="light_animations_summary">当设备屏幕朝下倒扣时，若有任何重要动态，会以柔和的灯光和色彩及时通知您</string>
+    <string name="light_animations_switch_title">使用 HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

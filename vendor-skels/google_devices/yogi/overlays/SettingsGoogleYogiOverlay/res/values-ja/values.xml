@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ライト, 効果, 光, 通知, 着信, アラート, お気に入りの連絡先</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ライト, 効果, 光, アシスタント</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ライト, 効果, 光, 通知, 着信, アラート</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ライト, 効果, 光</string>
+    <string name="light_animations_category_when_to_use">エクスペリエンスの管理</string>
+    <string name="light_animations_description">大切なことを見逃すことなく、今この瞬間に集中できます。HiLight は、デバイスを伏せた状態でも、背面の控えめな光と色で重要なアクティビティを知らせます。</string>
+    <string name="light_animations_favorite_calls_summary">お気に入りの連絡先から着信があったときに、控えめな光で知らせます</string>
+    <string name="light_animations_favorite_calls_title">お気に入りからの着信</string>
+    <string name="light_animations_feedback_summary">視覚的なフィードバックを使用したハンズフリーでの操作が可能です</string>
+    <string name="light_animations_feedback_title">Gemini との音声での会話</string>
+    <string name="light_animations_footer_note">光に敏感な方は、HiLight の使用にご注意ください。点滅による通知を ON にしている場合、着信時に HiLight は点灯しません。</string>
+    <string name="light_animations_illustration_content_description">HiLight のプレビュー アニメーション</string>
+    <string name="light_animations_summary">デバイスを伏せているときに、控えめな光と色で知らせます</string>
+    <string name="light_animations_switch_title">HiLight を使用する</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

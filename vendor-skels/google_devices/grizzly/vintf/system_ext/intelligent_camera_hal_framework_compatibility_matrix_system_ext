@@ -1,0 +1,13 @@
+<!--
+    Input:
+        vendor/google/services/LyricCameraHAL/src/lyric/services/intelligent_camera_hal/framework_compatibility_matrix.xml
+-->
+<compatibility-matrix version="9.0" type="framework">
+    <hal format="aidl">
+        <name>com.google.android.lyric.intelligentcamerahal</name>
+        <interface>
+            <name>IIntelligentCameraHal</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+</compatibility-matrix>

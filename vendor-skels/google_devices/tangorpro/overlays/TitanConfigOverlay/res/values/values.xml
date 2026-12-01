@@ -19,6 +19,7 @@
     <bool name="config_dreamsOnlyEnabledForDockUser">true</bool>
     <bool name="config_enableTimeoutToDockUserWhenDocked">true</bool>
     <bool name="config_glanceableHubEnabledByDefault">true</bool>
+    <bool name="config_isAgentTaskFeatureSupported">false</bool>
     <bool name="config_keepDreamingWhenUnplugging">true</bool>
     <bool name="config_lowLightDisplayBehaviorEnabledDefault">true</bool>
     <bool name="config_orderUnlockAndWake">true</bool>

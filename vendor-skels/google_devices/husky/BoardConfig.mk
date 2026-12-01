@@ -93,6 +93,7 @@ AB_OTA_PARTITIONS += \
     vendor_kernel_boot
 
 TARGET_BOARD_INFO_FILE := vendor/google_devices/husky/firmware/android-info.txt
+TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/husky/env-for-generate-release.sh
 
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/husky/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/husky/sepolicy/product/private

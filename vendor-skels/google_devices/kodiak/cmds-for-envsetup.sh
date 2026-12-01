@@ -1,2 +1,2 @@
-export BUILD_ID_kodiak="CD1A.260714.001.A9"
+export BUILD_ID_kodiak="CP4A.261105.040.D1"
 unset PLATFORM_SECURITY_PATCH_kodiak

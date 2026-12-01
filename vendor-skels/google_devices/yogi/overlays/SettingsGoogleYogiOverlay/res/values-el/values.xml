@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, φώτα, εφέ, λάμψη, ειδοποιήσεις, κλήσεις, ειδοποιήσεις, αγαπημένες επαφές</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, φώτα, εφέ, λάμψη, βοηθός</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, φώτα, εφέ, λάμψη, ειδοποιήσεις, κλήσεις, ειδοποιήσεις</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, φώτα, εφέ, λάμψη</string>
+    <string name="light_animations_category_when_to_use">Διαχείριση εμπειριών</string>
+    <string name="light_animations_description">Απολαύστε τη στιγμή χωρίς να χάνετε την επαφή. Το HiLight χρησιμοποιεί διακριτικό φως και χρώμα στο πίσω μέρος της συσκευής σας, για να σας ενημερώνει για σημαντική δραστηριότητα όταν είναι τοποθετημένη με την οθόνη προς τα κάτω</string>
+    <string name="light_animations_favorite_calls_summary">Διακριτικά φώτα όταν σας καλούν οι αγαπημένες σας επαφές</string>
+    <string name="light_animations_favorite_calls_title">Κλήσεις από αγαπημένες επαφές</string>
+    <string name="light_animations_feedback_summary">Αλληλεπιδράσεις handsfree με χρήση οπτικής ανατροφοδότησης</string>
+    <string name="light_animations_feedback_title">Συνομιλία με το Gemini</string>
+    <string name="light_animations_footer_note">Χρησιμοποιήστε το HiLight με προσοχή, αν έχετε ευαισθησία στο φως. Αν έχετε ενεργοποιήσει τις ειδοποιήσεις με λάμψη, δεν θα βλέπετε το HiLight για τις εισερχόμενες κλήσεις.</string>
+    <string name="light_animations_illustration_content_description">Κινούμενη εικόνα προεπισκόπησης HiLight</string>
+    <string name="light_animations_summary">Χρησιμοποιήστε διακριτικό φως και χρώμα για να ενημερώνεστε όταν η συσκευή σας είναι τοποθετημένη με την οθόνη προς τα κάτω</string>
+    <string name="light_animations_switch_title">Χρήση HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

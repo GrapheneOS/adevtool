@@ -1,5 +1,5 @@
 canonical_name: "vivo_br"
-version: 80000000005
+version: 82000000006
 apns {
   apn {
     name: "Vivo MMS"
@@ -105,10 +105,14 @@ configs {
     bool_value: true
   }
   config {
+    key: "support_no_reply_timer_for_cfnry_bool"
+    bool_value: false
+  }
+  config {
     key: "wfc_spn_format_idx_int"
     int_value: 1
   }
 }
 last_updated {
-  seconds: 1780502918
+  seconds: 1782902401
 }

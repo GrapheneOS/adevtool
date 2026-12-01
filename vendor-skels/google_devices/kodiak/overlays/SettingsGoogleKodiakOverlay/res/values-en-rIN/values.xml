@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, light bar, lightbar, lights, effects, glow, notifications, calls, alerts, favourite contacts</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, light bar, lightbar, Gemini, lights, effects, glow, assistant</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, light bar, lightbar, Gemini, lights, effects, glow, notifications, calls, alerts</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, light bar, lightbar, lights, effects, glow</string>
+    <string name="light_animations_category_when_to_use">Manage experiences</string>
+    <string name="light_animations_description">"Stay in the moment without losing touch. HiLight uses subtle light and colour on the back of your device to inform you of important activity when it's face down."</string>
+    <string name="light_animations_favorite_calls_summary">Subtle lights when your favourite contacts call you</string>
+    <string name="light_animations_favorite_calls_title">Calls from favourites</string>
+    <string name="light_animations_feedback_summary">Hands-free interactions using visual feedback</string>
+    <string name="light_animations_feedback_title">Speaking with Gemini</string>
+    <string name="light_animations_footer_note">"Use HiLight with caution if you're light sensitive. If you have flash notifications turned on, you won't see HiLight for incoming calls."</string>
+    <string name="light_animations_illustration_content_description">HiLight preview animation</string>
+    <string name="light_animations_summary">Use subtle light and colour to stay informed when your device is face down</string>
+    <string name="light_animations_switch_title">Use HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

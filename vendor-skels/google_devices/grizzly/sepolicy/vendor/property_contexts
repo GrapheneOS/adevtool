@@ -5,12 +5,12 @@ vendor.camera.debug. u:object_r:vendor_camera_debug_prop:s0
 persist.vendor.camera.pbcs.debug. u:object_r:vendor_camera_pbcs_debug_prop:s0
 vendor.camera.pbcs.debug. u:object_r:vendor_camera_pbcs_debug_prop:s0
 persist.vendor.verbose_logging_enabled u:object_r:vendor_logger_prop:s0
-persist.vendor.se. u:object_r:vendor_secure_element_prop:s0
 persist.vendor.nfc. u:object_r:vendor_nfc_prop:s0
 persist.vendor.nfc.antenna. u:object_r:vendor_nfc_antenna_prop:s0
 persist.vendor.wifi.sniffer. u:object_r:vendor_wifi_sniffer_prop:s0
 vendor.wifi.sniffer.start u:object_r:vendor_wifi_sniffer_prop:s0
 vendor.wifi.perf_diag.start u:object_r:vendor_wifi_perf_diag_prop:s0
+ro.vendor.persist.status u:object_r:vendor_persist_prop:s0 exact string
 ro.vendor.trusty.storage.fs_ready_rw u:object_r:vendor_trusty_storage_prop:s0
 ro.vendor.trusty.storage.fs_ready u:object_r:vendor_trusty_storage_prop:s0
 vendor.devcoredump. u:object_r:vendor_devcoredump_prop:s0
@@ -28,6 +28,8 @@ vendor.audio_hal.period_multiplier u:object_r:vendor_audio_prop:s0
 persist.vendor.audio. u:object_r:vendor_audio_prop:s0
 vendor.audio_hal.aidl.enable u:object_r:vendor_audio_prop:s0
 persist.vendor.app.audio. u:object_r:vendor_audio_prop_restricted:s0
+vendor.pktrouter u:object_r:vendor_ims_prop:s0
+persist.vendor.touch.vrr_disabled u:object_r:vendor_twoshay_prop:s0 exact bool
 vendor.edgetpu.service. u:object_r:vendor_edgetpu_service_prop:s0
 vendor.edgetpu.cpu_scheduler. u:object_r:vendor_edgetpu_cpu_scheduler_prop:s0
 vendor.edgetpu.runtime. u:object_r:vendor_edgetpu_runtime_prop:s0
@@ -43,10 +45,16 @@ persist.vendor.pixel_gralloc.compression.video_decoder u:object_r:vendor_pixel_g
 persist.vendor.pixel_gralloc.compression.video_encoder u:object_r:vendor_pixel_gralloc_prop:s0
 persist.vendor.pixel_gralloc.compression.camera u:object_r:vendor_pixel_gralloc_prop:s0
 persist.vendor.pixel_gralloc.compression.tpu u:object_r:vendor_pixel_gralloc_prop:s0
+vendor.display. u:object_r:vendor_display_prop:s0
+ro.vendor.display. u:object_r:vendor_display_prop:s0
+ro.vendor.primarydisplay. u:object_r:vendor_display_prop:s0
+ro.vendor.secondarydisplay. u:object_r:vendor_display_prop:s0
+persist.vendor.display.primary. u:object_r:vendor_display_prop:s0
 vendor.nos.citadel.init_version_old u:object_r:vendor_nos_citadel_init_version_old:s0
 vendor.nos.citadel.updates_tried u:object_r:vendor_nos_citadel_updates_tried:s0
 init.svc.vendor.init_citadel u:object_r:vendor_nos_citadel_init_state:s0
 init.svc.vendor.init_citadel_postinstall u:object_r:vendor_nos_citadel_postinstall_state:s0
+persist.vendor.se. u:object_r:vendor_secure_element_prop:s0
 vendor.brownout.mitigation.ready u:object_r:vendor_mitigation_ready_prop:s0
 vendor.brownout_reason u:object_r:vendor_brownout_reason_prop:s0
 vendor.brownout.br.feasible u:object_r:vendor_brownout_br_feasible_prop:s0
@@ -54,15 +62,15 @@ vendor.nos.citadel.version u:object_r:vendor_nos_citadel_version:s0
 ro.vendor.flood. u:object_r:vendor_flood_prop:s0
 vendor.perf.allow_experiments u:object_r:vendor_perf_allow_experiments_prop:s0
 vendor.thermal.allow_experiments u:object_r:vendor_thermal_allow_experiments_prop:s0
-vendor.pixel.system.phenotype.Perf__zram_swap_size_experiment u:object_r:vendor_pixel_zram_swap_size_experiment_prop:s0
-vendor.pixel.system.phenotype.Perf__zram_writeback_size_experiment u:object_r:vendor_pixel_zram_swap_size_experiment_prop:s0
 persist.vendor.sys.ssr. u:object_r:vendor_ssrdump_prop:s0
 vendor.wlan.driver.version u:object_r:vendor_wifi_version:s0
 vendor.wlan.firmware.version u:object_r:vendor_wifi_version:s0
 persist.vendor.wifi.logger.start u:object_r:vendor_wlan_logging_prop:s0
 persist.vendor.modem. u:object_r:vendor_modem_prop:s0
+persist.vendor.sys.modem. u:object_r:vendor_modem_prop:s0
 vendor.modem. u:object_r:vendor_modem_prop:s0
 vendor.modem.soc_id u:object_r:vendor_modem_info_prop:s0
+vendor.modem.debug_policy.state u:object_r:vendor_modem_info_prop:s0
 vendor.service.nvram_init u:object_r:vendor_nvram_prop:s0
 vendor.service.nvram_load u:object_r:vendor_nvram_prop:s0
 vendor.service.nvram_restore u:object_r:vendor_nvram_prop:s0
@@ -94,18 +102,16 @@ vendor.gpsdbglog. u:object_r:vendor_gps_prop:s0
 persist.vendor.gps u:object_r:vendor_gps_prop:s0
 persist.vendor.dpa. u:object_r:vendor_google_dpa_prop:s0
 vendor.battery.defender. u:object_r:vendor_battery_defender_prop:s0
+persist.vendor.shutdown.voltage_avg u:object_r:vendor_shutdown_prop:s0
 persist.vendor.battery.fg_model_version u:object_r:vendor_battery_fg_prop:s0
 persist.vendor.usb. u:object_r:vendor_usb_config_prop:s0
 vendor.usb. u:object_r:vendor_usb_config_prop:s0
 vendor.sys.usb.adb.disabled u:object_r:vendor_usb_config_prop:s0
+ro.vendor.usb.userspace.aoa.enabled u:object_r:vendor_usb_aoa_prop:s0 exact bool
 persist.vendor.tcpdump.capture.len u:object_r:vendor_tcpdump_log_prop:s0
 persist.vendor.camera. u:object_r:vendor_camera_prop:s0
 vendor.camera. u:object_r:vendor_camera_prop:s0
-vendor.display. u:object_r:vendor_display_prop:s0
-ro.vendor.display. u:object_r:vendor_display_prop:s0
-ro.vendor.primarydisplay. u:object_r:vendor_display_prop:s0
-ro.vendor.secondarydisplay. u:object_r:vendor_display_prop:s0
-persist.vendor.display.primary. u:object_r:vendor_display_prop:s0
+persist.vendor.uwb. u:object_r:vendor_uwb_prop:s0
 vendor.thermal. u:object_r:vendor_thermal_prop:s0
 vendor.powerhal. u:object_r:vendor_power_prop:s0
 ro.vendor.vibrator.hal. u:object_r:vendor_vibrator_prop:s0

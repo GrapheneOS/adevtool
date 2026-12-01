@@ -4,7 +4,7 @@
     <string name="charging_optimization_charge_label">%1$s - Carga total às %2$s</string>
     <string name="charging_optimization_reach_limit_charge_label">%1$s (carregamento concluído)</string>
     <string name="charging_optimization_reach_limit_remaining_time_label">Carregamento concluído</string>
-    <string name="charging_optimization_remaining_time_label">Carga total às %1$s</string>
+    <string name="charging_optimization_remaining_time_label">A carga estará completa às %1$s</string>
     <string name="comfort_filters_all_modes_off_summary">Desativados</string>
     <string name="comfort_filters_comfort_view_on_night_light_on_summary">Visualização de Conforto, modo noturno ativado</string>
     <string name="comfort_filters_comfort_view_on_summary">Visualização de Conforto ativada</string>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">हाइलाइट, हाइ लाइट, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, लाइट, इफ़ेक्ट, ग्लो, सूचनाएं, कॉल, अलर्ट, पसंदीदा संपर्क</string>
+    <string name="keywords_light_animations_feedback">हाइलाइट, हाइ लाइट, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, Gemini, लाइट, इफ़ेक्ट, ग्लो, असिस्टेंट</string>
+    <string name="keywords_light_animations_settings">हाइलाइट, हाइ लाइट, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, Gemini, लाइट, इफ़ेक्ट, ग्लो, सूचनाएं, कॉल, अलर्ट</string>
+    <string name="keywords_light_animations_toggle">हाइलाइट, हाइ लाइट, ग्लोबार, ग्लो बार, लाइट बार, लाइटबार, लाइट, इफ़ेक्ट, ग्लो</string>
+    <string name="light_animations_category_when_to_use">अलग-अलग सेटिंग मैनेज करें</string>
+    <string name="light_animations_description">ध्यान न भटके, इसके लिए लोग अक्सर अपने फोन को पलटकर रख देते हैं. हालांकि, इससे ज़रूरी कॉल या सूचना छूटने की संभावना रहती है. ऐसे में, HiLight आपके फ़ोन के पीछे हल्की लाइट और अलग-अलग रंगों के ज़रिए, उन ज़रूरी सूचनाओं की जानकारी देता रहता है.</string>
+    <string name="light_animations_favorite_calls_summary">पसंदीदा संपर्कों के कॉल आने पर, आपको डिवाइस के पीछे हल्की रोशनी दिखेगी</string>
+    <string name="light_animations_favorite_calls_title">पसंदीदा संपर्कों के कॉल</string>
+    <string name="light_animations_feedback_summary">विज़ुअल फ़ीडबैक के ज़रिए, बोलकर इस्तेमाल करने की सुविधा</string>
+    <string name="light_animations_feedback_title">Gemini से बातचीत के दौरान</string>
+    <string name="light_animations_footer_note">अगर आपको रोशनी से दिक्कत होती है, तो HiLight का इस्तेमाल सावधानी से करें. अगर आपने फ़्लैश के साथ मिलने वाली सूचनाओं की सुविधा चालू की है, तो आने वाले कॉल के लिए HiLight की सुविधा काम नहीं करेगी.</string>
+    <string name="light_animations_illustration_content_description">हाइलाइट की झलक वाला ऐनिमेशन</string>
+    <string name="light_animations_summary">डिवाइस की स्क्रीन को पलटकर रखने पर सूचना पाने के लिए, हल्की रोशनी और रंग का इस्तेमाल करें</string>
+    <string name="light_animations_switch_title">HiLight का इस्तेमाल करें</string>
+    <string name="light_animations_title">हाइलाइट</string>
+</resources>

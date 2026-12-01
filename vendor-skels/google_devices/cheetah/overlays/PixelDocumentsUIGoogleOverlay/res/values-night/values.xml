@@ -7,6 +7,7 @@
     <color name="customColorClockHour">@*android:color/system_clock_hour_dark</color>
     <color name="customColorClockMinute">@*android:color/system_clock_minute_dark</color>
     <color name="customColorClockSecond">@*android:color/system_clock_second_dark</color>
+    <color name="customColorGenWidget">@*android:color/system_gen_widget_dark</color>
     <color name="customColorOnShadeActive">@*android:color/system_on_shade_active_dark</color>
     <color name="customColorOnShadeActiveVariant">@*android:color/system_on_shade_active_variant_dark</color>
     <color name="customColorOnShadeInactive">@*android:color/system_on_shade_inactive_dark</color>

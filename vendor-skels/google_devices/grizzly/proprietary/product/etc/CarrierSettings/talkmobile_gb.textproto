@@ -1,5 +1,5 @@
 canonical_name: "talkmobile_gb"
-version: 80000000011
+version: 82000000011
 apns {
   apn {
     name: "Talkmobile Data"
@@ -243,5 +243,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

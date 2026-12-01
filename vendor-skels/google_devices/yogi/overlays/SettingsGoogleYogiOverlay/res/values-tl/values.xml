@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mga liwanag, effect, glow, notification, tawag, alerto, paboritong contact</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, mga liwanag, effect, glow, assistant</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, mga liwanag, effect, glow, notification, tawag, alerto</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, mga liwanag, effect, glow</string>
+    <string name="light_animations_category_when_to_use">Pamahalaan ang mga experience</string>
+    <string name="light_animations_description">Makasunod nang hindi nalilito sa paggamit. Gumagamit ang HiLight ng banayad na liwanag at kulay sa likod ng iyong device para magbigay-alam sa iyo ng mahalagang aktibidad kapag nakataob ito.</string>
+    <string name="light_animations_favorite_calls_summary">Mga banayad na ilaw kapag tinawagan ka ng mga paborito mong contact</string>
+    <string name="light_animations_favorite_calls_title">Mga tawag mula sa mga paborito</string>
+    <string name="light_animations_feedback_summary">Mga hands-free na interaction gamit ang visual na feedback</string>
+    <string name="light_animations_feedback_title">Pakikipag-usap sa Gemini</string>
+    <string name="light_animations_footer_note">Mag-ingat sa paggamit ng HiLight kung sensitibo ka sa liwanag. Kung na-on mo ang mga flash notification, hindi mo makikita ang HiLight para sa mga incoming na tawag.</string>
+    <string name="light_animations_illustration_content_description">Preview na animation ng HiLight</string>
+    <string name="light_animations_summary">Gumamit ng banayad na ilaw at kulay para manatiling may-alam kapag nakataob ang iyong device</string>
+    <string name="light_animations_switch_title">Gamitin ang HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

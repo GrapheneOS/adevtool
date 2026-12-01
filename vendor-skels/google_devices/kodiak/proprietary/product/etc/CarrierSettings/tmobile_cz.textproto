@@ -1,5 +1,5 @@
 canonical_name: "tmobile_cz"
-version: 80000000011
+version: 82000000011
 apns {
   apn {
     name: "IMS"
@@ -339,5 +339,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1781704761
+  seconds: 1781704725
 }

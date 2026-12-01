@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, cahaya, kesan, bercahaya, pemberitahuan, panggilan, makluman, kenalan kegemaran</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, cahaya, kesan, bercahaya, pembantu</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, cahaya, kesan, bercahaya, pemberitahuan, panggilan, makluman</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, cahaya, kesan, bercahaya</string>
+    <string name="light_animations_category_when_to_use">Urus pengalaman</string>
+    <string name="light_animations_description">Nikmati detik ini tanpa terlepas perkara penting. HiLight menggunakan cahaya dan warna yang tidak ketara pada bahagian belakang peranti anda untuk memaklumi anda tentang aktiviti penting apabila peranti diletakkan dengan skrin menghadap ke bawah.</string>
+    <string name="light_animations_favorite_calls_summary">Cahaya yang tidak ketara apabila kenalan kegemaran anda menghubungi anda</string>
+    <string name="light_animations_favorite_calls_title">Panggilan daripada kegemaran</string>
+    <string name="light_animations_feedback_summary">Interaksi bebas tangan menggunakan maklum balas visual</string>
+    <string name="light_animations_feedback_title">Bercakap dengan Gemini</string>
+    <string name="light_animations_footer_note">Gunakan HiLight dengan berhati-hati jika anda sensitif terhadap cahaya. Jika anda menghidupkan pemberitahuan denyar, anda tidak akan melihat HiLight untuk panggilan masuk.</string>
+    <string name="light_animations_illustration_content_description">Animasi pratonton HiLight</string>
+    <string name="light_animations_summary">Gunakan cahaya dan warna yang tidak ketara untuk kekal termaklum apabila peranti anda menghadap ke bawah</string>
+    <string name="light_animations_switch_title">Gunakan HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

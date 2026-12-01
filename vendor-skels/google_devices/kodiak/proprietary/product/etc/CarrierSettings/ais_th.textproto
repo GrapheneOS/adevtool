@@ -1,5 +1,5 @@
 canonical_name: "ais_th"
-version: 80000000008
+version: 82000000009
 apns {
   apn {
     name: "AIS Internet"
@@ -104,10 +104,6 @@ configs {
     text_value: "conf@ims.mnc003.mcc520.3gppnetwork.org"
   }
   config {
-    key: "rilext.config_device_vinr_available"
-    text_value: "1"
-  }
-  config {
     key: "roaming_operator_string_array"
     text_array {
       item: "520"
@@ -123,5 +119,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1772636244
+  seconds: 1783493995
 }

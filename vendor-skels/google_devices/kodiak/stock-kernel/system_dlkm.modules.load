@@ -18,7 +18,6 @@ bsd_comp.ko
 ppp_deflate.ko
 ppp_mppe.ko
 pppox.ko
-pptp.ko
 slhc.ko
 wwan.ko
 rtl8150.ko

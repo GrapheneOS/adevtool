@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">‏‫HiLight، ‏Hi Light، ‏Glowbar، ‏Glow bar، لائٹ بار، لائٹ بار، لائٹس، اثرات، چمک، اطلاعات، کالز، الرٹس، پسندیدہ رابطے</string>
+    <string name="keywords_light_animations_feedback">‏‫HiLight، ‏Hi Light، ‏Glowbar، ‏Glow bar، لائٹ بار، لائٹ بار، Gemini، لائٹس، اثرات، چمک، اسسٹنٹ</string>
+    <string name="keywords_light_animations_settings">‏‫HiLight، ‏Hi Light، ‏Glowbar، ‏Glow bar، لائٹ بار، لائٹ بار، Gemini، لائٹس، اثرات، چمک، اطلاعات، کالز، الرٹس</string>
+    <string name="keywords_light_animations_toggle">‏‫HiLight، ‏Hi Light، ‏Glowbar، ‏Glow bar، لائٹ بار، لائٹ بار، لائٹس، اثرات، چمک</string>
+    <string name="light_animations_category_when_to_use">تجربات کا نظم کریں</string>
+    <string name="light_animations_description">‏رابطہ کھوئے بغیر لمحے میں رہیں۔ جب آپ کا آلہ الٹا رکھا ہو تو HiLight آپ کے آلے کی پشت پر ہلکی روشنی اور رنگ کے ذریعے آپ کو اہم سرگرمی سے باخبر رکھتا ہے۔</string>
+    <string name="light_animations_favorite_calls_summary">آپ کے پسندیدہ رابطوں کے کال کرنے پر مدھم لائٹس</string>
+    <string name="light_animations_favorite_calls_title">پسندیدہ لوگوں کی کالز</string>
+    <string name="light_animations_feedback_summary">ویژوئل تاثرات کا استعمال کرتے ہوئے ہینڈز فری تعاملات</string>
+    <string name="light_animations_feedback_title">‏‫Gemini کے ساتھ بات کرنا</string>
+    <string name="light_animations_footer_note">‏اگر آپ روشنی کے تئیں حساس ہیں تو HiLight کا استعمال احتیاط سے کریں۔ اگر آپ نے فلیش کرنے والی اطلاعات کو آن کر رکھا ہے تو آپ کو اِن کمنگ کالز کے لیے HiLight نظر نہیں آئے گا۔</string>
+    <string name="light_animations_illustration_content_description">‏‫HiLight پیش منظر کی اینیمیشن</string>
+    <string name="light_animations_summary">جب آپ کا آلہ الٹا ہو تو باخبر رہنے کے لیے مدھم روشنی اور رنگ کا استعمال کریں</string>
+    <string name="light_animations_switch_title">‏‫HiLight استعمال کریں</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

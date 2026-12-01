@@ -1,5 +1,5 @@
 canonical_name: "meo_pt"
-version: 80000000010
+version: 82000000010
 apns {
   apn {
     name: "tmn internet"
@@ -278,5 +278,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1779293204
 }

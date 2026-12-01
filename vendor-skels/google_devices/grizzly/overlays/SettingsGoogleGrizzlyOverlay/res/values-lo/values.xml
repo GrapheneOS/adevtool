@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ໄຟ, ເອັບເຟັກ, ແສງ, ການແຈ້ງເຕືອນ, ການໂທ, ແຈ້ງເຕືອນ, ລາຍຊື່ຜູ້ຕິດຕໍ່ທີ່ມັກ</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ໄຟ, ເອັບເຟັກ, ແສງ, ຜູ້ຊ່ວຍ</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, ໄຟ, ເອັບເຟັກ, ແສງ, ການແຈ້ງເຕືອນ, ການໂທ, ແຈ້ງເຕືອນ</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, ໄຟ, ເອັບເຟັກ, ແສງ</string>
+    <string name="light_animations_category_when_to_use">ຈັດການປະສົບການນຳໃຊ້</string>
+    <string name="light_animations_description">ຈົດຈໍ່ກັບສິ່ງທີ່ຢູ່ຕໍ່ໜ້າໂດຍບໍ່ພາດການຕິດຕໍ່. HiLight ໃຊ້ແສງ ແລະ ສີແບບນຸ້ມນວນຢູ່ທາງຫຼັງຂອງອຸປະກອນຂອງທ່ານເພື່ອແຈ້ງໃຫ້ທ່ານຮູ້ກ່ຽວກັບການເຄື່ອນໄຫວທີ່ສຳຄັນເມື່ອອຸປະກອນຂວ້ຳໜ້າລົງ.</string>
+    <string name="light_animations_favorite_calls_summary">ແສງທີ່ລະອຽດເມື່ອລາຍຊື່ຜູ້ຕິດຕໍ່ທີ່ທ່ານມັກໂທຫາທ່ານ</string>
+    <string name="light_animations_favorite_calls_title">ການໂທຈາກລາຍການທີ່ມັກ</string>
+    <string name="light_animations_feedback_summary">ການໂຕ້ຕອບແບບແຮນຟຣີໂດຍໃຊ້ຄຳຕິຊົມແບບພາບ</string>
+    <string name="light_animations_feedback_title">ການລົມກັບ Gemini</string>
+    <string name="light_animations_footer_note">ໃຊ້ HiLight ດ້ວຍຄວາມລະມັດລະວັງຫາກທ່ານມີພາວະຕາໄວຕໍ່ແສງ. ຫາກທ່ານເປີດການແຈ້ງເຕືອນດ້ວຍແຟລດໄວ້, ທ່ານຈະບໍ່ເຫັນ HiLight ສຳລັບສາຍໂທເຂົ້າ.</string>
+    <string name="light_animations_illustration_content_description">ພາບເຄື່ອນໄຫວຕົວຢ່າງຂອງ HiLight</string>
+    <string name="light_animations_summary">ໃຊ້ແສງ ແລະ ສີທີ່ລະອຽດອ່ອນເພື່ອຮັບຊາບຂໍ້ມູນເມື່ອອຸປະກອນຂອງທ່ານຂວ້ຳໜ້າລົງ</string>
+    <string name="light_animations_switch_title">ໃຊ້ HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

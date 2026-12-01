@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight, Hi Light, 亮光條, 閃光條, 光條, 亮條, 光, 特效, 發光, 通知, 來電, 快訊, 常用聯絡人</string>
+    <string name="keywords_light_animations_feedback">HiLight, Hi Light, 亮光條, 閃光條, 光條, 亮條, Gemini, 光, 特效, 發光, 助理</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, 亮光條, 閃光條, 光條, 亮條, Gemini, 光, 特效, 發光, 通知, 來電, 快訊</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, 亮光條, 閃光條, 光條, 亮條, 光, 特效, 發光</string>
+    <string name="light_animations_category_when_to_use">管理體驗</string>
+    <string name="light_animations_description">享受當下，訊息不漏接。裝置螢幕朝下時，HiLight 會在裝置背面以光線和顏色低調提示，讓你隨時掌握重要動態。</string>
+    <string name="light_animations_favorite_calls_summary">常用聯絡人來電時顯示柔和燈光</string>
+    <string name="light_animations_favorite_calls_title">常用聯絡人來電</string>
+    <string name="light_animations_feedback_summary">透過視覺回饋就能互動，不必動手</string>
+    <string name="light_animations_feedback_title">與 Gemini 對話</string>
+    <string name="light_animations_footer_note">如有畏光，請小心使用 HiLight。開啟閃光燈通知後，即不會看到 HiLight 來電通知。</string>
+    <string name="light_animations_illustration_content_description">HiLight 預覽動畫</string>
+    <string name="light_animations_summary">在裝置螢幕朝下時，以光線和顏色低調提示，所有動態都不漏接</string>
+    <string name="light_animations_switch_title">使用 HiLight</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, гэрэл, эффект, үл мэдэг гэрэл, мэдэгдэл, дуудлага, сэрэмжлүүлэг, дуртай харилцагчид</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, гэрэл, эффект, үл мэдэг гэрэл, туслах</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, Gemini, гэрэл, эффект, үл мэдэг гэрэл, мэдэгдэл, дуудлага, сэрэмжлүүлэг</string>
+    <string name="keywords_light_animations_toggle">HiLight, Hi Light, Glowbar, Glow bar, Light bar, Lightbar, гэрэл, эффект, үл мэдэг гэрэл</string>
+    <string name="light_animations_category_when_to_use">Хэрэглээнүүдийг удирдах</string>
+    <string name="light_animations_description">Холбоо тасрахгүйгээр төвлөрсөн хэвээр байгаарай. HiLight нь таны төхөөрөмжийг доош харуулсан үед чухал үйл ажиллагааны талаар танд мэдэгдэхийн тулд төхөөрөмжийн тань ард үл мэдэг гэрэл, өнгө ашигладаг.</string>
+    <string name="light_animations_favorite_calls_summary">Таны дуртай харилцагчид тан руу залгахад үл мэдэг гэрэл асна</string>
+    <string name="light_animations_favorite_calls_title">Дуртай харилцагчдаас ирсэн дуудлагууд</string>
+    <string name="light_animations_feedback_summary">Визуал хариуг ашиглан гараас хамаарахгүй харилцан үйлдэл хийх</string>
+    <string name="light_animations_feedback_title">Gemini-тай ярих</string>
+    <string name="light_animations_footer_note">Хэрэв та гэрэлд мэдрэг бол HiLight-г болгоомжтой ашиглаарай. Хэрэв та гэрэл анивчдаг мэдэгдлийг асаасан бол ирсэн дуудлагад HiLight харагдахгүй.</string>
+    <string name="light_animations_illustration_content_description">HiLight-н урьдчилсан үзэлтийн хөдөлгөөнт зураг</string>
+    <string name="light_animations_summary">Таны төхөөрөмж доош харсан үед мэдээлэлтэй байхын тулд үл мэдэг гэрэл, өнгө ашиглаарай</string>
+    <string name="light_animations_switch_title">HiLight-г ашиглах</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>

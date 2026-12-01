@@ -1,5 +1,5 @@
 canonical_name: "sky_gb"
-version: 80000000008
+version: 82000000009
 apns {
   apn {
     name: "SKY MMS"
@@ -91,6 +91,14 @@ configs {
   config {
     key: "ims.ipv6_sip_mtu_size_cellular_int"
     int_value: 1080
+  }
+  config {
+    key: "ims.sa_disable_policy_for_emergency_int"
+    int_value: 3
+  }
+  config {
+    key: "ims.sa_disable_policy_int"
+    int_value: 3
   }
   config {
     key: "ims.sip_timer_b_millis_int"
@@ -319,5 +327,5 @@ configs {
   }
 }
 last_updated {
-  seconds: 1779121563
+  seconds: 1784718271
 }

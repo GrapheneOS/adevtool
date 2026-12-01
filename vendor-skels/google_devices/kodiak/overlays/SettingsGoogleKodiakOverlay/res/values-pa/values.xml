@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keywords_light_animations_favorite_calls">HiLight,Hi Light, ਗਲੋ-ਬਾਰ, ਗਲੋ ਬਾਰ, ਲਾਈਟ ਬਾਰ, ਲਾਈਟਬਾਰ, ਲਾਈਟਾਂ, ਇਫ਼ੈਕਟ, ਗਲੋ, ਸੂਚਨਾਵਾਂ, ਕਾਲਾਂ, ਅਲਰਟ, ਮਨਪਸੰਦ ਸੰਪਰਕ</string>
+    <string name="keywords_light_animations_feedback">HiLight,Hi Light, ਗਲੋਬਾਰ, ਗਲੋ ਬਾਰ, ਲਾਈਟ ਬਾਰ, ਲਾਈਟਬਾਰ, Gemini, ਲਾਈਟਾਂ, ਇਫ਼ੈਕਟ, ਗਲੋ, ਅਸਿਸਟੈਂਟ</string>
+    <string name="keywords_light_animations_settings">HiLight, Hi Light, ਗਲੋਬਾਰ, ਗਲੋ ਬਾਰ, ਲਾਈਟ ਬਾਰ, ਲਾਈਟਬਾਰ, Gemini, ਲਾਈਟਾਂ, ਇਫ਼ੈਕਟ, ਗਲੋ, ਸੂਚਨਾਵਾਂ, ਕਾਲਾਂ, ਅਲਰਟ</string>
+    <string name="keywords_light_animations_toggle">HiLight,Hi Light, ਗਲੋਬਾਰ, ਗਲੋ ਬਾਰ, ਲਾਈਟ ਬਾਰ, ਲਾਈਟਬਾਰ, ਲਾਈਟਾਂ, ਇਫ਼ੈਕਟ, ਗਲੋ</string>
+    <string name="light_animations_category_when_to_use">ਅਨੁਭਵਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ</string>
+    <string name="light_animations_description">ਸੰਪਰਕ ਗੁਆਏ ਬਿਨਾਂ ਪਲਾਂ ਦਾ ਅਨੰਦ ਮਾਣੋ। HiLight ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਦੇ ਪਿੱਛੇ ਮੌਜੂਦ ਲਾਈਟ ਅਤੇ ਰੰਗ ਦੀ ਵਰਤੋਂ ਕਰ ਕੇ ਤੁਹਾਨੂੰ ਮਹੱਤਵਪੂਰਨ ਸਰਗਰਮੀ ਬਾਰੇ ਸੂਚਿਤ ਕਰਦਾ ਹੈ, ਜਦੋਂ ਡੀਵਾਈਸ ਦਾ ਫ਼ੇਸ ਹੇਠਾਂ ਵੱਲ ਹੁੰਦਾ ਹੈ।</string>
+    <string name="light_animations_favorite_calls_summary">"ਤੁਹਾਡੇ ਮਨਪਸੰਦ ਸੰਪਰਕਾਂ ਵੱਲੋਂ ਤੁਹਾਨੂੰ ਕਾਲ ਕਰਨ 'ਤੇ ਹਲਕੀਆਂ ਲਾਈਟਾਂ"</string>
+    <string name="light_animations_favorite_calls_title">ਮਨਪਸੰਦ ਤੋਂ ਕਾਲਾਂ</string>
+    <string name="light_animations_feedback_summary">ਦ੍ਰਿਸ਼ਟੀਗਤ ਵਿਚਾਰ ਵਰਤ ਕੇ ਹੱਥ-ਰਹਿਤ ਅੰਤਰਕਿਰਿਆਵਾਂ</string>
+    <string name="light_animations_feedback_title">Gemini ਨਾਲ ਗੱਲਬਾਤ ਕਰਨਾ</string>
+    <string name="light_animations_footer_note">ਜੇ ਤੁਸੀਂ ਲਾਈਟ ਦੇ ਪ੍ਰਤੀ ਸੰਵੇਦਨਸ਼ੀਲ ਹੋ, ਤਾਂ HiLight ਦੀ ਵਰਤੋਂ ਸਾਵਧਾਨੀ ਨਾਲ ਕਰੋ। ਜੇ ਤੁਸੀਂ ਫਲੈਸ਼ ਸੂਚਨਾਵਾਂ ਨੂੰ ਚਾਲੂ ਕੀਤਾ ਹੋਇਆ ਹੈ, ਤਾਂ ਤੁਹਾਨੂੰ ਇਨਕਮਿੰਗ ਕਾਲਾਂ ਲਈ HiLight ਦਿਖਾਈ ਨਹੀਂ ਦੇਵੇਗਾ।</string>
+    <string name="light_animations_illustration_content_description">HiLight ਦੀ ਪੂਰਵ-ਝਲਕ ਦਾ ਐਨੀਮੇਸ਼ਨ</string>
+    <string name="light_animations_summary">"ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਦੇ ਉਲਟਾ ਰੱਖੇ ਹੋਣ 'ਤੇ ਸੂਚਿਤ ਰਹਿਣ ਲਈ ਹਲਕੀ ਰੋਸ਼ਨੀ ਅਤੇ ਰੰਗ ਦੀ ਵਰਤੋਂ ਕਰੋ"</string>
+    <string name="light_animations_switch_title">HiLight ਵਰਤੋ</string>
+    <string name="light_animations_title">HiLight</string>
+</resources>
