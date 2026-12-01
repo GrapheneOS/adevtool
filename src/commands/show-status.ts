@@ -1,6 +1,7 @@
-import { Command } from '@oclif/core'
+import { Command, Flags } from '@oclif/core'
 import chalk from 'chalk'
 
+import assert from 'assert'
 import { DEVICE_CONFIGS_FLAG, DeviceConfig, getDeviceNames, loadDeviceConfigs } from '../config/device'
 import { BuildIndex, ImageType, loadBuildIndex } from '../images/build-index'
 import { DeviceImage } from '../images/device-image'
@@ -10,12 +11,21 @@ import { loadBuildIdToTagMap } from './update-aosp-tag-index'
 
 export default class ShowStatus extends Command {
   static flags = {
+    printAvbAlgorithm: Flags.boolean({}),
     ...DEVICE_CONFIGS_FLAG,
   }
 
   async run() {
     let { flags } = await this.parse(ShowStatus)
     let configs = await loadDeviceConfigs(flags.devices)
+
+    if (flags.printAvbAlgorithm) {
+      assert(configs.length === 1)
+      let avbAlgorithm = configs[0].generate_release_env['AVB_ALGORITHM']
+      assert(typeof avbAlgorithm === 'string')
+      log(avbAlgorithm)
+      return
+    }
 
     let buildIdMap = new Map<string, DeviceConfig[]>()
     let backportBuildIdMap = new Map<string, DeviceConfig[]>()
