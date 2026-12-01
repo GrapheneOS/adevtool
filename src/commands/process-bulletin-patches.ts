@@ -71,6 +71,9 @@ export class ProcessBulletinPatches extends Command {
     assert(baseAospTag.startsWith('android-'))
     assert(baseAospTag.includes('.0.0_r'))
     let baseAndroidVersion = baseAospTag.substring('android-'.length, baseAospTag.lastIndexOf('_'))
+    // TODO specify this elsewhere
+    baseAndroidVersion = '17-qpr2.0.0'
+    baseAospTag = 'android-17-qpr2.0.0_r1'
 
     let fullRepoPatchesMap = new Map<string, Patch[]>()
 
