@@ -1,1075 +1,3 @@
-# 17 Beta 4
-oriole CP21.260330.008:
-  factory: fc64f91e97542ddaf5bcb3691ecde97caee8f6cfa8c9e9397dade465418f1c52 https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp21.260330.008-factory-fc64f91e.zip
-  ota: d441854457046f28c8f2033e49a72149ecf58144026c67bccb999b249e07ba4b https://dl.google.com/developers/android/cinnamonbun/images/ota/oriole_beta-ota-cp21.260330.008-d4418544.zip
-raven CP21.260330.008:
-  factory: 979b9822151fe9da10e1448f62efd9bfa6a57f0d04f9385993d8e9435ead1b08 https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp21.260330.008-factory-979b9822.zip
-  ota: 806428e4feb20a452fedb6f92cfa22d4302cad730a1a23e19214da46c1acf9d6 https://dl.google.com/developers/android/cinnamonbun/images/ota/raven_beta-ota-cp21.260330.008-806428e4.zip
-bluejay CP21.260330.008:
-  factory: 543ae0e9733634c4f1dc1150b35cad3c32f26d957c4e3a9fe4835173266825ee https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp21.260330.008-factory-543ae0e9.zip
-  ota: 237c3173cf242bc300a8d92731897287810fbaa6fabf47b752af6a3e44060cae https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp21.260330.008-237c3173.zip
-panther CP21.260330.008:
-  factory: 355ebd966409ce943955743b2e99d60a37e32b85a53fddd64945d1a9911a76ad https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp21.260330.008-factory-355ebd96.zip
-  ota: 69001bf26bb24e1d9fde1c2008450ba1f261017f7e0549e10656d8c2c8674e41 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp21.260330.008-69001bf2.zip
-cheetah CP21.260330.008:
-  factory: 69aaaf7de0a9d1672d5bcd72b14b6c4f2ea9d35e13d6430409aaf98517ea78d4 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp21.260330.008-factory-69aaaf7d.zip
-  ota: 878dd270b0283cea3c630be19ecb60c2a94437d749b071df7fbb0e5362920e4f https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp21.260330.008-878dd270.zip
-lynx CP21.260330.008:
-  factory: c5d830b7a1987d8768bc5ddee9c8ce38e765aaed2da7246457a51e46ac33470f https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp21.260330.008-factory-c5d830b7.zip
-  ota: f582e642c5e5d34ee50d14d3b4041ad6ba694a825a5d47dff010ca236318cae6 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp21.260330.008-f582e642.zip
-felix CP21.260330.008:
-  factory: 4b9c33d7c866a9eacafd35c8125dedcbf811bc495c60576af41e740984833ae9 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp21.260330.008-factory-4b9c33d7.zip
-  ota: 04495ebe74910608130408ed6a268d6a0ca4612f327c524a5b380c64652afc1d https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp21.260330.008-04495ebe.zip
-tangorpro CP21.260330.008:
-  factory: a26ca4529a3c180aba70cafdce6102526e617b5515790d8a0797c4fc69552a21 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp21.260330.008-factory-a26ca452.zip
-  ota: 339219c7fbc4eda0e4807faf02a16cf1edd0d81d2628c7a30722b004d328f785 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp21.260330.008-339219c7.zip
-shiba CP21.260330.008:
-  factory: ad6a5ee0da9b81571d98787c7b43f41a6b73a1715b862b4158031c25e3ade448 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp21.260330.008-factory-ad6a5ee0.zip
-  ota: 2ff3a1ad62e31d8ac9494a57cf149e9691be215d20d682e1f655e804021716cd https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp21.260330.008-2ff3a1ad.zip
-husky CP21.260330.008:
-  factory: 635993011c2802a5cf2567ee8a9663bf60751734d5fbbe21bd8ecd6a2e5a6852 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp21.260330.008-factory-63599301.zip
-  ota: d1092a93cbbf4737c6120e540d4bd624b91ffdf0120ff4ccb19d863fee759e77 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp21.260330.008-d1092a93.zip
-akita CP21.260330.008:
-  factory: 4122155d974a80286216460eb9f8dc8b6a3ade9c54645aa3a3f42c8b8d75375e https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp21.260330.008-factory-4122155d.zip
-  ota: 422564e5d057c2637c422b056b353534b362fdc3f1a692594d9473f38491090f https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp21.260330.008-422564e5.zip
-tokay CP21.260330.008:
-  factory: c41d56143467cca93ecd77bfea761b13e83603344dbf35903842401a6c8af70c https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp21.260330.008-factory-c41d5614.zip
-  ota: 93e811c83c1135b3af49c3a7f65d11bc089241ea7eb06ec161573e455ffc6b9d https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp21.260330.008-93e811c8.zip
-caiman CP21.260330.008:
-  factory: 1d1463f88754b4415a601119100081ca7b65a8457fac463ca536684bc5c4c357 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp21.260330.008-factory-1d1463f8.zip
-  ota: faf5c9a676231e7de71e1d6e6c1fcf97a9e659a5dca94c285c6365358bedde5f https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp21.260330.008-faf5c9a6.zip
-komodo CP21.260330.008:
-  factory: d2492d2a0a33ef94673943f648453819f00dad2cece8f5ccef013646264a87aa https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp21.260330.008-factory-d2492d2a.zip
-  ota: d3bc1f95dbb8305343053e44e7f620c5d7742de10d39e3b953ad561dff9e4c94 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp21.260330.008-d3bc1f95.zip
-comet CP21.260330.008:
-  factory: b50a093924c7f9a34a5829eabaa134439ca5bcad52d78c283e83bae07b1de921 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp21.260330.008-factory-b50a0939.zip
-  ota: 1d0d45fdc2aac1b2518c02084bd2eb7ad44603b67995e6d005dcbd7af869412a https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp21.260330.008-1d0d45fd.zip
-tegu CP21.260330.008:
-  factory: 86f396a79a805ee4d34dcea734c2bae4c9e185bbe915d07f4a9ae63e38c36a62 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp21.260330.008-factory-86f396a7.zip
-  ota: bec42c2f6b7fb620b46bf3f39f25de9f6a400b74e1095e0246b4c07aefd47a89 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp21.260330.008-bec42c2f.zip
-frankel CP21.260330.008:
-  factory: c12180cd36c59a1d93613273d2d8b4ec476150235ba083b7c119147f103874db https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp21.260330.008-factory-c12180cd.zip
-  ota: 1edb7ffc05875ca0914f4ec2db5eeeac5b8af56751ce12f4f457acfee26fcbac https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp21.260330.008-1edb7ffc.zip
-blazer CP21.260330.008:
-  factory: b315c2c7a675b7825d1fec0fb21a803efb11d70a8157ade6cd51cf656d85e9c4 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp21.260330.008-factory-b315c2c7.zip
-  ota: a6a2f49bcc982043899abfaf19b045a21724d973d3a6b6ce6196a80111eb5881 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp21.260330.008-a6a2f49b.zip
-mustang CP21.260330.008:
-  factory: 6d8e642046d797cfe60347c7725762d2b2a4d501b8e1a8cc8723b49c13e53a0a https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp21.260330.008-factory-6d8e6420.zip
-  ota: a9e99eb4f1351b46835c20e5c351e4ff93a349554ab683595c8f4f502dcabcfd https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp21.260330.008-a9e99eb4.zip
-rango CP21.260330.008:
-  factory: fe87b79c73eb2836b5f8032aaac32b6fcbbc29fd51f9b6c4e27dbe41fc8bb7fe https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp21.260330.008-factory-fe87b79c.zip
-  ota: 9346cf610eb6428cacd367a252d181bef8a6eecce665f584eb90ad83839485e6 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp21.260330.008-9346cf61.zip
-stallion CP21.260330.008:
-  factory: c5f32eb307c5a1be70dbe5b355595a6e165df06d8200c849704aa6b7e5a25df3 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp21.260330.008-factory-c5f32eb3.zip
-
-# 17 QPR1 Beta 1
-oriole CP31.260403.005.A1:
-  factory: ac07317cb23911e7f736f48666edd2c95740132a687ce74cec06c8d45e25d342 https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260403.005.a1-factory-ac07317c.zip
-  ota: dcdea530e39acd240b26599828b13e5f5da35160cc5ad3e87030b217956316dd https://dl.google.com/developers/android/cinnamonbun/images/ota/oriole_beta-ota-cp31.260403.005.a1-dcdea530.zip
-raven CP31.260403.005.A1:
-  factory: 251188e0e554300b743a0b0bc515cbebf46656b3cd56f536031813e4f07f2ade https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260403.005.a1-factory-251188e0.zip
-  ota: 9255e8b2ae656dacfb05600291d7696bc9069d12c66720344ef1dbb4730b90a0 https://dl.google.com/developers/android/cinnamonbun/images/ota/raven_beta-ota-cp31.260403.005.a1-9255e8b2.zip
-bluejay CP31.260403.005.A1:
-  factory: 72b097244449ec516ea5926a52dfcc2421e436634440b6f475bd6956d2a2a67e https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260403.005.a1-factory-72b09724.zip
-  ota: 7cd05e6664a8d11017c4b68f46d80b627d7a92fbcccc95a522b8b9df891d6536 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260403.005.a1-7cd05e66.zip
-panther CP31.260403.005.A1:
-  factory: 7509f891231fbfc913933b9624018d02baf2302c6a91c8c03939a1edacb33540 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260403.005.a1-factory-7509f891.zip
-  ota: 4d61300d8c146656860b72bedad34cc1204f5b2076144f8f159474034a3372e0 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260403.005.a1-4d61300d.zip
-cheetah CP31.260403.005.A1:
-  factory: 89438d4e07362c2030d54139f651017e55aa098abccf7bb953d73e101f714834 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260403.005.a1-factory-89438d4e.zip
-  ota: 8508f431de7ed859db7ce3243d5d3dc6ae01e531161b4d4b98d5ab36a35572e5 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260403.005.a1-8508f431.zip
-lynx CP31.260403.005.A1:
-  factory: 2a7e19f7b838433e42856d57dd92c203d94e98420b0efaab05f2a4eb37987eb2 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260403.005.a1-factory-2a7e19f7.zip
-  ota: 89d9271f4d911a6798f35b6d088f5349f9f7bd1216c3104f10f2bba117a60945 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260403.005.a1-89d9271f.zip
-felix CP31.260403.005.A1:
-  factory: 8df9e865a2e34dd4367998812e31b1f745631c8141a9d922d4b23940c4b3d479 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260403.005.a1-factory-8df9e865.zip
-  ota: 63503e2d463cc7d13b2b65c8fe32cf66ddc7f39dee917b4fab800700089ffa75 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260403.005.a1-63503e2d.zip
-tangorpro CP31.260403.005.A1:
-  factory: 9fbaaa4563a7a129fb06afc090841b5417b1dfedf156f361b8d595a338feb966 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260403.005.a1-factory-9fbaaa45.zip
-  ota: b597021c1bfa2347fc6fd82354ef1e360bee40fcd590cbb49d8e0062ae8a77d8 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260403.005.a1-b597021c.zip
-shiba CP31.260403.005.A1:
-  factory: 0dffec7c8b6a7ed4c364c3628434e1334262965c70ca3aec644e86cbda559f03 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260403.005.a1-factory-0dffec7c.zip
-  ota: f38a6337a834e753d393a059936cd35726b74626dfe3c6c03783a8c20e7779d6 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260403.005.a1-f38a6337.zip
-husky CP31.260403.005.A1:
-  factory: c2977fb0cbde7041160633393cee724ca9cfb398c7ce75ca20311966149cf8ac https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260403.005.a1-factory-c2977fb0.zip
-  ota: 3b3ca8984638c532bba0ac1437e738ee2467e35b3cb7e60d723819c1a536ccfb https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260403.005.a1-3b3ca898.zip
-akita CP31.260403.005.A1:
-  factory: d1597510bf03754eeecb29e342e87235a138ea929e5f5426c4f1524ba5f9bd28 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260403.005.a1-factory-d1597510.zip
-  ota: 42b516ef475db2423f0e5fe8d1c132ff6f7d1d9a23ac5467542c5d7975877dd8 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260403.005.a1-42b516ef.zip
-tokay CP31.260403.005.A1:
-  factory: 287a9f3bd6d9c0e673a3860540380e2897fd04adfe486dc13442d6cfee99c398 https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260403.005.a1-factory-287a9f3b.zip
-  ota: 84b7cbc70b9dab5c78e68b30465722c15ef04af77a767d702f51a0a4cb77e37b https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260403.005.a1-84b7cbc7.zip
-caiman CP31.260403.005.A1:
-  factory: 453806fadba168a27d5d96191a44caf4ac6b4b7673f7b716de8ff1c7612d80d1 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260403.005.a1-factory-453806fa.zip
-  ota: be89eed8ccd82de4ff39ca9a8241d6ce5192050a48ead279a3acb46641d4afdd https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260403.005.a1-be89eed8.zip
-komodo CP31.260403.005.A1:
-  factory: ed2dfffccd13244ac7e92f51d1a9d7c9725c416b6c0e32e6020210ed0283f9f5 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260403.005.a1-factory-ed2dfffc.zip
-  ota: 27b8458e7008290f9481369cdec01a07201286b0bdb163f4bab6d48ad15fd7f7 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260403.005.a1-27b8458e.zip
-comet CP31.260403.005.A1:
-  factory: aa0974ba1658e453af57c6190b7ba8e43f8b22e7581b48991330f5bff7a74c09 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260403.005.a1-factory-aa0974ba.zip
-  ota: aa0bb56027ada7459a45de6f98a61f372332d4fa308b676856a993f0324e92d0 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260403.005.a1-aa0bb560.zip
-tegu CP31.260403.005.A1:
-  factory: 5184409be63e1c9e23233ffd6b430cd0fc8d39c1265e42a0ba47a17425f69959 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260403.005.a1-factory-5184409b.zip
-  ota: c7d4053cafe10a5dc35650e3f14ca4f99a9d74db3ba76a8120470d0580d1c7b0 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260403.005.a1-c7d4053c.zip
-frankel CP31.260403.005.A1:
-  factory: a937eb04829016cd7c989b780f7a437fcc65125ef40743822811ec65d0222159 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260403.005.a1-factory-a937eb04.zip
-  ota: 94e0f7dd2aa16667793b31cc833eec22ac8b52aca1fe3e04a32f569a6e1885d3 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260403.005.a1-94e0f7dd.zip
-blazer CP31.260403.005.A1:
-  factory: 22c9410cc462d385b886412a349da316086d97c594ab98a5d1cbe42f4c3078cd https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260403.005.a1-factory-22c9410c.zip
-  ota: d650824eccc5ede0dcb7363107e86a1c4709fed4e6e7bc0b356e24f2b885257f https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260403.005.a1-d650824e.zip
-mustang CP31.260403.005.A1:
-  factory: 2bbf3f2cc15e69cd451cbabd01339686d0626707e19cda1be26d7d1d82271878 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260403.005.a1-factory-2bbf3f2c.zip
-  ota: fb166e4fa7ac3aebb1c5159a1e7aa3153ae483fa18262c9df8886ac69d3092af https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260403.005.a1-fb166e4f.zip
-rango CP31.260403.005.A1:
-  factory: 1ea94b599cdb4b5f5dfa94b70016d84b2d7f1adca2c0f2498bc4b1d041c8ce91 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260403.005.a1-factory-1ea94b59.zip
-  ota: 800deeccb99800993a823978c4229156578e761d87ae91fc7a5b6f008c3701ba https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260403.005.a1-800deecc.zip
-
-# 17 QPR1 Beta 2
-oriole CP31.260423.012.A1:
-  factory: a2d574875297287058aa8bc6dee2ee12733d8db4b51514ed55b4f6278dae34c6 https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260423.012.a1-factory-a2d57487.zip
-  ota: 1b92878c02343f9e9d33b1793371ac3ef35a18f58fa91450e2fdd6100d840a6f https://dl.google.com/developers/android/cinnamonbun/images/ota/oriole_beta-ota-cp31.260423.012.a1-1b92878c.zip
-raven CP31.260423.012.A1:
-  factory: bb1d29711717b3269f3c1d5b9848267ab7288e7c05f87ef83005dddfcae1f44d https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260423.012.a1-factory-bb1d2971.zip
-  ota: 00eb7a1756e18d1a5041f0b84493ce935eb60a22e9d73962141d535dc1267a3d https://dl.google.com/developers/android/cinnamonbun/images/ota/raven_beta-ota-cp31.260423.012.a1-00eb7a17.zip
-bluejay CP31.260423.012.A1:
-  factory: 51d75c77b2c78e230a307eeb1167a1b27599a8e2ec1edbdfcc2a585a26425b05 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260423.012.a1-factory-51d75c77.zip
-  ota: a63bcb12f102971590144304bcdb7d30e330388febff8fbcbf6670de7a1c62ee https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260423.012.a1-a63bcb12.zip
-panther CP31.260423.012.A1:
-  factory: 314727b9c71a414062c8a245ab5b79ed9cab593322668697b8e4273085949cfb https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260423.012.a1-factory-314727b9.zip
-  ota: e00519e010c3b312ef55384b1a478a96783f787dcddf1bdb0c8db9772803c0cc https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260423.012.a1-e00519e0.zip
-cheetah CP31.260423.012.A1:
-  factory: 2af18b9a0c2bf0acb3307ebb01607169c1407209ff41c64f3e26918eb099f579 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260423.012.a1-factory-2af18b9a.zip
-  ota: 7de0ea2e8709ca88636e72d3d50f4936e09d2a99ad2a48e005f44c80b09c056b https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260423.012.a1-7de0ea2e.zip
-lynx CP31.260423.012.A1:
-  factory: c7725c071fabdf1a88cf4ad0fdbd29e8e50ae348fae23ef7d9f0c0b8c70bdb30 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260423.012.a1-factory-c7725c07.zip
-  ota: f56d0a9317c0e17bd86c29f1a2a49ebd182dd7bed4a8d3135042b18df1182c23 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260423.012.a1-f56d0a93.zip
-felix CP31.260423.012.A1:
-  factory: a91ef63d050f2308c33e720e6fef69bf8bc19a309f5d88d54b9c6d5cd5e07861 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260423.012.a1-factory-a91ef63d.zip
-  ota: b8e883d15dc2d200a0ba0f07be937a72f8ac116c73b888684bbbf4898f6aecd8 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260423.012.a1-b8e883d1.zip
-tangorpro CP31.260423.012.A1:
-  factory: c00591273e8480bb6eae12e78eb394f9ab787a8a83bd6739a922ce25b3085681 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260423.012.a1-factory-c0059127.zip
-  ota: 85ff65889ff8bcc47e0cf43e1db07f3f2256b983bf89f30136c617736a45cfc7 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260423.012.a1-85ff6588.zip
-shiba CP31.260423.012.A1:
-  factory: 2dbcc514b803021c7d97512c1f854e4ea62209583d3c9badb26f84e57d2aacbb https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260423.012.a1-factory-2dbcc514.zip
-  ota: 2c39328737fc38846cf80d0faaac9be03dab135a49df43a3663dde6ad087c80e https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260423.012.a1-2c393287.zip
-husky CP31.260423.012.A1:
-  factory: d17dfd7950b4cfe4da8b22b1c9374b12ae16ca9a17491d8e0d7eb89f3b91167f https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260423.012.a1-factory-d17dfd79.zip
-  ota: 88a6f6f7af160a476629409aada3a30c32a6ebbf27618cd3cb19343859c1522c https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260423.012.a1-88a6f6f7.zip
-akita CP31.260423.012.A1:
-  factory: 9e50d0a8222b6879e5ce878acdd5191222451faac49c4983b69fac2f020fec08 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260423.012.a1-factory-9e50d0a8.zip
-  ota: ff84e99132fa4075305a8ed879135d8849043ef99ba32ae7e6279b7835958a9f https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260423.012.a1-ff84e991.zip
-tokay CP31.260423.012.A1:
-  factory: a807c181d11744b221561a3fab04a468a83890c8c6e021848fab22fea4eb0f03 https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260423.012.a1-factory-a807c181.zip
-  ota: 2946ab6aa83cc6d0eb06ff0f7dfe2ef14ff5e0b073050fb9766bc3fca7297076 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260423.012.a1-2946ab6a.zip
-caiman CP31.260423.012.A1:
-  factory: 08a79ef8314f01e39e8c56bcb681fa4162efffe2cfc0898c4e20c266fcfb61f0 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260423.012.a1-factory-08a79ef8.zip
-  ota: c46adc6956aa0699b534205ca0ef6a0d78407fdede15976e1101ba794d5067c9 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260423.012.a1-c46adc69.zip
-komodo CP31.260423.012.A1:
-  factory: ffb59c72ff9309b64adfd8f0b12fb6418f56f9e73204f40bbb0324e2f3f4d049 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260423.012.a1-factory-ffb59c72.zip
-  ota: 2e75ac27be03dce936f33b17b179d60fd9967eeac50e24c657fec35da9666e24 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260423.012.a1-2e75ac27.zip
-comet CP31.260423.012.A1:
-  factory: af1f795e93f56d97e7e3c9437810115756bdc6580f632286f50c58d53293bf36 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260423.012.a1-factory-af1f795e.zip
-  ota: 0815e5deb68b968502f77d96865b79f6f574f41cbd1fa48b55b349b8bbea81d5 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260423.012.a1-0815e5de.zip
-tegu CP31.260423.012.A1:
-  factory: 2a9684166aee71700700590205099a9f2673eb83a25da871cd19075a74125023 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260423.012.a1-factory-2a968416.zip
-  ota: 8132028740a27785f8bd6c03557c97913d071bbd3433c4216191a21827dfd00e https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260423.012.a1-81320287.zip
-frankel CP31.260423.012.A1:
-  factory: 881a951edb5640fa65a283c4577f38045c44eda324e7311e72da5b65b864f11e https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260423.012.a1-factory-881a951e.zip
-  ota: ac01ea3abde361cbb3f238e5ba4613d526c1be042bbce8f2e028586425a2a906 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260423.012.a1-ac01ea3a.zip
-blazer CP31.260423.012.A1:
-  factory: f7341620dd3bfe2b7262f4136e3c6fbdba3c8816daf405562b70122be4c239be https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260423.012.a1-factory-f7341620.zip
-  ota: 957a98b11596976487e4c584b20f10314e296b97ce3f388f150f9a4d737a2c8e https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260423.012.a1-957a98b1.zip
-mustang CP31.260423.012.A1:
-  factory: a665710dfb15d981969c73cb8f773cd995d2e273fa47081f89442d275828d81e https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260423.012.a1-factory-a665710d.zip
-  ota: 971d29aca5bf6df044dd7a245eb91fa0820fc36ee1640d1cb431a954af075350 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260423.012.a1-971d29ac.zip
-rango CP31.260423.012.A1:
-  factory: b00cf927fa260f0b10386e7ece3c08dc4db48bbad63bb10346a093c9fbcd79e7 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260423.012.a1-factory-b00cf927.zip
-  ota: a4c927f3064817bbee4316e321e760950aff2007c2e9a6206e117eb44efd7a07 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260423.012.a1-a4c927f3.zip
-
-# 17 QPR1 Beta 3
-oriole CP31.260508.005.A1:
-  factory: 2173a7a74ea66496a74285275b43d55485674bb4d965e70a721cc2fbae84c88a https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260508.005.a1-factory-2173a7a7.zip
-  ota: 543d537762c1db6a85d1281b960b7a94b1da660a4ea1eda27bbee4b69f514b59 https://dl.google.com/developers/android/cinnamonbun/images/ota/oriole_beta-ota-cp31.260508.005.a1-543d5377.zip
-raven CP31.260508.005.A1:
-  factory: 239bc8736b891fd8634a0917cc87b78ac9227481f36937064cb735ccc707fac7 https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260508.005.a1-factory-239bc873.zip
-  ota: fa9e9a802af9ed2e9e88da50934fefdee46ac6e19a030c4ea32c7814278b12d8 https://dl.google.com/developers/android/cinnamonbun/images/ota/raven_beta-ota-cp31.260508.005.a1-fa9e9a80.zip
-bluejay CP31.260508.005.A1:
-  factory: 40f640ddc4ac62efdc7a5a18cd4bb047664d9c80d8bab6ac24106b139800c436 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260508.005.a1-factory-40f640dd.zip
-  ota: e7ee6d3966b742c604a875b36229d4b6501a2b2787bb5d398b91c15ab24a8215 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260508.005.a1-e7ee6d39.zip
-panther CP31.260508.005.A1:
-  factory: 58d30c19aac2809bc4431e9bd324330ac6b7e1fb820fb7e11d43f39816779216 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260508.005.a1-factory-58d30c19.zip
-  ota: 2558caf93796b1473538b45b7321f5fc0a38e0b58b26cbc8ec0137e0c8bae17c https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260508.005.a1-2558caf9.zip
-cheetah CP31.260508.005.A1:
-  factory: a3148335b1d76d3e391a88199d34286ff69b81db66719d311c93ff84d33e3f4c https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260508.005.a1-factory-a3148335.zip
-  ota: dd09cb07345381053ffa21ad615deff905eacee5ad496cb23e2358fcd77d5024 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260508.005.a1-dd09cb07.zip
-lynx CP31.260508.005:
-  factory: 8529ac23499f0fd62425455859a5d40c10a934d21705a54914c08867e598b44f https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260508.005-factory-8529ac23.zip
-  ota: cf9e0d6025c92810a3866ec7b46e8a996578c7aabf75c67000952b97d20bdb77 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260508.005-cf9e0d60.zip
-felix CP31.260508.005:
-  factory: d47d0aa756e0a579d1507b56cdbfa97a51c88bde114b4bf31f19e668a681b8cb https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260508.005-factory-d47d0aa7.zip
-  ota: bc4157bc36aa8b1bba52a3962fb2e81f7b013eba696d633c3b44877e05aa242c https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260508.005-bc4157bc.zip
-tangorpro CP31.260508.005:
-  factory: 8b7519493662c45f685ef381266b003f2e57afc995bebf35bc31ec0a9eae3efe https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260508.005-factory-8b751949.zip
-  ota: 70e34ea76243108530c63ae828f1016d78611b9c925cfb999aafeeb357e92ecf https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260508.005-70e34ea7.zip
-shiba CP31.260508.005:
-  factory: 8b1be12082815b4ddc8c3dbbc7e4d027199a6a829f3b1bd1004472c1dce45593 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260508.005-factory-8b1be120.zip
-  ota: f6e0f61c0b9c467cf24b12fa6031372034a1f1d74a1723de8030fd6e07185a10 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260508.005-f6e0f61c.zip
-husky CP31.260508.005:
-  factory: acaf352d3ef3297603d993dbead592f076e711b219e4efb4774ce41937222fa8 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260508.005-factory-acaf352d.zip
-  ota: d027c791530acd9ad95bd4c12769c3dc8ff2fd29924f214069073e80ed8d9686 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260508.005-d027c791.zip
-akita CP31.260508.005:
-  factory: 8eb935019dc33ea15682e9593991013cdd2ce0027f597722146a6629a8d2ee68 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260508.005-factory-8eb93501.zip
-  ota: 1a4b1358437a401cf1ab1decaadb8c6385607880feb6ce10f198dbbe1ce6cf48 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260508.005-1a4b1358.zip
-tokay CP31.260508.005:
-  factory: 515aec6822ae6d476da887d64d22accc75210ea97109e4a7e31b6b8925d01cf7 https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260508.005-factory-515aec68.zip
-  ota: 9ab3460aa37d40db9c1a7f6809e9060efe3169cc644785a5875e8efbc84658f0 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260508.005-9ab3460a.zip
-caiman CP31.260508.005:
-  factory: 1e08c13e20a2c8cdd2c1712d80b42dbed7ce8521a1d9374d69403fa7c9152001 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260508.005-factory-1e08c13e.zip
-  ota: 39665b62777005395df9beeb4e94e8a01a03efe9a1bb9b945ac334fad2c61ca4 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260508.005-39665b62.zip
-komodo CP31.260508.005:
-  factory: a98c91ecbe3a9fb84bef749dc048ce743bec91a4db0840cc31481fd506d7c1a4 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260508.005-factory-a98c91ec.zip
-  ota: 2d8c243b179585996c489c972d6c36c5fc80979e4bc32ceb7f743fb8449da214 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260508.005-2d8c243b.zip
-comet CP31.260508.005:
-  factory: bf56e12617a1e1aaf9f1683655c0f2c1e526b49aa73ec86063e17b91049c58ce https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260508.005-factory-bf56e126.zip
-  ota: a513ab2f2b0ee932a687be1de1d7cb0cf2b8dd9c9ce55583831722be248bc254 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260508.005-a513ab2f.zip
-tegu CP31.260508.005:
-  factory: 11e636664128c60c6b6caf5b4b3abe004165509ecee59029ff74806329755210 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260508.005-factory-11e63666.zip
-  ota: 44c743afd273fe3cabdb50fa8fc8a9e51322482732ac7d50ee9fa3af2585fad5 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260508.005-44c743af.zip
-frankel CP31.260508.005:
-  factory: 19587bd99548a7e80005275a674bffa8f61c0e92ae58b4c6fe950aa48116aa9f https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260508.005-factory-19587bd9.zip
-  ota: 5fff37085ae4e5934a1e256bdd479da726dc8199cdcf66d33d0cbed925616576 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260508.005-5fff3708.zip
-blazer CP31.260508.005:
-  factory: cd8f0e6b206ea41024d8ad3977eb6852e7418adb1278d6a740bdb69296ce2584 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260508.005-factory-cd8f0e6b.zip
-  ota: cd82adc1bc52b9e6c547facb6c46a1296b5543bbdd38f1a9b6b569aff038f06c https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260508.005-cd82adc1.zip
-mustang CP31.260508.005:
-  factory: 094d4aa01ac48d4788d72193acb21fc226131f6b21c2624b580b3efa7a5504ed https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260508.005-factory-094d4aa0.zip
-  ota: 9d8b007f2adaccbdec16e87cc6bc4da4509316990939b2d26ba8ddd7712ee212 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260508.005-9d8b007f.zip
-rango CP31.260508.005:
-  factory: 79643ca171a15b647ff43170e0526f62de00b4ff85d3ad7046718fb1f70efd59 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260508.005-factory-79643ca1.zip
-  ota: 33d892257b04f1af32a591ee84e650f3a3fa1735f0445aac2e6038c5e017f42b https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260508.005-33d89225.zip
-
-# 17 Beta 4.1
-oriole CP21.260330.011.A1:
-  factory: 2177d03bb286bc8a1a66d740a23c144959eddeb9280c30459af992cade21f08e https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp21.260330.011.a1-factory-2177d03b.zip
-  ota: efa92aa3463d10d96c4e6d192612b2502ea36824c5712af4ba98a580763f291c https://dl.google.com/developers/android/cinnamonbun/images/ota/oriole_beta-ota-cp21.260330.011.a1-efa92aa3.zip
-raven CP21.260330.011.A1:
-  factory: 3e6fdc503b40abbe1cc2b154c91480703e002e608af9e23cddba0bc1ac6ba836 https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp21.260330.011.a1-factory-3e6fdc50.zip
-  ota: bcc8fc417a12d84c984d91a91f120f9477903e536072962bd3cfc22fa85549a1 https://dl.google.com/developers/android/cinnamonbun/images/ota/raven_beta-ota-cp21.260330.011.a1-bcc8fc41.zip
-bluejay CP21.260330.011.A1:
-  factory: 12794e19f36eb0ca4d92893041f6c30463b0b2f8fd41073c375f7d41b282f89d https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp21.260330.011.a1-factory-12794e19.zip
-  ota: e6e00a8908b4f90fbbebb81d3419e6636faed42672174877045bff72a45457e8 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp21.260330.011.a1-e6e00a89.zip
-panther CP21.260330.011.A1:
-  factory: 83dcb98fc97fa25e91b3ea637b43157404170dcafaec0ad770a2c1258ee2a211 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp21.260330.011.a1-factory-83dcb98f.zip
-  ota: c08fcfff8956535a11d95065bae0e7f21e8b7b4503be7ccf8713fa9af7edb8c1 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp21.260330.011.a1-c08fcfff.zip
-cheetah CP21.260330.011.A1:
-  factory: 1255a7ae3cf24a47af5b9e5615bdf3fd55164163ba24797690a14846466ad216 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp21.260330.011.a1-factory-1255a7ae.zip
-  ota: d443e2d2eb05ca0a75d14c61496826d0e10d2387e986ea182f14bc9938af38cd https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp21.260330.011.a1-d443e2d2.zip
-lynx CP21.260330.011:
-  factory: 00c1a3295cebf00302459f583fe7e328c722551608cd7649698a083666fa7efa https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp21.260330.011-factory-00c1a329.zip
-  ota: 18ec02d881b1358a5fd58401288d8e89b38eea9a167174922ecd9ad0aab99bb9 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp21.260330.011-18ec02d8.zip
-felix CP21.260330.011:
-  factory: d00e6eba86be6efd3dd1f6f8cae22771727ed04deffd6a0aa4ae326fe8c83d04 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp21.260330.011-factory-d00e6eba.zip
-  ota: 1d36608f3764da38369b2e782056ce8e10f48530d2d51e27fe7abaf516d3e55c https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp21.260330.011-1d36608f.zip
-tangorpro CP21.260330.011:
-  factory: 1cb1f8135a9f6aedee340e60cce14879f280d67e3f001e23682b961f999395cb https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp21.260330.011-factory-1cb1f813.zip
-  ota: 7add7678d7ea3c1a83bddb9a84ed2cbce015dfb625ee25a2b690bbfa93f308ac https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp21.260330.011-7add7678.zip
-shiba CP21.260330.011:
-  factory: f53107e86581fb9a8a290da9fcbf712950e8d8c91cbcb24d4af57eed870fd599 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp21.260330.011-factory-f53107e8.zip
-  ota: 71818768daf2520ae314187c395591a8bc60abfd799f1f2a9132785266a3653c https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp21.260330.011-71818768.zip
-husky CP21.260330.011:
-  factory: f3ffdd3e1421e8d4ee955ea3fa2426fe3382807a46c076913666bb4584981ec5 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp21.260330.011-factory-f3ffdd3e.zip
-  ota: aed7d047755303f48bca06c3e9f5b929876f35bc9737336f779e262bfaee2672 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp21.260330.011-aed7d047.zip
-akita CP21.260330.011:
-  factory: 21201135f503cf05e228adc4b1091873365cb30e2e2c0c0258bf457456738808 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp21.260330.011-factory-21201135.zip
-  ota: 7a3d4c50a30ac9e2896583e3325319d4d975378925c72b6dbfb54a4975a62101 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp21.260330.011-7a3d4c50.zip
-tokay CP21.260330.011:
-  factory: b89b28fe878aa1ff242bfa6e0910b3e093cfe941862da8c4700a2346ed0bb49f https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp21.260330.011-factory-b89b28fe.zip
-  ota: 7b51cc3be5744631f28fb2bdb4e49de7af5e5461eaa42750e11a5c00f173835d https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp21.260330.011-7b51cc3b.zip
-caiman CP21.260330.011:
-  factory: 6e1d46e109b52b07668f48e03df39b48ccbf1c7b506813cc2361de9b664ecdfd https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp21.260330.011-factory-6e1d46e1.zip
-  ota: 4dd3da67e8d19bff9b0173f66e7e524bd2081907ec8d9c9a78463f743e803f01 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp21.260330.011-4dd3da67.zip
-komodo CP21.260330.011:
-  factory: f0270866156aa5d298add09f154e9a089867947dd087ab9e4991dcb53bdd6dae https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp21.260330.011-factory-f0270866.zip
-  ota: e045e4cc5eba49f3b34b74230d16b31d5ff56e95e8968bfe169422af756a7bbb https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp21.260330.011-e045e4cc.zip
-comet CP21.260330.011:
-  factory: 3b2a304b201c2ed4c70920578c9a628bd695323457999cef7cbfa88bafe0e98d https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp21.260330.011-factory-3b2a304b.zip
-  ota: 3c8592fd54d211652c03edb4cc7780089f0b192a5185ce53100a9ca4cb669f3b https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp21.260330.011-3c8592fd.zip
-tegu CP21.260330.011:
-  factory: 031bb17b40c95d5cc45249100a635a7e893f628cdde7168fce4a2657ae636a69 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp21.260330.011-factory-031bb17b.zip
-  ota: 0e9c1541e70d92fa570da60d548caa1a301cd51226504b6512be3bfb988dcd95 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp21.260330.011-0e9c1541.zip
-stallion CP21.260330.011:
-  factory: 7d3d8d75fce6af9c5310903e6913ec5fa57f69ab7309a3d4435033700e7a1b84 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp21.260330.011-factory-7d3d8d75.zip
-frankel CP21.260330.011:
-  factory: ce3f1015e2111285d38ab27ca21c9ffd71b8446667d03542278d160ae8a272bc https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp21.260330.011-factory-ce3f1015.zip
-  ota: 54fee929a0fd9810e9a6a82f07f99c6de040bb8a59ff57c6202cca7a900761c7 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp21.260330.011-54fee929.zip
-blazer CP21.260330.011:
-  factory: f56eef178bcef445d2c9152ab23f836837572b6c5a8e2daa34b17c2f6c550222 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp21.260330.011-factory-f56eef17.zip
-  ota: 54d12e1b8dde203024d1c627664bf469d190a241daa4f5f6f61a59c95272e9f0 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp21.260330.011-54d12e1b.zip
-mustang CP21.260330.011:
-  factory: 01cd72fc5204d2295fa1833cc3b706727d32a589cfecb9e4ef7052525c0691d7 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp21.260330.011-factory-01cd72fc.zip
-  ota: 5a8516ba27539b8636820696beef6a3ae0d2b33adeb5e01836480e25388f160d https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp21.260330.011-5a8516ba.zip
-rango CP21.260330.011:
-  factory: 37e096a22d27839b9ce2b0018ec603ecf44788c1ada4957d149e7cfff2a0922d https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp21.260330.011-factory-37e096a2.zip
-  ota: 56915f2545fc212dd1277c64eb9e9f125b294571eb30f6ad650f71cf5ace47f4 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp21.260330.011-56915f25.zip
-
-# 17 QPR1 Beta 4
-bluejay CP31.260522.006.A1:
-  factory: fdefe7f274f631e3758936a233ab3203371dc4626f05f43bd4372b611e3bd18e https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260522.006.a1-factory-fdefe7f2.zip
-  ota: 42f88afa9e720d91beb3584487c1e1ffa97d8192b2e016425c7c620138d02ee6 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260522.006.a1-42f88afa.zip
-panther CP31.260522.006.A1:
-  factory: c2b90cf6c9b9ad39272b7ab1f2187f58a600771038b3badee1afca205672d962 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260522.006.a1-factory-c2b90cf6.zip
-  ota: 5d8d35a9830abaf7628e6f545c07356b9a1afc0ea0e63f3ba0a94021a3f32b0d https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260522.006.a1-5d8d35a9.zip
-cheetah CP31.260522.006.A1:
-  factory: 0aea09d6cff225085cf718c529eca953d754e5f48071e444bf9933e17078043a https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260522.006.a1-factory-0aea09d6.zip
-  ota: 5d11edb1d87198e8516c1076cff0e56838d55c35043cf8cfc324a91559557bb8 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260522.006.a1-5d11edb1.zip
-lynx CP31.260522.006:
-  factory: bdc8fbbdfbfba5f5e8d8ed860d8be33bbafe4cba54ec5d043a4f1e5b088a0a40 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260522.006-factory-bdc8fbbd.zip
-  ota: 19a596d08de8258cbbc49690dac6b8e59b113b9a14e0a45a107ea155f78cd091 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260522.006-19a596d0.zip
-felix CP31.260522.006:
-  factory: 171fdcfbfbe2225ee648d97939e31bee2b15f770427a8bdfa27000c2b409b0fe https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260522.006-factory-171fdcfb.zip
-  ota: c098ef45bb70ed1237cd54f9e5f90ae11889f2db24bf0594a9fab4a14d169643 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260522.006-c098ef45.zip
-tangorpro CP31.260522.006:
-  factory: 3ae1b46d3c4f71e2da226bdaa7df5cdc6526e79ab7cbf5edc08e9077b43e32e2 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260522.006-factory-3ae1b46d.zip
-  ota: 3c4a1ec39444dfd70e8ece39ed9e2d190751ca4cb2ed68bbc384337c5aba5830 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260522.006-3c4a1ec3.zip
-shiba CP31.260522.006:
-  factory: 6532c6b587536476f46d15e88097a0afc982c44874bc4f6d79ea189f28c6881c https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260522.006-factory-6532c6b5.zip
-  ota: f73fd74af2cab25f05f2844b37d4276541bc8cb962f635dfbf3eadb3af7f1ad4 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260522.006-f73fd74a.zip
-husky CP31.260522.006:
-  factory: 4489e6111bc826493d9c38ba9db2c78d3702c484869f59fe4be4cf45a9e63444 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260522.006-factory-4489e611.zip
-  ota: b5eaf1548758dcf174bcb6a808af0248d7c48dc489c658a92a88233f0f83e991 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260522.006-b5eaf154.zip
-akita CP31.260522.006:
-  factory: e710e234f6d07c52796020d508c7dd6a00e4ef4789b990ee1a97c171b95e44d6 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260522.006-factory-e710e234.zip
-  ota: 70b996448e8a9e7543208066e24ea2dc37527c0c1ae7245db71920dbfb9e2cd3 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260522.006-70b99644.zip
-tokay CP31.260522.006:
-  factory: adf313f5fa45aa88e0b5fcbf5c74f56e22fa4246cc538f671df750be891a187a https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260522.006-factory-adf313f5.zip
-  ota: a74b0d07b4fb32cebce6656a3e3a26fe03ca537dd2becf4e8022206f2d62c152 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260522.006-a74b0d07.zip
-caiman CP31.260522.006:
-  factory: 03c5b5a59eb11a376eba145a4d80879650817e89cc8bd5e26daff7f7ff2f2084 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260522.006-factory-03c5b5a5.zip
-  ota: 89f61c7a7f1672b92ec3cf034b39bf84acade9abd390036b7a730cb60a8d490f https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260522.006-89f61c7a.zip
-komodo CP31.260522.006:
-  factory: c8c027354ddcede04d347d391b5b98fc7febfc8ede2ab9e74cf9d579f4cbb333 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260522.006-factory-c8c02735.zip
-  ota: 672be76ef323172049dcfecbf22675dcf911199d275812143fb3bef47ae74cfb https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260522.006-672be76e.zip
-comet CP31.260522.006:
-  factory: 21c2f60bdc0d037e028612da6993abdfebfc8d2b5b4d29129973795543239b97 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260522.006-factory-21c2f60b.zip
-  ota: 617dfce412eeacc30749f9f91dc3ddf7223f77ceac87d06495105a40543a78e5 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260522.006-617dfce4.zip
-tegu CP31.260522.006:
-  factory: a71fd7aaa0cb47fc42725db86493ebf962a4389a6065879a469ed38f3d5d7300 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260522.006-factory-a71fd7aa.zip
-  ota: 4af49394212848d2c4830e926783ac3455069cd2108bdc7ca608d050ff92642d https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260522.006-4af49394.zip
-frankel CP31.260522.006:
-  factory: e2e758aeff385f854759107f28b6814016073bf55ea7763213f491246205dcda https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260522.006-factory-e2e758ae.zip
-  ota: d194b054f6c60b7661118992bd482cc6f058be2d4b38f4876d4cfd5252ca73f3 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260522.006-d194b054.zip
-blazer CP31.260522.006:
-  factory: 7c6f77571b72701492e0e39a28f10c2e5c13f169366290bed4617756ace3a42a https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260522.006-factory-7c6f7757.zip
-  ota: a4ce935009f95e41eb6d9d871579576141dbc3526b1b14fa61a1deb947d3a475 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260522.006-a4ce9350.zip
-mustang CP31.260522.006:
-  factory: 9da3f6164f909952fb8cef901c6ba69a5064702da99aeeb585b547f882090fcd https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260522.006-factory-9da3f616.zip
-  ota: 0cef5965f00f9625449207ed7944d271bdcbf704489e161b2a3418ed771b568a https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260522.006-0cef5965.zip
-rango CP31.260522.006:
-  factory: 4c5ca677ed2f9974f31c75f5830e23b4c9b0510d28da89395776ee6486e723d1 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260522.006-factory-4c5ca677.zip
-  ota: 5fb353419489f2799cacb773548eee03ca63cccccc1a467e7e23c3bbaf198716 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260522.006-5fb35341.zip
-stallion CP31.260522.006:
-  factory: 6fd1005440325d3c099e77abb92eeff45511fdf5a194b41eb2faa8d66efa500e https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp31.260522.006-factory-6fd10054.zip
-  ota: b836c749aa48ca8609df8e211038ded5848bdee5de6b573a72231e78b9d4c93d https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp31.260522.006-b836c749.zip
-
-# 17 QPR1 Beta 5
-oriole CP31.260608.007:
-  factory: 96f4bf61a6388d3646e935c630a4eae8a05e69d75fc07bb4aab9b8669dbcd470 https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260608.007-factory-96f4bf61.zip
-raven CP31.260608.007:
-  factory: 5ce556b46b53034abc2b57ce84d1c1433239119b0472a1ae004316aaa1c12505 https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260608.007-factory-5ce556b4.zip
-bluejay CP31.260608.007:
-  factory: 35c9af856627fd4449aefd07c8b6c91ddef983a6c772d3c80252168c45d6885d https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260608.007-factory-35c9af85.zip
-  ota: d419a710a04ed75ddcead5a5aa9ebaac2b2868ec94875d58d1f84feb028b4892 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260608.007-d419a710.zip
-panther CP31.260608.007:
-  factory: 083674f14fc34cb4cee56a90e37b83213f6b5f5e3791ecf8837f6ecf12b09fb9 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260608.007-factory-083674f1.zip
-  ota: 841cd965865ea6e5fcc0d0eb5d068d697c5d916dd340538cf0f1f9a431122246 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260608.007-841cd965.zip
-cheetah CP31.260608.007:
-  factory: ec58dfce85402fb6ffe8a430df89f70ca8a7219588b0c4db95433728a2b8188a https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260608.007-factory-ec58dfce.zip
-  ota: 892bc9257e299c62ca428203fce0cc4eaec3b1a2e99abf2cb1b2dec81f2908e7 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260608.007-892bc925.zip
-lynx CP31.260608.007:
-  factory: 35690b54a3616582298ecea0aa1422dca08e573684f9b63b4589d1b081c812fa https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260608.007-factory-35690b54.zip
-  ota: b975e270536a5e942bb00c4bd8aa9a94761f6c203e5150e8823804065a032fc0 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260608.007-b975e270.zip
-felix CP31.260608.007:
-  factory: 0bbcbbb35e93f016d0b1e4e3e0cee9a685932a9ca3ffa1373ddb6fe939d532dc https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260608.007-factory-0bbcbbb3.zip
-  ota: 41e195114042046b0d47b760f6a54feab769dd4edb421f17a8dc260c54164fc6 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260608.007-41e19511.zip
-tangorpro CP31.260608.007:
-  factory: 8bacdeeedbfb11b0e6efd05fc4b643cb56cf8565f1f52e3e102fcc0bec0b5e46 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260608.007-factory-8bacdeee.zip
-  ota: b03533c389ae2fa15d9843d7402eaf024ee24f9349caad3591151bef7b545e47 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260608.007-b03533c3.zip
-shiba CP31.260608.007:
-  factory: fa90d4cd59648705c46af7318d6e20083680916b30ea536172ff0e1eec0ec8dc https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260608.007-factory-fa90d4cd.zip
-  ota: 899dcc4ff7effb3cafb2eb160011c60cb8cdb6816b4eb66f85fb7e21358e2d79 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260608.007-899dcc4f.zip
-husky CP31.260608.007:
-  factory: 0436d6983369494bfa780fe8f2013fbf79e7e097dbf9e054df0799a238bbdde6 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260608.007-factory-0436d698.zip
-  ota: 782dfb5bf86344a059f4e03ba82dcc9a20034da1b1b6b4ca878cee9e4293052b https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260608.007-782dfb5b.zip
-akita CP31.260608.007:
-  factory: 166630079917280f4f24c8d62947b200ce6177aba73f6a8dab605990e499a2f3 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260608.007-factory-16663007.zip
-  ota: 3a29ca79e8c4256c5823bfe003763e1b13d1fe30d87f3012fef0a8d6efb44608 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260608.007-3a29ca79.zip
-tokay CP31.260608.007:
-  factory: 5c4fe086e453d03c85a678d4aacdd17630de9bc0236c5d2c52d759a895efbb7d https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260608.007-factory-5c4fe086.zip
-  ota: 5ad2d12bec7823aacb8532bd1368cf1e78a47526371a5d6e1274e4fb7ebeccc7 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260608.007-5ad2d12b.zip
-caiman CP31.260608.007:
-  factory: 668560a756289fe987a81898b37569937d71343123b7be4ce673f17f4a5a155b https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260608.007-factory-668560a7.zip
-  ota: 442c8a1e66af220476677e44596a661f40c2e38463927d24f5e3986a9658f16f https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260608.007-442c8a1e.zip
-komodo CP31.260608.007:
-  factory: 25c547db3c281b1cb128d82c01bff69c5aaebd111ae6fddbaad8227c6cd832df https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260608.007-factory-25c547db.zip
-  ota: 21fd04fbcdbecb4e24e701b805c2511ba1fee25e96eab8fa2044d49136197a48 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260608.007-21fd04fb.zip
-comet CP31.260608.007:
-  factory: 13fe9362dc968eaac95c02e2469106ed961f2e815f1d02f4e0415e59e8bb3aee https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260608.007-factory-13fe9362.zip
-  ota: 13cc7446002900976f16520049845268329648850bdbbad8c371407d6df78fcb https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260608.007-13cc7446.zip
-tegu CP31.260608.007:
-  factory: 28d60e7b976eb2a01c976894c5c31ffbf1c2c9671d542b18a13bea78ede59a19 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260608.007-factory-28d60e7b.zip
-  ota: 64c2a4013b2ff05b71eb83921daabc50d2036f402e6e15ae27961ea745b31ed8 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260608.007-64c2a401.zip
-frankel CP31.260608.007:
-  factory: 26bb9dbf1e55fce0e9fc15339b2a7ec9832d0e64f0b387c39cd6c89442484fb4 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260608.007-factory-26bb9dbf.zip
-  ota: 03f0c3f4051cd08f14855db5579e466b0b8ef152d1ba64476298711e0316d60e https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260608.007-03f0c3f4.zip
-blazer CP31.260608.007:
-  factory: 3f3d2cf778c834f7a4dd5d2d371a013f04f3f7d1fda12e8adbc57c5d3932fbcc https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260608.007-factory-3f3d2cf7.zip
-  ota: 4d90d2fb88cd4b0639ac4cc40dc31a0dcb02d67173132c1d0db7bc17b315d833 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260608.007-4d90d2fb.zip
-mustang CP31.260608.007:
-  factory: aac43ce6e8b3b42411a2779f9db523408de355de44f5f625e05a60171bb1a625 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260608.007-factory-aac43ce6.zip
-  ota: 83d59c20ea3cf3ec5abaf3720af761fcafebcc293d31222762a4daf85c649f01 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260608.007-83d59c20.zip
-rango CP31.260608.007:
-  factory: 6393d58f7f882e4bacff27734c08f11046ae166b0b52bd883985690871a4816e https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260608.007-factory-6393d58f.zip
-  ota: a1c9ad139f71a1d66570aa510c4989506dc706239ed719947e8ccf1c596804d0 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260608.007-a1c9ad13.zip
-stallion CP31.260608.007:
-  factory: 7c6ed8e11663c921da6803fa05f1298cc994725aff93f939942dfb89f516faf1 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp31.260608.007-factory-7c6ed8e1.zip
-  ota: bf5f484f1f8cb29bc8ad80cc3a69f07dca2bd633a504afc1fa9027922b275695 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp31.260608.007-bf5f484f.zip
-
-# 17 QPR1 Beta 6
-oriole CP31.260618.005:
-  factory: e13001cc911f55e283c62533ee5c94870557c118130422d7bfb1db0b22226be5 https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260618.005-factory-e13001cc.zip
-raven CP31.260618.005:
-  factory: 6cb8278dfd40385cb42a37437ac147c351d3de2288a2f9b9bf7c58eb8358e37d https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260618.005-factory-6cb8278d.zip
-bluejay CP31.260618.005:
-  factory: 7f4cbce5e813ebdaa4477af4c15a98beb83802563cdd0263d0ea0aea949a75f9 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260618.005-factory-7f4cbce5.zip
-  ota: d3320dd0ac71c3b21f2eb942c0172b44fcb1a46ed2ae7316fa604115a1f1ac36 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260618.005-d3320dd0.zip
-panther CP31.260618.005:
-  factory: 5847ab5753227e56c2b4117bddc4139d04e9500aa69ffa9cffad769cb379c16e https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260618.005-factory-5847ab57.zip
-  ota: 4bc68bd71c46ba8033461bec00324333733fd57c62ed808002ebcce5774403de https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260618.005-4bc68bd7.zip
-cheetah CP31.260618.005:
-  factory: 122b96ef0aeec256a7d9c10e3b2e3928cb6f4a0d005c2113f16c97c8514ccf92 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260618.005-factory-122b96ef.zip
-  ota: 99506ed15401ba3d6aadd7cf8692c240011770eb2d788648d733ee3122533b9a https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260618.005-99506ed1.zip
-lynx CP31.260618.005:
-  factory: 20055463e4b9623ed4a6a09162ecf6443ba461891396344c2c821df9b434b4e2 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260618.005-factory-20055463.zip
-  ota: 656e629a305be36cea1656ab36a976ee928af943143d16263461460e88399b9d https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260618.005-656e629a.zip
-felix CP31.260618.005:
-  factory: 2bb4165364648a1e887f4ae4440d4cadafa08d8302e47b015ce2ec442a5f51de https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260618.005-factory-2bb41653.zip
-  ota: 3b0fc11c7a5c168a3e7a7cd565a62f53b698a8053d99ec97516106e7ae7d1b25 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260618.005-3b0fc11c.zip
-tangorpro CP31.260618.005:
-  factory: ddcab63181cdef86a16a7fb129e012f614955abe0f4c7a1b9f444fd08a4734aa https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260618.005-factory-ddcab631.zip
-  ota: 4a2c6f2ce1d5063a3286f7a541c9e8cf385aab877c7000dc839410cd473a51b9 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260618.005-4a2c6f2c.zip
-shiba CP31.260618.005:
-  factory: a5603443473faf16028cc817f6e2c6658e816ec339146f4643deb81b5eff0340 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260618.005-factory-a5603443.zip
-  ota: 8514ac60d91bfa1e971f2271bcac244041a03ecf2872156cfb11b6af32c32fa6 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260618.005-8514ac60.zip
-husky CP31.260618.005:
-  factory: 1f929d40466f4e0f491c9f2ee110cf46f3a9a6a73fc48a100a9dd947d9e86d03 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260618.005-factory-1f929d40.zip
-  ota: 8dcacb351deee9c415db8a7b8f1c15a2ae26e04383d2a46928884ce1670d8d51 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260618.005-8dcacb35.zip
-akita CP31.260618.005:
-  factory: efb8fcb908c041fe8c3fb5c8b05731d91ee2ed7ac7b90798d1f7ecde1960442c https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260618.005-factory-efb8fcb9.zip
-  ota: 0527f1ac33de1c24562e3f971d6f9683d0b8c147c88484c8b56d2129dfbf6302 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260618.005-0527f1ac.zip
-tokay CP31.260618.005:
-  factory: bede7edbe52d76132ef459306fe40aa62569c54fbc36f6a25a006435f44a5368 https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260618.005-factory-bede7edb.zip
-  ota: 8ab19d74960736623df68281e377265467cabfaf516eca38acf6eb994d3fb8f4 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260618.005-8ab19d74.zip
-caiman CP31.260618.005:
-  factory: abcc8b7882f2594608007b94c97da1afc73f4430f3c691e35fbbce3903e03479 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260618.005-factory-abcc8b78.zip
-  ota: f071a5d0eea12fb56ce470427839fdfccdb38443548a90eba603948b0fec89e7 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260618.005-f071a5d0.zip
-komodo CP31.260618.005:
-  factory: 83c63c7e9caffdeb15f478967faf5336712f832c318c5b30d05325fc5defbe2c https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260618.005-factory-83c63c7e.zip
-  ota: 52cc903a90b7e4bc1bae65ef67d43df59bdd90b8a5f1e664c2c34e99862671f4 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260618.005-52cc903a.zip
-comet CP31.260618.005:
-  factory: 6d56ed507d183678b4735273f8a587615650325ab929eda11e40d2d92036dd7e https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260618.005-factory-6d56ed50.zip
-  ota: 29df0d9f7f7068020395175565d4e611bf643b932accd1d592e87386ee15dc8a https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260618.005-29df0d9f.zip
-tegu CP31.260618.005:
-  factory: 17a3b9e15d0320d4d29e20e98a57d11dd55af0cbb831dc1f5a05d4db3ec3901b https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260618.005-factory-17a3b9e1.zip
-  ota: a7115ba83df3a00d4a4670108e3ac00aff44d10a8928499a8257049b1e6a869b https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260618.005-a7115ba8.zip
-frankel CP31.260618.005:
-  factory: 3528fb1fe7afcb98133b6bf7cb5684abf9be239e63407e58f13e7c69d91b5e10 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260618.005-factory-3528fb1f.zip
-  ota: a76e153d990ccbc48e4a5cf89f7c13c171069a93aae23ca8bd113abcfab5ffdc https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260618.005-a76e153d.zip
-blazer CP31.260618.005:
-  factory: dac9f3956447aa0e4ba42b54e38e1fdd2a04664f226d7727cf89c4ed399c6cb4 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260618.005-factory-dac9f395.zip
-  ota: 1646fca2434a24a85d0d40671069d7ab41280123b4e2d0582f7492bf704cb257 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260618.005-1646fca2.zip
-mustang CP31.260618.005:
-  factory: e3d450b92c06d9ddae068aed53b1a2816ec5bd7fbdef9605d045a08feb2f711e https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260618.005-factory-e3d450b9.zip
-  ota: 8bedfcfc8c01f57d67166bf5243ba9bd2042a89c4cd771811cf83db256d97515 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260618.005-8bedfcfc.zip
-rango CP31.260618.005:
-  factory: dd7686d0cca306a7590db622e1b39efb5b6b6c5250f806bfb08a67af878c7f65 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260618.005-factory-dd7686d0.zip
-  ota: 0ade2c66547ff36af143b5a870b32e7b3cf7612da3ce1672828e3cc1e29044d0 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260618.005-0ade2c66.zip
-stallion CP31.260618.005:
-  factory: 35b7fed699fe8140f9f7eedf37db94a3744ffd2effd9ccef12fbf64fd4d96df1 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp31.260618.005-factory-35b7fed6.zip
-  ota: 599f5b9c674b94b6ccb008ffd518bc9f49c959ef34e063ea8dba8e4301113741 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp31.260618.005-599f5b9c.zip
-
-# 17 QPR1 Beta 7
-oriole CP31.260623.005:
-  factory: d5dea9896efe28c1f3e9aada12124a187357330286519398e4df8fcc8d12dad5 https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260623.005-factory-d5dea989.zip
-  ota: 4c0be192b6e85053af9427621521e941fc9283f333e9fb80283aa51c8e4eb38e https://dl.google.com/developers/android/cinnamonbun/images/ota/oriole_beta-ota-cp31.260623.005-4c0be192.zip
-raven CP31.260623.005:
-  factory: 6b2b1eedd66a7e15ab6935ec72965cfe85ce01f503c541ad660c4f01918cee43 https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260623.005-factory-6b2b1eed.zip
-  ota: ba07c721b4abfbdcaf332fa2f9fca9c22d4e5ee363113f1a7bc6211e05900ef1 https://dl.google.com/developers/android/cinnamonbun/images/ota/raven_beta-ota-cp31.260623.005-ba07c721.zip
-bluejay CP31.260623.005:
-  factory: 8e5a7309bf2885d525e2ec1269e250f08cd7491c67a35917020196bf5f80ccfe https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260623.005-factory-8e5a7309.zip
-  ota: 1626d469c03f720c493516cc2a66f2487852b17a9cfb9a663c44401bfc92ae48 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260623.005-1626d469.zip
-panther CP31.260623.005:
-  factory: 0db9cd2f81ff592f703c1cb9628ae9133fb69e411099abcd86d6e9fffd3cab59 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260623.005-factory-0db9cd2f.zip
-  ota: b4f9ebec07e3c7fcef9ac81f4eacf1bc9db2159a80c7d7812fd46840e66f5a91 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260623.005-b4f9ebec.zip
-cheetah CP31.260623.005:
-  factory: e792a9b651c6d1a824037b667c72bc8d13328acdecdb8548100662b0445acb5f https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260623.005-factory-e792a9b6.zip
-  ota: c00c902fb843e2f2a54083002a4586ef4caddbc076703c1b56bfeb46b6f20a8f https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260623.005-c00c902f.zip
-lynx CP31.260623.005:
-  factory: 0a2170c3807af916de66ce4e4f969314144f3280256c12215bd7fdc7ee8c98aa https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260623.005-factory-0a2170c3.zip
-  ota: 40be399d837a5f3c82dc44ec77c01f1120e4c1bd822a7f4be9d65b013ff5663a https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260623.005-40be399d.zip
-felix CP31.260623.005:
-  factory: 37fc3fa2663dac455016fc647290212b00f4b46a4615344873358e51100cc293 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260623.005-factory-37fc3fa2.zip
-  ota: 2aa0f74e52819c2b2777c9cc28f8884dcc84003fb65989a5e26faa9af0d88684 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260623.005-2aa0f74e.zip
-tangorpro CP31.260623.005:
-  factory: 311dc0d434c53c57d890f7cdc3b9e5aa4f96aab6698d57f7696e33d13af2a02c https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260623.005-factory-311dc0d4.zip
-  ota: 2a1d1e6ff750db2b55da69bb9d5f3a06ec402fb120c542f5c1e1f19470b84cae https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260623.005-2a1d1e6f.zip
-shiba CP31.260623.005:
-  factory: f6035b8f33e63a267cfff367f90de806af05160188856d79f374bda0a6f6b6d0 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260623.005-factory-f6035b8f.zip
-  ota: d5f1ba45f10402dcd1b97f942f0ab1a36336f4eaf0268102ad47fd95270269a4 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260623.005-d5f1ba45.zip
-husky CP31.260623.005:
-  factory: d020860edbfe1d08202697caff9537f0853aad90e7e94ea3725c5d95c00ac170 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260623.005-factory-d020860e.zip
-  ota: ff6707906e677733ce29cd55f03576ac5e1a350dde55811a1cce0970eed2038b https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260623.005-ff670790.zip
-akita CP31.260623.005:
-  factory: 9aa494376060a0aae9e7fb472c4ad328941bca88c0e8716f9c940359a0a6c73d https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260623.005-factory-9aa49437.zip
-  ota: d6a5211fc78e4a09621b5666842556df64ec2b19ad89a683971d66cd68fe6155 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260623.005-d6a5211f.zip
-tokay CP31.260623.005:
-  factory: a946f096f07cd04361c2e84da9d5b3dcc6f0b49a5a9edfe4546dd154f5f6060b https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260623.005-factory-a946f096.zip
-  ota: 5d92bcf51243d189c1f50d87a86c5e7cacf87be55f645e3a25ab6f66c853de07 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260623.005-5d92bcf5.zip
-caiman CP31.260623.005:
-  factory: 8566e6a73f6435d555752ad40f1b3f7e2def8ce182208157ff1846bd38f2f2be https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260623.005-factory-8566e6a7.zip
-  ota: 72136b5cf7de59798f6f48a3a2fc7979502fb603474cbfd3285f0ad6e04d9239 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260623.005-72136b5c.zip
-komodo CP31.260623.005:
-  factory: bb541ac24ed8ab3b19a98dc820c37888d8847d85767eea5471871310e787ab3b https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260623.005-factory-bb541ac2.zip
-  ota: f6657b82b0d8cc70c4dcc6e2678e8f59b8761eeee27effbc901e4efcd68283e9 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260623.005-f6657b82.zip
-comet CP31.260623.005:
-  factory: 2c64d7d2c8aefb0055ae329c2434b180700288914174274325c72501dc51a1f3 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260623.005-factory-2c64d7d2.zip
-  ota: 3247243a11f1455e9eb7f4dc6b1955121ab845f577fa9c5868811213124eaa62 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260623.005-3247243a.zip
-tegu CP31.260623.005:
-  factory: 1dbd9dd00b9687dc83e4644f73ffb5c3b180f18faccf3a0125adc688f02c0b57 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260623.005-factory-1dbd9dd0.zip
-  ota: db922ba930369bd2ebd6c83db7a42e8ef69f5ff9197bd21adb6b7be660937f72 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260623.005-db922ba9.zip
-frankel CP31.260623.005:
-  factory: 826900c20211f13451be15aa43c9834d0952a19416f2368440141a82d7795065 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260623.005-factory-826900c2.zip
-  ota: ffe07c5171bb0801384c64c985c1232daacee5e2b5372295b9bd848cdd147bf3 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260623.005-ffe07c51.zip
-blazer CP31.260623.005:
-  factory: 0b2caaea649850f25355b56a1ed5acf793791c4f63d74d9bc0d4a7d8cc688d70 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260623.005-factory-0b2caaea.zip
-  ota: edc46ce36fd6139eeacf75bd932998b1fda7f9507dee56646d0219c98ce7f916 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260623.005-edc46ce3.zip
-mustang CP31.260623.005:
-  factory: eac354df3652f34bd0f4db90d4ff324e2e4493dd6db92df3ed404116651c9446 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260623.005-factory-eac354df.zip
-  ota: be57972fcc858303a3a23c48fff4ee2ebf6a8e6b7e1e743b75bd31ef79e04867 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260623.005-be57972f.zip
-rango CP31.260623.005:
-  factory: 35242ea6c1e8f4736a0b5cd97ccf2148c887e437d270830bad8d6dfde959db81 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260623.005-factory-35242ea6.zip
-  ota: f44c0fae4c6243f00898214f6a02d863dfe7d22e8557eea9abc22a1c603ffd5d https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260623.005-f44c0fae.zip
-stallion CP31.260623.005:
-  factory: 2e25f14d31c214b9deef8909de4ef03be3c2f3bbe38ad18498b01ad4825466f4 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp31.260623.005-factory-2e25f14d.zip
-  ota: d1b7d1fed0ea139b908184eb238ee048e88e833b84aed31456f4df5214c6d973 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp31.260623.005-d1b7d1fe.zip
-
-# 17 QPR2 Beta 1
-bluejay CP41.260701.005:
-  factory: 46f0d248772f6737ac76cb350dda5d5dc3bab95c53de3b5e4e01fa648f1caf08 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp41.260701.005-factory-46f0d248.zip
-  ota: ec8b4b74f4016a83f61f891f97ba3ecb499880675931bfa2b0350cc6ec215c71 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp41.260701.005-ec8b4b74.zip
-panther CP41.260701.005:
-  factory: fa396464430fc3fc45fa4298b2dc1b6ded5ea3b9be80d1cf7e0c06e4a55565df https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp41.260701.005-factory-fa396464.zip
-  ota: a07dc333f209c3d1fbd41b48e5f73a287c779d78758ec5f06f28782e9b1e07e7 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp41.260701.005-a07dc333.zip
-cheetah CP41.260701.005:
-  factory: c3152597918db099f492434136592b4b7296b59be777529760cd60f0ff1696a6 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp41.260701.005-factory-c3152597.zip
-  ota: 3c6f68ba4a1975c16abb355aee225a5113a66ef45b7a4b8e48609e29bafd22da https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp41.260701.005-3c6f68ba.zip
-lynx CP41.260701.005:
-  factory: 9bf3cc99c74aeef7b93196399f634be681fcdde0a74b6651a5dd5bb85c0a0af2 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp41.260701.005-factory-9bf3cc99.zip
-  ota: 6d7647ccdc9011cfcfd0e739c526cd7f84debd48ae399b238d54a191737de2b5 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp41.260701.005-6d7647cc.zip
-felix CP41.260701.005:
-  factory: 6904199d2a68d6716ac14d0c60057ae02e972ebcc65d7a9b20581c1ccfda2a99 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp41.260701.005-factory-6904199d.zip
-  ota: a2e7d3dac4035eea3a91d8656b02e9cda600fd04c2b6e03e6f1e64ecb21907aa https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp41.260701.005-a2e7d3da.zip
-tangorpro CP41.260701.005:
-  factory: 5f9ebfeccdc9bc607af7ed17918f802aff9ba8854b1d3540c8dc5f92e80fc363 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp41.260701.005-factory-5f9ebfec.zip
-  ota: 1a93e3290312fc9aef00a0336c7251b16d48147c598ff239604d6bdd7b456d31 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp41.260701.005-1a93e329.zip
-shiba CP41.260701.005:
-  factory: 44ea3b1dbcfa181b66a5bf9233e31ad5772db5336582eaa5cb9c93497536beaf https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp41.260701.005-factory-44ea3b1d.zip
-  ota: 6aa424f1425b89a77f9962887050c94f23547882c9c5babcc588dda423c60e36 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp41.260701.005-6aa424f1.zip
-husky CP41.260701.005:
-  factory: d2a03847c9c1ad0129d5f9dafd6d621b296eb293ac1c69dc914e473f34648d5b https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp41.260701.005-factory-d2a03847.zip
-  ota: 960363b5967bfd2bf991365e8aeaa4ca68f5d583faf462c8b134ed0f01412ad8 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp41.260701.005-960363b5.zip
-akita CP41.260701.005:
-  factory: 58708e439a2003bdcd761901c81142e9767f89a4cf67cd1c2b63f1c1137c80cb https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp41.260701.005-factory-58708e43.zip
-  ota: 52ed224e896ecd9969636dc28d8cedfda4918af65d41e99d82afb08af3a8b14b https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp41.260701.005-52ed224e.zip
-tokay CP41.260701.005:
-  factory: d8be5531e273b47c51ffa557d0dbaa85cc490231c961c08d3c8b04bc1fa887cd https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp41.260701.005-factory-d8be5531.zip
-  ota: 1c6d14563a5e6846c6311698184471299cf9872bac6f9d3559372bda5af28777 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp41.260701.005-1c6d1456.zip
-caiman CP41.260701.005:
-  factory: 2420bacb848f57936f9b2c6bd7f17b9c8ad08eaf96113114e9aed178f731b7e0 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp41.260701.005-factory-2420bacb.zip
-  ota: 11f698ee86c183b4f0c5a02d8b34d7513fe3522b728432ced6cd617cf7689062 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp41.260701.005-11f698ee.zip
-komodo CP41.260701.005:
-  factory: cffb402e9609c8b1a072d86f2fcb87e3ef091d3561785efa3f4d01d989ac3ab0 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp41.260701.005-factory-cffb402e.zip
-  ota: a982cdc1b0716ef30315e82cf4f1d4227a1359eadbd3fd0847068b318c8ba582 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp41.260701.005-a982cdc1.zip
-comet CP41.260701.005:
-  factory: d02e6ee9d7fa20cfddbdee8fefa12aae68954142c9261d92c7b0c7fc168d3902 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp41.260701.005-factory-d02e6ee9.zip
-  ota: 416d2357328164196314df535ef49b9090f96db37ad9ac054b9c3473dc4747e5 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp41.260701.005-416d2357.zip
-tegu CP41.260701.005:
-  factory: 17c0de100cf15d01b27432237cb550e56598ee7a7d5602ceec5c4d43bf538ead https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp41.260701.005-factory-17c0de10.zip
-  ota: 68db839198e06c76143ee798816aea478443bd07bde1725ba7cfba1d24433592 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp41.260701.005-68db8391.zip
-frankel CP41.260701.005:
-  factory: acde536e47c3d6de0c3359da278379b4d69bdb2338dc7310e0d68fb0d6213a27 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp41.260701.005-factory-acde536e.zip
-  ota: db30f6e75816e7ce505f7636e813f5f16c571fc7bffdfab929e0a1128a1f2beb https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp41.260701.005-db30f6e7.zip
-blazer CP41.260701.005:
-  factory: 89ec3480a0fef4680d7da5256105f8ca8229a80e056889cc0cdf090c5df59419 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp41.260701.005-factory-89ec3480.zip
-  ota: a0c83f8cc95e8ddcfe27af297e2c192fb8dc9ce78e57bb0a1a10abb2ae3754a3 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp41.260701.005-a0c83f8c.zip
-mustang CP41.260701.005:
-  factory: 4937e9a2eb6466aaafd0620699ac4947b172485f4b3070a2a9710228f644581a https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp41.260701.005-factory-4937e9a2.zip
-  ota: 1b288ea1ece8d53154776bc87c3b9057d3a6bf3c6a0ae015eb120902a049faaa https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp41.260701.005-1b288ea1.zip
-rango CP41.260701.005:
-  factory: ded7c964ac226de32ee912af2cb4980fdb4151df655cf39de27695f4e91516b7 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp41.260701.005-factory-ded7c964.zip
-  ota: e9193f411ea15f3dc63fbc767f49963c9d1f452606bb4e6f00fad487255e6501 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp41.260701.005-e9193f41.zip
-stallion CP41.260701.005:
-  factory: 9f8e2f699085f7ee47b075ba2324b9b4d6589807a30dbb50ec897fd1c63905a7 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp41.260701.005-factory-9f8e2f69.zip
-  ota: d545138f585b6ac5f2155ab62ebb9635f600120bb7975fc631dd418f7c52e863 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp41.260701.005-d545138f.zip
-
-# 17 QPR1 Beta 8
-oriole CP31.260623.010:
-  factory: 14dd118c10d83554db008ec19121afccb273b4509cee959d65ada282a0ac5b36 https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260623.010-factory-14dd118c.zip
-  ota: c6663f86dc1c23be95660d43dd944d5dd1631b063949dfcb374381e4bebe9fe5 https://dl.google.com/developers/android/cinnamonbun/images/ota/oriole_beta-ota-cp31.260623.010-c6663f86.zip
-raven CP31.260623.010:
-  factory: 7750baa495ee8887baa0027edcc87d880d95df68a613e6cf6ea2e7599612b9f8 https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260623.010-factory-7750baa4.zip
-  ota: bfb85e8ad6b2bd10c8e7cb9116f7f2566bde5ee026e3fde14d1865afb085a1d5 https://dl.google.com/developers/android/cinnamonbun/images/ota/raven_beta-ota-cp31.260623.010-bfb85e8a.zip
-bluejay CP31.260623.010:
-  factory: 2756863a8e5f1b803f33176513d6fe35d6c1b9cae82ed207faa121700811861f https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260623.010-factory-2756863a.zip
-  ota: 4ccf6a4a85cca024b7ab21ad59d8eeb9544ebb31f18a18886a85d5f0e760051e https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260623.010-4ccf6a4a.zip
-panther CP31.260623.010:
-  factory: f751afb8027df7bcb5055478eb6c3d42ad943f9525ed28e24a28897b43ffa4ae https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260623.010-factory-f751afb8.zip
-  ota: 061b3ec9e88f35ff494480d3290b41946de65284a7ad60c18d8a28b60d0a95be https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260623.010-061b3ec9.zip
-cheetah CP31.260623.010:
-  factory: bc7363a1c0d9ef7b202ee9ad4617d985da8d26657885ad0c4353d74cc9a3cbae https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260623.010-factory-bc7363a1.zip
-  ota: 8a3cbfb75a27b422c8aab00ed858d4333e130dca2bf833d934bffa46a23c8403 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260623.010-8a3cbfb7.zip
-lynx CP31.260623.010:
-  factory: 77a1ae6075a33bc8438afbc63fe87c7a5c2ccbb6c1225db73ff1b173bdad6976 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260623.010-factory-77a1ae60.zip
-  ota: 43a07e592e3d21831b37b6fca3da1506d745b764cf50dfa7a494bdcd660a472f https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260623.010-43a07e59.zip
-felix CP31.260623.010:
-  factory: 401c713648b159a2f2bdd7bd3a1bb00c58012966fb7107c8a00243d119a48c60 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260623.010-factory-401c7136.zip
-  ota: 84879047cb91251f46a36280301388961eec76016354c17e3ed2b3c489a20505 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260623.010-84879047.zip
-tangorpro CP31.260623.010:
-  factory: 8d540bd0f6225eaa13d34ce91f72edc0c572ba99b463070300f944ba6f76a98c https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260623.010-factory-8d540bd0.zip
-  ota: 6d075f99ae6f092498f695a763ce2898923a0e117a965d21c8f8f1fe7b466734 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260623.010-6d075f99.zip
-shiba CP31.260623.010:
-  factory: 6cf00c06ca4ea8541f9a6e4f0025a6c5ff9f58226c0782cd6689246073b19285 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260623.010-factory-6cf00c06.zip
-  ota: 544f9159d38488ae619c4da8b9142fefc2e688d3b403e86d56c28d2167472c32 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260623.010-544f9159.zip
-husky CP31.260623.010:
-  factory: 221f56a9df67bbc7bb8268efe4deb142c50f36237e79d4acda0a9d0609ee893b https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260623.010-factory-221f56a9.zip
-  ota: 79313712330159f47fe4f2dd413c0b4f6f39b3b489af78e5e5d59bdec6dafc0d https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260623.010-79313712.zip
-akita CP31.260623.010:
-  factory: e7c53e56ac25861ce148e29f1c3d8ed07da75a2614824b991659de43f747a2be https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260623.010-factory-e7c53e56.zip
-  ota: 32bd28656008b900d552493dcbde0282bc15933056099cc16074d64c0bca36c7 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260623.010-32bd2865.zip
-tokay CP31.260623.010:
-  factory: b54666e36820af44c7b137cc1d2f8bcb9fbed581ac16d17f323121007576de62 https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260623.010-factory-b54666e3.zip
-  ota: 8f66049854912ea56a931489b9035b5d31e1a05bcaf376396201de0baccc268a https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260623.010-8f660498.zip
-caiman CP31.260623.010:
-  factory: 9ba80c0a3f13d3687d396a2dbf9c4c95888b7b10172ba3c85366a04f797f374d https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260623.010-factory-9ba80c0a.zip
-  ota: 43081efd4916445dc85bff36c42f07b422573764d2128938ea3f53823b73429d https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260623.010-43081efd.zip
-komodo CP31.260623.010:
-  factory: 247fc4185aaf790ec37916239a115f0d84ac6824c5ba408363a8552b59f65d51 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260623.010-factory-247fc418.zip
-  ota: 86dd5a852218a4152199801b7df8342d0b79eff1addc0bc7183b85d10d20044b https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260623.010-86dd5a85.zip
-comet CP31.260623.010:
-  factory: d22bb6bd1ee52599113c42d174fbd4fa1577c89f030aa7129b6e65e0eba1da0b https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260623.010-factory-d22bb6bd.zip
-  ota: 4304f2a578e4c4cb55b84438d0140cbf062d5a2c42eadc0dbc9240c2fd15ec19 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260623.010-4304f2a5.zip
-tegu CP31.260623.010:
-  factory: cefe52afa3562862bfb3fe368cb54662c5d882e203b3cc52d3120322db7d35b4 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260623.010-factory-cefe52af.zip
-  ota: 770a03e0a228bd766de3c56ad8e3d5f9c2ce3e8a6dec77d2d9515061e9391160 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260623.010-770a03e0.zip
-frankel CP31.260623.010:
-  factory: 93db3e861503be6f7ef8658dc9e1f3b76c30c109c570bdc77f90db8c1020f1e9 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260623.010-factory-93db3e86.zip
-  ota: d8962cd0806837e6fb1e350aef6c434b5c83adc3f95ed151fcc03ed4e3eb3ea0 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260623.010-d8962cd0.zip
-blazer CP31.260623.010:
-  factory: 5ed50581280badbabb65e871f93eeef1ff21b760c3ca270776e70b6298e411f6 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260623.010-factory-5ed50581.zip
-  ota: 46d0afd9b1f5c608bfbbd24c0258f64e4aab4098f96cdc674204420b9a5cecd6 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260623.010-46d0afd9.zip
-mustang CP31.260623.010:
-  factory: 3b8c98dcdd994131afe28d4e100c08f92db215fa697ede3eb7fa28e57f560cd9 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260623.010-factory-3b8c98dc.zip
-  ota: 9e099c6dfb7d030fe0538d76f103b3f67e6fe0e858a715cbe28ebf7a416f695f https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260623.010-9e099c6d.zip
-rango CP31.260623.010:
-  factory: 39d4ef355bcad1b41879d335a99a6bbfd1d86c827202feb816698b361d6b0b7b https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260623.010-factory-39d4ef35.zip
-  ota: fa39bb8197430938a52d721737e4552af85991ec4af6d058f5d11567f53745a2 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260623.010-fa39bb81.zip
-stallion CP31.260623.010:
-  factory: 2ad635a03c8e3419789f862e6087878c2f744f3d695a422dc3eadfc70e8b6e5d https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp31.260623.010-factory-2ad635a0.zip
-  ota: 2417ea69895079450ef1ceef96af15057728464342090d58354005e389bde50b https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp31.260623.010-2417ea69.zip
-
-# 17 QPR2 Beta 2
-bluejay CP41.260717.006:
-  factory: ef944e50c0c089355f94950f7aa3ddcab3f9642df37474fdb12fb1077cf8f563 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp41.260717.006-factory-ef944e50.zip
-  ota: d8a1a541005424bfa8ca617b154103f6a34491eb5e9d3ca11ca8bdd49f6f135a https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp41.260717.006-d8a1a541.zip
-panther CP41.260717.006:
-  factory: e0816c3307246fca8662215b0cf1c199248048569406ded9e4449c2e2c03f7a8 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp41.260717.006-factory-e0816c33.zip
-  ota: e14e7cfb40522b758609147bf2e843f2532f5367505cf92ce35b9b9f7f444b36 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp41.260717.006-e14e7cfb.zip
-cheetah CP41.260717.006:
-  factory: d91f3d41dc8f8e252cca8d73955d84f79d239152b81c5daaedce7e4c69309fb0 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp41.260717.006-factory-d91f3d41.zip
-  ota: 4f83b81ec1545955a08df2fb36f415dd4804dcdc71c1eec01bf02de5e65b3b5f https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp41.260717.006-4f83b81e.zip
-lynx CP41.260717.006:
-  factory: 1e8a2b0a56d44abf818bfb173ad4a8c2e3b4f24308af3e8de07ad6bf1a80adcd https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp41.260717.006-factory-1e8a2b0a.zip
-  ota: 12e531a33ac83aa1baa0b8d7885ac8fe0850fb3bacad59b0fa411f89eb5b7b5f https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp41.260717.006-12e531a3.zip
-felix CP41.260717.006:
-  factory: 4ea353a24420ce5d44440e8d359a506be7e8e1e513ec34a84c682d0c0830b1d6 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp41.260717.006-factory-4ea353a2.zip
-  ota: e80c14b1c0a4a5ca032846a28b334e726112838a7f06db0f0b1b5452020dbf31 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp41.260717.006-e80c14b1.zip
-tangorpro CP41.260717.006:
-  factory: 41bc1a08540e1eece76607086353e714035ef0211dc7747dfa47a29e346e7cb3 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp41.260717.006-factory-41bc1a08.zip
-  ota: 15ad872067f371b186b3859f701d6b81ba22104165e96999a41aa8bed8b81168 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp41.260717.006-15ad8720.zip
-shiba CP41.260717.006:
-  factory: f86e9259c91b470700b173c9c1dbf748f1be4f324fc2325addcba7f2fbd4c36a https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp41.260717.006-factory-f86e9259.zip
-  ota: 48340035f106d44a9f91229ce5ae77a526af05636f8023434a3910057c6edbb8 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp41.260717.006-48340035.zip
-husky CP41.260717.006:
-  factory: 4ae5a8905dd295e51074076b465b5bdb95cedc06d850374ef8465586df20ebdb https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp41.260717.006-factory-4ae5a890.zip
-  ota: 97659590ca0057f26df48d9cc2e16b1964d944658fe3399e6fddc743c253d71a https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp41.260717.006-97659590.zip
-akita CP41.260717.006:
-  factory: db05dbe0a6571f8de6c961ac5a0c1a87b094e51d667a7f265b80fb438b07fa10 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp41.260717.006-factory-db05dbe0.zip
-  ota: 70079483535eae350e34e045fd646b0738f6cff5943df9aff5ec607a5dad0cde https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp41.260717.006-70079483.zip
-tokay CP41.260717.006:
-  factory: fd56d9522a5078e0b09967d8b81a7b73af24136ee33577baae4855b5274b27ed https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp41.260717.006-factory-fd56d952.zip
-  ota: f209c907d1890dc3434ef64bfd5160da2629a425340ba83fed49ee6b950cf316 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp41.260717.006-f209c907.zip
-caiman CP41.260717.006:
-  factory: eaacfa9236f92614297bad56154f8301e36be36f512aa6c4dafcd746939ce40b https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp41.260717.006-factory-eaacfa92.zip
-  ota: 99f7fabbb35f076cdce54bbe80c543600590bc86d859b6f7725d15d95b13dd57 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp41.260717.006-99f7fabb.zip
-komodo CP41.260717.006:
-  factory: 294b278b5646ad9b88798d74c4757a4ffabc94535d3445a3469cbcff4955cbc2 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp41.260717.006-factory-294b278b.zip
-  ota: b58246d579d6ada27d6f679744023243371c5b3a405a69c562604a9f1585395d https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp41.260717.006-b58246d5.zip
-comet CP41.260717.006:
-  factory: 477b9283de41ef62bed8f5bca5b2c7a3e9d7c0ada97ef5c74c5d29ddc23f02a4 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp41.260717.006-factory-477b9283.zip
-  ota: b0120fe4e6b9b9ba4eb9d64dbd89be132837096ec14f3d4841bd410a0e6237c5 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp41.260717.006-b0120fe4.zip
-tegu CP41.260717.006:
-  factory: f34cee2d5cc18999e6c1b5f7578ace4264170d0fd3dc9a1d3cb5ab3f7e9c9772 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp41.260717.006-factory-f34cee2d.zip
-  ota: 1cbbe1639bfa9fbf9a73362a910c8c35097b8f9558208796005f40581b285434 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp41.260717.006-1cbbe163.zip
-frankel CP41.260717.006:
-  factory: 9692b094a69dfb66cda2c9d2fddde2e5f5609e05930cfd35fa9cabdc053e472a https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp41.260717.006-factory-9692b094.zip
-  ota: 15f9d45630e43b975f296352136ca6b865609b3a201195a713bd67da9c161350 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp41.260717.006-15f9d456.zip
-blazer CP41.260717.006:
-  factory: 96722f2c1533df740f5ca8119d71a60514c954fb4ca119108dbee4ab928beaf9 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp41.260717.006-factory-96722f2c.zip
-  ota: 440ecff62bbf838b1fc31ca58d4c98b9c45ff1119001ef03a978909d21f1a5aa https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp41.260717.006-440ecff6.zip
-mustang CP41.260717.006:
-  factory: cc9b9a7ee6edaf5887bddbe0daeb9aed6ecccd499f92fc3a40e91b6d12cd04f4 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp41.260717.006-factory-cc9b9a7e.zip
-  ota: 0b46999c1b4c733ce4a53466e1764ea4c7203843bd7d69a8f0ddf750c08d9746 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp41.260717.006-0b46999c.zip
-rango CP41.260717.006:
-  factory: c1a5f76ee026506771edd1986790296120fde866c2a636277bad8923fc47bb3c https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp41.260717.006-factory-c1a5f76e.zip
-  ota: 1ec8731e3f7c5363f5ceee42b19f5309d9d0f2997543806199be35d85fda57b3 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp41.260717.006-1ec8731e.zip
-stallion CP41.260717.006:
-  factory: 2b9d9b0dc2dcccae62bf98b7323669c6c7205378e74b9aea204a4f3599f75042 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp41.260717.006-factory-2b9d9b0d.zip
-  ota: b54010b5eec51afafe80a761ab38aa749eaef9ffe30b9213f1fe23ff590c32b3 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp41.260717.006-b54010b5.zip
-
-# 17 QPR2 Beta 3
-bluejay CP41.260731.005.A2:
-  factory: 619869e2de5bb0a813e4683c6ad71f12fbb22586c08968a3700a0b0694190332 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp41.260731.005.a2-factory-619869e2.zip
-  ota: 41a2488b73baa225bc79092dc8783e3b96de0a006f8def0ab0ef3ad6631369ec https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp41.260731.005.a2-41a2488b.zip
-panther CP41.260731.005.A2:
-  factory: dbb346c945e3385bc53132ea195b002e63e961c5b81a7aa2e786c1e068e039b9 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp41.260731.005.a2-factory-dbb346c9.zip
-  ota: 1d1064341d6dbc87ec982db140b4b2703e618696910e33681e6a11be4b4ef1d6 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp41.260731.005.a2-1d106434.zip
-cheetah CP41.260731.005.A2:
-  factory: fa8d63e83af2c5a48c3af957d6104ba323b89b4269a37ade3c96b3dcbdcdbc3c https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp41.260731.005.a2-factory-fa8d63e8.zip
-  ota: 56081508f27fa4739882fe517ce5ae60ce71b0c339b803b3b7b44ea1d81ec07a https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp41.260731.005.a2-56081508.zip
-lynx CP41.260731.005.A2:
-  factory: 9b732add8146ffb24b681c5c9b91d1774b9a128775dabfb5d75f8049641f6f2d https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp41.260731.005.a2-factory-9b732add.zip
-  ota: ee2e43cf71fdd121cc46347dcf539bbeef80f22d1f5c75164c67334326626310 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp41.260731.005.a2-ee2e43cf.zip
-felix CP41.260731.005.A2:
-  factory: 7b7c2d5bd19e549c1eeef4fbc9ca5a47b40d80e337e9800dd0dba5cce7cc2703 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp41.260731.005.a2-factory-7b7c2d5b.zip
-  ota: d4b8123ec97f972eaaff7d5472afd160a160325d1e43cac2a1c7352532a50ed5 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp41.260731.005.a2-d4b8123e.zip
-tangorpro CP41.260731.005.A2:
-  factory: 467d549b962166d27d297e7c3055448852fab207d96eff264808b30e786424eb https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp41.260731.005.a2-factory-467d549b.zip
-  ota: b64947b2398fe4121a1e1a6b1c1979eff238af6b50603013400829b285dca0c8 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp41.260731.005.a2-b64947b2.zip
-shiba CP41.260731.005.B1:
-  factory: 36fb6e7b19944a03aab29e91f4a2ecd6167fe2f32a9203e2eb4fce18a133743e https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp41.260731.005.b1-factory-36fb6e7b.zip
-  ota: 1d3465574e75e85d0ef8d6f7b0080407aae822b818ccbd2d0c1b258b2c21dcc8 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp41.260731.005.b1-1d346557.zip
-husky CP41.260731.005.B1:
-  factory: 6d6e55e593d0aea17e9709625152ecda8df495ebd0b9f0cf423985bd1b28f3a2 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp41.260731.005.b1-factory-6d6e55e5.zip
-  ota: cdcdbb6f4598647c25d5ac8e04bc265a354ca7db57e1bb1a0b8b3c5d52f528ee https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp41.260731.005.b1-cdcdbb6f.zip
-akita CP41.260731.005.B1:
-  factory: aab771dda862e68bbaa13bd4aebc0845dca0068df4b3a7e535d186da6d994053 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp41.260731.005.b1-factory-aab771dd.zip
-  ota: a6e9768b4f3fd44c535475575217383627565181878887f57e83d5cecd210843 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp41.260731.005.b1-a6e9768b.zip
-tokay CP41.260731.005.B1:
-  factory: 8fa738854d3761abd31633e1fc89bd2dc361b6bb8c86b1e4734d1410c13cb289 https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp41.260731.005.b1-factory-8fa73885.zip
-  ota: 40b82dbacb9d35a97f33a381126c8c0f04b356738c337bd445673cbdd9144810 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp41.260731.005.b1-40b82dba.zip
-caiman CP41.260731.005.B1:
-  factory: e039b362c82e2c442721a474cfea5dc2af5665df4b81270a095c7603256e0492 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp41.260731.005.b1-factory-e039b362.zip
-  ota: 038a740d1790f4da1619e5d56baa2a8d2c81ff687e49e4d0eaca87f98afe7eb0 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp41.260731.005.b1-038a740d.zip
-komodo CP41.260731.005.B1:
-  factory: 5f125cf8d08c75690ee9a174254a55924bd230002af8316a086dcd427be97065 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp41.260731.005.b1-factory-5f125cf8.zip
-  ota: 02a381118395deec7e4fe316a9350e63819cfb23220a5a0f55f8813a49da08bd https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp41.260731.005.b1-02a38111.zip
-comet CP41.260731.005.B1:
-  factory: b72408c1773b0b09c91f7b8327f954f8227fc41bc55ed4db6074839b62e3cf20 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp41.260731.005.b1-factory-b72408c1.zip
-  ota: d47d84b966f8f539551b0dbbf03818c3badb7e30c79df26b1d36042311b6b67e https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp41.260731.005.b1-d47d84b9.zip
-tegu CP41.260731.005.B1:
-  factory: e29d2c1c4df112f3db6a105d368768d376c25efc821fd63aff2f825bfa6452e4 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp41.260731.005.b1-factory-e29d2c1c.zip
-  ota: 8c7a614c5a58c91bd3f08b1e6c3cae1cc8aed3f31949579ff7cda69c23c3c3b2 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp41.260731.005.b1-8c7a614c.zip
-frankel CP41.260731.005.B1:
-  factory: e72f83f35e3083a57643f6e12ee43a91846967cca51ff65f4c2505f851342562 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp41.260731.005.b1-factory-e72f83f3.zip
-  ota: d47c332b026327a56a43ba3901df55706eccc22a4ba9d6098d794aad3c7e5636 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp41.260731.005.b1-d47c332b.zip
-blazer CP41.260731.005.B1:
-  factory: 45f403a2dc3e2df1d5f03e7677ad9333b06566858969e14edc5b61795879465d https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp41.260731.005.b1-factory-45f403a2.zip
-  ota: 7a6f4c1595d65a04bc2ae29ff0ab329781f2be19766d3da8d50350783c203a1e https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp41.260731.005.b1-7a6f4c15.zip
-mustang CP41.260731.005.B1:
-  factory: 17f39573fc426443f97062ada4bd022825a5cb768783ff28fa9aa98240ed9f1d https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp41.260731.005.b1-factory-17f39573.zip
-  ota: 9907706522167b219be903568d17370701c3da1a53b072ce9b4582538e1b1d4b https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp41.260731.005.b1-99077065.zip
-rango CP41.260731.005.B1:
-  factory: a0b4ffb132640170eaca96489b4d797a74338cfa5cc32eaad5d6c676dae9a62b https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp41.260731.005.b1-factory-a0b4ffb1.zip
-  ota: 8e08a2901020b232fe5565a440e3b3cbe8b72751149d524e71f5a0f642eb1944 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp41.260731.005.b1-8e08a290.zip
-stallion CP41.260731.005.B1:
-  factory: 26c778ed0662e22ee27b2850f12241d938019165db9dbae08661824d40844a48 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp41.260731.005.b1-factory-26c778ed.zip
-  ota: a44c01bc704cd3f37b182d4221e1c90eaa5aaf41c555a11af2a61fd9df765149 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp41.260731.005.b1-a44c01bc.zip
-
-# 17 QPR1 Beta 9
-oriole CP31.260623.012:
-  factory: d324066576795fe8d1180219d795568a18b5f0956bf45a07bbbb72bf4ccde799 https://dl.google.com/developers/android/cinnamonbun/images/factory/oriole_beta-cp31.260623.012-factory-d3240665.zip
-  ota: d86b1d26e04356f5298fc365ac787b688f6a13c9075e1f582a10ada739e45482 https://dl.google.com/developers/android/cinnamonbun/images/ota/oriole_beta-ota-cp31.260623.012-d86b1d26.zip
-raven CP31.260623.012:
-  factory: 61b11097e76586904c0fe12ace62d19f5e65b9e5717d6e65f11c977a7bab29a2 https://dl.google.com/developers/android/cinnamonbun/images/factory/raven_beta-cp31.260623.012-factory-61b11097.zip
-  ota: e56a3679d4cdb7b48b19db90d1e40fad0e4bcee652ef82abde6e0fa548662ec4 https://dl.google.com/developers/android/cinnamonbun/images/ota/raven_beta-ota-cp31.260623.012-e56a3679.zip
-bluejay CP31.260623.012:
-  factory: 4fcbcf6b6db90868eb7d550fb1b9707230b98e1fbe61ede98e00103d66de1d92 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp31.260623.012-factory-4fcbcf6b.zip
-  ota: 2529339786aab5615de4334647568ee55d239d0d8f0fbf636a8b52f286f5f81c https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp31.260623.012-25293397.zip
-panther CP31.260623.012:
-  factory: 09adcc9f1e07413cc8ab5c0200b78bb6045d9f15879e0b4ba0710debfa95ad2c https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp31.260623.012-factory-09adcc9f.zip
-  ota: 20d75b9e22f5d1a981cd5185f2e72f8bb1dff10c616013f96acdb7309c55c518 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp31.260623.012-20d75b9e.zip
-cheetah CP31.260623.012:
-  factory: 595b606de45a9f1077ef8a2fc293deccdc042fe26c2398582ff5ddd3527c0f8b https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp31.260623.012-factory-595b606d.zip
-  ota: e83bdb84f096dafb6e01faddea602a1406c8c56c3f304b1d21108aeb0d2b95f0 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp31.260623.012-e83bdb84.zip
-lynx CP31.260623.012:
-  factory: 5c0f96dc84cac09d6f1e73494d1af9534b6f430ccc7da9be434f62cd4763a98f https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp31.260623.012-factory-5c0f96dc.zip
-  ota: bc765f012ae68d5959872c17b48c2e080139db7defd4aa51f7509799a46d7750 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp31.260623.012-bc765f01.zip
-felix CP31.260623.012:
-  factory: 88fa7e2989430d0b89a49b03ccca7c0dfd116104a00d02b91f60ad89196b8063 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp31.260623.012-factory-88fa7e29.zip
-  ota: 274c71fd5ea67584c173edfa587597d5cb0841cb002e1feae4baa2b9faa9795a https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp31.260623.012-274c71fd.zip
-tangorpro CP31.260623.012:
-  factory: 19308669b1324cc05893d36495186843950180f5c3701bc5a5a3ccb7d6c0d04a https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp31.260623.012-factory-19308669.zip
-  ota: a8840430dc6e46f8035438be8e8b4c29ff76119ab05496abf33e5f5b7135a22d https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp31.260623.012-a8840430.zip
-shiba CP31.260623.012:
-  factory: cfbe29935bcf4f386b0ff9d21674937eb220eed682e41432f641e2eaa9c64fe3 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp31.260623.012-factory-cfbe2993.zip
-  ota: d54a5b70ce1736dd76765164fe735724704b09c4363b43068347c132fdc40a4d https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp31.260623.012-d54a5b70.zip
-husky CP31.260623.012:
-  factory: 5da702997f81d3d1b51379fe31ed3aca5e87b64b3525612cfadc3fd57546c863 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp31.260623.012-factory-5da70299.zip
-  ota: 551688e63e2576fede5e78597f070d0fe63cd4e6f59ebd6e22b33e2ebddf063b https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp31.260623.012-551688e6.zip
-akita CP31.260623.012:
-  factory: 3fcb27e286e71180460f5c320b37cbceba8204882d31cd28034de6cb402f9c29 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp31.260623.012-factory-3fcb27e2.zip
-  ota: 92f88b59e2ee714a2916b1b6764e5904a3ab96849ed86311b69cf223a2e1f8c5 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp31.260623.012-92f88b59.zip
-tokay CP31.260623.012:
-  factory: b6e5f071a564457437a949b92310ec28925b845c95965f85523a21f975495966 https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp31.260623.012-factory-b6e5f071.zip
-  ota: bdcf971ef4fe62867a372f4efbae897ae6441615d754d84bde0821132afa6d32 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp31.260623.012-bdcf971e.zip
-caiman CP31.260623.012:
-  factory: 209a52b698ea3519ef85b86473ad15921fa7849d11373f22039d7a30264b972a https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp31.260623.012-factory-209a52b6.zip
-  ota: d7c20aa658a5923fe26353266f6000980533ae5ea70c34b7ea94d889fbd986a9 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp31.260623.012-d7c20aa6.zip
-komodo CP31.260623.012:
-  factory: 8042999e7202419053f7f8d290ab09fe2568d748bc1b65092ed09762c4584e8b https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp31.260623.012-factory-8042999e.zip
-  ota: 87e00d3a76e77b911815049f8bb337f8ab8d9ccd8ea41c8a25eb1d2e6da38f40 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp31.260623.012-87e00d3a.zip
-comet CP31.260623.012:
-  factory: c0b71bbb0fe428b42787b31393f84bfd39c4b989fef93ba9dcf859ab3f1923d6 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp31.260623.012-factory-c0b71bbb.zip
-  ota: b89ca289dd4c52c4accad9c228e766854f9814446000357f02890897d2a73051 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp31.260623.012-b89ca289.zip
-tegu CP31.260623.012:
-  factory: cf99ed2bcfe70d6297db5ab80df38d631e0fe85393672ed035c6061117486964 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp31.260623.012-factory-cf99ed2b.zip
-  ota: 29f2ec9da17a23c74a90229cdfc904b418fbbe6565dbd0fc5dcaaaeeb7394ab9 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp31.260623.012-29f2ec9d.zip
-frankel CP31.260623.012:
-  factory: cbfd0e77b619a38dc0cf7d7b68be70350f3ba7956150cdf180c021e6e99170d0 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp31.260623.012-factory-cbfd0e77.zip
-  ota: 2263efcffd574d38ecb52bab646bb909a34974e039b9bd4c3daeb29aae239b9a https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp31.260623.012-2263efcf.zip
-blazer CP31.260623.012:
-  factory: fee6c2fd6e6a4e83d97614442b0dd69cd808daa973e7cb64922feccb5fb79286 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp31.260623.012-factory-fee6c2fd.zip
-  ota: 9fef009a28acc2be0f91e2016e3c4b9acaf232cf5f48aa5dad7c5daa0c51d154 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp31.260623.012-9fef009a.zip
-mustang CP31.260623.012:
-  factory: 921f59c901c56935abafb4e4a6ad950e274b9bf0b8c795795ab22b484bd3e540 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp31.260623.012-factory-921f59c9.zip
-  ota: ebcfa9dfd68101577078f9bed07abc75d48718ff57437b182d4c4ab6aee52cf8 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp31.260623.012-ebcfa9df.zip
-rango CP31.260623.012:
-  factory: b34f5b1e6cfee17b4033cc7005914e1f39e1afedb26ff2bdca891ccff0171b12 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp31.260623.012-factory-b34f5b1e.zip
-  ota: 044cfeb7355ce5ed1c4eb071b6200ce8d1d06d11e5a5185d8e73508ae770dc09 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp31.260623.012-044cfeb7.zip
-stallion CP31.260623.012:
-  factory: 32568ad2ae019de92a4066077b5c8ac842f4bc13e3c7d6369416ef2f01252fbb https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp31.260623.012-factory-32568ad2.zip
-  ota: e33219f6d5a582d53f94c9d216bfc1a4a72d620cfc9b8529c400cc1d4db80e30 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp31.260623.012-e33219f6.zip
-
-# 17 QPR2 Beta 5
-bluejay CP41.260828.005.A6:
-  factory: c5b7b91bfed79aa341c927519c562bb81218eab955f791cf3a630cd2a795c7b0 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp41.260828.005.a6-factory-c5b7b91b.zip
-  ota: 1e9af77917133294d3bbe758f2c6654e7c590cd8e42e0189d2795bcc41fb38a7 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp41.260828.005.a6-1e9af779.zip
-panther CP41.260828.005.A6:
-  factory: ff5d96576d2168ee97c13841c21ce8a9d067c1bf1b734027242b362418d09511 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp41.260828.005.a6-factory-ff5d9657.zip
-  ota: 472728083941ad5d66d503694d87f0def8fff7909aa9c60f837233989e92ee81 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp41.260828.005.a6-47272808.zip
-cheetah CP41.260828.005.A6:
-  factory: e44da94228476231021bcab185eac124bc4d1df7135922ca522dd63a135e9e11 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp41.260828.005.a6-factory-e44da942.zip
-  ota: d9f90c1dceb731557356c5d43b56488f8773c4520fc93a1e45c49fd4daed2a51 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp41.260828.005.a6-d9f90c1d.zip
-lynx CP41.260828.005.A6:
-  factory: 16909c0098e38ee566561203a5f5838e96865ac0bbad55a123e39994570f052d https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp41.260828.005.a6-factory-16909c00.zip
-  ota: 2bf281211b082b74d4d0e386d2a5da11db83cd3ca4285016fe493fb311d6c635 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp41.260828.005.a6-2bf28121.zip
-felix CP41.260828.005.A6:
-  factory: e9e9a30981b520dc4284b0635c0fabd2cbc9c075801d652c87667c549a2c7eac https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp41.260828.005.a6-factory-e9e9a309.zip
-  ota: 9b206bb5cf6bf6d5b9e09ab4c396209458f6f70b1a544768bfd3683073e9fc31 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp41.260828.005.a6-9b206bb5.zip
-tangorpro CP41.260828.005.A6:
-  factory: 6a504fb59a8aa6bf62177ac0e79d77ead505c3d7d1990c9d65550406772aaa56 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp41.260828.005.a6-factory-6a504fb5.zip
-  ota: 5224cd374ddc8565a451c22c4a9d1278a718684617c0d05150b0ef82e1cb963d https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp41.260828.005.a6-5224cd37.zip
-shiba CP41.260828.004.A8:
-  factory: 68afe19399fc7da888a402fd803dc90307b6ebe87942efe0033d35cccd3e6f43 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp41.260828.004.a8-factory-68afe193.zip
-  ota: ecf1f2947ef07736fa80ad105b889622c116d83b48562deb0ba09fae51ad26c1 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp41.260828.004.a8-ecf1f294.zip
-husky CP41.260828.004.A8:
-  factory: 7eccb12988d8970784ac0ac1ef5874bf1f90973a103fd155502b7c746c0d3410 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp41.260828.004.a8-factory-7eccb129.zip
-  ota: f44de9b923f2aa12e9d1e3e1b0b496bc4586bfbd002fafb315680531ac21c229 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp41.260828.004.a8-f44de9b9.zip
-akita CP41.260828.004.A8:
-  factory: f9a218125f02eecd7ab560a60e8d8817fb9528766a8b3fe75947653d60cbff26 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp41.260828.004.a8-factory-f9a21812.zip
-  ota: 920f8390bd03d25f14460ca219b6dd624ad933205c46b5c5ae57af277e7ca922 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp41.260828.004.a8-920f8390.zip
-tokay CP41.260828.004.A8:
-  factory: 48e1f13ed8f1fac705cecf86166cfb0e77ba68025c7af62a415071c4c5a0824d https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp41.260828.004.a8-factory-48e1f13e.zip
-  ota: 7af77dd14af40b991d304dcfcbdc642226931588f6ce73fdc77cb1f55177152e https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp41.260828.004.a8-7af77dd1.zip
-caiman CP41.260828.004.A8:
-  factory: cecdc08908c0abf0f702659c46e6e1f72820bde0f6245b9c7e03334ae3a24552 https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp41.260828.004.a8-factory-cecdc089.zip
-  ota: 95d5a4e9cc7cf3f74fea1b6e2ee7b61e8efae1188b5d8f6b119f4f42caa06dae https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp41.260828.004.a8-95d5a4e9.zip
-komodo CP41.260828.004.A8:
-  factory: f7abf620c86a789ad2b22db78e634fe10ab927a4815ab2db69754480e494a23a https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp41.260828.004.a8-factory-f7abf620.zip
-  ota: d9bb007be698d3469d0a4d31a9f1e42609c536bbfe995ffa9a616d0aaa490544 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp41.260828.004.a8-d9bb007b.zip
-comet CP41.260828.004.A8:
-  factory: 9b90f69289ce0e7e90527de92cb304490f87969cd42fd040fb4ee503d398bf81 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp41.260828.004.a8-factory-9b90f692.zip
-  ota: 6596032eceae84ca8ebc36888b61547ada3789e1fce26f754efa391b1bab073f https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp41.260828.004.a8-6596032e.zip
-tegu CP41.260828.004.A8:
-  factory: eca4f66503192210ffb30c1deab69e701c942f068d8f6983f9a7c47ee13eb4d8 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp41.260828.004.a8-factory-eca4f665.zip
-  ota: 8ed9f8a0b67129c743609b8fea2f9ec33c16f37acc93d90772953bd899d719e7 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp41.260828.004.a8-8ed9f8a0.zip
-frankel CP41.260828.004.A8:
-  factory: 52e60cf315e31fed7daca510dfc019b19bc617f78ad2ec850d679cb31d135903 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp41.260828.004.a8-factory-52e60cf3.zip
-  ota: 654af867f909c926782eb81a0d5bb8fc0d4865833e743ee98543092533369b77 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp41.260828.004.a8-654af867.zip
-blazer CP41.260828.004.A8:
-  factory: 1df97131a50a6a1771a270293148fb8d7901a6e7bcf4a5ecfc89691c796daffa https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp41.260828.004.a8-factory-1df97131.zip
-  ota: 338d58a196b22f49272f0d0ba7f0751a35a592da8a5eb4fc496f381048287db4 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp41.260828.004.a8-338d58a1.zip
-mustang CP41.260828.004.A8:
-  factory: 72abca0be33ff17f9ae5f8c648d1300a0e421d4205b3416f3455eec986278846 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp41.260828.004.a8-factory-72abca0b.zip
-  ota: 1116d5aa2c155e1a44ffd603d25d79ac58051deaecf3cfcf58afeb3a953e5eb0 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp41.260828.004.a8-1116d5aa.zip
-rango CP41.260828.004.A8:
-  factory: d2a3a26c3fe9aa1ea26bc44045b41f37fd0d0baf5bb01dee9e967df033a155c9 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp41.260828.004.a8-factory-d2a3a26c.zip
-  ota: c2d73638cae16b7e7b70636fa0f844f2cc4e487fb8810cb33a4b54c8a6550e65 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp41.260828.004.a8-c2d73638.zip
-stallion CP41.260828.004.A8:
-  factory: 0c93b04f0aa881a8b4ce7e751fe325ead59195912ce43aaf7bca84417a1be681 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp41.260828.004.a8-factory-0c93b04f.zip
-  ota: b715af10ea1ef5a65f8c97ad7f3f36f1b73447111a93fb09b83af71ef5393b43 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp41.260828.004.a8-b715af10.zip
-cubs CP41.260828.004.A8:
-  factory: f171126ee5077b9eb1b0a17a4c3ad046107d15abcd24c5d0c7ea340ceb2f47b4 https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-cp41.260828.004.a8-factory-f171126e.zip
-  ota: 849f72044c388d108ac8c1823608ca4e28708f79fa8b125f618af7aa622ec6a5 https://dl.google.com/developers/android/cinnamonbun/images/ota/cubs_beta-ota-cp41.260828.004.a8-849f7204.zip
-grizzly CP41.260828.004.A8:
-  factory: 11a6dc7b338b218e61c3b26f27cb10c29af9656b3075881708a022082fe2a5c8 https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-cp41.260828.004.a8-factory-11a6dc7b.zip
-  ota: 95fc7b9766f19af1a51ad830d3947e217cbe03f48735d2859a9a2658b8eb3a9b https://dl.google.com/developers/android/cinnamonbun/images/ota/grizzly_beta-ota-cp41.260828.004.a8-95fc7b97.zip
-kodiak CP41.260828.004.A8:
-  factory: 6a7a9c0c7aa6644e66a6c913eb489df6ea9e090f61347b4756a98095a899a1ea https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-cp41.260828.004.a8-factory-6a7a9c0c.zip
-  ota: 936f8ffa7dc95c60924c6ebdb277e9714befe524f0b22a12a32ad36eb49a103c https://dl.google.com/developers/android/cinnamonbun/images/ota/kodiak_beta-ota-cp41.260828.004.a8-936f8ffa.zip
-yogi CP41.260828.004.A8:
-  factory: 88c4181636188735ef7501f494ff8308227da07f4bcc19f90fc30e967be54222 https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-cp41.260828.004.a8-factory-88c41816.zip
-  ota: 0c1a6a4caf5ae2b9b152e7c79342ba81aadf0539de62f344a5996ac27d7e5abc https://dl.google.com/developers/android/cinnamonbun/images/ota/yogi_beta-ota-cp41.260828.004.a8-0c1a6a4c.zip
-
-# 17 QPR2 Beta 6
-bluejay CP41.260831.007:
-  factory: 9010a8fa5630f49db955487cecb3e58a2939a69fdfb1a6097c2510611ad68618 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp41.260831.007-factory-9010a8fa.zip
-  ota: 3495fbaf854078d98cf4d14c234a4592528ca93fd4896cec155bae597b60da4f https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp41.260831.007-3495fbaf.zip
-panther CP41.260831.007:
-  factory: b387344985f566e5e81db1d21bbe0fd3d5fd95f13bfc979f1fef1b51064a02eb https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp41.260831.007-factory-b3873449.zip
-  ota: 0015cf97fa759d4df0deb9f325f34390848dd44d8998eb32c4c6e815ea705fa2 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp41.260831.007-0015cf97.zip
-cheetah CP41.260831.007:
-  factory: d9d69fc92381a942c4f924da041480e2ec82b4a418bf2cf6d3b8d988f88f3c8b https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp41.260831.007-factory-d9d69fc9.zip
-  ota: c1cb655879ac179682ba282362ad6ca3f8a026ec18cbe77f6066f025ab2af1bc https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp41.260831.007-c1cb6558.zip
-lynx CP41.260831.007:
-  factory: 7e1bbe42649982907b4916db0601059b4aac4d5fb63ff65fc0c704ab11623f9e https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp41.260831.007-factory-7e1bbe42.zip
-  ota: 396c03b35488187f10b200bad0966dfc7ebf53be7e5bcb19c33f86104ef0f28f https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp41.260831.007-396c03b3.zip
-felix CP41.260831.007:
-  factory: 8edb02480ef50b1ab2a7ab867bcbc6b3a8e83bb6d2200fb82e5341ffc10899c3 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp41.260831.007-factory-8edb0248.zip
-  ota: c3093a1bed629a2e36e0646ea48f7799c0c0da05fcf236fab0943dc8751cbda4 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp41.260831.007-c3093a1b.zip
-tangorpro CP41.260831.007:
-  factory: dc8260ca83948abbba9350a5f85928bad06966e13a48a6cd7aa3b756d20d2c58 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp41.260831.007-factory-dc8260ca.zip
-  ota: 1c7506a5e9d59db735a00aaff4ba25409e36a59cd802c1e6dbe293e8b624552e https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp41.260831.007-1c7506a5.zip
-shiba CP41.260831.007:
-  factory: 576c4bcdcc4ab1b4266c8767030e11064db881300bf4c64680600824d4ce9e96 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp41.260831.007-factory-576c4bcd.zip
-  ota: bb0baa1e25a5ef837fc966c45cfcce5f8d335726aaf6954e24545d4599cae2b2 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp41.260831.007-bb0baa1e.zip
-husky CP41.260831.007:
-  factory: 8c195008bceec03f9621aadca3c40a8ed8ab594f59a3222787ccadcb3863ed8d https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp41.260831.007-factory-8c195008.zip
-  ota: 1fd13c68ba5379c74eeb8df1bf0409ecfc44dd61e1ee9af0cc219ab687d2d404 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp41.260831.007-1fd13c68.zip
-akita CP41.260831.007:
-  factory: d20d1804bb466244f8e86f7af780e506339f98aa8c9fa2d83f1eb4a0b0e7ccaf https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp41.260831.007-factory-d20d1804.zip
-  ota: b9cb745753b4d89e6f6ba21a067d61d9e2a86c3cf6611917426e62edabcf7170 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp41.260831.007-b9cb7457.zip
-tokay CP41.260831.007:
-  factory: ff41c377034c51a2be617d86da3b5cae7996fb88792ba0506915e42156b1ce13 https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp41.260831.007-factory-ff41c377.zip
-  ota: 9007a5b13440594fcea7790c7621365e35cdd58c59a3feb74d38d20e5cfc7de9 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp41.260831.007-9007a5b1.zip
-caiman CP41.260831.007:
-  factory: 7a415ea3794a973818ff10fbdc8b626fdb372c890b00f0b3930e645cac34aefc https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp41.260831.007-factory-7a415ea3.zip
-  ota: 84233bc57d21ee0919c3b8c1237cf55d70098b7c0798c7686347317f2c1efd42 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp41.260831.007-84233bc5.zip
-komodo CP41.260831.007:
-  factory: d7a8064fea4faa738cd9c29bb24ddf93a164477c261f593f21319b852e8c6e56 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp41.260831.007-factory-d7a8064f.zip
-  ota: 3d0b0359206fdfcbc3fb8d02ea617d28496242402e89e76b2130bd8f3d2b06f7 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp41.260831.007-3d0b0359.zip
-comet CP41.260831.007:
-  factory: d2272fe9059eff4240d9fda11aaa960e35fce9a830b092ea95067627da40cafb https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp41.260831.007-factory-d2272fe9.zip
-  ota: 384947b84073a25bfecf0614c326ca0abf656c58e6c3ef813e9789254c5c65fb https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp41.260831.007-384947b8.zip
-tegu CP41.260831.007:
-  factory: 45ef28fbc88807caf8579132be7a079237506c6bfd55251b3821d374d9057ea3 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp41.260831.007-factory-45ef28fb.zip
-  ota: 77cfdc0f0c79929a22f31be5d523759c5f87ba7e992f762434f8c50526a086da https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp41.260831.007-77cfdc0f.zip
-frankel CP41.260831.007:
-  factory: f8fdb42faa5d7e3582d57788d41a0b2ebc5ad0185863b1738fab3c45a53c600b https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp41.260831.007-factory-f8fdb42f.zip
-  ota: 6aaa3165221d2ddc29b30dffee69cec2aa4ea11d036503f441e1857f940aae4f https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp41.260831.007-6aaa3165.zip
-blazer CP41.260831.007:
-  factory: 03477e9a3c88a28504f95aabfbd67f537bfa19160be93847984c3225814f3de6 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp41.260831.007-factory-03477e9a.zip
-  ota: b43226be2180f93e02dbfddb7a7e54cb5b945258b6a766c4fc4db3e93becb1a2 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp41.260831.007-b43226be.zip
-mustang CP41.260831.007:
-  factory: 0720d4de7b7efc27a5af4cd780eb2a7e5c8b2461117bd1d12f9da2bb64c38b1e https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp41.260831.007-factory-0720d4de.zip
-  ota: 3935e796551aa1e68e44c05e57e2ab031ecbcd9429cc0f6b367d342a5b17b184 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp41.260831.007-3935e796.zip
-rango CP41.260831.007:
-  factory: c8b904d22d6f241c44d94cd1c5ff0f445a4ca6b4b2f099147de0139e36d84a4a https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp41.260831.007-factory-c8b904d2.zip
-  ota: 2d722313f7cf755520288ccd2d76bffd676c8eeb74dbd82bcb878b28a97cd076 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp41.260831.007-2d722313.zip
-stallion CP41.260831.007:
-  factory: 9e57e61f73f546988b31d7e585cd9526c9e086949d481ed331e0962c3410e803 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp41.260831.007-factory-9e57e61f.zip
-  ota: 94fcd0e3424d6d63f0da4f3fb6b9bca11ad5388b71fee92646cf4003faf75348 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp41.260831.007-94fcd0e3.zip
-
-# 17 QPR2 Beta 6.1
-bluejay CP41.260831.007.A3:
-  factory: fc96b9f52559ef2756573d84ce4a46c3e26db3ab4c362b217c640c6b5d90cd6d https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-cp41.260831.007.a3-factory-fc96b9f5.zip
-  ota: 8b789f9936156652892946f7c04f7a55c068d0de431898b6cec73756165c6b11 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-cp41.260831.007.a3-8b789f99.zip
-panther CP41.260831.007.A3:
-  factory: ddf6ddc6ef2029a9efa2aedfb2b836d41c4105a356ab96a511b775b13822a58c https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-cp41.260831.007.a3-factory-ddf6ddc6.zip
-  ota: eb0bc8cb27d2627525066494be00871744f5fbad16ceb9933f6547233541f76a https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-cp41.260831.007.a3-eb0bc8cb.zip
-cheetah CP41.260831.007.A3:
-  factory: 88288caee405d90bd3142f7322e9bd2e96546c53ee0feea4bc9e8613e9b83db8 https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-cp41.260831.007.a3-factory-88288cae.zip
-  ota: 8e35cfc42b0b9e0ba6075d1d56174b8f23869c2b83b4560110414d404306dfa6 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-cp41.260831.007.a3-8e35cfc4.zip
-lynx CP41.260831.007.A3:
-  factory: b2bec6e1d164a8663118e2ca560d96ad2197734493cb84155368d02dd6af4c74 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-cp41.260831.007.a3-factory-b2bec6e1.zip
-  ota: 7aac3c42cc8e197d2f5971c31d7ba61c362eb1222a175d2385ec0724eddcda0f https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-cp41.260831.007.a3-7aac3c42.zip
-felix CP41.260831.007.A3:
-  factory: 4cf417eab7b989b60df014db1259dad3cf6fe551abe0e30c08fb47fa1241ac44 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-cp41.260831.007.a3-factory-4cf417ea.zip
-  ota: 221785254b087bf6c4df9fcf228174713e905a4417c80652356971259c1e309a https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-cp41.260831.007.a3-22178525.zip
-tangorpro CP41.260831.007.A3:
-  factory: 699fd686087056fcf5fee61d87b503b7998992117c706eaeb850c6477e21ba4d https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-cp41.260831.007.a3-factory-699fd686.zip
-  ota: 2726f56e3844eabca21e978cbad08f50d72a15f0b2f3594043cd814b3d56ec94 https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-cp41.260831.007.a3-2726f56e.zip
-shiba CP41.260831.007.A3:
-  factory: f626642d152e0efce84ace2b4caf327becdbc0f428b6963d57872d47b1f6280d https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-cp41.260831.007.a3-factory-f626642d.zip
-  ota: 4c085b106002dfc37cb0597b633f7cbbe58b094de872c26c8a1cc28176ea1f0d https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-cp41.260831.007.a3-4c085b10.zip
-husky CP41.260831.007.A3:
-  factory: 75f18764898f4f1481c2b51d9135b5acbb9ca8950c6f4dfa37ccb47ddc6ac09d https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-cp41.260831.007.a3-factory-75f18764.zip
-  ota: ee7ff03d3832e24988eb22b45b833a9c1230df3d4dabc3757f2ff782cdf7c4f3 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-cp41.260831.007.a3-ee7ff03d.zip
-akita CP41.260831.007.A3:
-  factory: f7b200138cbc0a9c0e28428a26b899ec15ae365c7e4047e0012bd8bb6ee614a2 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-cp41.260831.007.a3-factory-f7b20013.zip
-  ota: 6a7271abc8c0aa51bc696a8bf75e4084837b7f098ebf40092c58cab003b2af3b https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-cp41.260831.007.a3-6a7271ab.zip
-tokay CP41.260831.007.A3:
-  factory: 52b3129a71f0bb39a01dc633c2a53860aa4f324fd0f4d6a19b2f7d5219cd47af https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-cp41.260831.007.a3-factory-52b3129a.zip
-  ota: afa28565890e848bbe845521876da714f6d106c9c87635a5b0d4e73f36edbadd https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-cp41.260831.007.a3-afa28565.zip
-caiman CP41.260831.007.A3:
-  factory: 660d6e9f804ca4216f3f35b09f7cf65fe969dc298d5064545b687b9c6321484b https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-cp41.260831.007.a3-factory-660d6e9f.zip
-  ota: 160a5d3f3bffceba2a7f2f0f587b0c8856f189e19b71e084d561638491644bf1 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-cp41.260831.007.a3-160a5d3f.zip
-komodo CP41.260831.007.A3:
-  factory: 3ea7e1756c3943837cc8d1c9573139297e47bfc81a1bb36a1465064174268a5f https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-cp41.260831.007.a3-factory-3ea7e175.zip
-  ota: a3db07052cc4cdc20cc7f568201e8eae4de0a9d21b78b0a4a0b556fe68f8ac10 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-cp41.260831.007.a3-a3db0705.zip
-comet CP41.260831.007.A3:
-  factory: 3875e6042cf989db6d2216a9e904edd7c733a5e021cbc0158fe8e56d42c9e087 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-cp41.260831.007.a3-factory-3875e604.zip
-  ota: f24746fc687b70f150d59f0a7991519f3dc9f6805ce7c979baac2cc04585f9c2 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-cp41.260831.007.a3-f24746fc.zip
-tegu CP41.260831.007.A3:
-  factory: 890409d943c995fc814487be5490f8350b71be7a172366cb659fee477bd948f6 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-cp41.260831.007.a3-factory-890409d9.zip
-  ota: ed15b204c99e6aa162925ae6b138a6bdfdc3dbcde497ef171d7aa911aff41037 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-cp41.260831.007.a3-ed15b204.zip
-frankel CP41.260831.007.A3:
-  factory: 54e153ef0466a30ddfb19c71bda0bf12f46c1b2613f924c56eefa91bfe5455cf https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-cp41.260831.007.a3-factory-54e153ef.zip
-  ota: 7ba151ebf6afb531956507d73c3642e87339de1030811cb4167b9c211ad85320 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-cp41.260831.007.a3-7ba151eb.zip
-blazer CP41.260831.007.A3:
-  factory: f0744156c1a3a448de71aeea8136c0700abf9c99cd77457d538d9a57031d343d https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-cp41.260831.007.a3-factory-f0744156.zip
-  ota: 3f45d5fe834c3aee48020eb491c8e3e3914d8aef4e77dde67c85cf79c5534d02 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-cp41.260831.007.a3-3f45d5fe.zip
-mustang CP41.260831.007.A3:
-  factory: 108c613a1f7de6da693081f4ffccf84674f26361ad9129706549d9b15a1398d1 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-cp41.260831.007.a3-factory-108c613a.zip
-  ota: 38cd896135c8d1d5ec5023c4286c12a9e34644f1d92c7f63f083db9c06ffa52b https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-cp41.260831.007.a3-38cd8961.zip
-rango CP41.260831.007.A3:
-  factory: 915a2d43941db3260f3ade119eeebe2dc88f99a947d9f29dc4c8e2f0250e27ac https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-cp41.260831.007.a3-factory-915a2d43.zip
-  ota: cd64bb783fca477131bab6960d8e733532b2881bc367f28ad35e548d8448d5b4 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-cp41.260831.007.a3-cd64bb78.zip
-stallion CP41.260831.007.A3:
-  factory: dbcbbfca18464cede74f8d5ad17a2c0b388b1d41284cf94cd1f329ea9749baec https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-cp41.260831.007.a3-factory-dbcbbfca.zip
-  ota: 37d6e8a9cbbf1272427b337f947e1250c274e877103928f43f06ff14e3fb2c48 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-cp41.260831.007.a3-37d6e8a9.zip
-cubs CP41.260831.011:
-  factory: a24f6b76e313d27aaef846788a8efa0f74c9284f8e3573566eb35c702b1fc2aa https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-cp41.260831.011-factory-a24f6b76.zip
-  ota: f191b6372f676e3d9f092410e3f9608697c37fbcb1d0e4bc9fa99fddf27ca577 https://dl.google.com/developers/android/cinnamonbun/images/ota/cubs_beta-ota-cp41.260831.011-f191b637.zip
-grizzly CP41.260831.011:
-  factory: 6dee5512bafe63703fdf502567af488d34651f64469c36acdc53c08b6b125e79 https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-cp41.260831.011-factory-6dee5512.zip
-  ota: 0fae381603b50c9b7f83bacb0c1abf5500e2c12f124b006604d576ede37b6317 https://dl.google.com/developers/android/cinnamonbun/images/ota/grizzly_beta-ota-cp41.260831.011-0fae3816.zip
-kodiak CP41.260831.011:
-  factory: 01a216fbcdc71f4a47155247bdf42ef2e9e3091059c9acf8e3246d0247d682b2 https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-cp41.260831.011-factory-01a216fb.zip
-  ota: 9582b76ac4c7ed263189d4f7fc86a683a73e2252e50ecde230fbb366f9471fe3 https://dl.google.com/developers/android/cinnamonbun/images/ota/kodiak_beta-ota-cp41.260831.011-9582b76a.zip
-yogi CP41.260831.011:
-  factory: ea06dfebf6aed0fea27234a08168a0675d44396ba7f4fae47b32f3764ed4f136 https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-cp41.260831.011-factory-ea06dfeb.zip
-  ota: 3acc72e0f1b1df562d2feb82d7d22b121eefbd278ee6b36db1bc42e9dbb24ea9 https://dl.google.com/developers/android/cinnamonbun/images/ota/yogi_beta-ota-cp41.260831.011-3acc72e0.zip
-
 # 17 QPR3 Beta 1
 bluejay DP11.260918.006:
   factory: 0bff776a78faedc3ee11bcd91b97262679f0aee555fb6d14c4fbd75aea9b48fa https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.260918.006-factory-0bff776a.zip
@@ -1353,4 +281,146 @@ kodiak DP11.261002.005:
 yogi DP11.261002.005:
   factory: 12cc585b5f248ec4c6550b1c48b7892f8ed39874a6d066758764a0101c7d40e8 https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261002.005-factory-12cc585b.zip
   ota: 2e76087e5aa9d3b03969815eba8fdb7a818ac71bca513572fd06db6051fd49da https://dl.google.com/developers/android/cinnamonbun/images/ota/yogi_beta-ota-dp11.261002.005-2e76087e.zip
+
+# 17 QPR3 Beta 3
+bluejay DP11.261016.003:
+  factory: 2c56b47ae1286b94a66aea91d0d89009f782777f2a28204060c1754abbd814ad https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261016.003-factory-2c56b47a.zip
+  ota: ae184fef76ff547808bc9678f5f6d8cffa89e53bed41152b5e90f7d9cf58d962 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-dp11.261016.003-ae184fef.zip
+panther DP11.261016.003:
+  factory: 2b6c2c3166eadb8bf1d498b697eddc486c5e8f87b0bdbf6c78b816ef94b75782 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261016.003-factory-2b6c2c31.zip
+  ota: cb375e1b55b5120bf7b9673a61e5e6e934e12c46d368e9fe2cd81f49804e78b7 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-dp11.261016.003-cb375e1b.zip
+cheetah DP11.261016.003:
+  factory: 939ae3f19241d33c0c8d09dce66cfe3426e57a3e65e8144307efcd061101502f https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261016.003-factory-939ae3f1.zip
+  ota: e2b1d99e7597338b95cf2b2cd0b78882dc29ed663b4dbde20d68a29fbed7409d https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-dp11.261016.003-e2b1d99e.zip
+lynx DP11.261016.003:
+  factory: b0a8f9d8ae69132b5ca085be28ba25b319ba1eed949fcfed0b8a688ef7f578c4 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261016.003-factory-b0a8f9d8.zip
+  ota: b8fe2918720130e7b4876756a5e1ade67b1c4e142b8154ca403f857bf98a3010 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-dp11.261016.003-b8fe2918.zip
+felix DP11.261016.003:
+  factory: f0a177d4c49fcfd7fc40b1eea4e1d9a1a1f16eed45cbc1a0d85608ff30c9c1f2 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261016.003-factory-f0a177d4.zip
+  ota: f6048c9efb6163b5b57d9817865add46a030490e19617cc7cb57049d8a07f01e https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-dp11.261016.003-f6048c9e.zip
+tangorpro DP11.261016.003:
+  factory: 2ae15424fce266a2b8259ff7ae16e258c3f7bf321ae20b2662ba010e6caa031c https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261016.003-factory-2ae15424.zip
+  ota: 59e4b157a9ca69bd6afdd5db357d5928a69747864c664b2ace9782967eab1fed https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-dp11.261016.003-59e4b157.zip
+shiba DP11.261016.003:
+  factory: 0e196b5fa488b77383b14020eb4fb0fe26fd68d4c108ff8c9db9c34ecdf84235 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261016.003-factory-0e196b5f.zip
+  ota: c784467a71d688704b80f9744c0ccf308d0395bac22a852f77116694e81ca23b https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-dp11.261016.003-c784467a.zip
+husky DP11.261016.003:
+  factory: 296a4cfb124ce970aba6e02b8deaf82a7d9b3fe7d65713cab4e7e556384ef697 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-dp11.261016.003-factory-296a4cfb.zip
+  ota: 255a8d828def79c2223179a301e06caaa86c84ca959982a2eb580a9912634a24 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-dp11.261016.003-255a8d82.zip
+akita DP11.261016.003:
+  factory: 4f1846eac5821d012a476c607b8128836486403e6e68982c56b68deb368443dc https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261016.003-factory-4f1846ea.zip
+  ota: f1f4e20ae1809f1ec8b92a115418b5f1bd5b5e81084b238b75d0b841261767ec https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-dp11.261016.003-f1f4e20a.zip
+tokay DP11.261016.003:
+  factory: 9a0fa96a922d135f289b5adf186b34dcf16195ae192a1be9b3ed823206f37d7f https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261016.003-factory-9a0fa96a.zip
+  ota: f99f2f210ec47cd718b2fa862f74e6ea5afa98b77c53d451e3cd361540add3fb https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-dp11.261016.003-f99f2f21.zip
+caiman DP11.261016.003:
+  factory: 20655b69f22e2148745bf92bb74d99cd285a000aa18d18438ed4c190fe0fc8fc https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261016.003-factory-20655b69.zip
+  ota: 203ed262f97c95496443bfbdab323d21abb52c290db40c9f9f5ab75e9a4df57b https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-dp11.261016.003-203ed262.zip
+komodo DP11.261016.003:
+  factory: ff9ab7572ac76e659ef71e2f7690788be36764b0876de9a2bd42e8b9bd8ac3c5 https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-dp11.261016.003-factory-ff9ab757.zip
+  ota: a4a5195fde23db78b7b96c4d1bd95589bd96761172f90e75a08aeac5211854a8 https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-dp11.261016.003-a4a5195f.zip
+comet DP11.261016.003:
+  factory: c98c56850e74c0062b67ab956be7d48069bb5cd7f201d3f069b505c6a903b8e0 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261016.003-factory-c98c5685.zip
+  ota: 957849648827fbcbb65c611f5f161a5aba846022190ab4727f21bd5b712aa1c9 https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-dp11.261016.003-95784964.zip
+tegu DP11.261016.003:
+  factory: 50ec463b0fd404cbd98b9f201b3694246d4aa5f86d7e93719da6e0288de6c703 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-dp11.261016.003-factory-50ec463b.zip
+  ota: 5d0fde5f6be5e722b4c858c8084818db4fd84d6000852f136449f9806ed41a13 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-dp11.261016.003-5d0fde5f.zip
+frankel DP11.261016.003:
+  factory: 0a460197db9564336085ec8fb5140620f4e8f0b7c9ff618009b211b4d320aa78 https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261016.003-factory-0a460197.zip
+  ota: d38511779668bbca181b7639b73028bc580c55caad4afc2f0cdb982347442869 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-dp11.261016.003-d3851177.zip
+blazer DP11.261016.003:
+  factory: 4c576f0e06b3b7f08782b20769de09141369fa5d7bd7f5e111aee7cf4de271ab https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-dp11.261016.003-factory-4c576f0e.zip
+  ota: 68ca688c3cfc119461b9615ce48e16db0ff2af80180a7077af7294edb98ecd35 https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-dp11.261016.003-68ca688c.zip
+mustang DP11.261016.003:
+  factory: da0d5828aaa9004b264520febed3275343ef0bce5ce7d0c625176a2fb1e9dfc4 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261016.003-factory-da0d5828.zip
+  ota: 89804d1dd10462970362ea4526d3c641398399d4737628281f69b5e3ce27acb6 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-dp11.261016.003-89804d1d.zip
+rango DP11.261016.003:
+  factory: 1441b3228669cc022c407c3ce1cf7e5210d5ec22368640fca40073a6f6651291 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261016.003-factory-1441b322.zip
+  ota: d04142941ac70b80952b3fdb6f17eeb1c812af078d919e515b2620d99aa7f548 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-dp11.261016.003-d0414294.zip
+stallion DP11.261016.003:
+  factory: 51dccede80b302173270dfff59dbdba50dcc4a92cf0ee0325b036a6787b9d20d https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261016.003-factory-51dccede.zip
+  ota: 9ac765948e484bc29168569d28e5e9f6915f93f84cee656c98f9a6601a193b52 https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-dp11.261016.003-9ac76594.zip
+cubs DP11.261016.004:
+  factory: 5dcc3423d6aa67550fd10010b9e9d19885e0b32af0254c6287345e2f7ea21013 https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261016.004-factory-5dcc3423.zip
+  ota: 6b241c75671cbe9172f17024538ddff0146f17f1363a4c87877af61c223eb0d2 https://dl.google.com/developers/android/cinnamonbun/images/ota/cubs_beta-ota-dp11.261016.004-6b241c75.zip
+grizzly DP11.261016.004:
+  factory: 860529eac7cc10806e7f3ff9ad588803f838e40cf7322dce47ccb8cbcdaa1df7 https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261016.004-factory-860529ea.zip
+  ota: 392214a8cbc120e1e4767b98eda21d89ed48a6cd8d75e8d3ce2edfc9549834b9 https://dl.google.com/developers/android/cinnamonbun/images/ota/grizzly_beta-ota-dp11.261016.004-392214a8.zip
+kodiak DP11.261016.004:
+  factory: bb824a7c8c2d1a643fc21b345c88133ab9f87aecc299160b88158b23492ff737 https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261016.004-factory-bb824a7c.zip
+  ota: 82acb721f690926b72c833529ea6767cdb45c346cf4923a0992889434e7cad90 https://dl.google.com/developers/android/cinnamonbun/images/ota/kodiak_beta-ota-dp11.261016.004-82acb721.zip
+yogi DP11.261016.004:
+  factory: b27f832af3cdc23f57312ca136cfb5882ea5c151f324ed005bc9f759539b446b https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261016.004-factory-b27f832a.zip
+  ota: f9c4b2f99a55bc3f42fe14e8fb7415a82563a9bba28eeee6ef266212059bfb77 https://dl.google.com/developers/android/cinnamonbun/images/ota/yogi_beta-ota-dp11.261016.004-f9c4b2f9.zip
+
+# 17 QPR3 Beta 4
+bluejay DP11.261030.003:
+  factory: 2d4a9734e987b0ec2e293224301055151ae1f350c5a777855930f54a6c234a96 https://dl.google.com/developers/android/cinnamonbun/images/factory/bluejay_beta-dp11.261030.003-factory-2d4a9734.zip
+  ota: 3c53f5db0a724677a6a514af0f9374d662295620fe29a3c5bc7294d8fa2f0b12 https://dl.google.com/developers/android/cinnamonbun/images/ota/bluejay_beta-ota-dp11.261030.003-3c53f5db.zip
+panther DP11.261030.003:
+  factory: 8f718b3ad057424a96d99176e674d08ad2a28bbea1d6bf9c13090226b3c8ace3 https://dl.google.com/developers/android/cinnamonbun/images/factory/panther_beta-dp11.261030.003-factory-8f718b3a.zip
+  ota: 271df49e0f7404104204cfac7cfc10f9f6feab4d1c166e71b730070f49168f41 https://dl.google.com/developers/android/cinnamonbun/images/ota/panther_beta-ota-dp11.261030.003-271df49e.zip
+cheetah DP11.261030.003:
+  factory: 34120c1dcb63fedcde8ed0daac8a8f0d007a3c3958bb588210e4b5c60fc68d2b https://dl.google.com/developers/android/cinnamonbun/images/factory/cheetah_beta-dp11.261030.003-factory-34120c1d.zip
+  ota: e3180088a08996d04eb90be075227b46bef1abb000bcb5caffcaa4abb584acb8 https://dl.google.com/developers/android/cinnamonbun/images/ota/cheetah_beta-ota-dp11.261030.003-e3180088.zip
+lynx DP11.261030.003:
+  factory: a3e7520b720c6b74758ac17b15a3c378cbf216ef0bc1acb3870f7ca94e169b02 https://dl.google.com/developers/android/cinnamonbun/images/factory/lynx_beta-dp11.261030.003-factory-a3e7520b.zip
+  ota: 369e35221d1f83a08eac29ef70cffe60b4ceaf429d2445ca44e41e309eecc5d6 https://dl.google.com/developers/android/cinnamonbun/images/ota/lynx_beta-ota-dp11.261030.003-369e3522.zip
+felix DP11.261030.003:
+  factory: 7490a198c7ef1d6a1a6c26eca32b8f0534db52598830196b79d912bba51a94d1 https://dl.google.com/developers/android/cinnamonbun/images/factory/felix_beta-dp11.261030.003-factory-7490a198.zip
+  ota: cc3f3cda2eb67445756bcf1c24d221129aa54a395bbee2bb2576b1e734277840 https://dl.google.com/developers/android/cinnamonbun/images/ota/felix_beta-ota-dp11.261030.003-cc3f3cda.zip
+tangorpro DP11.261030.003:
+  factory: 3ee3196ede239145409bd47bb003b7f7a501587c0c92be7a13dd3c91aca5a0e6 https://dl.google.com/developers/android/cinnamonbun/images/factory/tangorpro_beta-dp11.261030.003-factory-3ee3196e.zip
+  ota: 582d3eb8e3d4826d3734db2a52e9f8c707312bb3f425ce822fc1df17a5eecd7d https://dl.google.com/developers/android/cinnamonbun/images/ota/tangorpro_beta-ota-dp11.261030.003-582d3eb8.zip
+shiba DP11.261030.003:
+  factory: e981c4f559b1cdc0b4a3534eb4dcb9d58d5b7c2996ee6534992669d1c37e1823 https://dl.google.com/developers/android/cinnamonbun/images/factory/shiba_beta-dp11.261030.003-factory-e981c4f5.zip
+  ota: b0c96acd009966a6c15081647b5488328f62079a45819d70a767054c4bc3ffb0 https://dl.google.com/developers/android/cinnamonbun/images/ota/shiba_beta-ota-dp11.261030.003-b0c96acd.zip
+husky DP11.261030.003:
+  factory: 1428f4f773f674ebe5c36831341339e6e3498da72e33bf5635becdb14b723b85 https://dl.google.com/developers/android/cinnamonbun/images/factory/husky_beta-dp11.261030.003-factory-1428f4f7.zip
+  ota: 7fd5cc69934265b6f59b5ad115d59c04b989e2f36f27469af0cc850a77fc8339 https://dl.google.com/developers/android/cinnamonbun/images/ota/husky_beta-ota-dp11.261030.003-7fd5cc69.zip
+akita DP11.261030.003:
+  factory: a2b281a5d397ed4978f8b3828caf5ee2281fe2de480e071b93d6574b38f80068 https://dl.google.com/developers/android/cinnamonbun/images/factory/akita_beta-dp11.261030.003-factory-a2b281a5.zip
+  ota: c01871ec54b5c28fc47c7aa424ed8aa244ad125c2a96304d7d0da0dabacda431 https://dl.google.com/developers/android/cinnamonbun/images/ota/akita_beta-ota-dp11.261030.003-c01871ec.zip
+tokay DP11.261030.003:
+  factory: 268ea57db52d56838640af5f19207ae519a6958fdf1b8f467e413d989253b8dc https://dl.google.com/developers/android/cinnamonbun/images/factory/tokay_beta-dp11.261030.003-factory-268ea57d.zip
+  ota: f55ea089dedf29f10ccd8a4096803f4a11874e7f6db3dc146cd002fe3e5968c7 https://dl.google.com/developers/android/cinnamonbun/images/ota/tokay_beta-ota-dp11.261030.003-f55ea089.zip
+caiman DP11.261030.003:
+  factory: d91011d6a242dc0d43bcfdb732f7e73e5ecda0dc33a9bf50217e1941c22e5d4a https://dl.google.com/developers/android/cinnamonbun/images/factory/caiman_beta-dp11.261030.003-factory-d91011d6.zip
+  ota: 18419987b0f70cdbca66b1f0355c1a0ffadc34b548b21d83f4e61e644165eeb0 https://dl.google.com/developers/android/cinnamonbun/images/ota/caiman_beta-ota-dp11.261030.003-18419987.zip
+komodo DP11.261030.003:
+  factory: 290997061c9d5c9eb9109b18ed6905991c64a0fe2ef21aed92aae867004984ba https://dl.google.com/developers/android/cinnamonbun/images/factory/komodo_beta-dp11.261030.003-factory-29099706.zip
+  ota: 2854f4ec57ab8f26c72e39df5e044fef87ff393e9a4ee14b23ded6bd97127fef https://dl.google.com/developers/android/cinnamonbun/images/ota/komodo_beta-ota-dp11.261030.003-2854f4ec.zip
+comet DP11.261030.003:
+  factory: e72530d880465a67cd4ff0278554d326414645fae0dbe75274f429d1b109c1e4 https://dl.google.com/developers/android/cinnamonbun/images/factory/comet_beta-dp11.261030.003-factory-e72530d8.zip
+  ota: 976a68328cf1d15a6f80efc8f5bef5e2230e89995ee31c2bc5f731c8ee9a926f https://dl.google.com/developers/android/cinnamonbun/images/ota/comet_beta-ota-dp11.261030.003-976a6832.zip
+tegu DP11.261030.003:
+  factory: 639e8f85c463121e59292f4832e26837d42f1c97d0370944f4c680651e8ae452 https://dl.google.com/developers/android/cinnamonbun/images/factory/tegu_beta-dp11.261030.003-factory-639e8f85.zip
+  ota: 1040a8f694acb672220004fde3ddca283bb16757ea40fdcdebf6d0d5944d50b0 https://dl.google.com/developers/android/cinnamonbun/images/ota/tegu_beta-ota-dp11.261030.003-1040a8f6.zip
+frankel DP11.261030.003:
+  factory: e826684446fb35a67785a0581653b360253754101c877b75b9b1e8c6cf63e5de https://dl.google.com/developers/android/cinnamonbun/images/factory/frankel_beta-dp11.261030.003-factory-e8266844.zip
+  ota: 0f11c299d31885d8026174ead2738ffee0866b10152a1cac5d69a27a557ba4e2 https://dl.google.com/developers/android/cinnamonbun/images/ota/frankel_beta-ota-dp11.261030.003-0f11c299.zip
+blazer DP11.261030.003:
+  factory: a19e92ed1049f0cb7f3071f4f7a37b1106e0e3e76187a3d5eedaab988b7c7279 https://dl.google.com/developers/android/cinnamonbun/images/factory/blazer_beta-dp11.261030.003-factory-a19e92ed.zip
+  ota: 76fa81caea8f4a8e7fcb7834dd2c414b46aa8da84ae1a4e6673b610bcb7c1b3f https://dl.google.com/developers/android/cinnamonbun/images/ota/blazer_beta-ota-dp11.261030.003-76fa81ca.zip
+mustang DP11.261030.003:
+  factory: 734d8bfd6c991abd29e3e664a7c53096cea6452afc12d7655c546da9e2b42f35 https://dl.google.com/developers/android/cinnamonbun/images/factory/mustang_beta-dp11.261030.003-factory-734d8bfd.zip
+  ota: 12d1d4cbc9434bc12fc9490c76da1b8a0b4588c01f9c24cef4d490eacd1b5007 https://dl.google.com/developers/android/cinnamonbun/images/ota/mustang_beta-ota-dp11.261030.003-12d1d4cb.zip
+rango DP11.261030.003:
+  factory: e941d48580a157b70a7bee514034ab90354ff4cd9966b30029c46b8fdc85c9e8 https://dl.google.com/developers/android/cinnamonbun/images/factory/rango_beta-dp11.261030.003-factory-e941d485.zip
+  ota: ed07678086201c9b0c710d7f19978ef422bfa0c3d1f3cd621827ea81906d55e8 https://dl.google.com/developers/android/cinnamonbun/images/ota/rango_beta-ota-dp11.261030.003-ed076780.zip
+stallion DP11.261030.003:
+  factory: 9f35b828f1001d71fa726c3f64cbca7963e02ab23959470895ed11801c98eae2 https://dl.google.com/developers/android/cinnamonbun/images/factory/stallion_beta-dp11.261030.003-factory-9f35b828.zip
+  ota: 6de5c6e8cab26a54af905090bf8f02851685be6c5de52f2819445d9575f8896d https://dl.google.com/developers/android/cinnamonbun/images/ota/stallion_beta-ota-dp11.261030.003-6de5c6e8.zip
+cubs DP11.261030.003:
+  factory: 61e4c3cd5e623f0599d0e99ea13c74e5465b84601b2b232b079fbb5343790c0c https://dl.google.com/developers/android/cinnamonbun/images/factory/cubs_beta-dp11.261030.003-factory-61e4c3cd.zip
+  ota: b9f4e76183440db6335409b6a3f8dbf3ec979c252e85975fa80e211849d58394 https://dl.google.com/developers/android/cinnamonbun/images/ota/cubs_beta-ota-dp11.261030.003-b9f4e761.zip
+grizzly DP11.261030.003:
+  factory: ebf05176c007e2a7b291f13b34c9ff4d5b514ff821a2fb67173b94cd09a9a5d6 https://dl.google.com/developers/android/cinnamonbun/images/factory/grizzly_beta-dp11.261030.003-factory-ebf05176.zip
+  ota: 1d56fb748f26bf941e14507fad8184beccff56004c29cac2c6a3b9649deb081e https://dl.google.com/developers/android/cinnamonbun/images/ota/grizzly_beta-ota-dp11.261030.003-1d56fb74.zip
+kodiak DP11.261030.003:
+  factory: 2cc3cf491c4541630fe260646e31f88d62a868a9ce54b1ea6ef529fbd9392add https://dl.google.com/developers/android/cinnamonbun/images/factory/kodiak_beta-dp11.261030.003-factory-2cc3cf49.zip
+  ota: e8024cdcc3c9f8a9ae46ab9cad6192d7f438b37239d60766fc5015bca0c8b338 https://dl.google.com/developers/android/cinnamonbun/images/ota/kodiak_beta-ota-dp11.261030.003-e8024cdc.zip
+yogi DP11.261030.003:
+  factory: 72fd6286b33e43d13d30603fff1bee6613bdab178d9e51d27c4bb9398e76b30f https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261030.003-factory-72fd6286.zip
+  ota: 7b22cb7231ee00717eecd48207fe6f903fad5df0ba97ad092e2ffe9a60b0fe09 https://dl.google.com/developers/android/cinnamonbun/images/ota/yogi_beta-ota-dp11.261030.003-7b22cb72.zip
 
