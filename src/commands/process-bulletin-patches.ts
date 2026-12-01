@@ -329,8 +329,8 @@ ${gpgOut}`
       let cveInfoMap = new Map<string, Set<string>>() // patch SHA -> patch CVE infos
 
       for (let vuln of bulletin.vulnerabilities) {
-        let cve = vuln.CVE
-        if (cve === undefined || vuln.version_data === undefined) {
+        let cves = vuln.CVE
+        if (cves === undefined || vuln.version_data === undefined) {
           continue
         }
         let versionData = vuln.version_data[baseAndroidVersion]
@@ -339,17 +339,19 @@ ${gpgOut}`
         }
         let branches = versionData.branches
         assert(branches.length === 1)
-        let severity = assertDefined(versionData.severity, cve)
-        let type = assertDefined(versionData.type, cve)
-        let cveInfo = [cve, CVE_INFO_SEVERITY_PREFIX + severity, CVE_INFO_TYPE_PREFIX + type].join(
-          CVE_INFO_ITEM_SEPARATOR,
-        )
-        for (let data of branches[0].projects) {
-          let repo = assertDefined(data.repo)
-          let presentShas = assertDefined(repoShasSetMap.get(repo))
-          for (let sha of assertDefined(data.shas)) {
-            assert(presentShas.has(sha), sha)
-            updateMultiSet(cveInfoMap, sha, cveInfo)
+        for (let cve of cves.split(',')) {
+          let severity = assertDefined(versionData.severity, cve)
+          let type = assertDefined(versionData.type, cve)
+          let cveInfo = [cve, CVE_INFO_SEVERITY_PREFIX + severity, CVE_INFO_TYPE_PREFIX + type].join(
+            CVE_INFO_ITEM_SEPARATOR,
+          )
+          for (let data of branches[0].projects) {
+            let repo = assertDefined(data.repo)
+            let presentShas = assertDefined(repoShasSetMap.get(repo))
+            for (let sha of assertDefined(data.shas)) {
+              assert(presentShas.has(sha), sha)
+              updateMultiSet(cveInfoMap, sha, cveInfo)
+            }
           }
         }
       }
