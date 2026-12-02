@@ -3,8 +3,8 @@
 
 include vendor/google_devices/panther/adevtool-version-check.mk
 
-ifneq ($(BUILD_ID),CP4A.261105.040.A1)
-  $(error BUILD_ID: expected CP4A.261105.040.A1, got $(BUILD_ID))
+ifneq ($(BUILD_ID),CP4A.261205.008.B2)
+  $(error BUILD_ID: expected CP4A.261205.008.B2, got $(BUILD_ID))
 endif
 
 $(call inherit-product, vendor/adevtool/config/mk/google_devices/device/panther/device.mk)

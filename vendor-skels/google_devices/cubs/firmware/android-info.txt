@@ -1,5 +1,5 @@
 require board=cubs
 
-require version-bootloader=spacecraft-17.4-16729013
+require version-bootloader=spacecraft-17.4-16778810
 require version-baseband=a900a-QPR_261007-261007-M-16537144
 require partition-exists=vendor_kernel_boot

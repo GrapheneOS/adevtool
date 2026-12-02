@@ -3,7 +3,6 @@ includes:
 
 device:
   platform: malibu
-  build_id: CP4A.261105.040.D1
 
 generate_release_env:
   AVB_ALGORITHM: MLDSA65

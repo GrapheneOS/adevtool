@@ -1,2 +1,2 @@
-export BUILD_ID_panther="CP4A.261105.040.A1"
+export BUILD_ID_panther="CP4A.261205.008.B2"
 unset PLATFORM_SECURITY_PATCH_panther

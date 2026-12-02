@@ -30,6 +30,14 @@ yogi CP4A.261105.040.D1:
   desc: Nov 2026
   factory: 80f03b7fd172cf35a7572b7a4c21d8533bd6b1adae3126e3d3065b66ca452797 yogi-cp4a.261105.040.d1-factory-80f03b7f.zip
   ota: 23a81d9522726950fd167163d709551f24cd3b700e47317062cfe39e4506180a yogi-ota-cp4a.261105.040.d1-23a81d95.zip
+yogi CP4A.261205.008.A2:
+  desc: Dec 2026, CA carriers
+  factory: 36fab33243af3fdf420ce4fa1dcf9fc6158dbb5ca5bb2b65b87ef0e47011cd1b yogi-cp4a.261205.008.a2-factory-36fab332.zip
+  ota: 3753971020d1e11f5e2dc758cca5be6934d0612efbbd5e4bae463561ab6bd9cf yogi-ota-cp4a.261205.008.a2-37539710.zip
+yogi CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 7518f299d051022fdef6eca5901e36b85eb4deba93f053dc5b3d619a67531ce8 yogi-cp4a.261205.008.b2-factory-7518f299.zip
+  ota: 78ed956ab3497e69b3d0db9331db8219a55763193cacf703f88969412999588f yogi-ota-cp4a.261205.008.b2-78ed956a.zip
 kodiak CD1A.260618.001.A7:
   desc: Aug 2026
   factory: ef0c679df66a5a79487a8d6ea20cc751f496cbe6f5d5ea0305941bb7cae429ad kodiak-cd1a.260618.001.a7-factory-ef0c679d.zip
@@ -62,6 +70,14 @@ kodiak CP4A.261105.040.D1:
   desc: Nov 2026
   factory: b5914cd6698744499539bf549fa248a7cf6a6ab99a5f54bb23f87c6f7bf148f0 kodiak-cp4a.261105.040.d1-factory-b5914cd6.zip
   ota: 7e2c83ec86d0ced9690a7fa876635d71e58937dfae3552426e8a713380d42896 kodiak-ota-cp4a.261105.040.d1-7e2c83ec.zip
+kodiak CP4A.261205.008.A2:
+  desc: Dec 2026, CA carriers
+  factory: c6f02b02637667181d15db46e13623e0827dd3932f705d2f8be0b607e32f3b15 kodiak-cp4a.261205.008.a2-factory-c6f02b02.zip
+  ota: c86b3c9df7ff168b7d8ac21087589cb549d0d63cc87d17214b869b973d26741e kodiak-ota-cp4a.261205.008.a2-c86b3c9d.zip
+kodiak CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 699c503a5d35a5c4981b2c37cc098afc1229e31a690093321241e968ecff7948 kodiak-cp4a.261205.008.b2-factory-699c503a.zip
+  ota: 4324ca0e20fd001e961e5addb57073422fa4107bab25fffee9bc70a7f475e774 kodiak-ota-cp4a.261205.008.b2-4324ca0e.zip
 grizzly CD1A.260618.001.A7:
   desc: Aug 2026
   factory: fcbe932441f0e0b8c5137160a41424c6cea3a8ed393a2b0b94b167228d112ada grizzly-cd1a.260618.001.a7-factory-fcbe9324.zip
@@ -94,6 +110,14 @@ grizzly CP4A.261105.040.D1:
   desc: Nov 2026
   factory: 88a9453790139bfe54d6d3e68c6593cafc44d769c307a9bf7eb28b7a878da1be grizzly-cp4a.261105.040.d1-factory-88a94537.zip
   ota: 4988ad309780180002b06f1ad1e2d1a85a7dc1e022c812966d380a1f8f4c9e3b grizzly-ota-cp4a.261105.040.d1-4988ad30.zip
+grizzly CP4A.261205.008.A2:
+  desc: Dec 2026, CA carriers
+  factory: 054cebb5581cfaa204afc77939df24f7d1637a9b5fa574520f95442d292e439b grizzly-cp4a.261205.008.a2-factory-054cebb5.zip
+  ota: c6f87174c4cc167f6eb95a98dc179459755bf22bed299dcf51e6b1f9b6799da3 grizzly-ota-cp4a.261205.008.a2-c6f87174.zip
+grizzly CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 9702efe909f31bc974478dd718427db06048cd318d2828033b6cfe34ebc2efd5 grizzly-cp4a.261205.008.b2-factory-9702efe9.zip
+  ota: a3b61f6631f9d3183d0d950182e480bf98fad5587f8809138247105ead894d16 grizzly-ota-cp4a.261205.008.b2-a3b61f66.zip
 cubs CD1A.260618.001.A7:
   desc: Aug 2026
   factory: fe27e57294fbd0267b97615527613174bf45dcc0acb58825a05b5a914afd7048 cubs-cd1a.260618.001.a7-factory-fe27e572.zip
@@ -126,6 +150,14 @@ cubs CP4A.261105.040.D1:
   desc: Nov 2026
   factory: 0f422308ae65d71545e4aac47ee3a408b39d31265a076427d0bd4b319e43f0bb cubs-cp4a.261105.040.d1-factory-0f422308.zip
   ota: 37020ad76a624c8c399710ab46ba14e1706d4ac0356788f0e281eed4937bf905 cubs-ota-cp4a.261105.040.d1-37020ad7.zip
+cubs CP4A.261205.008.A2:
+  desc: Dec 2026, CA carriers
+  factory: bfdcd5862b6e076f51209db09a04f073a23cbc293bdcc1d6342c746ff0821810 cubs-cp4a.261205.008.a2-factory-bfdcd586.zip
+  ota: 61df8fd21f055e6114c6fcad4a7e33af6d42a5d4d752334a51292bf5f6d8cb25 cubs-ota-cp4a.261205.008.a2-61df8fd2.zip
+cubs CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 3d9b83d6983f35a13bada41295983e48f86af93e7161c424f826bd56adc03707 cubs-cp4a.261205.008.b2-factory-3d9b83d6.zip
+  ota: eed19d625d94b4ad3ddd4eace6bc4b092cad6d761d5428a2d47481c4c7b21a51 cubs-ota-cp4a.261205.008.b2-eed19d62.zip
 rango BD3A.250808.001:
   desc: Oct 2025
   factory: 8f7b23b725a7f51c28f60acdfce7a7f582b6b5c3df173f71973402365a948e6f rango-bd3a.250808.001-factory-8f7b23b7.zip
@@ -258,6 +290,10 @@ rango CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 3fc4f4f23ca01be4ba6b57bec9bcb5df28c98af6e61438b80846e728af0e3f2a rango-cp4a.261105.040.a1-factory-3fc4f4f2.zip
   ota: 146023b367af1cac5ed6b190f451b7648c3d15d1b3a2bba0c8458dcd2ed17e16 rango-ota-cp4a.261105.040.a1-146023b3.zip
+rango CP4A.261205.008.B3:
+  desc: Dec 2026
+  factory: 72696ce76a27f4cbfc5e0061e3ff09e7793c157bd27dba4fff921c0c6cc97371 rango-cp4a.261205.008.b3-factory-72696ce7.zip
+  ota: 81d9e74619a9909d88a4dafb5d045da8f78b6c77ca78ace0ea4fc4992496c4f8 rango-ota-cp4a.261205.008.b3-81d9e746.zip
 mustang BD1A.250702.001:
   desc: Aug 2025
   factory: c37e6f51b65c0ea421e3049d0499aec63a4be2fa6459d13c58b96174b6ae62c7 mustang-bd1a.250702.001-factory-c37e6f51.zip
@@ -410,6 +446,10 @@ mustang CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 92ffc289837894d19ac1e91eb14b2718be597105dcfa4513c5403f5efb1f19df mustang-cp4a.261105.040.a1-factory-92ffc289.zip
   ota: 739cd1e6a989c28f008a975a5d6d159fdcc28a8c6f61c5040455f9f98ef0d0fb mustang-ota-cp4a.261105.040.a1-739cd1e6.zip
+mustang CP4A.261205.008.B3:
+  desc: Dec 2026
+  factory: 256b98d78764745b86d1f228fff0e362bb3270ac11fac6f244a0979fa6dddab5 mustang-cp4a.261205.008.b3-factory-256b98d7.zip
+  ota: d0e2523102130d65e84ac9ade63c85efedb90be12e7798cd80fa4eb985bd2774 mustang-ota-cp4a.261205.008.b3-d0e25231.zip
 blazer BD1A.250702.001:
   desc: Aug 2025
   factory: f2267c453f3c983897df0a02fefde5838fd75ab051f37553e19df947efd9b00a blazer-bd1a.250702.001-factory-f2267c45.zip
@@ -562,6 +602,10 @@ blazer CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 29470c27526be300f518dd497d8450e7a993f09ff407b4813f0c8b043f88ff49 blazer-cp4a.261105.040.a1-factory-29470c27.zip
   ota: 40bbd90f823f526d0245d0952ef926c6f935ca8c80bc5be7745acb5355d5f5d5 blazer-ota-cp4a.261105.040.a1-40bbd90f.zip
+blazer CP4A.261205.008.B3:
+  desc: Dec 2026
+  factory: 46938c30ce3bd7f9b2095f97842defe876ea41a80d5040fc3b5a96d7978c6b0a blazer-cp4a.261205.008.b3-factory-46938c30.zip
+  ota: 99488421f4be9c6d423752b57dcbe3c5397f17dea58924464dd08e0ee2c1a206 blazer-ota-cp4a.261205.008.b3-99488421.zip
 frankel BD1A.250702.001:
   desc: Aug 2025
   factory: 1a0ca67007d2607e83d8dd173ad932626e9ebf06814203a40d978418401c07b3 frankel-bd1a.250702.001-factory-1a0ca670.zip
@@ -714,6 +758,10 @@ frankel CP4A.261105.040.A1:
   desc: Nov 2026
   factory: d7821c4cb413e5f5f317b5e861ed1efe866d5d96f111b603285b517b748e002e frankel-cp4a.261105.040.a1-factory-d7821c4c.zip
   ota: 47547d9a88e1193667a1ed25ce2e9d54b1b9ef656c16ced00159a2eb480cc575 frankel-ota-cp4a.261105.040.a1-47547d9a.zip
+frankel CP4A.261205.008.B3:
+  desc: Dec 2026
+  factory: 0705902e807015e82fd3190b17f848419eee19bbb35a293c9b41f8f1a000f74d frankel-cp4a.261205.008.b3-factory-0705902e.zip
+  ota: 8c8f6cd1f9151d3d55ebe94364341f215ba7feab95c27f5889fa7222c289f671 frankel-ota-cp4a.261205.008.b3-8c8f6cd1.zip
 stallion BD6A.251031.001.A4:
   desc: Mar 2026
   factory: 7420a527d57c9f52192c4d54e0add37ae41c87b3f0f5c468b3c467cfc9c33182 stallion-bd6a.251031.001.a4-factory-7420a527.zip
@@ -770,6 +818,10 @@ stallion CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 45cdadb1e34b4dd4462069a36c131ebe3a05d9d4be5f567f9cd61b7c69d5dbe8 stallion-cp4a.261105.040.a1-factory-45cdadb1.zip
   ota: 91604ff11cdc0f909e32c369cbd4448ce00d5b0a7fbc17859e6a779ab2808693 stallion-ota-cp4a.261105.040.a1-91604ff1.zip
+stallion CP4A.261205.008.B4:
+  desc: Dec 2026
+  factory: 1286adacf8f289f5f974eddf09220b143a17dce937f51cc6d6ed97c15924a557 stallion-cp4a.261205.008.b4-factory-1286adac.zip
+  ota: f264018243536f0f72fb8203c55388e21d68c0ff955b0883a97f017715cdc5a8 stallion-ota-cp4a.261205.008.b4-f2640182.zip
 tegu BD4A.240925.111:
   desc: Apr 2025
   factory: eb8b02663f40b73b7f0b8d945ca100f3223b05715253268a5ac664a13e26f758 tegu-bd4a.240925.111-factory-eb8b0266.zip
@@ -913,6 +965,10 @@ tegu CP4A.261105.040.A1:
   desc: Nov 2026
   factory: c2c4d4f64f0c33a1a1737af17517a4eacb9910e42c579327bcc484707fcf7bb9 tegu-cp4a.261105.040.a1-factory-c2c4d4f6.zip
   ota: 6d62f4ccd501443ed1542e8d5053e4f688793b67ae8a9164a269a2e5f39be724 tegu-ota-cp4a.261105.040.a1-6d62f4cc.zip
+tegu CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: c6346aee9c5909c687ce5d7e769e1ec3736a988c126dab5d5521bc554fbf4c17 tegu-cp4a.261205.008.b2-factory-c6346aee.zip
+  ota: c7c5790aff40e3dbb6d51f697effc274565d1a5d60f16b5df89d6ecc93e2d720 tegu-ota-cp4a.261205.008.b2-c7c5790a.zip
 comet AD1A.240530.030:
   desc: Aug 2024
   factory: 77dca5840fa82483f836934ca634ee332728009444e9d2dc125a251bb9ac869e comet-ad1a.240530.030-factory-77dca584.zip
@@ -1155,6 +1211,10 @@ comet CP4A.261105.040.A1:
   desc: Nov 2026
   factory: f31faaf6c361a51e2bd6a326ca7821640a9bad901b77a862af786ec83dbb87d3 comet-cp4a.261105.040.a1-factory-f31faaf6.zip
   ota: 3bc5d483a80a577007b0976f5fe04c2813c8c90852077db8813dca62e04763e5 comet-ota-cp4a.261105.040.a1-3bc5d483.zip
+comet CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 0175f8fb7cd7dbd4be8e90ec118d709b85731b7f5b00ff0462bedd6480020122 comet-cp4a.261205.008.b2-factory-0175f8fb.zip
+  ota: a5069a632c65c508d65f72c4e49adf055a3a0f3e3e47454ea01d243103362546 comet-ota-cp4a.261205.008.b2-a5069a63.zip
 komodo AD1A.240530.030:
   desc: Aug 2024
   factory: fb963bd65cdf9f933692fda3937144f400bde59cfbd74dcaf76f003911480711 komodo-ad1a.240530.030-factory-fb963bd6.zip
@@ -1402,6 +1462,10 @@ komodo CP4A.261105.040.A1:
   desc: Nov 2026
   factory: ef15b7ca51ba393a836cbb07727d9b24aeecec80a9a40b11d5fe0dcef63a3aa5 komodo-cp4a.261105.040.a1-factory-ef15b7ca.zip
   ota: e174085532dbb9e588c67d489b5f4d0165a2d7dfaa6051984e5b38422fb24266 komodo-ota-cp4a.261105.040.a1-e1740855.zip
+komodo CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 323a32e68014b47d6b88d0f4041f00822a14f7677eeaf9c652202ae67bd44053 komodo-cp4a.261205.008.b2-factory-323a32e6.zip
+  ota: 507eb8b8c66ff5a11840c0386d7a8678d2feaabaf531e1537936db1aedf2633e komodo-ota-cp4a.261205.008.b2-507eb8b8.zip
 caiman AD1A.240530.030:
   desc: Aug 2024
   factory: 5e2727b97027f14ff26f89b68ce04559c0caf43ce8feda39e6ca3e5925c66309 caiman-ad1a.240530.030-factory-5e2727b9.zip
@@ -1649,6 +1713,10 @@ caiman CP4A.261105.040.A1:
   desc: Nov 2026
   factory: fb19806d2d32a41a66f5d11bf10c0b93e1bc7172f077c83c6ffebec1dd5d4ca9 caiman-cp4a.261105.040.a1-factory-fb19806d.zip
   ota: 24f2da17aa136bac9a95fcda7ae3a51a21ac47c79f78032666073e8248d8c36f caiman-ota-cp4a.261105.040.a1-24f2da17.zip
+caiman CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 851894adea630370ac0295b4d0145b81d6df9d8f76edb2d27991bd646ed0ccdc caiman-cp4a.261205.008.b2-factory-851894ad.zip
+  ota: e16c633c82856342bf5a6f5a2047b8e27e65576a46c4b99bc7f12667eb11b731 caiman-ota-cp4a.261205.008.b2-e16c633c.zip
 tokay AD1A.240530.030.A1:
   desc: Aug 2024, India only
   factory: c00748c817eba73c1f70695132ae71a9db6c4d0adb486ba1827a7d231378863d tokay-ad1a.240530.030.a1-factory-c00748c8.zip
@@ -1901,6 +1969,10 @@ tokay CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 56a748a02918c5df59a0adc6b7334fa8e063becf38039a5e6732cf65115c6994 tokay-cp4a.261105.040.a1-factory-56a748a0.zip
   ota: 1453afe2ee0770392b6bd2fb46df83ef46b391b4d6f3e4b37f7cd23623b24b14 tokay-ota-cp4a.261105.040.a1-1453afe2.zip
+tokay CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 47c089b6ebfc4892dc94ee47ae16249827688ada5942519b81cc793f4fc6e4b3 tokay-cp4a.261205.008.b2-factory-47c089b6.zip
+  ota: d98f3e0d66cb2eb0dc7f4024fea9ad0a2e4fa04a4f4e8a6acaa621e0dbe162a1 tokay-ota-cp4a.261205.008.b2-d98f3e0d.zip
 akita UD2A.231203.054:
   desc: May 2024, EMEA, APAC, JP
   factory: b3a902d4ece1f67ab85ac165d58c543d48dd3af1cc822944636d4f96e12df059 akita-ud2a.231203.054-factory-b3a902d4.zip
@@ -2140,6 +2212,10 @@ akita CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 4a6a21e9ee0f2c5c3421a28edc270ce01dfeb62356234a70eae17b021e614a62 akita-cp4a.261105.040.a1-factory-4a6a21e9.zip
   ota: aa020a4270105a497a7fcc72ad3625d316ca57ae29534539f4144609b4f242c9 akita-ota-cp4a.261105.040.a1-aa020a42.zip
+akita CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 004e5f3a726f6f34bda82af28253b55c1ef608423e38d50d556df3731fe0d9da akita-cp4a.261205.008.b2-factory-004e5f3a.zip
+  ota: a909b0144e0b771b14c8c1a37ab070a64d0569ec6bc1bc2dd6802901f6182830 akita-ota-cp4a.261205.008.b2-a909b014.zip
 husky UD1A.230803.022.A3:
   desc: Sep 2023, Verizon
   factory: a95417f6ace90bb3ed39f86966bf9f32aad0505c29d5698dc19dddb9739f37bc husky-ud1a.230803.022.a3-factory-a95417f6.zip
@@ -2439,6 +2515,10 @@ husky CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 03e02c8b011c39546f058af2f9195a7ed0494b74e9dd253c37c576adc8b1a277 husky-cp4a.261105.040.a1-factory-03e02c8b.zip
   ota: 19889631becd031583dec70f5cfc5370bc07fad85b3a681c33c2d31effdf10a6 husky-ota-cp4a.261105.040.a1-19889631.zip
+husky CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: b9c1c892c6b8e2f49ac12c39ef36d6c7eeae759d20eb069ead1e99e87871164f husky-cp4a.261205.008.b2-factory-b9c1c892.zip
+  ota: 2ca9e1eb2171e8dc73a9d6b0940d4e74fa1685004c7220e4436685fb87426f4f husky-ota-cp4a.261205.008.b2-2ca9e1eb.zip
 shiba UD1A.230803.022.A5:
   desc: Sep 2023, US Non Verizon/AT&T/T-Mobile carriers/CA/TW
   factory: 85c06d1dd95b2e157ea1ba3c78fc2df8dabeb42dcd58c9cdb6f015e2c0c7b455 shiba-ud1a.230803.022.a5-factory-85c06d1d.zip
@@ -2738,6 +2818,10 @@ shiba CP4A.261105.040.A1:
   desc: Nov 2026
   factory: b63bfa82554acbeb11c515acae78451a44337920d465270a564e7227bb1667e3 shiba-cp4a.261105.040.a1-factory-b63bfa82.zip
   ota: daf6f65fd5834bcd01e151a7132c211236b064f838c6cee48dbf8197cc898956 shiba-ota-cp4a.261105.040.a1-daf6f65f.zip
+shiba CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: d6483c3b9f21b55cded803a7e81d09bb5383f89c4eda45e3fa24970f05e41860 shiba-cp4a.261205.008.b2-factory-d6483c3b.zip
+  ota: a2eabacde96f098fe99b4443d043de06061d4a5a908c213f24041ed4b97c80e3 shiba-ota-cp4a.261205.008.b2-a2eabacd.zip
 felix TD3A.230203.070.A1:
   desc: Jun 2023
   factory: d935f0196d7959c916e4f42e25d92e05cd7d2ca0c01080ee46fc35fa996e302b felix-td3a.230203.070.a1-factory-d935f019.zip
@@ -3054,6 +3138,10 @@ felix CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 39b9bdc3dcaaccc2ba70fd47b3f77b6f185a293fda74941f79f35acb2ed5c366 felix-cp4a.261105.040.a1-factory-39b9bdc3.zip
   ota: f72dc8a07b461004e911709e3083392cea2904b4ff07eb770590b4bc1696934c felix-ota-cp4a.261105.040.a1-f72dc8a0.zip
+felix CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 6241db11a22155b6096510a7b6f14b9e004f0c166d959ea9696546efab56a72c felix-cp4a.261205.008.b2-factory-6241db11.zip
+  ota: 8961f48b2a0ddaebca3287ffdf41a13bf652f636e21ed9d2d2972c518bb1de2f felix-ota-cp4a.261205.008.b2-8961f48b.zip
 tangorpro TD2A.230203.028:
   desc: Jun 2023
   factory: 55b7fab7178e0cc88a70d432d73edf498ace0277d81ee34867aeaa943b46a7fa tangorpro-td2a.230203.028-factory-55b7fab7.zip
@@ -3247,6 +3335,10 @@ tangorpro CP4A.261105.040.A1:
   desc: Nov 2026
   factory: fdb9a7be1bcb236efe8bac94d52721b6da14285fd376447c6699cba790d1dd94 tangorpro-cp4a.261105.040.a1-factory-fdb9a7be.zip
   ota: 54e27c3b664dd7311eb6e9846e36c14a711dee3fc0105f8b5a2c87d23ee64093 tangorpro-ota-cp4a.261105.040.a1-54e27c3b.zip
+tangorpro CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 0b18094cabd834f3ef9b346425b52f666d608fa03ac7a681f480f7a62d31fc36 tangorpro-cp4a.261205.008.b2-factory-0b18094c.zip
+  ota: e12309611d5342821607b62f06d22d350ff1b63bb719e370c8672c1f10721008 tangorpro-ota-cp4a.261205.008.b2-e1230961.zip
 lynx TD4A.221205.042:
   desc: May 2023
   factory: f94007e2844eabb0b4f2203f31776cc9f907021458a258f69f57eed4ef3d24f2 lynx-td4a.221205.042-factory-f94007e2.zip
@@ -3554,6 +3646,10 @@ lynx CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 82255bd4105d749a20c80a13e52bdb66e40ac4d85c307cfed72fa2e0616eafd9 lynx-cp4a.261105.040.a1-factory-82255bd4.zip
   ota: df64c1f055907c9b9a4333d09e0353bc8ac442c8d0a0343cffc0371d09db84b6 lynx-ota-cp4a.261105.040.a1-df64c1f0.zip
+lynx CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: af7f74a77f03e3675eae4c055532abbf3cbedaf3a3b4c2f6e054a833ea6d6d62 lynx-cp4a.261205.008.b2-factory-af7f74a7.zip
+  ota: 6f962a672fbe8d5286114d632492c6bc15a44f9fc25f9871590b1e869847844f lynx-ota-cp4a.261205.008.b2-6f962a67.zip
 cheetah TD1A.220804.009.A2:
   desc: Oct 2022
   factory: 8e7393e1bd7f86d76d75cdea988d5e4ebfded3a50fac26d774b9eb07152c1ed5 cheetah-td1a.220804.009.a2-factory-8e7393e1.zip
@@ -3914,6 +4010,10 @@ cheetah CP4A.261105.040.A1:
   desc: Nov 2026
   factory: b255f8dd30041fad74cb4985f26770b37643914f9fa5eea5a18b1f92e0b45e91 cheetah-cp4a.261105.040.a1-factory-b255f8dd.zip
   ota: 823d31cea3ec93a074fafd861c3eb0f213619c20b6653749f3b5b3e9d0bbc006 cheetah-ota-cp4a.261105.040.a1-823d31ce.zip
+cheetah CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 862d8cbe33f712263652dc61cce5df69cb637c079f5c5a3ca0236d3457bdd326 cheetah-cp4a.261205.008.b2-factory-862d8cbe.zip
+  ota: 12c971bd022c9aaab400d4e298fd9318eef93455dd557585be53905d1a8d2fa6 cheetah-ota-cp4a.261205.008.b2-12c971bd.zip
 panther TD1A.220804.009.A2:
   desc: Oct 2022
   factory: 336ba5c1728987d0dea8ce764e342b1d3c5cf30b8c3ea1dd5c405c492f66677d panther-td1a.220804.009.a2-factory-336ba5c1.zip
@@ -4274,6 +4374,10 @@ panther CP4A.261105.040.A1:
   desc: Nov 2026
   factory: fc8d597021eb0a1e5d50acfdfaebf66ad68ea10392c4ed560da0eac77ef942a3 panther-cp4a.261105.040.a1-factory-fc8d5970.zip
   ota: 8cb06e848caf45d21b2ea224406e5cb8e97e0088e8b1ecd9cade395e15ed0259 panther-ota-cp4a.261105.040.a1-8cb06e84.zip
+panther CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: 1d28fc5389274bd6239bf1ce1114f4ea2462452d4dc2350685a16293b5b7d557 panther-cp4a.261205.008.b2-factory-1d28fc53.zip
+  ota: 90dd3c905839e7d7c715a2a632e35a00747bf6c23839a6daa700781605784430 panther-ota-cp4a.261205.008.b2-90dd3c90.zip
 bluejay BP2A.250705.008:
   desc: Jul 2025
   factory: 128110b0979a070522a57c739cce741a3554595a8379d7c95b003286e8348740 bluejay-bp2a.250705.008-factory-128110b0.zip
@@ -4342,6 +4446,10 @@ bluejay CP4A.261105.040.A1:
   desc: Nov 2026
   factory: 6d715aafa449c350d700758f277709109d476449b7681c81f6fd81c34cccdb97 bluejay-cp4a.261105.040.a1-factory-6d715aaf.zip
   ota: 78fadc228660b42dd622ca2c93866c04dea9bde78b07fde4df62aea94bb314d3 bluejay-ota-cp4a.261105.040.a1-78fadc22.zip
+bluejay CP4A.261205.008.B2:
+  desc: Dec 2026
+  factory: be7eb8ffadb5041ff415e43cac02f85404b771cb0c1a91dfd8ce6ddfba22253b bluejay-cp4a.261205.008.b2-factory-be7eb8ff.zip
+  ota: c3a195dedf5b32081e19a9dad9894f399c0022f82b84b2bbbc9fad4920937705 bluejay-ota-cp4a.261205.008.b2-c3a195de.zip
 bluejay SD2A.220601.001.A1:
   vendor/google_devices: 77d5f05efb753517b717cad3226447339d7a4dff51eb0a47e4293644d793a14d google_devices-bluejay-sd2a.220601.001.a1-0145bbe6.tgz
 bluejay SD2A.220601.004:
