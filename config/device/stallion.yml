@@ -1,5 +1,6 @@
 device:
   name: stallion
+  build_id: CP4A.261205.008.B4
   stable_display_size: { width: 1080, height: 2424 }
   odm_skus:
     - GE1GQ # US: 5G Sub 6GHz

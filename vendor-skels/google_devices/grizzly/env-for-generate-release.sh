@@ -1,5 +1,5 @@
 export AVB_ALGORITHM='MLDSA65'
-export BOOTLOADER='spacecraft-17.4-16729013'
+export BOOTLOADER='spacecraft-17.4-16778810'
 export DISABLE_DPM='true'
 export DISABLE_UART='true'
 export FASTBOOT_MAX_DOWNLOAD_SIZE='0x20000000'
