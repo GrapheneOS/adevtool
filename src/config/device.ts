@@ -41,6 +41,29 @@ export interface PixelModemCarrierInfoOverride {
   gid2: string
 }
 
+// Scope whose flags are installed in the system DeviceConfig store.
+export const DEVICE_CONFIG_GLOBAL_SCOPE = 'global'
+
+export interface DeviceConfigNamespace {
+  /**
+   * Names of the flags that each scope receives. A scope is `global` or the package name of the
+   * one app that reads the flags. To support another app, add its package ID to
+   * `LocalDeviceConfig#getPackageName` in `packages/modules/ConfigInfrastructure`.
+   */
+  flags: Record<string, string[]>
+  /**
+   * For some namespaces, Play services sends the version code of another package with the request.
+   * deviceconfig-flags/namespace_list.textproto names that package, and adevtool reads its version
+   * from the unpacked factory image.
+   * - absent: find the APK or APEX of the package in the image
+   * - path pattern: look there before reading every app
+   * - null: request the namespace by name alone
+   */
+  version_apk?: string | null
+  /** Replaces the package from the namespace list. */
+  version_package?: string
+}
+
 export interface DeviceConfig {
   // Required
   device: {
@@ -79,6 +102,8 @@ export interface DeviceConfig {
 
   // Not part of the final config
   // includes: string[]
+
+  deviceconfig: Record<string, DeviceConfigNamespace>
 
   synthetic_overlays: { [moduleName: string]: SyntheticOverlaySpec }
 
@@ -249,6 +274,7 @@ const DEFAULT_CONFIG_BASE = {
     namespaces: [],
     extra_product_makefiles: [],
   },
+  deviceconfig: {},
   synthetic_overlays: {},
   filters: {
     overlay_keys: structuredClone(EMPTY_FILTERS),
@@ -349,6 +375,32 @@ export async function loadDeviceConfigs2(flags: DeviceConfigFlags) {
   return await loadDeviceConfigs(flags.devices, flags.buildId)
 }
 
+const DEVICE_CONFIG_NAMESPACE_PATTERN = /^\w[\w.-]*$/
+const PACKAGE_NAME_PATTERN = /^\w+(\.\w+)+$/
+
+function validateDeviceConfigNamespaces(config: DeviceConfig) {
+  let { name } = config.device
+  for (let [namespace, entry] of Object.entries(config.deviceconfig)) {
+    assert(DEVICE_CONFIG_NAMESPACE_PATTERN.test(namespace), `${name}: invalid DeviceConfig namespace ${namespace}`)
+    assert(entry.flags, `${name}: no DeviceConfig flags for ${namespace}`)
+    for (let [scope, flags] of Object.entries(entry.flags)) {
+      assert(
+        scope === DEVICE_CONFIG_GLOBAL_SCOPE || PACKAGE_NAME_PATTERN.test(scope),
+        `${name}: invalid DeviceConfig scope ${scope} for ${namespace}`,
+      )
+      assert(
+        Array.isArray(flags) && flags.every(flag => typeof flag === 'string'),
+        `${name}: invalid DeviceConfig flags for ${namespace}`,
+      )
+    }
+    // A null version_apk sends no version, so a version package would have no effect.
+    assert(
+      entry.version_package === undefined || entry.version_apk !== null,
+      `${name}: ${namespace} sets version_package with a null version_apk`,
+    )
+  }
+}
+
 // Each string should refer to a Device or DeviceList config.
 // There's two supported string formats: config path and config name from config dir (without .yml suffix),
 // i.e. path/to/device_name.yml and device_name
@@ -372,6 +424,7 @@ export async function loadDeviceConfigs(strings: string[], buildIdOverride?: str
 
   for await (let config of promises) {
     let key = config.device.name
+    validateDeviceConfigNamespaces(config)
     if (map.get(key) !== undefined) {
       console.warn(`loadDeviceConfigs: more than one config was passed for ${key}, only the last one will be used`)
     }

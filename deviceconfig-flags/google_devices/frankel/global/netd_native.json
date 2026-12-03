@@ -1,0 +1,6 @@
+{
+  "dot_async_handshake": "1",
+  "dot_connect_timeout_ms": "30000",
+  "dot_maxtries": "1",
+  "keep_listening_udp": "1"
+}

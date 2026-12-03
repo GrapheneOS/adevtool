@@ -58,7 +58,7 @@ export async function copyBlobs(
     await fs.mkdir(path.dirname(outPath), { recursive: true })
 
     if (patched !== undefined) {
-      await fs.writeFile(outPath, patched)
+      await fs.writeFile(outPath, patched, { mode: 0o666 | (stat.mode & 0o111) })
     } else {
       await fs.copyFile(srcPath, outPath, fs.constants.COPYFILE_FICLONE)
     }
@@ -105,6 +105,22 @@ async function maybePatch(entry: BlobEntry, srcPath: string, device: string) {
   switch (entry.partPath.partition) {
     case Partition.Vendor: {
       switch (relPath) {
+        case 'bin/storage_init.sh': {
+          // logd runs on all builds. On userdebug and eng builds, init starts the persistent
+          // log writer when logd.logpersistd is set to logcatd. This can happen at boot,
+          // before Developer options is opened. The "Store logger data persistently on device"
+          // setting selects buffers and leaves the rotation count untouched.
+          // On devices with up to 128 GB of storage, this script halves logd.logpersistd.size.
+          // A count of 0 stays 0. The script also writes 0 if the property is unset. Init uses
+          // its default of 256 rotated files only when the property is empty. With an explicit
+          // 0, init passes -n 0 and logcatd exits with status 1 on every restart.
+          // Init reports the repeated exits as an updatable process crash, triggering flag recovery.
+          let script = await readFile(srcPath)
+          return script.replace(
+            'setprop $logpersistd_size_prop "$log_buf_size"',
+            'setprop $logpersistd_size_prop "$((log_buf_size == 0 ? 64 : log_buf_size))"',
+          )
+        }
         case 'etc/gnss/ca.pem':
           return patchGnssCert(await readFile(srcPath))
         case 'etc/gnss/gps.xml':

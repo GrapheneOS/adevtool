@@ -1,0 +1,5 @@
+{
+  "Thermometer__bts_enabled": "true",
+  "Thermometer__bts_enabled_countries": "us,de,fr,gb,ie,at,nl,se,no,pl,dk,be,ro,cz,hu,si,fi,it,es,ch,pt,lt,sk,ee,lv,ca",
+  "Thermometer__otsv2_enabled": "true"
+}

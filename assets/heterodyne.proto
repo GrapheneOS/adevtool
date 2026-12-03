@@ -205,6 +205,7 @@ message AndroidClientInfo {
   optional string board = 15;
   optional string radio_version = 16;
   optional string fingerprint = 17;
+  optional int32 gms_version_code = 19;
 }
 
 message AccountState {

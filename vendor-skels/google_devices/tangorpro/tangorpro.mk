@@ -241,6 +241,15 @@ PRODUCT_PACKAGES += \
     framework-res__tangorpro__auto_generated_rro_product \
     framework-res__tangorpro__auto_generated_rro_vendor
 
+# DeviceConfig flags
+PRODUCT_PACKAGES += \
+    adevtool_deviceconfig_global_connectivity \
+    adevtool_deviceconfig_global_display_manager \
+    adevtool_deviceconfig_global_netd_native \
+    adevtool_deviceconfig_global_privacy \
+    adevtool_deviceconfig_global_telephony \
+    adevtool_deviceconfig_global_tethering
+
 # file-based packages
 PRODUCT_PACKAGES += \
     HbmSVManager \

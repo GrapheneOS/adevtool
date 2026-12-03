@@ -30,6 +30,7 @@ import { parseSystemState, SystemState } from '../config/system-state'
 import { extractFactoryFirmware, writeFirmwareImages } from '../images/firmware'
 import { BriefApkInfo } from '../processor/apk-processor'
 import { SystemServerClasspathJar } from '../processor/classpath'
+import { generateDeviceConfigFlags } from '../processor/deviceconfig-flags'
 import { generateGservicesFlags } from '../processor/gservices-flags'
 import { getCertDigests, SepolicyDirs } from '../processor/sepolicy'
 import { SYSCONFIG_DIR_NAMES } from '../processor/sysconfig'
@@ -524,6 +525,7 @@ export async function generateBuildFiles(
   }
 
   let gservicesFlags = await generateGservicesFlags(config, dirs.out)
+  let deviceConfigFlags = await generateDeviceConfigFlags(config, dirs.out)
 
   let packages: BuildSystemPackages[] = []
   packages.push(...buildPkgs)
@@ -532,6 +534,9 @@ export async function generateBuildFiles(
       type: 'Gservices flags',
       names: gservicesFlags.packageNames,
     })
+  }
+  if (deviceConfigFlags.packageNames.length > 0) {
+    packages.push({ type: 'DeviceConfig flags', names: deviceConfigFlags.packageNames })
   }
   packages.push({ type: 'file-based packages', names: Array.from(namedModules.keys()).sort() })
   if (config.extra_packages.length > 0) {

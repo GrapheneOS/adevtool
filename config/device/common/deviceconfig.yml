@@ -1,0 +1,94 @@
+deviceconfig:
+  activity_manager:
+    # CachedAppOptimizer uses the delay and memory thresholds to decide when to write a
+    # process's zram pages to backing storage after compaction. ActivityManager caps the
+    # process's OOM adjustment after writeback.
+    flags:
+      global:
+        - zram_writeback_dmabuf_mem_threshold_kb
+        - zram_writeback_enabled
+        - zram_writeback_gpu_mem_threshold_kb
+        - zram_writeback_oom_adj
+        - zram_writeback_threshold_kb
+        - zram_writeback_wait_seconds
+  connectivity:
+    # NetworkMonitor reads this flag. The feature is on when the installed NetworkStack module
+    # has at least the specified version.
+    version_apk: 'system/system/priv-app/NetworkStackGoogle/NetworkStackGoogle.apk'
+    flags:
+      global:
+        # Do private DNS resolution and probes on a background thread, in place of a blocking
+        # lookup. A change of the private DNS settings then restarts the evaluation.
+        - networkmonitor_async_privdns_resolution
+  device_personalization_services:
+    # Pixel Health reads these flags for its thermometer features. The server returns them only
+    # for devices with the temperature sensor.
+    version_apk: '{product,system_ext}/{app,priv-app}/DevicePersonalization*/*.apk'
+    flags:
+      com.google.android.apps.pixel.health:
+        - Thermometer__bts_enabled
+        - Thermometer__bts_enabled_countries
+        - Thermometer__otsv2_enabled
+  display_manager:
+    # PixelDisplayService and HbmSVManager read this namespace. SmallAreaDetectionController
+    # in system_server reads this flag, which replaces the config_smallAreaDetectionAllowlist
+    # resource supplied by Pixel device overlays.
+    # The factory images lack com.android.refreshratecontrol, the version package of this
+    # namespace.
+    version_apk: null
+    flags:
+      global:
+        - small_area_detection_allowlist
+  netd_native:
+    # libnetd_resolv in netd reads these DeviceConfig values through system properties. Their
+    # defaults are compiled into the resolver and have no device resource overlay.
+    # doh_session_resumption and doh_early_data are left out on purpose. They let DNS over HTTP/3
+    # use QUIC 0-RTT, which is not forward secret and can be replayed.
+    flags:
+      global:
+        # Do the DNS over TLS connect and handshake on the connection's own thread, so that a
+        # query does not block on them.
+        - dot_async_handshake
+        # Time limit for the DNS over TLS connect and handshake. The default is 127 seconds.
+        - dot_connect_timeout_ms
+        # How many times a DNS over TLS query is sent before it is abandoned. The default is 3.
+        - dot_maxtries
+        # Keep listening on the sockets of nameservers that were already tried, so that a late
+        # UDP reply is still used.
+        - keep_listening_udp
+  privacy:
+    version_apk: 'unpacked_apexes/system/system/apex/com.google.android.permission.*/priv-app/GooglePermissionController*/*.apk'
+    flags:
+      global:
+        # Minimum delay before Safety Center can notify about issues such as a missing screen lock.
+        - safety_center_notifications_min_delay
+  telephony:
+    flags:
+      global:
+        # Report carrier APN configuration errors, including malformed MMS server URLs.
+        - anomaly_apn_config_enabled
+        # How long DataNetwork waits for the modem to finish setting up or tearing down a
+        # cellular data connection before it moves to the disconnected state, in milliseconds.
+        - anomaly_network_connecting_timeout
+        - anomaly_network_disconnecting_timeout
+        # In Android 17 QPR2, DataConfigManager ignores this DeviceConfig key and uses
+        # a fixed handover timeout.
+        - anomaly_network_handover_timeout
+        # Report invalid access networks or unsupported APN types from the
+        # Qualified Networks Service.
+        - anomaly_qns_param
+        # Lets a dual SIM device have calls on both SIMs at the same time. With a call up on one
+        # SIM, a call on the other SIM can be answered and the first call stays up.
+        # PhoneConfigurationManager reads it and allows two active voice subscriptions when the
+        # modem reports more than one logical modem.
+        - enable_virtual_dsda
+        # PhoneInterfaceManager reboots the modem when the user resets mobile network settings.
+        - reset_network_erase_modem_config_enabled
+  tethering:
+    # ConnectivityService in the Tethering module reads this flag.
+    flags:
+      global:
+        # When network requests are registered, match only the new requests against the
+        # networks. The value is a Tethering module version, and the feature is on when the
+        # installed module has at least that version.
+        - no_rematch_all_requests_on_register

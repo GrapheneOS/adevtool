@@ -1,0 +1,8 @@
+{
+  "anomaly_apn_config_enabled": "true",
+  "anomaly_network_connecting_timeout": "160000",
+  "anomaly_network_disconnecting_timeout": "70000",
+  "anomaly_network_handover_timeout": "60000",
+  "anomaly_qns_param": "true",
+  "reset_network_erase_modem_config_enabled": "true"
+}

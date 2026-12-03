@@ -1,5 +1,6 @@
 includes:
   - apk.yml
+  - deviceconfig.yml
   - file-exclusion.yml
   - file-inclusion.yml
   - kernel-cmdline.yml
