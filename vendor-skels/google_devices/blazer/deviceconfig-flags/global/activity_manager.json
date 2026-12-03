@@ -1,0 +1,8 @@
+{
+  "zram_writeback_dmabuf_mem_threshold_kb": "0",
+  "zram_writeback_enabled": "false",
+  "zram_writeback_gpu_mem_threshold_kb": "60",
+  "zram_writeback_oom_adj": "249",
+  "zram_writeback_threshold_kb": "153600",
+  "zram_writeback_wait_seconds": "600"
+}

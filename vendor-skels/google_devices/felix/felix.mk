@@ -256,6 +256,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     adevtool_gservices_flags
 
+# DeviceConfig flags
+PRODUCT_PACKAGES += \
+    adevtool_deviceconfig_global_connectivity \
+    adevtool_deviceconfig_global_display_manager \
+    adevtool_deviceconfig_global_netd_native \
+    adevtool_deviceconfig_global_privacy \
+    adevtool_deviceconfig_global_telephony \
+    adevtool_deviceconfig_global_tethering
+
 # file-based packages
 PRODUCT_PACKAGES += \
     EuiccGoogle \
