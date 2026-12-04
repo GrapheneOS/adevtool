@@ -86,9 +86,8 @@ export async function genModulesMakefile(config: DeviceConfig, fwPaths: string[]
   blocks.push('LOCAL_PATH := $(call my-dir)', `ifeq ($(TARGET_DEVICE),${config.device.name})`)
 
   if (fwPaths !== null) {
-    // TODO specify images exactly
-    blocks.push(`RADIO_FILES := $(wildcard $(LOCAL_PATH)/firmware/*.img)
-$(foreach f, $(notdir $(RADIO_FILES)),$(call add-radio-file,firmware/$(f)))`)
+    // Soong-only builds don't read this file, they take the firmware images from TARGET_RADIO_FILES directly
+    blocks.push('$(foreach f,$(TARGET_RADIO_FILES),$(call add-radio-file,$(patsubst $(LOCAL_PATH)/%,%,$(f))))')
   }
 
   blocks.push('endif')
@@ -503,6 +502,9 @@ export async function genBoardMakefile(
       makeKvLine('TARGET_BOARD_INFO_FILE', androidInfoPath),
       makeKvLine('TARGET_GENERATE_RELEASE_ENV_FILE', path.join(dirs.out, GENERATE_RELEASE_ENV_FILE_NAME)),
     ])
+    blocks.push(`# firmware images that are added to the RADIO/ directory of the target files package
+TARGET_RADIO_FILES := \\
+    ${fwPaths.toSorted().join(CONT_SEPARATOR)}`)
   }
 
   if (sepolicyDirs !== null) {
