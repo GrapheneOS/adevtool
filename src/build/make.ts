@@ -1,6 +1,6 @@
 import assert from 'assert'
 import { promises as fs } from 'fs'
-import path, { basename, dirname } from 'path'
+import path, { basename } from 'path'
 import { GENERATE_RELEASE_ENV_FILE_NAME, getVersionCheckFilePath, VendorDirectories } from '../blobs/build'
 import { BlobEntry } from '../blobs/entry'
 import { PartPath } from '../blobs/file-list'
@@ -50,12 +50,6 @@ const VINTF_MANIFEST_PARTITION_VARS: { [part: string]: string } = {
   odm: 'ODM_MANIFEST_FILES',
 }
 
-export interface Symlink {
-  moduleName: string
-  linkPartPath: PartPath
-  targetPath: string
-}
-
 function startBlocks() {
   return [MAKEFILE_HEADER]
 }
@@ -87,12 +81,7 @@ export function blobToFileCopy(entry: BlobEntry, proprietaryDir: string) {
   return `${proprietaryDir}/${entry.partPath.asPseudoPath()}:${destPath}`
 }
 
-export async function genModulesMakefile(
-  config: DeviceConfig,
-  symlinks: Symlink[],
-  fwPaths: string[] | null,
-  dirs: VendorDirectories,
-) {
+export async function genModulesMakefile(config: DeviceConfig, fwPaths: string[] | null, dirs: VendorDirectories) {
   let blocks = startBlocks()
   blocks.push('LOCAL_PATH := $(call my-dir)', `ifeq ($(TARGET_DEVICE),${config.device.name})`)
 
@@ -100,29 +89,6 @@ export async function genModulesMakefile(
     // TODO specify images exactly
     blocks.push(`RADIO_FILES := $(wildcard $(LOCAL_PATH)/firmware/*.img)
 $(foreach f, $(notdir $(RADIO_FILES)),$(call add-radio-file,firmware/$(f)))`)
-  }
-
-  if (symlinks.length > 0) {
-    let mkdirCmds = new Set<string>()
-    let linkCmds = []
-    for (let link of symlinks) {
-      let destPath = `$(PRODUCT_OUT)/${link.linkPartPath.partition}/${link.linkPartPath.relPath}`
-      mkdirCmds.add(`mkdir -p ${dirname(destPath)};`)
-      linkCmds.push(`ln -sf ${link.targetPath} ${destPath};`)
-    }
-
-    blocks.push(`include $(CLEAR_VARS)
-LOCAL_MODULE := device_symlinks
-LOCAL_MODULE_CLASS := ETC
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_OWNER := ${config.device.vendor}
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_ETC)
-LOCAL_MODULE_STEM := .device_symlinks
-LOCAL_SRC_FILES := Android.mk
-LOCAL_POST_INSTALL_CMD := \\
-    ${Array.from(mkdirCmds).join(CONT_SEPARATOR)} \\
-    ${linkCmds.join(CONT_SEPARATOR)}
-include $(BUILD_PREBUILT)`)
   }
 
   blocks.push('endif')
