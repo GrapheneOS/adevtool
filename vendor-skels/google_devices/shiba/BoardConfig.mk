@@ -95,6 +95,22 @@ AB_OTA_PARTITIONS += \
 TARGET_BOARD_INFO_FILE := vendor/google_devices/shiba/firmware/android-info.txt
 TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/shiba/env-for-generate-release.sh
 
+# firmware images that are added to the RADIO/ directory of the target files package
+TARGET_RADIO_FILES := \
+    vendor/google_devices/shiba/firmware/abl.img \
+    vendor/google_devices/shiba/firmware/bl1.img \
+    vendor/google_devices/shiba/firmware/bl2.img \
+    vendor/google_devices/shiba/firmware/bl31.img \
+    vendor/google_devices/shiba/firmware/bootloader.img \
+    vendor/google_devices/shiba/firmware/gcf.img \
+    vendor/google_devices/shiba/firmware/gsa.img \
+    vendor/google_devices/shiba/firmware/gsa_bl1.img \
+    vendor/google_devices/shiba/firmware/ldfw.img \
+    vendor/google_devices/shiba/firmware/modem.img \
+    vendor/google_devices/shiba/firmware/pbl.img \
+    vendor/google_devices/shiba/firmware/radio.img \
+    vendor/google_devices/shiba/firmware/tzsw.img
+
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/shiba/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/shiba/sepolicy/product/private
 BOARD_VENDOR_SEPOLICY_DIRS += vendor/google_devices/shiba/sepolicy/vendor

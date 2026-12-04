@@ -111,6 +111,36 @@ AB_OTA_PARTITIONS += \
 TARGET_BOARD_INFO_FILE := vendor/google_devices/grizzly/firmware/android-info.txt
 TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/grizzly/env-for-generate-release.sh
 
+# firmware images that are added to the RADIO/ directory of the target files package
+TARGET_RADIO_FILES := \
+    vendor/google_devices/grizzly/firmware/abl.img \
+    vendor/google_devices/grizzly/firmware/bl31.img \
+    vendor/google_devices/grizzly/firmware/bootloader.img \
+    vendor/google_devices/grizzly/firmware/cap.img \
+    vendor/google_devices/grizzly/firmware/cpm.img \
+    vendor/google_devices/grizzly/firmware/dbc.img \
+    vendor/google_devices/grizzly/firmware/dbl.img \
+    vendor/google_devices/grizzly/firmware/dram_init_0.img \
+    vendor/google_devices/grizzly/firmware/dram_init_1.img \
+    vendor/google_devices/grizzly/firmware/dram_init_10.img \
+    vendor/google_devices/grizzly/firmware/dram_init_11.img \
+    vendor/google_devices/grizzly/firmware/dram_init_2.img \
+    vendor/google_devices/grizzly/firmware/dram_init_3.img \
+    vendor/google_devices/grizzly/firmware/dram_init_4.img \
+    vendor/google_devices/grizzly/firmware/dram_init_5.img \
+    vendor/google_devices/grizzly/firmware/dram_init_6.img \
+    vendor/google_devices/grizzly/firmware/dram_init_7.img \
+    vendor/google_devices/grizzly/firmware/dram_init_8.img \
+    vendor/google_devices/grizzly/firmware/dram_init_9.img \
+    vendor/google_devices/grizzly/firmware/dram_phy.img \
+    vendor/google_devices/grizzly/firmware/gc.img \
+    vendor/google_devices/grizzly/firmware/gdmc.img \
+    vendor/google_devices/grizzly/firmware/gsa_bl1.img \
+    vendor/google_devices/grizzly/firmware/gsa_fw.img \
+    vendor/google_devices/grizzly/firmware/modem.img \
+    vendor/google_devices/grizzly/firmware/radio.img \
+    vendor/google_devices/grizzly/firmware/tzsw.img
+
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/grizzly/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/grizzly/sepolicy/product/private
 BOARD_VENDOR_SEPOLICY_DIRS += vendor/google_devices/grizzly/sepolicy/vendor

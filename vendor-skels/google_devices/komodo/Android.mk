@@ -5,22 +5,6 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),komodo)
 
-RADIO_FILES := $(wildcard $(LOCAL_PATH)/firmware/*.img)
-$(foreach f, $(notdir $(RADIO_FILES)),$(call add-radio-file,firmware/$(f)))
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := device_symlinks
-LOCAL_MODULE_CLASS := ETC
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_OWNER := google_devices
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_ETC)
-LOCAL_MODULE_STEM := .device_symlinks
-LOCAL_SRC_FILES := Android.mk
-LOCAL_POST_INSTALL_CMD := \
-    mkdir -p $(PRODUCT_OUT)/system_ext/priv-app/PixelDisplayService/lib/arm64; \
-    mkdir -p $(PRODUCT_OUT)/vendor/bin; \
-    ln -sf /system_ext/lib64/libpixeldisplaymanager_jni.so $(PRODUCT_OUT)/system_ext/priv-app/PixelDisplayService/lib/arm64/libpixeldisplaymanager_jni.so; \
-    ln -sf shared_modem_platform $(PRODUCT_OUT)/vendor/bin/shamp;
-include $(BUILD_PREBUILT)
+$(foreach f,$(TARGET_RADIO_FILES),$(call add-radio-file,$(patsubst $(LOCAL_PATH)/%,%,$(f))))
 
 endif

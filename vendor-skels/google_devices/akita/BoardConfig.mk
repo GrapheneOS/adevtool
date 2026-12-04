@@ -95,6 +95,22 @@ AB_OTA_PARTITIONS += \
 TARGET_BOARD_INFO_FILE := vendor/google_devices/akita/firmware/android-info.txt
 TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/akita/env-for-generate-release.sh
 
+# firmware images that are added to the RADIO/ directory of the target files package
+TARGET_RADIO_FILES := \
+    vendor/google_devices/akita/firmware/abl.img \
+    vendor/google_devices/akita/firmware/bl1.img \
+    vendor/google_devices/akita/firmware/bl2.img \
+    vendor/google_devices/akita/firmware/bl31.img \
+    vendor/google_devices/akita/firmware/bootloader.img \
+    vendor/google_devices/akita/firmware/gcf.img \
+    vendor/google_devices/akita/firmware/gsa.img \
+    vendor/google_devices/akita/firmware/gsa_bl1.img \
+    vendor/google_devices/akita/firmware/ldfw.img \
+    vendor/google_devices/akita/firmware/modem.img \
+    vendor/google_devices/akita/firmware/pbl.img \
+    vendor/google_devices/akita/firmware/radio.img \
+    vendor/google_devices/akita/firmware/tzsw.img
+
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/akita/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/akita/sepolicy/product/private
 BOARD_VENDOR_SEPOLICY_DIRS += vendor/google_devices/akita/sepolicy/vendor

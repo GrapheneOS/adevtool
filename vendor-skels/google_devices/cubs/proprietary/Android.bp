@@ -2,7 +2,8 @@
 // For more info, see https://github.com/GrapheneOS/adevtool
 
 cc_prebuilt_library_shared {
-    name: "libdmengine",
+    name: "adevtool_libdmengine",
+    source_module_name: "libdmengine",
     owner: "google_devices",
     target: { android_arm64: { srcs: [ "product/lib64/libdmengine.so" ] } },
     compile_multilib: "64",
@@ -13,7 +14,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdmjavaplugin",
+    name: "adevtool_libdmjavaplugin",
+    source_module_name: "libdmjavaplugin",
     owner: "google_devices",
     target: { android_arm64: { srcs: [ "product/lib64/libdmjavaplugin.so" ] } },
     compile_multilib: "64",
@@ -49,7 +51,8 @@ android_app_import {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.boot-service.default_recovery-pixel",
+    name: "adevtool_android.hardware.boot-service.default_recovery-pixel",
+    source_module_name: "android.hardware.boot-service.default_recovery-pixel",
     owner: "google_devices",
     srcs: [ "recovery/system/bin/hw/android.hardware.boot-service.default_recovery-pixel" ],
     relative_install_path: "hw",
@@ -60,7 +63,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.health-service.malibu_recovery",
+    name: "adevtool_android.hardware.health-service.malibu_recovery",
+    source_module_name: "android.hardware.health-service.malibu_recovery",
     owner: "google_devices",
     srcs: [ "recovery/system/bin/hw/android.hardware.health-service.malibu_recovery" ],
     relative_install_path: "hw",
@@ -72,7 +76,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.fastboot@1.1-impl.pixel",
+    name: "adevtool_android.hardware.fastboot@1.1-impl.pixel",
+    source_module_name: "android.hardware.fastboot@1.1-impl.pixel",
     owner: "google_devices",
     relative_install_path: "hw",
     target: {
@@ -86,7 +91,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "librecovery_ui_ext",
+    name: "adevtool_librecovery_ui_ext",
+    source_module_name: "librecovery_ui_ext",
     owner: "google_devices",
     target: { android_arm64: { srcs: [ "recovery/system/lib64/librecovery_ui_ext.so" ] } },
     compile_multilib: "64",
@@ -113,7 +119,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "gs_watchdogd",
+    name: "adevtool_gs_watchdogd",
+    source_module_name: "gs_watchdogd",
     owner: "google_devices",
     srcs: [ "system_ext/bin/gs_watchdogd" ],
     check_elf_files: false,
@@ -123,7 +130,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hidl.allocator@1.0-service",
+    name: "adevtool_android.hidl.allocator@1.0-service",
+    source_module_name: "android.hidl.allocator@1.0-service",
     owner: "google_devices",
     srcs: [ "system_ext/bin/hw/android.hidl.allocator@1.0-service" ],
     relative_install_path: "hw",
@@ -134,7 +142,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.edgetpu_app_service@1.0-service",
+    name: "adevtool_vendor.google.edgetpu_app_service@1.0-service",
+    source_module_name: "vendor.google.edgetpu_app_service@1.0-service",
     owner: "google_devices",
     srcs: [ "system_ext/bin/hw/vendor.google.edgetpu_app_service@1.0-service" ],
     relative_install_path: "hw",
@@ -145,7 +154,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.whitechapel.audio.hal.parserservice",
+    name: "adevtool_vendor.google.whitechapel.audio.hal.parserservice",
+    source_module_name: "vendor.google.whitechapel.audio.hal.parserservice",
     owner: "google_devices",
     srcs: [ "system_ext/bin/hw/vendor.google.whitechapel.audio.hal.parserservice" ],
     relative_install_path: "hw",
@@ -156,7 +166,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "mosey_server",
+    name: "adevtool_mosey_server",
+    source_module_name: "mosey_server",
     owner: "google_devices",
     srcs: [ "system_ext/bin/mosey_server" ],
     check_elf_files: false,
@@ -166,7 +177,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "sconed",
+    name: "adevtool_sconed",
+    source_module_name: "sconed",
     owner: "google_devices",
     srcs: [ "system_ext/bin/sconed" ],
     check_elf_files: false,
@@ -246,7 +258,8 @@ dex_import {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.google.edgetpu_app_service-V10-ndk.system_ext",
+    name: "adevtool_com.google.edgetpu_app_service-V10-ndk.system_ext",
+    source_module_name: "com.google.edgetpu_app_service-V10-ndk.system_ext",
     owner: "google_devices",
     stem: "com.google.edgetpu_app_service-V10-ndk",
     target: {
@@ -260,7 +273,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.google.edgetpu_vendor_service-V2-ndk.system_ext",
+    name: "adevtool_com.google.edgetpu_vendor_service-V2-ndk.system_ext",
+    source_module_name: "com.google.edgetpu_vendor_service-V2-ndk.system_ext",
     owner: "google_devices",
     stem: "com.google.edgetpu_vendor_service-V2-ndk",
     target: {
@@ -274,7 +288,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libMIPC-native",
+    name: "adevtool_libMIPC-native",
+    source_module_name: "libMIPC-native",
     owner: "google_devices",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libMIPC-native.so" ] } },
     compile_multilib: "64",
@@ -285,7 +300,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmipc.system_ext",
+    name: "adevtool_libmipc.system_ext",
+    source_module_name: "libmipc.system_ext",
     owner: "google_devices",
     stem: "libmipc",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libmipc.so" ] } },
@@ -297,7 +313,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmosey_daemon_ffi",
+    name: "adevtool_libmosey_daemon_ffi",
+    source_module_name: "libmosey_daemon_ffi",
     owner: "google_devices",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libmosey_daemon_ffi.so" ] } },
     compile_multilib: "64",
@@ -308,7 +325,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmtkproperty.system_ext",
+    name: "adevtool_libmtkproperty.system_ext",
+    source_module_name: "libmtkproperty.system_ext",
     owner: "google_devices",
     stem: "libmtkproperty",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libmtkproperty.so" ] } },
@@ -320,7 +338,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmtkrillog.system_ext",
+    name: "adevtool_libmtkrillog.system_ext",
+    source_module_name: "libmtkrillog.system_ext",
     owner: "google_devices",
     stem: "libmtkrillog",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libmtkrillog.so" ] } },
@@ -332,7 +351,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libpixeldisplaymanager_jni",
+    name: "adevtool_libpixeldisplaymanager_jni",
+    source_module_name: "libpixeldisplaymanager_jni",
     owner: "google_devices",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libpixeldisplaymanager_jni.so" ] } },
     compile_multilib: "64",
@@ -343,7 +363,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libpixelimsmedia",
+    name: "adevtool_libpixelimsmedia",
+    source_module_name: "libpixelimsmedia",
     owner: "google_devices",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libpixelimsmedia.so" ] } },
     compile_multilib: "64",
@@ -354,7 +375,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libpowerstatshaldataprovider",
+    name: "adevtool_libpowerstatshaldataprovider",
+    source_module_name: "libpowerstatshaldataprovider",
     owner: "google_devices",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libpowerstatshaldataprovider.so" ] } },
     compile_multilib: "64",
@@ -365,7 +387,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libtrm.system_ext",
+    name: "adevtool_libtrm.system_ext",
+    source_module_name: "libtrm.system_ext",
     owner: "google_devices",
     stem: "libtrm",
     target: { android_arm64: { srcs: [ "system_ext/lib64/libtrm.so" ] } },
@@ -377,7 +400,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.google.whitechapel.audio.audioext@4.0.system_ext",
+    name: "adevtool_vendor.google.whitechapel.audio.audioext@4.0.system_ext",
+    source_module_name: "vendor.google.whitechapel.audio.audioext@4.0.system_ext",
     owner: "google_devices",
     stem: "vendor.google.whitechapel.audio.audioext@4.0",
     target: {
@@ -391,7 +415,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.google.whitechapel.audio.extension-V10-ndk.system_ext",
+    name: "adevtool_vendor.google.whitechapel.audio.extension-V10-ndk.system_ext",
+    source_module_name: "vendor.google.whitechapel.audio.extension-V10-ndk.system_ext",
     owner: "google_devices",
     stem: "vendor.google.whitechapel.audio.extension-V10-ndk",
     target: {
@@ -572,7 +597,8 @@ prebuilt_apex {
 }
 
 cc_prebuilt_binary {
-    name: "aical_plugin",
+    name: "adevtool_aical_plugin",
+    source_module_name: "aical_plugin",
     owner: "google_devices",
     srcs: [ "vendor/bin/aical_plugin" ],
     check_elf_files: false,
@@ -582,7 +608,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "aocd",
+    name: "adevtool_aocd",
+    source_module_name: "aocd",
     owner: "google_devices",
     srcs: [ "vendor/bin/aocd" ],
     check_elf_files: false,
@@ -592,7 +619,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "aocxd",
+    name: "adevtool_aocxd",
+    source_module_name: "aocxd",
     owner: "google_devices",
     srcs: [ "vendor/bin/aocxd" ],
     check_elf_files: false,
@@ -602,7 +630,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "checkpoint_gc",
+    name: "adevtool_checkpoint_gc",
+    source_module_name: "checkpoint_gc",
     owner: "google_devices",
     srcs: [ "vendor/bin/checkpoint_gc" ],
     check_elf_files: false,
@@ -612,7 +641,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "copy_efs_files_to_data",
+    name: "adevtool_copy_efs_files_to_data",
+    source_module_name: "copy_efs_files_to_data",
     owner: "google_devices",
     srcs: [ "vendor/bin/copy_efs_files_to_data" ],
     check_elf_files: false,
@@ -622,7 +652,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "devcoredump_action",
+    name: "adevtool_devcoredump_action",
+    source_module_name: "devcoredump_action",
     owner: "google_devices",
     srcs: [ "vendor/bin/devcoredump_action" ],
     check_elf_files: false,
@@ -632,7 +663,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dhd",
+    name: "adevtool_dhd",
+    source_module_name: "dhd",
     owner: "google_devices",
     srcs: [ "vendor/bin/dhd" ],
     check_elf_files: false,
@@ -642,7 +674,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_aoc",
+    name: "adevtool_dump_aoc",
+    source_module_name: "dump_aoc",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_aoc" ],
     relative_install_path: "dump",
@@ -653,7 +686,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_bootlogs_bldr",
+    name: "adevtool_dump_bootlogs_bldr",
+    source_module_name: "dump_bootlogs_bldr",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_bootlogs_bldr" ],
     relative_install_path: "dump",
@@ -664,7 +698,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_devfreq",
+    name: "adevtool_dump_devfreq",
+    source_module_name: "dump_devfreq",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_devfreq" ],
     relative_install_path: "dump",
@@ -683,7 +718,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_firmware",
+    name: "adevtool_dump_firmware",
+    source_module_name: "dump_firmware",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_firmware" ],
     relative_install_path: "dump",
@@ -694,7 +730,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_gsa",
+    name: "adevtool_dump_gsa",
+    source_module_name: "dump_gsa",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_gsa" ],
     relative_install_path: "dump",
@@ -713,7 +750,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_interrupts_traces",
+    name: "adevtool_dump_interrupts_traces",
+    source_module_name: "dump_interrupts_traces",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_interrupts_traces" ],
     relative_install_path: "dump",
@@ -724,7 +762,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_iommu",
+    name: "adevtool_dump_iommu",
+    source_module_name: "dump_iommu",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_iommu" ],
     relative_install_path: "dump",
@@ -735,7 +774,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_mailbox",
+    name: "adevtool_dump_mailbox",
+    source_module_name: "dump_mailbox",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_mailbox" ],
     relative_install_path: "dump",
@@ -746,7 +786,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_modem_log",
+    name: "adevtool_dump_modem_log",
+    source_module_name: "dump_modem_log",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_modem_log" ],
     relative_install_path: "dump",
@@ -757,7 +798,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_modem_syslog",
+    name: "adevtool_dump_modem_syslog",
+    source_module_name: "dump_modem_syslog",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_modem_syslog" ],
     relative_install_path: "dump",
@@ -776,7 +818,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_perf",
+    name: "adevtool_dump_perf",
+    source_module_name: "dump_perf",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_perf" ],
     relative_install_path: "dump",
@@ -787,7 +830,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_pixel_display",
+    name: "adevtool_dump_pixel_display",
+    source_module_name: "dump_pixel_display",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_pixel_display" ],
     relative_install_path: "dump",
@@ -798,7 +842,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_pixel_metrics",
+    name: "adevtool_dump_pixel_metrics",
+    source_module_name: "dump_pixel_metrics",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_pixel_metrics" ],
     relative_install_path: "dump",
@@ -809,7 +854,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_power",
+    name: "adevtool_dump_power",
+    source_module_name: "dump_power",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_power" ],
     relative_install_path: "dump",
@@ -820,7 +866,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_sensors",
+    name: "adevtool_dump_sensors",
+    source_module_name: "dump_sensors",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_sensors" ],
     relative_install_path: "dump",
@@ -831,7 +878,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_soc",
+    name: "adevtool_dump_soc",
+    source_module_name: "dump_soc",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_soc" ],
     relative_install_path: "dump",
@@ -842,7 +890,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_storage",
+    name: "adevtool_dump_storage",
+    source_module_name: "dump_storage",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_storage" ],
     relative_install_path: "dump",
@@ -853,7 +902,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_telemetry",
+    name: "adevtool_dump_telemetry",
+    source_module_name: "dump_telemetry",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_telemetry" ],
     relative_install_path: "dump",
@@ -872,7 +922,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "dump_tpu",
+    name: "adevtool_dump_tpu",
+    source_module_name: "dump_tpu",
     owner: "google_devices",
     srcs: [ "vendor/bin/dump/dump_tpu" ],
     relative_install_path: "dump",
@@ -891,7 +942,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "flood.control.hal",
+    name: "adevtool_flood.control.hal",
+    source_module_name: "flood.control.hal",
     owner: "google_devices",
     srcs: [ "vendor/bin/flood.control.hal" ],
     check_elf_files: false,
@@ -901,7 +953,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "fwtp_tool",
+    name: "adevtool_fwtp_tool",
+    source_module_name: "fwtp_tool",
     owner: "google_devices",
     srcs: [ "vendor/bin/fwtp_tool" ],
     check_elf_files: false,
@@ -911,7 +964,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "gia",
+    name: "adevtool_gia",
+    source_module_name: "gia",
     owner: "google_devices",
     srcs: [ "vendor/bin/gia" ],
     check_elf_files: false,
@@ -921,7 +975,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "gpuflag",
+    name: "adevtool_gpuflag",
+    source_module_name: "gpuflag",
     owner: "google_devices",
     srcs: [ "vendor/bin/gpuflag" ],
     check_elf_files: false,
@@ -931,7 +986,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.authsecret-service.citadel",
+    name: "adevtool_android.hardware.authsecret-service.citadel",
+    source_module_name: "android.hardware.authsecret-service.citadel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.authsecret-service.citadel" ],
     relative_install_path: "hw",
@@ -942,7 +998,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.bluetooth-service.bcmbtlinux",
+    name: "adevtool_android.hardware.bluetooth-service.bcmbtlinux",
+    source_module_name: "android.hardware.bluetooth-service.bcmbtlinux",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.bluetooth-service.bcmbtlinux" ],
     relative_install_path: "hw",
@@ -953,7 +1010,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.boot-service.default-pixel",
+    name: "adevtool_android.hardware.boot-service.default-pixel",
+    source_module_name: "android.hardware.boot-service.default-pixel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.boot-service.default-pixel" ],
     relative_install_path: "hw",
@@ -964,7 +1022,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.composer.drm-hwc3-service",
+    name: "adevtool_android.hardware.composer.drm-hwc3-service",
+    source_module_name: "android.hardware.composer.drm-hwc3-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.composer.drm-hwc3-service" ],
     relative_install_path: "hw",
@@ -975,7 +1034,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.contexthub-service.generic",
+    name: "adevtool_android.hardware.contexthub-service.generic",
+    source_module_name: "android.hardware.contexthub-service.generic",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.contexthub-service.generic" ],
     relative_install_path: "hw",
@@ -986,7 +1046,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.drm-service.clearkey",
+    name: "adevtool_android.hardware.drm-service.clearkey",
+    source_module_name: "android.hardware.drm-service.clearkey",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.drm-service.clearkey" ],
     relative_install_path: "hw",
@@ -997,7 +1058,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.dumpstate.3-service",
+    name: "adevtool_android.hardware.dumpstate.3-service",
+    source_module_name: "android.hardware.dumpstate.3-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.dumpstate.3-service" ],
     relative_install_path: "hw",
@@ -1008,7 +1070,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.edgetpu.logging@service-edgetpu-logging",
+    name: "adevtool_android.hardware.edgetpu.logging@service-edgetpu-logging",
+    source_module_name: "android.hardware.edgetpu.logging@service-edgetpu-logging",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.edgetpu.logging@service-edgetpu-logging" ],
     relative_install_path: "hw",
@@ -1019,7 +1082,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.gnss-service.mediatek",
+    name: "adevtool_android.hardware.gnss-service.mediatek",
+    source_module_name: "android.hardware.gnss-service.mediatek",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.gnss-service.mediatek" ],
     relative_install_path: "hw",
@@ -1030,7 +1094,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.gxp.logging@service-gxp-logging",
+    name: "adevtool_android.hardware.gxp.logging@service-gxp-logging",
+    source_module_name: "android.hardware.gxp.logging@service-gxp-logging",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.gxp.logging@service-gxp-logging" ],
     relative_install_path: "hw",
@@ -1041,7 +1106,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.health-service.malibu",
+    name: "adevtool_android.hardware.health-service.malibu",
+    source_module_name: "android.hardware.health-service.malibu",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.health-service.malibu" ],
     relative_install_path: "hw",
@@ -1053,7 +1119,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.input.processor-service",
+    name: "adevtool_android.hardware.input.processor-service",
+    source_module_name: "android.hardware.input.processor-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.input.processor-service" ],
     relative_install_path: "hw",
@@ -1064,7 +1131,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.memtrack-service.pixel",
+    name: "adevtool_android.hardware.memtrack-service.pixel",
+    source_module_name: "android.hardware.memtrack-service.pixel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.memtrack-service.pixel" ],
     relative_install_path: "hw",
@@ -1075,7 +1143,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.neuralnetworks@service-darwinn-aidl",
+    name: "adevtool_android.hardware.neuralnetworks@service-darwinn-aidl",
+    source_module_name: "android.hardware.neuralnetworks@service-darwinn-aidl",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.neuralnetworks@service-darwinn-aidl" ],
     relative_install_path: "hw",
@@ -1086,7 +1155,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.nfc2-service.st",
+    name: "adevtool_android.hardware.nfc2-service.st",
+    source_module_name: "android.hardware.nfc2-service.st",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.nfc2-service.st" ],
     relative_install_path: "hw",
@@ -1097,7 +1167,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.oemlock-service.citadel",
+    name: "adevtool_android.hardware.oemlock-service.citadel",
+    source_module_name: "android.hardware.oemlock-service.citadel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.oemlock-service.citadel" ],
     relative_install_path: "hw",
@@ -1108,7 +1179,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.power-service.pixel-libperfmgr",
+    name: "adevtool_android.hardware.power-service.pixel-libperfmgr",
+    source_module_name: "android.hardware.power-service.pixel-libperfmgr",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.power-service.pixel-libperfmgr" ],
     relative_install_path: "hw",
@@ -1119,7 +1191,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.power.stats-service.pixel",
+    name: "adevtool_android.hardware.power.stats-service.pixel",
+    source_module_name: "android.hardware.power.stats-service.pixel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.power.stats-service.pixel" ],
     relative_install_path: "hw",
@@ -1130,7 +1203,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.secure_element-service.thales",
+    name: "adevtool_android.hardware.secure_element-service.thales",
+    source_module_name: "android.hardware.secure_element-service.thales",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.secure_element-service.thales" ],
     relative_install_path: "hw",
@@ -1141,7 +1215,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.secure_element@1.2-service-mediatek",
+    name: "adevtool_android.hardware.secure_element@1.2-service-mediatek",
+    source_module_name: "android.hardware.secure_element@1.2-service-mediatek",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek" ],
     relative_install_path: "hw",
@@ -1152,7 +1227,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.security.keymint-service.citadel",
+    name: "adevtool_android.hardware.security.keymint-service.citadel",
+    source_module_name: "android.hardware.security.keymint-service.citadel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.security.keymint-service.citadel" ],
     relative_install_path: "hw",
@@ -1163,7 +1239,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.security.secretkeeper.trusty",
+    name: "adevtool_android.hardware.security.secretkeeper.trusty",
+    source_module_name: "android.hardware.security.secretkeeper.trusty",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.security.secretkeeper.trusty" ],
     relative_install_path: "hw",
@@ -1174,7 +1251,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.sensors-service.multihal",
+    name: "adevtool_android.hardware.sensors-service.multihal",
+    source_module_name: "android.hardware.sensors-service.multihal",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.sensors-service.multihal" ],
     relative_install_path: "hw",
@@ -1185,7 +1263,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.thermal-service.pixel",
+    name: "adevtool_android.hardware.thermal-service.pixel",
+    source_module_name: "android.hardware.thermal-service.pixel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.thermal-service.pixel" ],
     relative_install_path: "hw",
@@ -1196,7 +1275,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.usb-service",
+    name: "adevtool_android.hardware.usb-service",
+    source_module_name: "android.hardware.usb-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.usb-service" ],
     relative_install_path: "hw",
@@ -1207,7 +1287,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.usb.gadget-service",
+    name: "adevtool_android.hardware.usb.gadget-service",
+    source_module_name: "android.hardware.usb.gadget-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.usb.gadget-service" ],
     relative_install_path: "hw",
@@ -1218,7 +1299,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.vibrator-service.cs40l26-rust",
+    name: "adevtool_android.hardware.vibrator-service.cs40l26-rust",
+    source_module_name: "android.hardware.vibrator-service.cs40l26-rust",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.vibrator-service.cs40l26-rust" ],
     relative_install_path: "hw",
@@ -1229,7 +1311,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "android.hardware.weaver-service.citadel",
+    name: "adevtool_android.hardware.weaver-service.citadel",
+    source_module_name: "android.hardware.weaver-service.citadel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/android.hardware.weaver-service.citadel" ],
     relative_install_path: "hw",
@@ -1240,7 +1323,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "battery_mitigation",
+    name: "adevtool_battery_mitigation",
+    source_module_name: "battery_mitigation",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/battery_mitigation" ],
     relative_install_path: "hw",
@@ -1251,7 +1335,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "block_queue_depth",
+    name: "adevtool_block_queue_depth",
+    source_module_name: "block_queue_depth",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/block_queue_depth" ],
     relative_install_path: "hw",
@@ -1262,7 +1347,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "citadel_updater",
+    name: "adevtool_citadel_updater",
+    source_module_name: "citadel_updater",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/citadel_updater" ],
     relative_install_path: "hw",
@@ -1273,7 +1359,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "citadeld",
+    name: "adevtool_citadeld",
+    source_module_name: "citadeld",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/citadeld" ],
     relative_install_path: "hw",
@@ -1284,7 +1371,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "com.google.edgetpu.tachyon-service",
+    name: "adevtool_com.google.edgetpu.tachyon-service",
+    source_module_name: "com.google.edgetpu.tachyon-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/com.google.edgetpu.tachyon-service" ],
     relative_install_path: "hw",
@@ -1295,7 +1383,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "epic_postinstall_runner",
+    name: "adevtool_epic_postinstall_runner",
+    source_module_name: "epic_postinstall_runner",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/epic_postinstall_runner" ],
     relative_install_path: "hw",
@@ -1306,7 +1395,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "gnss_daemon",
+    name: "adevtool_gnss_daemon",
+    source_module_name: "gnss_daemon",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/gnss_daemon" ],
     relative_install_path: "hw",
@@ -1317,7 +1407,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "gnss_dbg_ctrl",
+    name: "adevtool_gnss_dbg_ctrl",
+    source_module_name: "gnss_dbg_ctrl",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/gnss_dbg_ctrl" ],
     relative_install_path: "hw",
@@ -1328,7 +1419,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "gnss_fw_log",
+    name: "adevtool_gnss_fw_log",
+    source_module_name: "gnss_fw_log",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/gnss_fw_log" ],
     relative_install_path: "hw",
@@ -1339,7 +1431,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "gnss_manager",
+    name: "adevtool_gnss_manager",
+    source_module_name: "gnss_manager",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/gnss_manager" ],
     relative_install_path: "hw",
@@ -1350,7 +1443,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "google.hardware.image-V1-service",
+    name: "adevtool_google.hardware.image-V1-service",
+    source_module_name: "google.hardware.image-V1-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/google.hardware.image-V1-service" ],
     relative_install_path: "hw",
@@ -1361,7 +1455,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "google.hardware.media.c2@3.0-service",
+    name: "adevtool_google.hardware.media.c2@3.0-service",
+    source_module_name: "google.hardware.media.c2@3.0-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/google.hardware.media.c2@3.0-service" ],
     relative_install_path: "hw",
@@ -1372,7 +1467,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "hostapd",
+    name: "adevtool_hostapd",
+    source_module_name: "hostapd",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/hostapd" ],
     relative_install_path: "hw",
@@ -1383,7 +1479,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "imsmediahaldaemon",
+    name: "adevtool_imsmediahaldaemon",
+    source_module_name: "imsmediahaldaemon",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/imsmediahaldaemon" ],
     relative_install_path: "hw",
@@ -1394,7 +1491,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "init_citadel",
+    name: "adevtool_init_citadel",
+    source_module_name: "init_citadel",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/init_citadel" ],
     relative_install_path: "hw",
@@ -1421,7 +1519,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "mtk_lbs_service",
+    name: "adevtool_mtk_lbs_service",
+    source_module_name: "mtk_lbs_service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/mtk_lbs_service" ],
     relative_install_path: "hw",
@@ -1432,7 +1531,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "mtkfusionrild",
+    name: "adevtool_mtkfusionrild",
+    source_module_name: "mtkfusionrild",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/mtkfusionrild" ],
     relative_install_path: "hw",
@@ -1443,7 +1543,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "pixel.gralloc.allocator-service",
+    name: "adevtool_pixel.gralloc.allocator-service",
+    source_module_name: "pixel.gralloc.allocator-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/pixel.gralloc.allocator-service" ],
     relative_install_path: "hw",
@@ -1454,7 +1555,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qfp-daemon",
+    name: "adevtool_qfp-daemon",
+    source_module_name: "qfp-daemon",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/qfp-daemon" ],
     relative_install_path: "hw",
@@ -1465,7 +1567,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "usboffmode",
+    name: "adevtool_usboffmode",
+    source_module_name: "usboffmode",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/usboffmode" ],
     relative_install_path: "hw",
@@ -1476,7 +1579,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.dolby.media.c2-default-service",
+    name: "adevtool_vendor.dolby.media.c2-default-service",
+    source_module_name: "vendor.dolby.media.c2-default-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/vendor.dolby.media.c2-default-service" ],
     relative_install_path: "hw",
@@ -1487,7 +1591,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.ambience_hub-service",
+    name: "adevtool_vendor.google.ambience_hub-service",
+    source_module_name: "vendor.google.ambience_hub-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/vendor.google.ambience_hub-service" ],
     relative_install_path: "hw",
@@ -1498,7 +1603,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.edgetpu_vendor_service@1.0-service",
+    name: "adevtool_vendor.google.edgetpu_vendor_service@1.0-service",
+    source_module_name: "vendor.google.edgetpu_vendor_service@1.0-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/vendor.google.edgetpu_vendor_service@1.0-service" ],
     relative_install_path: "hw",
@@ -1509,7 +1615,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.google_battery-service",
+    name: "adevtool_vendor.google.google_battery-service",
+    source_module_name: "vendor.google.google_battery-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/vendor.google.google_battery-service" ],
     relative_install_path: "hw",
@@ -1520,7 +1627,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.google_battery.ekf.service",
+    name: "adevtool_vendor.google.google_battery.ekf.service",
+    source_module_name: "vendor.google.google_battery.ekf.service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/vendor.google.google_battery.ekf.service" ],
     relative_install_path: "hw",
@@ -1531,7 +1639,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.plat_security-service",
+    name: "adevtool_vendor.google.plat_security-service",
+    source_module_name: "vendor.google.plat_security-service",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/vendor.google.plat_security-service" ],
     relative_install_path: "hw",
@@ -1542,7 +1651,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.wireless_charger-default",
+    name: "adevtool_vendor.google.wireless_charger-default",
+    source_module_name: "vendor.google.wireless_charger-default",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/vendor.google.wireless_charger-default" ],
     relative_install_path: "hw",
@@ -1553,7 +1663,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.google.wireless_charger.service-default",
+    name: "adevtool_vendor.google.wireless_charger.service-default",
+    source_module_name: "vendor.google.wireless_charger.service-default",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/vendor.google.wireless_charger.service-default" ],
     relative_install_path: "hw",
@@ -1564,7 +1675,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "wpa_supplicant",
+    name: "adevtool_wpa_supplicant",
+    source_module_name: "wpa_supplicant",
     owner: "google_devices",
     srcs: [ "vendor/bin/hw/wpa_supplicant" ],
     relative_install_path: "hw",
@@ -1575,7 +1687,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "init.camera.set-interrupts-ownership",
+    name: "adevtool_init.camera.set-interrupts-ownership",
+    source_module_name: "init.camera.set-interrupts-ownership",
     owner: "google_devices",
     srcs: [ "vendor/bin/init.camera.set-interrupts-ownership" ],
     check_elf_files: false,
@@ -1592,7 +1705,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "md_rfs",
+    name: "adevtool_md_rfs",
+    source_module_name: "md_rfs",
     owner: "google_devices",
     srcs: [ "vendor/bin/md_rfs" ],
     check_elf_files: false,
@@ -1602,7 +1716,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "mdl_coll",
+    name: "adevtool_mdl_coll",
+    source_module_name: "mdl_coll",
     owner: "google_devices",
     srcs: [ "vendor/bin/mdl_coll" ],
     check_elf_files: false,
@@ -1612,7 +1727,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "misc_writer",
+    name: "adevtool_misc_writer",
+    source_module_name: "misc_writer",
     owner: "google_devices",
     srcs: [ "vendor/bin/misc_writer" ],
     check_elf_files: false,
@@ -1622,7 +1738,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "modem_logging",
+    name: "adevtool_modem_logging",
+    source_module_name: "modem_logging",
     owner: "google_devices",
     srcs: [ "vendor/bin/modem_logging" ],
     check_elf_files: false,
@@ -1632,7 +1749,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "mtk_remotefsd",
+    name: "adevtool_mtk_remotefsd",
+    source_module_name: "mtk_remotefsd",
     owner: "google_devices",
     srcs: [ "vendor/bin/mtk_remotefsd" ],
     check_elf_files: false,
@@ -1642,7 +1760,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "mtk_thinmd",
+    name: "adevtool_mtk_thinmd",
+    source_module_name: "mtk_thinmd",
     owner: "google_devices",
     srcs: [ "vendor/bin/mtk_thinmd" ],
     check_elf_files: false,
@@ -1652,7 +1771,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "muxreport",
+    name: "adevtool_muxreport",
+    source_module_name: "muxreport",
     owner: "google_devices",
     srcs: [ "vendor/bin/muxreport" ],
     check_elf_files: false,
@@ -1662,7 +1782,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "nvram_daemon",
+    name: "adevtool_nvram_daemon",
+    source_module_name: "nvram_daemon",
     owner: "google_devices",
     srcs: [ "vendor/bin/nvram_daemon" ],
     check_elf_files: false,
@@ -1672,7 +1793,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "pcie_power_control",
+    name: "adevtool_pcie_power_control",
+    source_module_name: "pcie_power_control",
     owner: "google_devices",
     srcs: [ "vendor/bin/pcie_power_control" ],
     check_elf_files: false,
@@ -1682,7 +1804,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "pixel_irq_load_balancer",
+    name: "adevtool_pixel_irq_load_balancer",
+    source_module_name: "pixel_irq_load_balancer",
     owner: "google_devices",
     srcs: [ "vendor/bin/pixel_irq_load_balancer" ],
     check_elf_files: false,
@@ -1692,7 +1815,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "pixel_postinstall_vendor",
+    name: "adevtool_pixel_postinstall_vendor",
+    source_module_name: "pixel_postinstall_vendor",
     owner: "google_devices",
     srcs: [ "vendor/bin/pixel_postinstall_vendor" ],
     check_elf_files: false,
@@ -1709,7 +1833,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "pixelmd",
+    name: "adevtool_pixelmd",
+    source_module_name: "pixelmd",
     owner: "google_devices",
     srcs: [ "vendor/bin/pixelmd" ],
     check_elf_files: false,
@@ -1719,7 +1844,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "pixelstats-vendor",
+    name: "adevtool_pixelstats-vendor",
+    source_module_name: "pixelstats-vendor",
     owner: "google_devices",
     srcs: [ "vendor/bin/pixelstats-vendor" ],
     check_elf_files: false,
@@ -1729,7 +1855,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "rebalance_interrupts-vendor",
+    name: "adevtool_rebalance_interrupts-vendor",
+    source_module_name: "rebalance_interrupts-vendor",
     owner: "google_devices",
     srcs: [ "vendor/bin/rebalance_interrupts-vendor" ],
     check_elf_files: false,
@@ -1739,7 +1866,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "sap_log",
+    name: "adevtool_sap_log",
+    source_module_name: "sap_log",
     owner: "google_devices",
     srcs: [ "vendor/bin/sap_log" ],
     check_elf_files: false,
@@ -1749,7 +1877,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "sendhint",
+    name: "adevtool_sendhint",
+    source_module_name: "sendhint",
     owner: "google_devices",
     srcs: [ "vendor/bin/sendhint" ],
     check_elf_files: false,
@@ -1759,7 +1888,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "set_fg_model",
+    name: "adevtool_set_fg_model",
+    source_module_name: "set_fg_model",
     owner: "google_devices",
     srcs: [ "vendor/bin/set_fg_model" ],
     check_elf_files: false,
@@ -1769,7 +1899,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "shared_modem_platform",
+    name: "adevtool_shared_modem_platform",
+    source_module_name: "shared_modem_platform",
     owner: "google_devices",
     srcs: [ "vendor/bin/shared_modem_platform" ],
     check_elf_files: false,
@@ -1793,7 +1924,8 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "thermal_symlinks",
+    name: "adevtool_thermal_symlinks",
+    source_module_name: "thermal_symlinks",
     owner: "google_devices",
     srcs: [ "vendor/bin/thermal_symlinks" ],
     check_elf_files: false,
@@ -1803,7 +1935,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "trusty_metricsd",
+    name: "adevtool_trusty_metricsd",
+    source_module_name: "trusty_metricsd",
     owner: "google_devices",
     srcs: [ "vendor/bin/trusty_metricsd" ],
     check_elf_files: false,
@@ -1813,7 +1946,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "twoshay",
+    name: "adevtool_twoshay",
+    source_module_name: "twoshay",
     owner: "google_devices",
     srcs: [ "vendor/bin/twoshay" ],
     check_elf_files: false,
@@ -1823,7 +1957,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "usb_accessory_utils",
+    name: "adevtool_usb_accessory_utils",
+    source_module_name: "usb_accessory_utils",
     owner: "google_devices",
     srcs: [ "vendor/bin/usb_accessory_utils" ],
     check_elf_files: false,
@@ -1833,7 +1968,8 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "wl",
+    name: "adevtool_wl",
+    source_module_name: "wl",
     owner: "google_devices",
     srcs: [ "vendor/bin/wl" ],
     check_elf_files: false,
@@ -1865,4 +2001,28 @@ prebuilt_etc_xml {
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     recovery: true,
+}
+
+install_symlink {
+    name: "symlink__lib____-native.so",
+    owner: "google_devices",
+    installed_location: "priv-app/ConnectivityThermalPowerManagerNextgen/lib/arm64/libMIPC-native.so",
+    symlink_target: "/system_ext/lib64/libMIPC-native.so",
+    system_ext_specific: true,
+}
+
+install_symlink {
+    name: "symlink__libpixeldisplaymanager_jni.so",
+    owner: "google_devices",
+    installed_location: "priv-app/PixelDisplayService/lib/arm64/libpixeldisplaymanager_jni.so",
+    symlink_target: "/system_ext/lib64/libpixeldisplaymanager_jni.so",
+    system_ext_specific: true,
+}
+
+install_symlink {
+    name: "symlink__shamp",
+    owner: "google_devices",
+    installed_location: "bin/shamp",
+    symlink_target: "shared_modem_platform",
+    soc_specific: true,
 }
