@@ -153,12 +153,17 @@ PRODUCT_PACKAGES += \
     ZillaSlab-MediumItalic.ttf \
     ZillaSlab-SemiBold.ttf \
     ZillaSlab-SemiBoldItalic.ttf \
+    android.hardware.bluetooth.prebuilt.xml \
+    android.hardware.bluetooth_le.prebuilt.xml \
     android.hardware.drm-service.clearkey.xml_vintf \
+    android.hardware.location.gps.prebuilt.xml \
     android.hardware.secure_element_gto.xml \
     android.hardware.sensors-multihal.xml \
+    android.hardware.telephony.ims.prebuilt.xml \
     android.hardware.wifi.hostapd.xml \
     android.hardware.wifi.supplicant.xml \
     android.hidl.allocator@1.0-service.xml \
+    android.software.aiseal.prebuilt.xml \
     com.android.hardware.biometrics.face.virtual \
     fastbootd \
     fsck.f2fs.vendor \
@@ -469,9 +474,11 @@ PRODUCT_PACKAGES += \
     wl \
     wpa_supplicant
 
-# inclusion of symlinks
+# symlinks
 PRODUCT_PACKAGES += \
-    device_symlinks
+    symlink__lib____-native.so \
+    symlink__libpixeldisplaymanager_jni.so \
+    symlink__shamp
 
 PRODUCT_COPY_FILES += \
     vendor/google_devices/grizzly/proprietary/product/etc/CarrierSettings/019mobile_il.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/019mobile_il.pb \

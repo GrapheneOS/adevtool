@@ -145,7 +145,10 @@ PRODUCT_PACKAGES += \
     ZillaSlab-SemiBold.ttf \
     ZillaSlab-SemiBoldItalic.ttf \
     android.hardware.bluetooth.audio-impl \
+    android.hardware.bluetooth.prebuilt.xml \
+    android.hardware.bluetooth_le.prebuilt.xml \
     android.hardware.drm-service.clearkey.xml_vintf \
+    android.hardware.location.gps.prebuilt.xml \
     android.hardware.nfc-service.st \
     android.hardware.secure_element_gto.xml \
     android.hardware.sensors-multihal.xml \
@@ -431,9 +434,10 @@ PRODUCT_PACKAGES += \
     wfc-pkt-router \
     wpa_supplicant
 
-# inclusion of symlinks
+# symlinks
 PRODUCT_PACKAGES += \
-    device_symlinks
+    symlink__libpixeldisplaymanager_jni.so \
+    symlink__shamp
 
 PRODUCT_COPY_FILES += \
     vendor/google_devices/komodo/proprietary/product/etc/CarrierSettings/019mobile_il.pb:$(TARGET_COPY_OUT_PRODUCT)/etc/CarrierSettings/019mobile_il.pb \

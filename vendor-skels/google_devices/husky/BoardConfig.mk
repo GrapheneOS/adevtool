@@ -95,6 +95,22 @@ AB_OTA_PARTITIONS += \
 TARGET_BOARD_INFO_FILE := vendor/google_devices/husky/firmware/android-info.txt
 TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/husky/env-for-generate-release.sh
 
+# firmware images that are added to the RADIO/ directory of the target files package
+TARGET_RADIO_FILES := \
+    vendor/google_devices/husky/firmware/abl.img \
+    vendor/google_devices/husky/firmware/bl1.img \
+    vendor/google_devices/husky/firmware/bl2.img \
+    vendor/google_devices/husky/firmware/bl31.img \
+    vendor/google_devices/husky/firmware/bootloader.img \
+    vendor/google_devices/husky/firmware/gcf.img \
+    vendor/google_devices/husky/firmware/gsa.img \
+    vendor/google_devices/husky/firmware/gsa_bl1.img \
+    vendor/google_devices/husky/firmware/ldfw.img \
+    vendor/google_devices/husky/firmware/modem.img \
+    vendor/google_devices/husky/firmware/pbl.img \
+    vendor/google_devices/husky/firmware/radio.img \
+    vendor/google_devices/husky/firmware/tzsw.img
+
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/husky/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/husky/sepolicy/product/private
 BOARD_VENDOR_SEPOLICY_DIRS += vendor/google_devices/husky/sepolicy/vendor

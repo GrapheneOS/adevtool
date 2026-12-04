@@ -129,6 +129,8 @@ PRODUCT_PACKAGES += \
     ZillaSlab-SemiBold.ttf \
     ZillaSlab-SemiBoldItalic.ttf \
     android.hardware.bluetooth.audio-impl \
+    android.hardware.bluetooth.prebuilt.xml \
+    android.hardware.bluetooth_le.prebuilt.xml \
     android.hardware.drm-service.clearkey.xml_vintf \
     android.hardware.sensors-multihal.xml \
     android.hardware.wifi.hostapd.xml \
@@ -363,9 +365,9 @@ PRODUCT_PACKAGES += \
     vendor.google.radioext@1.0-service \
     wpa_supplicant
 
-# inclusion of symlinks
+# symlinks
 PRODUCT_PACKAGES += \
-    device_symlinks
+    symlink__libhbmsvmanager_jni.so
 
 PRODUCT_COPY_FILES += \
     vendor/google_devices/tangorpro/proprietary/recovery/init.recovery.gs201.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.gs201.rc \

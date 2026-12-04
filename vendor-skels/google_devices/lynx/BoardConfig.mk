@@ -89,6 +89,20 @@ AB_OTA_PARTITIONS += \
 TARGET_BOARD_INFO_FILE := vendor/google_devices/lynx/firmware/android-info.txt
 TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/lynx/env-for-generate-release.sh
 
+# firmware images that are added to the RADIO/ directory of the target files package
+TARGET_RADIO_FILES := \
+    vendor/google_devices/lynx/firmware/abl.img \
+    vendor/google_devices/lynx/firmware/bl1.img \
+    vendor/google_devices/lynx/firmware/bl2.img \
+    vendor/google_devices/lynx/firmware/bl31.img \
+    vendor/google_devices/lynx/firmware/bootloader.img \
+    vendor/google_devices/lynx/firmware/gsa.img \
+    vendor/google_devices/lynx/firmware/ldfw.img \
+    vendor/google_devices/lynx/firmware/modem.img \
+    vendor/google_devices/lynx/firmware/pbl.img \
+    vendor/google_devices/lynx/firmware/radio.img \
+    vendor/google_devices/lynx/firmware/tzsw.img
+
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/lynx/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/lynx/sepolicy/product/private
 BOARD_VENDOR_SEPOLICY_DIRS += vendor/google_devices/lynx/sepolicy/vendor

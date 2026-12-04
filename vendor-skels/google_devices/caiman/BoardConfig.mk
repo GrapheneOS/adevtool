@@ -96,6 +96,22 @@ AB_OTA_PARTITIONS += \
 TARGET_BOARD_INFO_FILE := vendor/google_devices/caiman/firmware/android-info.txt
 TARGET_GENERATE_RELEASE_ENV_FILE := vendor/google_devices/caiman/env-for-generate-release.sh
 
+# firmware images that are added to the RADIO/ directory of the target files package
+TARGET_RADIO_FILES := \
+    vendor/google_devices/caiman/firmware/abl.img \
+    vendor/google_devices/caiman/firmware/bl1.img \
+    vendor/google_devices/caiman/firmware/bl2.img \
+    vendor/google_devices/caiman/firmware/bl31.img \
+    vendor/google_devices/caiman/firmware/bootloader.img \
+    vendor/google_devices/caiman/firmware/gcf.img \
+    vendor/google_devices/caiman/firmware/gsa.img \
+    vendor/google_devices/caiman/firmware/gsa_bl1.img \
+    vendor/google_devices/caiman/firmware/ldfw.img \
+    vendor/google_devices/caiman/firmware/modem.img \
+    vendor/google_devices/caiman/firmware/pbl.img \
+    vendor/google_devices/caiman/firmware/radio.img \
+    vendor/google_devices/caiman/firmware/tzsw.img
+
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/caiman/sepolicy/system_ext/private
 PRODUCT_PRIVATE_SEPOLICY_DIRS += vendor/google_devices/caiman/sepolicy/product/private
 BOARD_VENDOR_SEPOLICY_DIRS += vendor/google_devices/caiman/sepolicy/vendor
