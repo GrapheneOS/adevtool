@@ -105,6 +105,11 @@ export interface RroModule {
   theme?: string
 }
 
+export interface SymlinkModule {
+  installed_location: string
+  symlink_target: string
+}
+
 export interface SoongNamespace {}
 
 export type SoongModuleSpecific = {
@@ -123,6 +128,7 @@ export type SoongModuleSpecific = {
   | DspModule
   | SoongNamespace
   | RroModule
+  | SymlinkModule
 )
 
 export type SoongModule = {
@@ -371,6 +377,30 @@ export function blobToSoongModule(
     ...moduleSpecific,
     ...(installInRoot && { install_in_root: true }),
     _entry: entry,
+  } as SoongModule
+  appendPartitionProps(sm, partition)
+  return sm
+}
+
+export function symlinkToSoongModule(name: string, vendor: string, linkPartPath: PartPath, targetPath: string) {
+  let partition = linkPartPath.partition
+  switch (partition) {
+    case Partition.System:
+    case Partition.SystemExt:
+    case Partition.Product:
+    case Partition.Vendor:
+    case Partition.Odm:
+      break
+    default:
+      throw new Error(`Symlink ${linkPartPath.asPseudoPath()} is in unsupported partition ${partition}`)
+  }
+
+  let sm = {
+    name,
+    owner: vendor,
+    _type: 'install_symlink',
+    installed_location: linkPartPath.relPath,
+    symlink_target: targetPath,
   } as SoongModule
   appendPartitionProps(sm, partition)
   return sm

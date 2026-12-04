@@ -13,7 +13,6 @@ import {
   genModulesMakefile,
   genProductMakefile,
   sanitizeBasename,
-  Symlink,
 } from '../build/make'
 import {
   blobToSoongModule,
@@ -21,6 +20,7 @@ import {
   SharedLibraryModule,
   SoongModule,
   SPECIAL_FILE_EXTENSIONS,
+  symlinkToSoongModule,
   TYPE_SHARED_LIBRARY,
 } from '../build/soong'
 import { DeviceConfig, GenerateReleaseEnvValue, getExcludedPackages } from '../config/device'
@@ -392,7 +392,7 @@ export async function generateBuildFiles(
 
   // Create Soong modules, Make rules, and symlink modules
   let copyFiles: string[] = []
-  let symlinks: Symlink[] = []
+  let symlinkModules = new Map<string, SoongModule>()
   let namedModules = new Map<string, SoongModule>()
   let apexNames = new Set<string>()
 
@@ -446,17 +446,16 @@ export async function generateBuildFiles(
     let stat = await fs.lstat(srcPath)
 
     if (stat.isSymbolicLink()) {
-      // Symlink -> Make module, regardless of file extension
+      // Symlink -> Soong install_symlink module, regardless of file extension
 
       let targetPath = await fs.readlink(srcPath)
-      let moduleName = `symlink__${sanitizeBasename(entry.partPath.relPath)}`
+      let baseModuleName = `symlink__${sanitizeBasename(entry.partPath.relPath)}`
+      let moduleName = baseModuleName
+      for (let num = 2; symlinkModules.has(moduleName); ++num) {
+        moduleName = `${baseModuleName}__${num}`
+      }
 
-      // Create link info
-      symlinks.push({
-        moduleName,
-        linkPartPath: entry.partPath,
-        targetPath,
-      } as Symlink)
+      symlinkModules.set(moduleName, symlinkToSoongModule(moduleName, config.device.vendor, entry.partPath, targetPath))
       continue
     } else if (blobNeedsSoong(entry, ext)) {
       // Named dependencies -> Soong blueprint
@@ -538,8 +537,8 @@ export async function generateBuildFiles(
     packages.push({ type: 'extra packages', names: config.extra_packages })
   }
 
-  if (symlinks.length > 0) {
-    packages.push({ type: 'inclusion of symlinks', names: ['device_symlinks'] })
+  if (symlinkModules.size > 0) {
+    packages.push({ type: 'symlinks', names: Array.from(symlinkModules.keys()).sort() })
   }
 
   let writes: Promise<void>[] = []
@@ -553,18 +552,18 @@ export async function generateBuildFiles(
     ),
   )
 
-  if (namedModules.size > 0) {
+  if (namedModules.size > 0 || symlinkModules.size > 0) {
     writes.push(
       fs.writeFile(
         path.join(dirs.proprietary, 'Android.bp'),
         serializeBlueprint({
-          modules: Array.from(namedModules.values()),
+          modules: [...namedModules.values(), ...symlinkModules.values()],
         }),
       ),
     )
   }
 
-  writes.push(genModulesMakefile(config, symlinks, fwPaths, dirs))
+  writes.push(genModulesMakefile(config, fwPaths, dirs))
   if (fwPaths !== null) {
     writes.push(writeGenerateReleaseEnv(config, dirs, propResults, Array.from(apexNames)))
   }
