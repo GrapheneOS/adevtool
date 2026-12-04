@@ -11,7 +11,20 @@ import { Partition } from '../util/partitions'
 export const SPECIAL_FILE_EXTENSIONS = new Set(['.so', '.apk', '.jar', '.xml', '.apex'])
 
 export const TYPE_SHARED_LIBRARY = 'cc_prebuilt_library_shared'
+export const TYPE_EXECUTABLE = 'cc_prebuilt_binary'
 export const TYPE_APK = 'android_app_import'
+
+// Soong links a prebuilt module to the source module that it replaces through a dependency that the
+// source module adds on "prebuilt_<source module name>". AOSP modules are in the root namespace, which
+// can't see modules of the vendor namespace, so a prebuilt module that has the name of an AOSP module
+// is neither linked to it nor used: Soong considers it to be the unused alternative of the AOSP
+// module. A prebuilt module that has a different name and refers to the AOSP module via
+// source_module_name adds that dependency itself, which works across namespaces.
+//
+// Modules that don't have a same-named AOSP module are renamed by Soong to source_module_name.
+// In all cases, source_module_name is the name of the module in PRODUCT_PACKAGES.
+const SOURCE_MODULE_NAME_TYPES = new Set([TYPE_SHARED_LIBRARY, TYPE_EXECUTABLE])
+const PREBUILT_MODULE_NAME_PREFIX = 'adevtool_'
 
 export interface TargetSrcs {
   srcs: Array<string>
@@ -115,6 +128,7 @@ export type SoongModuleSpecific = {
 export type SoongModule = {
   // TODO: make these more strict while accommodating SoongNamespace
   name?: string
+  source_module_name?: string
   owner?: string
 
   // Partition keys
@@ -192,7 +206,7 @@ export function blobToSoongModule(
     let relPath = getRelativeInstallPath(entry, pathParts, 'bin')
 
     moduleSpecific = {
-      _type: 'cc_prebuilt_binary',
+      _type: TYPE_EXECUTABLE,
       srcs: [entry.partPath.asPseudoPath()],
       ...(name !== pathParts.at(-1) && { stem: pathParts.at(-1) }),
       ...(relPath && { relative_install_path: relPath }),
@@ -350,7 +364,9 @@ export function blobToSoongModule(
   }
 
   let sm = {
-    name,
+    ...(SOURCE_MODULE_NAME_TYPES.has(assertDefined(moduleSpecific._type))
+      ? { name: PREBUILT_MODULE_NAME_PREFIX + name, source_module_name: name }
+      : { name }),
     owner: vendor,
     ...moduleSpecific,
     ...(installInRoot && { install_in_root: true }),
