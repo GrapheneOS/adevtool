@@ -569,31 +569,32 @@ ${gpgOut}`
       let origPatchesDir = path.join(flags.outDir, 'original-patches')
       await fs.rm(origPatchesDir, { recursive: true, force: true })
       await fs.mkdir(origPatchesDir, { recursive: true })
-      let copies: Promise<void>[] = []
+      let writes: Promise<void>[] = []
       for (let dir of bulletinDirs) {
         let dstDir = path.join(origPatchesDir, dir.yearMonth)
         await fs.mkdir(dstDir)
-        let files = [dir.bulletinJsonPath, dir.patchIndexJsonPath]
+        for (let jsonPath of [dir.bulletinJsonPath, dir.patchIndexJsonPath]) {
+          let prettyJson = JSON.stringify(JSON.parse(await readFile(jsonPath)), null, 2)
+          writes.push(fs.writeFile(path.join(dstDir, path.basename(jsonPath)), prettyJson))
+        }
         let baseBulletinPath = dir.bulletinJsonPath.slice(0, -'json'.length)
-        files.push(baseBulletinPath + 'csv')
-        files.push(baseBulletinPath + 'html')
-        for (let file of files) {
-          copies.push(fs.copyFile(file, path.join(dstDir, path.basename(file))))
+        for (let file of [baseBulletinPath + 'csv', baseBulletinPath + 'html']) {
+          writes.push(fs.copyFile(file, path.join(dstDir, path.basename(file))))
         }
         let dstPatchesDir = path.join(dstDir, 'patches')
         if (dir.type === BulletinType.FinalSigned) {
-          copies.push(spawnAsyncNoOut('cp', ['-r', dir.patchesDirPath, dstPatchesDir]))
+          writes.push(spawnAsyncNoOut('cp', ['-r', dir.patchesDirPath, dstPatchesDir]))
         } else {
           let patches = yearMonthOrigPatches.get(dir.yearMonth)
           if (patches !== undefined) {
             await fs.mkdir(dstPatchesDir)
             for (let patch of patches) {
-              copies.push(fs.copyFile(patch, path.join(dstPatchesDir, path.basename(patch))))
+              writes.push(fs.copyFile(patch, path.join(dstPatchesDir, path.basename(patch))))
             }
           }
         }
       }
-      await Promise.all(copies)
+      await Promise.all(writes)
     }
 
     if (!flags.keepTempDir) {
