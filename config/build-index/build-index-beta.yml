@@ -495,3 +495,71 @@ yogi DP11.261109.008:
   factory: 7b46911f2cf1bb9836fb3666671137a8cb33958d640f4abb3e501807ffe4a446 https://dl.google.com/developers/android/cinnamonbun/images/factory/yogi_beta-dp11.261109.008-factory-7b46911f.zip
   ota: 27b3d504d4dd693bfe991d11afcb0792613a9920974872b7ebd16ae02452d280 https://dl.google.com/developers/android/cinnamonbun/images/ota/yogi_beta-ota-dp11.261109.008-27b3d504.zip
 
+# 18 Beta 1
+panther DP21.261120.006:
+  factory: eb8b517ac99aacaa0f795f8c49eef8c68ab55d9cb12bd195723a9905812cddb9 https://dl.google.com/developers/android/daifuku/images/factory/panther_beta-dp21.261120.006-factory-eb8b517a.zip
+  ota: 53412aedc68c5cd278b1041be5636a6926fc5348ec01e3f751359748d70ff3c5 https://dl.google.com/developers/android/daifuku/images/ota/panther_beta-ota-dp21.261120.006-53412aed.zip
+cheetah DP21.261120.006:
+  factory: 9fb2a3252bf574d34b1ce7c9e0443839a660dd8fb76db63285210d4a0f5f4d84 https://dl.google.com/developers/android/daifuku/images/factory/cheetah_beta-dp21.261120.006-factory-9fb2a325.zip
+  ota: 68334b80e11edcfa0d52f44f0d8725ef7be78fef2300d96d902bdcea2a028ddb https://dl.google.com/developers/android/daifuku/images/ota/cheetah_beta-ota-dp21.261120.006-68334b80.zip
+lynx DP21.261120.006:
+  factory: 79034124eebd0beae09dd706ce2e3d0bc1179dbb65fce38abd818fb7e906d85f https://dl.google.com/developers/android/daifuku/images/factory/lynx_beta-dp21.261120.006-factory-79034124.zip
+  ota: 7fb5b4c2c866487525715dfa8f1d4ad9fc569e83b5c9a348e72c2f78ad9eb1df https://dl.google.com/developers/android/daifuku/images/ota/lynx_beta-ota-dp21.261120.006-7fb5b4c2.zip
+felix DP21.261120.006:
+  factory: fba7ef571b6fea1210dd4f62524267cb7b54e1d698a8bbf31da48d8b0eceb15d https://dl.google.com/developers/android/daifuku/images/factory/felix_beta-dp21.261120.006-factory-fba7ef57.zip
+  ota: 70d0da981f8be84241d45924c6078180158a2b3fc249be8f3b7616f728f11ada https://dl.google.com/developers/android/daifuku/images/ota/felix_beta-ota-dp21.261120.006-70d0da98.zip
+tangorpro DP21.261120.006:
+  factory: 5a3ee1b784302df2419223791de8e66fbfb1ddc9887420291a0e1ae079041154 https://dl.google.com/developers/android/daifuku/images/factory/tangorpro_beta-dp21.261120.006-factory-5a3ee1b7.zip
+  ota: 0f41c4c576f8b40d676c26f4b86a92250fa6ed9786dbd674850e646a1d193665 https://dl.google.com/developers/android/daifuku/images/ota/tangorpro_beta-ota-dp21.261120.006-0f41c4c5.zip
+shiba DP21.261120.006:
+  factory: 9cdc6028959edf6ee773f7a0a3c657a2ad4312718c2483aa44b779b68c23e3b5 https://dl.google.com/developers/android/daifuku/images/factory/shiba_beta-dp21.261120.006-factory-9cdc6028.zip
+  ota: 8fca4188797c5dac409ddce86dd0054cef0a877452f9bfc04ad3b904bfa82371 https://dl.google.com/developers/android/daifuku/images/ota/shiba_beta-ota-dp21.261120.006-8fca4188.zip
+husky DP21.261120.006:
+  factory: 0ac4da699498973ad529e0468d3ecf2352a92d8230431dc7fb85d8b5ea239a20 https://dl.google.com/developers/android/daifuku/images/factory/husky_beta-dp21.261120.006-factory-0ac4da69.zip
+  ota: 9475d1d7ccbfb3537413bb9e266e50a4a0529e36b92542ee5f329879e2c9c466 https://dl.google.com/developers/android/daifuku/images/ota/husky_beta-ota-dp21.261120.006-9475d1d7.zip
+akita DP21.261120.006:
+  factory: 48d4dbeefe96abf1b09f077fd7f79d627d400587ca1cbe802e58743b641f5d9c https://dl.google.com/developers/android/daifuku/images/factory/akita_beta-dp21.261120.006-factory-48d4dbee.zip
+  ota: efd113b105f8a378506e66316897d6f16eab8c61494f7bb4004958c86f2b035d https://dl.google.com/developers/android/daifuku/images/ota/akita_beta-ota-dp21.261120.006-efd113b1.zip
+tokay DP21.261120.006:
+  factory: 96025d2eedccb28c10e35a741bdd7f790e75e9e43275eecd1277125fb740cb65 https://dl.google.com/developers/android/daifuku/images/factory/tokay_beta-dp21.261120.006-factory-96025d2e.zip
+  ota: 3cd79ae81e9e0ed5742990815cbdf3e29a1627ba51f8d5d5132bb9542bffc895 https://dl.google.com/developers/android/daifuku/images/ota/tokay_beta-ota-dp21.261120.006-3cd79ae8.zip
+caiman DP21.261120.006:
+  factory: 49070af1b480d5535201bbd1a18abcdbe0fd407d3359afde8b84b7f2cae59a64 https://dl.google.com/developers/android/daifuku/images/factory/caiman_beta-dp21.261120.006-factory-49070af1.zip
+  ota: f54ca04f013bb22c9e03d08a7d8c04a43597a192cac1196c207f6f66931a8b61 https://dl.google.com/developers/android/daifuku/images/ota/caiman_beta-ota-dp21.261120.006-f54ca04f.zip
+komodo DP21.261120.006:
+  factory: 4b66e84b904c79fb56dc5f0c382051ead5f125c0854bffcab6b5804ec94f1a28 https://dl.google.com/developers/android/daifuku/images/factory/komodo_beta-dp21.261120.006-factory-4b66e84b.zip
+  ota: c16b20f060516e7227b1cc5733589a87b1ce7a38148d6a43864f4bca9a1e061d https://dl.google.com/developers/android/daifuku/images/ota/komodo_beta-ota-dp21.261120.006-c16b20f0.zip
+comet DP21.261120.006:
+  factory: 892b1f013798c6f44b7524df675b5d732c2ae751c0d0c57a6ad3a3faf4aec0d0 https://dl.google.com/developers/android/daifuku/images/factory/comet_beta-dp21.261120.006-factory-892b1f01.zip
+  ota: 9515dde6a7b78621b42935fb018ec61f70236863b9d93a696226ac687ca221a0 https://dl.google.com/developers/android/daifuku/images/ota/comet_beta-ota-dp21.261120.006-9515dde6.zip
+tegu DP21.261120.006:
+  factory: 6f51707d992d668077667485e4b9c1dc6f08081c7c6d2c692b7f7910b4b5dd2c https://dl.google.com/developers/android/daifuku/images/factory/tegu_beta-dp21.261120.006-factory-6f51707d.zip
+  ota: e17267c9dc0bac61d54e9dbbb07c609e5479f20514dcdf2884a4c5c8622910de https://dl.google.com/developers/android/daifuku/images/ota/tegu_beta-ota-dp21.261120.006-e17267c9.zip
+frankel DP21.261120.006:
+  factory: ef4746d462909beb483dea45e463395311471cbfc1dbeb46ca71523e6d414335 https://dl.google.com/developers/android/daifuku/images/factory/frankel_beta-dp21.261120.006-factory-ef4746d4.zip
+  ota: 5fbae68b313934f3bcc8acce49bd8d95d8fe8a6839cfc7ca2cac440c772eae19 https://dl.google.com/developers/android/daifuku/images/ota/frankel_beta-ota-dp21.261120.006-5fbae68b.zip
+blazer DP21.261120.006:
+  factory: 9e1a678c8b92b8f10b31e376a5730f65431ab60fbb367c372125b9d450aac0d4 https://dl.google.com/developers/android/daifuku/images/factory/blazer_beta-dp21.261120.006-factory-9e1a678c.zip
+  ota: eceb045b7ee721cc56273161d5cb8a2da15d2b95a75891455b04614d857529e7 https://dl.google.com/developers/android/daifuku/images/ota/blazer_beta-ota-dp21.261120.006-eceb045b.zip
+mustang DP21.261120.006:
+  factory: 153e4e6f97ced33a95ab11320cf69599735cd04f45914e11cb49d51a22fb61b0 https://dl.google.com/developers/android/daifuku/images/factory/mustang_beta-dp21.261120.006-factory-153e4e6f.zip
+  ota: 587b75975873e4d1718f84e08c538660deff4a0a1df3a4052118ba64bf8b4498 https://dl.google.com/developers/android/daifuku/images/ota/mustang_beta-ota-dp21.261120.006-587b7597.zip
+rango DP21.261120.006:
+  factory: bdc2a8b7a0380ac8fd1d28e4bfc9375c576c943f918e523b475e246d1dab3c44 https://dl.google.com/developers/android/daifuku/images/factory/rango_beta-dp21.261120.006-factory-bdc2a8b7.zip
+  ota: 16dd1eb247577383536db05a5dabdbda6d9fccba1743e4b9bc61b055402ac382 https://dl.google.com/developers/android/daifuku/images/ota/rango_beta-ota-dp21.261120.006-16dd1eb2.zip
+stallion DP21.261120.006:
+  factory: f7cb9098d47cdc99b17b783f2d7fbe53d693b11f3009d443ec3ccb18dad8079d https://dl.google.com/developers/android/daifuku/images/factory/stallion_beta-dp21.261120.006-factory-f7cb9098.zip
+  ota: de2b41fd7e28a2b74ea869cffe1ecc2b9aff9b1f1aa0eea5af4e506aa6c77355 https://dl.google.com/developers/android/daifuku/images/ota/stallion_beta-ota-dp21.261120.006-de2b41fd.zip
+cubs DP21.261120.006:
+  factory: 68ea7ba26fe3d0d6892174f907519e76b99beb734697d6a3cd14cc92834b3dc3 https://dl.google.com/developers/android/daifuku/images/factory/cubs_beta-dp21.261120.006-factory-68ea7ba2.zip
+  ota: d7c18220ff433ed74ba0e7a5007320a4e9ec6bce27b6e362feee081ffea1335b https://dl.google.com/developers/android/daifuku/images/ota/cubs_beta-ota-dp21.261120.006-d7c18220.zip
+grizzly DP21.261120.006:
+  factory: 91b589a80618e3cb24dca1ce14290961162e75c089ca99e0d3ba8f9a322d2a00 https://dl.google.com/developers/android/daifuku/images/factory/grizzly_beta-dp21.261120.006-factory-91b589a8.zip
+  ota: 0c8621054be76d24c6b2a96176edc5ad0a16726490caa203a23fda633beb5c46 https://dl.google.com/developers/android/daifuku/images/ota/grizzly_beta-ota-dp21.261120.006-0c862105.zip
+kodiak DP21.261120.006:
+  factory: 0b25b0fefbd81bc003a8ef875ab7ac4b3c226028c1d324e6b2eee63a850fa8ed https://dl.google.com/developers/android/daifuku/images/factory/kodiak_beta-dp21.261120.006-factory-0b25b0fe.zip
+  ota: a67d2aab7dcbf05352960e04b48d822f89aad5ef9968bd34d09ecfebbb718c49 https://dl.google.com/developers/android/daifuku/images/ota/kodiak_beta-ota-dp21.261120.006-a67d2aab.zip
+yogi DP21.261120.006:
+  factory: 8facb5a24e912172ee9f3855f38148a0409310b6ec66ac82adec0af39e4df1e2 https://dl.google.com/developers/android/daifuku/images/factory/yogi_beta-dp21.261120.006-factory-8facb5a2.zip
+  ota: a7273d03f9594ace1011e1b3668ba263d573fa1fa86e6d3b7a45a399eba101f8 https://dl.google.com/developers/android/daifuku/images/ota/yogi_beta-ota-dp21.261120.006-a7273d03.zip
+
