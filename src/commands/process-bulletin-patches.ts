@@ -36,10 +36,22 @@ export class ProcessBulletinPatches extends Command {
       }
     }
 
-    let [additionalPatchesDir, skippedPatchesDir] = await Promise.all([
-      readPatchesDir(path.join(flags.outDir, 'additional-patches'), true),
-      readPatchesDir(path.join(flags.outDir, 'patches-to-skip'), false),
+    let [additionalPatchesDir, replacementPatchesDir, skippedPatchesDir] = await Promise.all([
+      readPatchesDir(path.join(flags.outDir, 'additional-patches')),
+      readPatchesDir(path.join(flags.outDir, 'replacement-patches')),
+      readPatchesDir(path.join(flags.outDir, 'patches-to-skip')),
     ])
+
+    for (let [dir, replacementPatches] of replacementPatchesDir.patchMap) {
+      let skippedPatches = new Map<string, Patch>()
+      for (let patch of mapGet(skippedPatchesDir.patchMap, dir)) {
+        skippedPatches.set(path.basename(patch.srcFilePath), patch)
+      }
+      for (let patch of replacementPatches) {
+        // each replacement patch must have a corresponding skipped patch
+        mapGet(skippedPatches, path.basename(patch.srcFilePath)).replacementPatch = patch
+      }
+    }
 
     let ignoreCommits = new Set<string>()
     for (let e of flags.ignoreCommits) {
@@ -371,13 +383,13 @@ ${gpgOut}`
           continue
         }
         let repoPatches: Patch[] = []
-        let repoPatchesToSkip = new Map<string, string>()
+        let repoPatchesToSkip = new Map<string, Patch>()
         for (let patch of skippedPatchesDir.patchMap.get(repoPath) ?? []) {
           let prev = repoPatchesToSkip.get(patch.patchContents)
           if (prev !== undefined) {
-            throw new Error(`${patch.srcFilePath} and ${prev} have the same contents`)
+            throw new Error(`${patch.srcFilePath} and ${prev.srcFilePath} have the same contents`)
           }
-          repoPatchesToSkip.set(patch.patchContents, patch.srcFilePath)
+          repoPatchesToSkip.set(patch.patchContents, patch)
         }
         let seenOriginalRepoPatches = seenOriginalPatches.get(repoPath)
         if (seenOriginalRepoPatches === undefined) {
@@ -404,12 +416,20 @@ ${gpgOut}`
           let patch: string = await readFile(filePath)
           let skippedPatch = repoPatchesToSkip.get(patch)
           if (skippedPatch !== undefined) {
-            updateMultiMap(usedSkipEntries, repoPath, skippedPatch)
+            updateMultiMap(usedSkipEntries, repoPath, skippedPatch.srcFilePath)
+            let replacement = skippedPatch.replacementPatch
+            if (replacement === undefined) {
+              log(
+                `skipping ${path.relative(bulletinDir.patchesDirPath, filePath)} since ` +
+                  `it's part of patches-to-skip: ${path.relative(skippedPatchesDir.dirPath, skippedPatch.srcFilePath)}`,
+              )
+              continue
+            }
             log(
-              `skipping ${path.relative(bulletinDir.patchesDirPath, filePath)} since ` +
-                `it's part of patches-to-skip: ${path.relative(skippedPatchesDir.dirPath, skippedPatch)}`,
+              `replacing ${path.relative(bulletinDir.patchesDirPath, filePath)} with ` +
+                `a replacement patch: ${path.relative(replacementPatchesDir.dirPath, replacement.srcFilePath)}`,
             )
-            continue
+            patch = replacement.patchContents
           }
           let prevPath = seenOriginalRepoPatches.get(patch)
           if (prevPath === undefined) {
@@ -792,7 +812,7 @@ const CVE_INFO_TYPE_PREFIX = 'Type: '
 interface Patch {
   patchContents: string // won't be same as contents of srcFilePath in some cases due to editing
   srcFilePath: string
-  isAdditional: boolean
+  replacementPatch?: Patch
 }
 
 interface PatchesDir {
@@ -801,7 +821,7 @@ interface PatchesDir {
   patchMap: Map<string, Patch[]>
 }
 
-async function readPatchesDir(dirPath: string, isAdditional: boolean) {
+async function readPatchesDir(dirPath: string) {
   if (!(await isDirectory(dirPath))) {
     return { dirPath, patchMap: new Map() } as PatchesDir
   }
@@ -814,7 +834,6 @@ async function readPatchesDir(dirPath: string, isAdditional: boolean) {
     let patch = {
       patchContents: await readFile(filePath),
       srcFilePath: filePath,
-      isAdditional,
     } as Patch
     updateMultiMap(patchMap, path.dirname(path.relative(dirPath, filePath)), patch)
   }
@@ -829,6 +848,11 @@ async function pruneUnusedSkipEntries(skippedPatchesDir: PatchesDir, usedSkipEnt
       if (!usedPatchPaths.has(patch.srcFilePath)) {
         await fs.rm(patch.srcFilePath)
         log('removed unused entry from patches-to-skip: ' + path.relative(dirPath, patch.srcFilePath))
+        let replacement = patch.replacementPatch
+        if (replacement !== undefined) {
+          await fs.rm(replacement.srcFilePath)
+          log('removed the corresponding entry from replacement-patches')
+        }
       }
     }
   }
