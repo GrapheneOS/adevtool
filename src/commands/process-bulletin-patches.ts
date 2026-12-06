@@ -538,7 +538,7 @@ ${gpgOut}`
             line => line === 'warning: reading patches from stdin/tty...',
           )
         } catch (e) {
-          log(`\nUnable to apply "${subject}" (path: '${patchObj.srcFilePath}')`)
+          log(`\nUnable to apply "${subject}" (path: '${(patchObj.replacementPatch ?? patchObj).srcFilePath}')`)
           await onPatchApplicationFailure(patchedRepos, repoPath, baseRevision, e)
         }
         assert(amOut.endsWith('\n'))
