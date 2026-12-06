@@ -44,12 +44,15 @@ export class ProcessBulletinPatches extends Command {
 
     for (let [dir, replacementPatches] of replacementPatchesDir.patchMap) {
       let skippedPatches = new Map<string, Patch>()
-      for (let patch of mapGet(skippedPatchesDir.patchMap, dir)) {
+      for (let patch of skippedPatchesDir.patchMap.get(dir) ?? []) {
         skippedPatches.set(path.basename(patch.srcFilePath), patch)
       }
       for (let patch of replacementPatches) {
-        // each replacement patch must have a corresponding skipped patch
-        mapGet(skippedPatches, path.basename(patch.srcFilePath)).replacementPatch = patch
+        let skippedPatch = skippedPatches.get(path.basename(patch.srcFilePath))
+        if (skippedPatch === undefined) {
+          throw new Error(`${patch.srcFilePath} has no corresponding patch in patches-to-skip`)
+        }
+        skippedPatch.replacementPatch = patch
       }
     }
 
