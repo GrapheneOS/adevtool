@@ -66,7 +66,6 @@
     <bool name="config_keyboardVibrationSettingsIntensitySupported">true</bool>
     <bool name="config_keyboardVibrationSettingsSupported">true</bool>
     <bool name="config_refreshRateSynchronizationEnabled">true</bool>
-    <bool name="config_ringtoneVibrationSettingsSupported">true</bool>
     <dimen name="config_keyboardHapticFeedbackFixedAmplitude">0.62</dimen>
     <integer name="config_esim_bootstrap_data_limit_bytes">235929600</integer>
     <integer name="config_externalDisplayPeakHeight">1600</integer>

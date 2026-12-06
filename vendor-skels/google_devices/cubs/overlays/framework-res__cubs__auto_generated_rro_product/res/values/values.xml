@@ -85,7 +85,6 @@
     <bool name="config_keyboardVibrationSettingsIntensitySupported">true</bool>
     <bool name="config_keyboardVibrationSettingsSupported">true</bool>
     <bool name="config_refreshRateSynchronizationEnabled">true</bool>
-    <bool name="config_ringtoneVibrationSettingsSupported">true</bool>
     <bool name="config_smma_notification_supported_over_ims">true</bool>
     <bool name="config_smppsim_response_via_ims">true</bool>
     <bool name="config_stk_sms_send_support">true</bool>

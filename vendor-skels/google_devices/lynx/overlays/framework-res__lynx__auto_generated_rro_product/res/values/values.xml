@@ -41,7 +41,6 @@
     <bool name="config_biometricFrrNotificationEnabled">true</bool>
     <bool name="config_fingerprintSupportsGestures">false</bool>
     <bool name="config_keyboardVibrationSettingsSupported">true</bool>
-    <bool name="config_ringtoneVibrationSettingsSupported">true</bool>
     <dimen name="config_keyboardHapticFeedbackFixedAmplitude">0.62</dimen>
     <integer name="config_fingerprintMaxTemplatesPerUser">4</integer>
     <string name="config_qualified_networks_service_package">com.android.qns</string>
