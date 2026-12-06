@@ -83,7 +83,6 @@
     <bool name="config_keyguardUserSwitcher">false</bool>
     <bool name="config_letterboxIsDisplayAspectRatioForFixedOrientationLetterboxEnabled">true</bool>
     <bool name="config_matchSecondaryInternalDisplaysOrientationToReverseDefaultDisplay">true</bool>
-    <bool name="config_ringtoneVibrationSettingsSupported">true</bool>
     <bool name="config_showUserSwitcherByDefault">false</bool>
     <bool name="config_windowManagerHalfFoldAutoRotateOverride">false</bool>
     <bool name="config_windowManagerPauseRotationWhenUnfolding">true</bool>

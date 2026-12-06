@@ -43,7 +43,6 @@
     <bool name="config_keyboardVibrationSettingsSupported">true</bool>
     <bool name="config_performantAuthDefault">true</bool>
     <bool name="config_reverseDefaultRotation">true</bool>
-    <bool name="config_ringtoneVibrationSettingsSupported">true</bool>
     <color name="camera_privacy_light_day">#0000ff00</color>
     <color name="camera_privacy_light_dusk">#0000c000</color>
     <color name="camera_privacy_light_night">#00008000</color>

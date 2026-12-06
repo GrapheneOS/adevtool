@@ -69,7 +69,6 @@
     <bool name="config_biometricFrrNotificationEnabled">false</bool>
     <bool name="config_fingerprintSupportsGestures">false</bool>
     <bool name="config_keyboardVibrationSettingsSupported">true</bool>
-    <bool name="config_ringtoneVibrationSettingsSupported">true</bool>
     <dimen name="config_keyboardHapticFeedbackFixedAmplitude">0.62</dimen>
     <integer name="config_fingerprintMaxTemplatesPerUser">4</integer>
     <string name="fingerprint_error_bad_calibration">Can’t use fingerprint sensor. Visit a repair provider or g.co/pixel/fingerprintunlock</string>

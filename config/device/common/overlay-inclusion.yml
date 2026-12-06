@@ -255,7 +255,6 @@ filters:
       - android:bool/config_refreshRateSynchronizationEnabled = true
       - android:bool/config_resetScreenTimeoutOnUnexpectedDreamExit = true
       - android:bool/config_reverseDefaultRotation = true
-      - android:bool/config_ringtoneVibrationSettingsSupported = true
       - android:bool/config_safetyProtectionEnabled = true
       - android:bool/config_satellite_allow_tn_scanning_during_satellite_session = true
       - android:bool/config_screen_off_udfps_default_on = false
