@@ -415,9 +415,10 @@ ${gpgOut}`
           }
           let patch: string = await readFile(filePath)
           let skippedPatch = repoPatchesToSkip.get(patch)
+          let replacement: Patch | undefined
           if (skippedPatch !== undefined) {
             updateMultiMap(usedSkipEntries, repoPath, skippedPatch.srcFilePath)
-            let replacement = skippedPatch.replacementPatch
+            replacement = skippedPatch.replacementPatch
             if (replacement === undefined) {
               log(
                 `skipping ${path.relative(bulletinDir.patchesDirPath, filePath)} since ` +
@@ -462,6 +463,7 @@ ${gpgOut}`
             patchContents: patchContents,
             srcFilePath: filePath,
             isAdditional: false,
+            replacementPatch: replacement,
           })
         }
         if (repoPatches.length === 0) {
@@ -543,6 +545,13 @@ ${gpgOut}`
         log(amOut.slice(0, -1))
 
         if (amOut.includes('No changes -- Patch already applied.')) {
+          let replacement = patchObj.replacementPatch
+          if (replacement !== undefined) {
+            // original patch is already in patches-to-skip
+            await fs.rm(replacement.srcFilePath)
+            log(`removed already applied replacement patch ${replacement.srcFilePath}`)
+            continue
+          }
           let dstDir = path.join(skippedPatchesDir.dirPath, repoPath)
           await fs.mkdir(dstDir, { recursive: true })
           let src = patchObj.srcFilePath
