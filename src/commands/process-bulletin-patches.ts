@@ -37,9 +37,9 @@ export class ProcessBulletinPatches extends Command {
     }
 
     let [additionalPatchesDir, replacementPatchesDir, skippedPatchesDir] = await Promise.all([
-      readPatchesDir(path.join(flags.outDir, 'additional-patches')),
-      readPatchesDir(path.join(flags.outDir, 'replacement-patches')),
-      readPatchesDir(path.join(flags.outDir, 'patches-to-skip')),
+      readPatchesDir(path.join(flags.outDir, 'additional-patches'), true),
+      readPatchesDir(path.join(flags.outDir, 'replacement-patches'), false),
+      readPatchesDir(path.join(flags.outDir, 'patches-to-skip'), false),
     ])
 
     for (let [dir, replacementPatches] of replacementPatchesDir.patchMap) {
@@ -813,6 +813,7 @@ const CVE_INFO_TYPE_PREFIX = 'Type: '
 interface Patch {
   patchContents: string // won't be same as contents of srcFilePath in some cases due to editing
   srcFilePath: string
+  isAdditional: boolean
   replacementPatch?: Patch
 }
 
@@ -822,7 +823,7 @@ interface PatchesDir {
   patchMap: Map<string, Patch[]>
 }
 
-async function readPatchesDir(dirPath: string) {
+async function readPatchesDir(dirPath: string, isAdditional: boolean) {
   if (!(await isDirectory(dirPath))) {
     return { dirPath, patchMap: new Map() } as PatchesDir
   }
@@ -835,6 +836,7 @@ async function readPatchesDir(dirPath: string) {
     let patch = {
       patchContents: await readFile(filePath),
       srcFilePath: filePath,
+      isAdditional,
     } as Patch
     updateMultiMap(patchMap, path.dirname(path.relative(dirPath, filePath)), patch)
   }
