@@ -808,11 +808,13 @@ async function onPatchApplicationFailure(
     log(`am --abort failed in ${repoPath}: ${err}`)
   }
   patchedRepos.push({ path: repoPath, baseRevision })
-  try {
-    await Promise.all(patchedRepos.map(async e => spawnGit(e.path, ['checkout', '--quiet', e.baseRevision])))
-    log('Discarded applied patches')
-  } catch (err) {
-    log(`failed to discard applied patches: ${err}`)
+  if (await confirm({ message: 'Discard applied patches?' })) {
+    try {
+      await Promise.all(patchedRepos.map(async e => spawnGit(e.path, ['checkout', '--quiet', e.baseRevision])))
+      log('Discarded applied patches')
+    } catch (err) {
+      log(`failed to discard applied patches: ${err}`)
+    }
   }
   throw originalError
 }
