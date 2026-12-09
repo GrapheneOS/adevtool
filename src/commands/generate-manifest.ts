@@ -26,6 +26,7 @@ export interface Project {
 export interface ManifestConfig {
   aosp_revision: string
   revision: string
+  security_bulletin_revision: string
   additional_remotes: Remote[]
   additional_projects: Project[]
   additional_non_manifest_repos: string[]
