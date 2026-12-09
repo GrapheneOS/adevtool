@@ -1,3 +1,4 @@
+import { confirm } from '@inquirer/prompts'
 import { Command, Flags } from '@oclif/core'
 import assert from 'assert'
 import chalk from 'chalk'
@@ -82,13 +83,13 @@ export class ProcessBulletinPatches extends Command {
     }
 
     let manifestConfig = YAML.parse(await readFile(flags.osManifestConfig)) as ManifestConfig
-    let baseAospTag = manifestConfig.aosp_revision
-    assert(baseAospTag.startsWith('android-'))
-    assert(baseAospTag.includes('.0.0_r'))
-    let baseAndroidVersion = baseAospTag.substring('android-'.length, baseAospTag.lastIndexOf('_'))
-    // TODO specify this elsewhere
-    baseAndroidVersion = '17-qpr2.0.0'
-    baseAospTag = 'android-17-qpr2.0.0_r1'
+    let securityBulletinRevision = manifestConfig.security_bulletin_revision
+    assert(securityBulletinRevision.startsWith('android-'))
+    assert(securityBulletinRevision.includes('.0.0_r'))
+    let baseAndroidVersion = securityBulletinRevision.substring(
+      'android-'.length,
+      securityBulletinRevision.lastIndexOf('_'),
+    )
 
     let fullRepoPatchesMap = new Map<string, Patch[]>()
 
@@ -297,7 +298,7 @@ ${gpgOut}`
         let patchesDirPath = path.join(
           basePath,
           yearMonth + '-android-bulletin-partner-preview' + nameInfix + '-patches/patches',
-          manifestConfig.aosp_revision,
+          manifestConfig.security_bulletin_revision,
         )
         assert(await isDirectory(patchesDirPath), patchesDirPath)
         bulletinDirs.push({
@@ -327,9 +328,9 @@ ${gpgOut}`
         log('no patches for any Android version')
         continue
       }
-      let patches = patchesIndex.patches[baseAospTag]
+      let patches = patchesIndex.patches[securityBulletinRevision]
       if (patches === undefined) {
-        log('no patches for ' + baseAospTag)
+        log('no patches for ' + securityBulletinRevision)
         continue
       }
       let repoShasMap = new Map<string, string[]>()
