@@ -4,6 +4,7 @@ import path, { basename } from 'path'
 import { GENERATE_RELEASE_ENV_FILE_NAME, getVersionCheckFilePath, VendorDirectories } from '../blobs/build'
 import { BlobEntry } from '../blobs/entry'
 import { PartPath } from '../blobs/file-list'
+import { IMS_CARRIER_CONFIG_MODULE } from '../blobs/ims-carrier-config'
 import { KERNEL_DIR_RELATIVE_PATH } from '../blobs/kernel'
 import { getPartitionMakefileLines } from '../blobs/partition-images'
 import { DeviceConfig } from '../config/device'
@@ -155,6 +156,12 @@ endif`)
   }
 
   blocks.push('PRODUCT_SOONG_NAMESPACES += ' + dirs.out)
+  if (config.device.import_ims_carrier_configs) {
+    blocks.push(
+      `$(call soong_config_set,imsstack_namespace,use_carrier_config_ext,true)
+$(call soong_config_set,imsstack_namespace,device_carrier_config,//${dirs.out}:${IMS_CARRIER_CONFIG_MODULE})`,
+    )
+  }
 
   let productProps = mapGet(propResults.stockProps, Partition.Product)
 

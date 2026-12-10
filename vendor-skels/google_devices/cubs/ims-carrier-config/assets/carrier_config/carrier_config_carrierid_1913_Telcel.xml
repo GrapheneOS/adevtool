@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2025 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <!-- Aos -->
+    <int name="ims.reg_geolocation_routing_header_mode_int" value="1"/>
+    <int-array name="ims.permanent_pdn_failure_int_array" num="1">
+        <item value="33"/>
+    </int-array>
+    <int name="imsemergency.ipcan_release_emergency_pdn_upon_emergency_call_end_int" value="3"/>
+
+    <!-- MTC -->
+    <int name="imsemergency.emergency_ringback_timer_millis_int" value="90000"/>
+    <string-array name="imsvoice.reject_code_and_action_set_string_array" num="64">
+        <item value="300:5,0"/> <!-- REDIRECTION_BY_CONTACT, CSFB -->
+        <item value="301:5,0"/> <!-- REDIRECTION_BY_CONTACT, CSFB -->
+        <item value="302:5,0"/> <!-- REDIRECTION_BY_CONTACT, CSFB -->
+        <item value="305:5,0"/> <!-- REDIRECTION_BY_CONTACT, CSFB -->
+        <item value="380:6,0"/> <!-- NON_UE_DETECTABLE_EMERGENCY_CALL, CSFB -->
+        <item value="400:0"/> <!-- CSFB -->
+        <item value="401:0"/> <!-- CSFB -->
+        <item value="402:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="403:9,7"/> <!-- USSI_CSFB, HANDLE_FORBIDDEN_BY_POLICY -->
+        <item value="404:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="405:0"/> <!-- CSFB -->
+        <item value="406:0"/> <!-- CSFB -->
+        <item value="407:0"/> <!-- CSFB -->
+        <item value="408:0"/> <!-- CSFB -->
+        <item value="410:0"/> <!-- CSFB -->
+        <item value="412:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="413:3,0"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, CSFB -->
+        <item value="414:0"/> <!-- CSFB -->
+        <item value="415:0"/> <!-- CSFB -->
+        <item value="416:0"/> <!-- CSFB -->
+        <item value="417:0"/> <!-- CSFB -->
+        <item value="420:0"/> <!-- CSFB -->
+        <item value="421:0"/> <!-- CSFB -->
+        <item value="422:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="423:0"/> <!-- CSFB -->
+        <item value="424:0"/> <!-- CSFB -->
+        <item value="428:0"/> <!-- CSFB -->
+        <item value="429:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="430:0"/> <!-- CSFB -->
+        <item value="433:0"/> <!-- CSFB -->
+        <item value="436:0"/> <!-- CSFB -->
+        <item value="437:0"/> <!-- CSFB -->
+        <item value="438:0"/> <!-- CSFB -->
+        <item value="439:0"/> <!-- CSFB -->
+        <item value="440:0"/> <!-- CSFB -->
+        <item value="469:0"/> <!-- CSFB -->
+        <item value="470:0"/> <!-- CSFB -->
+        <item value="480:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="481:0"/> <!-- CSFB -->
+        <item value="482:0"/> <!-- CSFB -->
+        <item value="483:0"/> <!-- CSFB -->
+        <item value="484:0"/> <!-- CSFB -->
+        <item value="485:0"/> <!-- CSFB -->
+        <item value="486:3"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER -->
+        <item value="487:3"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER -->
+        <item value="488:2,17,0"/> <!-- SILENT_REINVITE_BY_SDP_CONTENT, SILENT_REINVITE_WITH_AUDIO, CSFB -->
+        <item value="489:0"/> <!-- CSFB -->
+        <item value="491:0"/> <!-- CSFB -->
+        <item value="493:0"/> <!-- CSFB -->
+        <item value="494:0"/> <!-- CSFB -->
+        <item value="499:0"/> <!-- CSFB -->
+        <item value="500:3,12,0"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, TERMINATE_BY_RESPONSE_SOURCE, CSFB -->
+        <item value="501:0"/> <!-- CSFB -->
+        <item value="502:0"/> <!-- CSFB -->
+        <item value="503:10,0"/> <!-- BLOCK_CALL_BY_TIMER, CSFB -->
+        <item value="504:4,0"/> <!-- REGISTRATION_RESTORATION_ON_IMS3GPP_BY_POLICY, CSFB -->
+        <item value="505:0"/> <!-- CSFB -->
+        <item value="513:0"/> <!-- CSFB -->
+        <item value="580:0"/> <!-- CSFB -->
+        <item value="600:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="603:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="604:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="606:2,9"/> <!-- SILENT_REINVITE_BY_SDP_CONTENT, USSI_CSFB -->
+        <item value="699:9"/> <!-- USSI_CSFB -->
+    </string-array>
+
+    <!-- Media -->
+    <int name="imsvoice.audio_maxred_int" value="255"/>
+</carrier_config>

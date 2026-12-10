@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2024 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <!-- MTC -->
+    <int-array name="imsvoice.message_type_support_geolocation_pidf_int_array" num="1">
+        <item value="0"/> <!-- INVITE -->
+    </int-array>
+    <int-array name="ims.information_level_of_geolocation_pidf_int_array" num="6">
+        <item value="0"/> <!-- NON_EMERGENCY_ON_WIFI -->
+        <item value="1"/> <!-- EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- NON_EMERGENCY_ON_CELLULAR -->
+        <item value="1"/> <!-- EMERGENCY_ON_CELLULAR -->
+        <item value="0"/> <!-- NORMAL_ROUTING_EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- NORMAL_ROUTING_EMERGENCY_ON_CELLULAR -->
+    </int-array>
+    <int name="ims.location_policy_update_type_int" value="2"/>
+    <int name="ims.location_acquisition_policy_int" value="86672"/>
+    <int name="ims.location_address_resolution_time_millis_int" value="3000"/>
+    <int name="ims.location_validity_period_min_int" value="30"/>
+    <int name="ims.location_address_validity_period_min_int" value="30"/>
+    <int name="ims.location_tolerable_distance_int" value="150"/>
+    <int name="ims.location_gps_searching_duration_sec_int" value="20"/>
+    <int name="ims.location_geodetic_shape_int" value="0"/>
+    <int name="imsemergency.call_periodic_location_discovery_method_int" value="1"/>
+    <int name="imsemergency.call_periodic_location_discovery_timer_millis_int" value="30000"/>
+    <int-array name="imsemergency.policy_for_emergency_urn_int_array" num="1">
+        <item value="1"/> <!-- NOT_USE_SERVICE_CATEGORY -->
+    </int-array>
+    <string-array name="imsvoice.reject_code_and_action_set_string_array" num="64">
+        <item value="300:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="301:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="302:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="305:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="380:6,0"/> <!-- NON_UE_DETECTABLE_EMERGENCY_CALL, CSFB  -->
+        <item value="400:9"/> <!-- USSI_CSFB -->
+        <item value="401:9"/> <!-- USSI_CSFB -->
+        <item value="402:9"/> <!-- USSI_CSFB -->
+        <item value="403:19"/> <!-- CSFB_IN_ROAMING_BY_REASON_WITH_VOLTE_BARRED -->
+        <item value="404:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="405:9"/> <!-- USSI_CSFB -->
+        <item value="406:9"/> <!-- USSI_CSFB -->
+        <item value="407:9"/> <!-- USSI_CSFB -->
+        <item value="408:9"/> <!-- USSI_CSFB -->
+        <item value="410:9"/> <!-- USSI_CSFB -->
+        <item value="412:9"/> <!-- USSI_CSFB -->
+        <item value="413:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="414:9"/> <!-- USSI_CSFB -->
+        <item value="415:9"/> <!-- USSI_CSFB -->
+        <item value="416:9"/> <!-- USSI_CSFB -->
+        <item value="417:9"/> <!-- USSI_CSFB -->
+        <item value="420:9"/> <!-- USSI_CSFB -->
+        <item value="421:9"/> <!-- USSI_CSFB -->
+        <item value="422:9"/> <!-- USSI_CSFB -->
+        <item value="423:9"/> <!-- USSI_CSFB -->
+        <item value="424:9"/> <!-- USSI_CSFB -->
+        <item value="428:9"/> <!-- USSI_CSFB -->
+        <item value="429:9"/> <!-- USSI_CSFB -->
+        <item value="430:9"/> <!-- USSI_CSFB -->
+        <item value="433:9"/> <!-- USSI_CSFB -->
+        <item value="436:9"/> <!-- USSI_CSFB -->
+        <item value="437:9"/> <!-- USSI_CSFB -->
+        <item value="438:9"/> <!-- USSI_CSFB -->
+        <item value="439:9"/> <!-- USSI_CSFB -->
+        <item value="440:9"/> <!-- USSI_CSFB -->
+        <item value="469:9"/> <!-- USSI_CSFB -->
+        <item value="470:9"/> <!-- USSI_CSFB -->
+        <item value="480:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="481:9"/> <!-- USSI_CSFB -->
+        <item value="482:9"/> <!-- USSI_CSFB -->
+        <item value="483:9"/> <!-- USSI_CSFB -->
+        <item value="484:9"/> <!-- USSI_CSFB -->
+        <item value="485:9"/> <!-- USSI_CSFB -->
+        <item value="486:3"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER -->
+        <item value="487:"/>
+        <item value="488:2,17,9"/> <!-- SILENT_REINVITE_BY_SDP_CONTENT, START_ERROR_ACTION_SILENT_REINVITE_WITH_AUDIO, USSI_CSFB -->
+        <item value="489:9"/> <!-- USSI_CSFB -->
+        <item value="491:9"/> <!-- USSI_CSFB -->
+        <item value="493:9"/> <!-- USSI_CSFB -->
+        <item value="494:9"/> <!-- USSI_CSFB -->
+        <item value="499:9"/> <!-- USSI_CSFB -->
+        <item value="500:3,12,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, TERMINATE_BY_RESPONSE_SOURCE, USSI_CSFB -->
+        <item value="501:9"/> <!-- USSI_CSFB -->
+        <item value="502:9"/> <!-- USSI_CSFB -->
+        <item value="503:10,18"/> <!-- BLOCK_CALL_BY_TIMER, CSFB_IN_ROAMING -->
+        <item value="504:4,9"/> <!-- REGISTRATION_RESTORATION_ON_IMS3GPP_BY_POLICY, USSI_CSFB -->
+        <item value="505:9"/> <!-- USSI_CSFB -->
+        <item value="513:9"/> <!-- USSI_CSFB -->
+        <item value="580:9"/> <!-- USSI_CSFB -->
+        <item value="600:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="603:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="604:9"/> <!-- USSI_CSFB -->
+        <item value="606:2,9"/> <!-- SILENT_REINVITE_BY_SDP_CONTENT, USSI_CSFB -->
+        <item value="699:9"/> <!-- USSI_CSFB -->
+    </string-array>
+    <int-array name="imsvoice.csfb_block_condition_int_array" num="2">
+        <item value="0"/> <!-- CSFB_BLOCK_CONDITION_IF_EPS_ONLY_ATTACH -->
+        <item value="1"/> <!-- CSFB_BLOCK_CONDITION_IN_NR -->
+    </int-array>
+
+    <!-- Media -->
+    <boolean name="imsvoice.audio_bw_nego_option_bool" value="false"/>
+    <boolean name="imsvoice.media_anbr_capability_in_modem_bool" value="true"/>
+
+    <!-- Ssc -->
+    <int name="imsss.ut_uri_type_for_cf_target_number_int" value="1"/>
+</carrier_config>

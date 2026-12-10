@@ -1,0 +1,15 @@
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_library {
+    name: "imsstack-carrier-config-ext",
+    visibility: ["//packages/modules/ImsStack/java:__pkg__"],
+    sdk_version: "current",
+    package_name: "app.grapheneos.ims.carrierconfig",
+    resource_dirs: [],
+    static_libs: select(soong_config_variable("imsstack_namespace", "device_carrier_config"), {
+        any @ lib: [lib],
+        default: [],
+    }),
+}

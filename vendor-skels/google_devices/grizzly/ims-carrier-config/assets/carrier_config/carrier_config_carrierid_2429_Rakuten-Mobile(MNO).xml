@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2025 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <!-- Ims General -->
+    <int name="ims.registration_contact_user_info_part_int" value="1"/>
+
+    <!-- Aos -->
+    <boolean name="imsemergency.release_epdn_upon_ecall_end_in_fake_mode_bool" value="true"/>
+    <!-- Anonymous E-Call support independent of preferred_emergency_registration_int -->
+    <int name="imsemergency.anonymous_ecall_action_support_mode_int" value="2"/>
+    <int-array name="imsemergency.epdn_reject_causes_for_cross_stack_redial_int_array" num="1">
+        <item value="5"/>
+    </int-array>
+    <int-array name="imsemergency.network_attach_reject_causes_for_cross_stack_redial_int_array" num="4">
+        <item value="3"/>
+        <item value="6"/>
+        <item value="7"/>
+        <item value="8"/>
+    </int-array>
+
+    <!-- Mtc -->
+    <int name="imsemergency.emergency_ringback_timer_millis_int" value="200000"/>
+    <int name="imsvoice.oip_type_for_unavailable_int" value="5"/>
+    <string-array name="imsemergency.contact_header_address_in_invite_string_array" num="12">
+        <item value=""/> <!-- REG_MODE_NORMAL -->
+        <item value=""/> <!-- REG_MODE_ADMIN -->
+        <item value="sip:#IMSI#@#IP#:#PORT#"/> <!-- REG_MODE_INTERNAL -->
+        <item value=""/> <!-- REG_MODE_NOUICC -->
+        <item value=""/> <!-- REG_MODE_NORMAL and domestic roaming -->
+        <item value=""/> <!-- REG_MODE_ADMIN and domestic roaming -->
+        <item value="sip:#IMSI#@#IP#:#PORT#"/> <!-- REG_MODE_INTERNAL and domestic roaming -->
+        <item value=""/> <!-- REG_MODE_NOUICC and domestic roaming -->
+        <item value=""/> <!-- REG_MODE_NORMAL and international roaming -->
+        <item value=""/> <!-- REG_MODE_ADMIN and international roaming -->
+        <item value="sip:#IMSI#@#IP#:#PORT#"/> <!-- REG_MODE_INTERNAL and international roaming -->
+        <item value=""/> <!-- REG_MODE_NOUICC and international roaming -->
+    </string-array>
+    <string-array name="imsemergency.reason_code_override_set_string_array" num="1">
+        <item value="202:202"/>
+    </string-array>
+    <string-array name="imsemergency.reject_code_and_action_set_string_array" num="35">
+        <item value="400:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="401:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="402:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="403:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="404:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="405:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="406:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="407:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="408:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="410:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="413:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="414:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="415:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="416:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="420:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="421:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="423:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="433:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="480:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="481:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="482:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="483:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="484:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="485:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="488:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="491:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="493:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="500:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="501:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="502:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="503:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="504:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="505:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="513:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+        <item value="580:5"/> <!-- CROSS_SIM_PERM_FAILURE  -->
+    </string-array>
+
+    <!-- Media -->
+    <int name="imsvoice.audio_maxred_int" value="0"/>
+    <boolean name="imsvoice.audio_bw_nego_option_bool" value="true"/>
+    <int name="imsvoice.audio_ptime_millis_int" value="20"/>
+    <int name="imsvoice.audio_maxptime_millis_int" value="240"/>
+    <boolean name="imsvoice.audio_show_codec_attribute_dtx_bool" value="false"/>
+    <boolean name="imsvoice.audio_show_codec_attribute_amrwbio_modeset_bool" value="false"/>
+    <int name="imsvoice.evs_amrwb_io_mode_set_int" value="7"/>
+</carrier_config>

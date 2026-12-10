@@ -5,6 +5,7 @@ import path from 'path'
 import { GENERATE_RELEASE_ENV_FILE_NAME, VendorDirectories } from '../blobs/build'
 import { ApkSigningMode, BlobEntry, blobNeedsSoong } from '../blobs/entry'
 import { listPart, PartPath, PseudoPath } from '../blobs/file-list'
+import { generateImsCarrierConfig } from '../blobs/ims-carrier-config'
 import { BASEBAND_VERSION_PROP, BOOTLOADER_VERSION_PROP, loadPartitionProps, PartitionProps } from '../blobs/props'
 import {
   blobToFileCopy,
@@ -542,6 +543,9 @@ export async function generateBuildFiles(
   }
 
   let writes: Promise<void>[] = []
+  if (config.device.import_ims_carrier_configs) {
+    writes.push(generateImsCarrierConfig(pathResolver, dirs.out))
+  }
 
   writes.push(
     fs.writeFile(

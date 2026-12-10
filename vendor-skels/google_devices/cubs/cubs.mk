@@ -11,6 +11,9 @@ $(call inherit-product, vendor/adevtool/config/mk/google_devices/device/cubs/dev
 
 PRODUCT_SOONG_NAMESPACES += vendor/google_devices/cubs
 
+$(call soong_config_set,imsstack_namespace,use_carrier_config_ext,true)
+$(call soong_config_set,imsstack_namespace,device_carrier_config,//vendor/google_devices/cubs:imsstack-device-carrier-config)
+
 PRODUCT_NAME := cubs
 PRODUCT_DEVICE := cubs
 PRODUCT_MODEL := Pixel 11

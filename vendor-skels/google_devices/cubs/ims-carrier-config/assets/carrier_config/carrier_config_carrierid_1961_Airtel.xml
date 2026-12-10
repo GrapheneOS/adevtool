@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2022 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <!-- Ims General -->
+    <boolean name="ims.allow_unknown_country_element_in_geolocation_pidf_bool" value="false"/>
+
+    <!-- Aos -->
+    <boolean name="ims.support_sip_security_agreement_required_bool" value="true"/>
+    <!-- USIM -->
+    <int-array name="ims.ims_identity_priority_int_array" num="1">
+        <item value="1"/>
+    </int-array>
+    <int-array name="ims.keep_reg_with_mmtel_feature_tag_policy_int_array" num="1">
+        <item value="3"/>
+    </int-array>
+    <int-array name="imsemergency.epdn_reject_causes_for_cross_stack_redial_int_array" num="1">
+        <item value="5"/>
+    </int-array>
+    <int-array name="imsemergency.network_attach_reject_causes_for_cross_stack_redial_int_array" num="4">
+        <item value="3"/>
+        <item value="6"/>
+        <item value="7"/>
+        <item value="8"/>
+    </int-array>
+    <boolean name="imswfc.required_wfc_block_by_airplane_mode_bool" value="true"/>
+    <!-- LAST ACCESS NETWORK INFO-->
+    <int name="imswfc.registration_private_header_int" value="2"/>
+
+    <!-- Ut/Xcap -->
+    <int name="imsss.ut_oir_network_default_operation_int" value="1"/>
+
+    <!-- MTC -->
+    <boolean name="imsvoice.delay_dedicated_bearer_wait_timer_until_prack_bool" value="true"/>
+    <int-array name="ims.information_level_of_geolocation_pidf_int_array" num="6">
+        <item value="2"/> <!-- NON_EMERGENCY_ON_WIFI -->
+        <item value="2"/> <!-- EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- NON_EMERGENCY_ON_CELLULAR -->
+        <item value="0"/> <!-- EMERGENCY_ON_CELLULAR -->
+        <item value="2"/> <!-- NORMAL_ROUTING_EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- NORMAL_ROUTING_EMERGENCY_ON_CELLULAR -->
+    </int-array>
+    <int-array name="imsvoice.message_type_support_geolocation_pidf_int_array" num="3">
+        <item value="0"/> <!-- INVITE -->
+        <item value="2"/> <!-- FINAL_SUCCESS_RESPONSE -->
+        <item value="3"/> <!-- FINAL_FAILURE_RESPONSE -->
+    </int-array>
+
+    <!-- Media -->
+    <!-- Audio -->
+    <boolean name="imsvoice.allow_any_direction_in_dual_hold_answer_bool" value="true"/>
+    <boolean name="imsvoice.audio_bw_nego_option_bool" value="true"/>
+    <int name="imsvoice.audio_rtp_dscp_int" value="46"/>
+    <int name="imsvoice.audio_telephone_event_duration_millis_int" value="200"/>
+    <int name="imsvoice.evs_amrwb_io_mode_set_int" value="7"/>
+    <boolean name="imsvoice.codec_based_dynamic_as_enabled_bool" value="false"/>
+
+    <!-- Video -->
+    <int name="imsvt.video_iframe_interval_sec_int" value="1"/>
+    <int name="imsvt.video_send_periodic_sps_pps_int" value="1"/>
+    <boolean name="imsvt.video_drop_p_frame_bool" value="true"/>
+    <int name="imsvt.video_cvo_value_int" value="4"/>
+    <int name="imsvt.video_sdp_offer_cap_nego_for_avpf_int" value="1"/>
+    <int name="imsvt.video_avpf_feature_int" value="7"/>
+    <int-array name="imsvt.video_codec_bitrate_int_array" num="1">
+        <item value="384"/>
+    </int-array>
+
+    <!-- Mts -->
+    <int name="imssms.sms_preferred_psi_uri_type_int" value="1"/>
+</carrier_config>

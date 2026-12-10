@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2025 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config_list>
+    <carrier_config gid1="6514">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="2">
+            <item value="1"/>
+            <item value="2077"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6523">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6528">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6529">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6801">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6907">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="2">
+            <item value="1"/>
+            <item value="2629"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6910">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6911">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6912">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6913">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6914">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6916">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6918">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6919">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6922">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="6972">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="7033">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="7A73">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="8135">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="8525">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+    <carrier_config gid1="8550">
+        <!-- Please always keep this config on the first line. -->
+        <!-- Specifies a list of parent carrier ids from which to inherit configuration values. -->
+        <int-array name="ims.parent_carrier_ids_int_array" num="1">
+            <item value="1"/>
+        </int-array>
+    </carrier_config>
+</carrier_config_list>

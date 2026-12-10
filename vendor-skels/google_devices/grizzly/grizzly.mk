@@ -11,6 +11,9 @@ $(call inherit-product, vendor/adevtool/config/mk/google_devices/device/grizzly/
 
 PRODUCT_SOONG_NAMESPACES += vendor/google_devices/grizzly
 
+$(call soong_config_set,imsstack_namespace,use_carrier_config_ext,true)
+$(call soong_config_set,imsstack_namespace,device_carrier_config,//vendor/google_devices/grizzly:imsstack-device-carrier-config)
+
 PRODUCT_NAME := grizzly
 PRODUCT_DEVICE := grizzly
 PRODUCT_MODEL := Pixel 11 Pro

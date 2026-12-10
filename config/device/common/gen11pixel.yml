@@ -3,6 +3,7 @@ includes:
 
 device:
   platform: malibu
+  import_ims_carrier_configs: true
 
 generate_release_env:
   AVB_ALGORITHM: MLDSA65

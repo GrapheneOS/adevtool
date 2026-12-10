@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2022 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <boolean name="ims.allow_sip_instance_param_in_contact_for_non_register_request_bool" value="true"/>
+    <int name="ims.location_policy_update_type_int" value="2"/>
+    <int name="ims.location_validity_period_min_int" value="10"/>
+
+    <!-- MTC -->
+    <boolean name="imsemergency.emergency_retry_without_checking_380_content_for_non_ue_detectable_emergency_call_bool" value="true"/>
+    <int-array name="imsemergency.policy_for_emergency_urn_int_array" num="1">
+        <item value="3"/> <!-- USE_GENERIC_FOR_MULTIPLE_CATEGORIES  -->
+    </int-array>
+    <int-array name="ims.information_level_of_geolocation_pidf_int_array" num="6">
+        <item value="0"/> <!-- NON_EMERGENCY_ON_WIFI -->
+        <item value="1"/> <!-- EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- NON_EMERGENCY_ON_CELLULAR -->
+        <item value="1"/> <!-- EMERGENCY_ON_CELLULAR -->
+        <item value="1"/> <!-- NORMAL_ROUTING_EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- NORMAL_ROUTING_EMERGENCY_ON_CELLULAR -->
+    </int-array>
+    <int-array name="imsvoice.message_type_support_geolocation_pidf_int_array" num="1">
+        <item value="0"/> <!-- INVITE -->
+    </int-array>
+
+    <!-- Mts -->
+    <int name="imssms.sms_error_code_when_mt_sms_blocked_int" value="415"/>
+
+    <!-- Aos -->
+    <int-array name="ims.ims_identity_priority_int_array" num="1">
+        <item value="1"/>
+    </int-array>
+    <int-array name="ims.keep_reg_with_mmtel_feature_tag_policy_int_array" num="1">
+        <item value="3"/>
+    </int-array>
+    <int-array name="ims.keep_reg_with_sms_feature_tag_policy_int_array" num="1">
+        <item value="3"/>
+    </int-array>
+    <int name="imswfc.registration_private_header_int" value="1"/>
+
+    <!-- Media -->
+    <boolean name="imsvoice.audio_bw_nego_option_bool" value="false"/>
+    <int name="ims.ims_signalling_dscp_int" value="40"/>
+    <int name="imsvoice.incoming_call_reject_code_for_no_answer_int" value="480"/>
+    <boolean name="imsvoice.media_anbr_capability_in_modem_bool" value="true"/>
+</carrier_config>
