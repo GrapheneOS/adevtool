@@ -11,6 +11,9 @@ $(call inherit-product, vendor/adevtool/config/mk/google_devices/device/yogi/dev
 
 PRODUCT_SOONG_NAMESPACES += vendor/google_devices/yogi
 
+$(call soong_config_set,imsstack_namespace,use_carrier_config_ext,true)
+$(call soong_config_set,imsstack_namespace,device_carrier_config,//vendor/google_devices/yogi:imsstack-device-carrier-config)
+
 PRODUCT_NAME := yogi
 PRODUCT_DEVICE := yogi
 PRODUCT_MODEL := Pixel 11 Pro Fold

@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2022 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <!-- Ims General -->
+    <boolean name="ims.use_sip_user_agent_header_in_ua_string_bool" value="true"/>
+    <boolean name="ims.allow_sip_instance_param_in_contact_for_non_register_request_bool" value="true"/>
+    <boolean name="ims.allow_no_position_in_geolocation_pidf_bool" value="false"/>
+    <boolean name="ims.session_timer_update_required_in_session_update_by_reinvite_bool" value="false"/>
+    <boolean name="ims.use_reset_when_closing_sip_tcp_connection_bool" value="true"/>
+    <boolean name="ims.set_sdp_direction_attribute_for_removed_media_bool" value="true"/>
+    <boolean name="ims.skip_sdp_direction_validation_bool" value="true"/>
+    <boolean name="ims.allow_sip_p_access_network_info_header_in_initial_register_bool" value="true"/>
+    <boolean name="ims.support_local_session_timer_bool" value="true"/>
+    <boolean name="imsemergency.support_ecbm_for_volte_bool" value="true"/>
+    <boolean name="imsemergency.support_ecbm_for_vowifi_bool" value="true"/>
+    <int name="ims.hide_mac_address_in_pani_header_int" value="2"/>
+    <int name="ims.location_policy_update_type_int" value="1"/>
+    <int name="ims.location_acquisition_policy_int" value="131328"/>
+    <int name="ims.location_validity_period_min_int" value="3"/>
+    <int name="ims.location_address_validity_period_min_int" value="3"/>
+    <int name="ims.registration_contact_user_info_part_int" value="1"/>
+    <int name="ims.support_multiple_registration_int" value="0"/>
+    <int name="ims.location_geodetic_shape_int" value="1"/>
+    <string name="ims.retransmission_allowed_of_geolocation_pidf_string">True</string>
+
+    <!-- Aos -->
+    <boolean name="ims.b2c_call_composer_feature_tag_in_reg_contact_bool" value="false"/>
+    <boolean name="ims.block_pcscf_on_reg_failure_bool" value="false"/>
+    <boolean name="ims.init_sub_upon_sub_terminated_bool" value="true"/>
+    <boolean name="ims.reg_contact_validation_bool" value="true"/>
+    <boolean name="ims.required_cdmaless_feature_tag_bool" value="true"/>
+    <boolean name="ims.unsubscribe_registration_event_package_bool" value="true"/>
+    <boolean name="ims.update_ongoing_reg_retry_timer_on_ims_est_timer_expiry_bool" value="false"/>
+    <boolean name="ims.use_rcs_telephony_feature_tag_as_available_voice_call_type_bool" value="true"/>
+    <int name="ims.ims_establishment_time_for_lte_sec_int" value="120"/>
+    <int name="ims.ims_establishment_time_for_nr_sec_int" value="120"/>
+    <int name="ims.ims_establishment_time_for_wlan_sec_int" value="120"/>
+    <int name="ims.preferred_ims_dscp_int" value="2"/>
+    <int name="ims.reg_actual_wait_time_policy_int" value="3"/>
+    <int name="ims.reg_pcscf_update_policy_int" value="1"/>
+    <int name="ims.reg_retry_503_policy_int" value="0"/>
+    <int name="ims.reg_retry_default_policy_int" value="1"/>
+    <int name="ims.registration_preferred_accesstype_feature_tag_int" value="0"/>
+    <int name="ims.usat_reg_event_download_policy_int" value="2"/>
+    <int-array name="ims.ims_identity_priority_int_array" num="1">
+        <item value="0"/>
+    </int-array>
+    <int-array name="ims.reg_permanent_err_max_cnt_int_array" num="1">
+        <item value="2"/>
+    </int-array>
+    <int-array name="ims.registration_permanent_error_code_int_array" num="4">
+        <item value="400"/>
+        <item value="402"/>
+        <item value="421"/>
+        <item value="484"/>
+    </int-array>
+    <int-array name="ims.rereg_on_plmn_change_rat_int_array" num="2">
+        <item value="3"/>
+        <item value="6"/>
+    </int-array>
+    <int-array name="ims.sub_err_code_for_stopping_by_expiration_time_int_array" num="3">
+        <item value="4"/>
+        <item value="5"/>
+        <item value="6"/>
+    </int-array>
+    <int-array name="ims.unavailable_features_in_limited_reg_int_array" num="1">
+        <item value="1"/>
+    </int-array>
+    <!-- KEY_EXTRA_REG_ERR_BUNDLE -->
+    <pbundle_as_map name="ims.extra_reg_err_bundle">
+        <int name="ims.extra_reg_err_final_type_int" value="2"/>
+        <int name="ims.extra_reg_err_policy_int" value="2"/>
+        <int-array name="ims.extra_reg_err_code_for_update_int_array" num="2">
+            <item value="403"/>
+            <item value="404"/>
+        </int-array>
+        <int-array name="ims.extra_reg_err_code_int_array" num="4">
+            <item value="0"/>
+            <item value="2"/>
+            <item value="403"/>
+            <item value="404"/>
+        </int-array>
+        <int-array name="ims.extra_reg_err_wait_time_sec_int_array" num="1">
+            <item value="30"/>
+        </int-array>
+    </pbundle_as_map>
+    <!-- KEY_NOTIFY_TERMINATED_FOR_INIT_REG_BUNDLE -->
+    <pbundle_as_map name="ims.notify_terminated_for_init_reg_bundle">
+        <int name="ims.notify_terminated_for_init_reg_with_wait_time_int" value="60"/>
+        <int-array name="ims.notify_terminated_for_init_reg_used_event_int_array" num="4">
+            <item value="1"/>
+            <item value="2"/>
+            <item value="3"/>
+            <item value="5"/>
+        </int-array>
+        <int-array name="ims.notify_terminated_for_init_reg_used_event_with_wait_time_int_array" num="2">
+            <item value="2"/>
+            <item value="5"/>
+        </int-array>
+    </pbundle_as_map>
+    <!-- KEY_REG_ERR_CODE_WITH_RA_TIME_BUNDLE -->
+    <pbundle_as_map name="ims.reg_err_code_with_ra_time_bundle">
+        <boolean name="ims.reg_err_code_with_ra_time_only_defined_bool" value="true"/>
+        <int-array name="ims.reg_err_code_with_ra_time_int_array" num="5">
+            <item value="480"/>
+            <item value="486"/>
+            <item value="500"/>
+            <item value="503"/>
+            <item value="600"/>
+        </int-array>
+        <int-array name="ims.reg_err_code_with_ra_time_for_update_int_array" num="5">
+            <item value="480"/>
+            <item value="486"/>
+            <item value="500"/>
+            <item value="503"/>
+            <item value="600"/>
+        </int-array>
+    </pbundle_as_map>
+    <!-- KEY_REG_RETRY_INTERVAL_BUNDLE -->
+    <pbundle_as_map name="ims.reg_retry_interval_bundle">
+        <int-array name="ims.reg_retry_interval_random_upper_value_sec_int_array" num="6">
+            <item value="0"/>
+            <item value="0"/>
+            <item value="15"/>
+            <item value="0"/>
+            <item value="0"/>
+            <item value="0"/>
+        </int-array>
+        <int-array name="ims.reg_retry_interval_sec_int_array" num="6">
+            <item value="30"/>
+            <item value="30"/>
+            <item value="60"/>
+            <item value="120"/>
+            <item value="480"/>
+            <item value="900"/>
+        </int-array>
+    </pbundle_as_map>
+    <!-- KEY_SUB_ERR_CODE_FOR_TERMINATED_BUNDLE -->
+    <pbundle_as_map name="ims.sub_err_code_for_terminated_bundle">
+        <int name="ims.sub_err_code_for_terminated_with_retry_max_cnt_int" value="2"/>
+        <int-array name="ims.sub_err_code_for_terminated_int_array" num="4">
+            <item value="400"/>
+            <item value="403"/>
+            <item value="404"/>
+            <item value="420"/>
+        </int-array>
+    </pbundle_as_map>
+    <boolean name="imsemergency.ereg_on_random_pcscf_bool" value="true"/>
+    <boolean name="imsemergency.keep_ereg_retry_on_wlan_bool" value="true"/>
+    <boolean name="imsemergency.release_epdn_of_unavailable_network_bool" value="false"/>
+    <boolean name="imsemergency.support_erereg_on_ipcan_change_bool" value="true"/>
+    <int name="imsemergency.ereg_retry_max_cnt_int" value="1"/>
+    <int name="imsemergency.ereg_retry_timer_millis_int" value="2000"/>
+    <int name="imsemergency.ipcan_release_emergency_pdn_upon_emergency_call_end_int" value="0"/>
+    <boolean name="imssms.sms_over_ims_available_without_voice_capa_bool" value="true"/>
+    <boolean name="imssms.support_limited_admin_sms_mode_bool" value="true"/>
+    <boolean name="imsvoice.ignore_vops_for_volte_enable_bool" value="false"/>
+    <boolean name="imsvoice.required_volte_block_by_ssac_bool" value="true"/>
+    <int name="imsvoice.volte_hys_time_sec_int" value="60"/>
+    <boolean name="imswfc.support_vowifi_capability_when_wifi_only_or_preferred_in_roaming_bool" value="true"/>
+
+    <!-- MTC default -->
+    <boolean name="imsvoice.maintain_multiple_early_sessions_by_forking_bool" value="false"/>
+    <boolean name="imsvoice.stop_ringback_timer_by_183_with_sdp_body_bool" value="true"/>
+    <int name="imsvoice.18x_timer_millis_int" value="195000"/>
+    <int name="imsvoice.policy_for_tcall_timer_expiry_of_volte_call_int" value="3"/>
+    <int name="imswfc.policy_for_tcall_timer_expiry_of_vowifi_call_int" value="3"/>
+    <int name="imsvoice.incoming_call_reject_code_for_user_decline_int" value="600"/>
+    <int name="imsvoice.incoming_call_reject_code_for_no_answer_int" value="486"/>
+    <int name="imsvoice.prack_update_response_wait_timer_millis_int" value="-1"/>
+    <int name="imsvoice.session_refresh_trigger_interval_sec_int" value="5"/>
+    <int name="imsvoice.policy_for_local_ringback_tone_with_180_response_int" value="1"/>
+    <boolean name="imsvoice.use_cause_code_to_determine_cancel_reason_bool" value="false"/>
+    <int name="imsvoice.policy_for_prack_delivery_failure_int" value="2"/>
+    <int name="imsvoice.call_max_count_int" value="2"/>
+    <int name="imsvt.convert_remote_response_timer_millis_int" value="60000"/>
+    <int name="imsvt.convert_user_response_timer_millis_int" value="55000"/>
+    <int name="imsvoice.sip_status_code_for_rejecting_call_type_change_int" value="603"/>
+    <boolean name="imsvt.set_video_text_feature_exclusively_in_contact_header_by_session_type_bool" value="true"/>
+    <string-array name="imsvoice.carrier_specific_sip_headers_string_array" num="1">
+        <item value="P-Com.ServiceType"/>
+    </string-array>
+    <boolean name="imsvt.support_video_call_upgrade_regardless_of_feature_tags_bool" value="false"/>
+    <int name="imsvoice.media_type_for_offerless_invite_int" value="1"/>
+    <int name="imsvoice.media_type_for_offerless_reinvite_int" value="1"/>
+    <boolean name="imsvt.support_video_call_only_in_vops_off_status_bool" value="true"/>
+    <boolean name="imswfc.reject_vowifi_voice_call_when_vowifi_setting_off_bool" value="true"/>
+    <int name="imsvt.policy_for_text_with_video_int" value="0"/>
+    <int name="imsvoice.silent_redial_max_retry_count_int" value="1"/>
+    <int name="imsvoice.silent_redial_interval_millis_int" value="0"/>
+    <boolean name="imsvoice.reject_offerless_invite_bool" value="false"/>
+    <boolean name="imsvoice.allow_multiple_call_including_video_call_bool" value="true"/>
+    <boolean name="imswfc.enable_fake_qos_call_flow_on_wifi_bool" value="false"/>
+    <int-array name="ims.information_level_of_geolocation_pidf_int_array" num="6">
+        <item value="0"/> <!-- NON_EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- NON_EMERGENCY_ON_CELLULAR -->
+        <item value="0"/> <!-- EMERGENCY_ON_CELLULAR -->
+        <item value="0"/> <!-- NORMAL_ROUTING_EMERGENCY_ON_WIFI -->
+        <item value="0"/> <!-- NORMAL_ROUTING_EMERGENCY_ON_CELLULAR -->
+    </int-array>
+    <int-array name="imsvoice.message_type_support_geolocation_pidf_int_array" num="1">
+        <item value="0"/> <!-- INVITE -->
+    </int-array>
+    <int-array name="imsvoice.geolocation_block_condition_int_array" num="1">
+        <item value="0"/> <!-- IN_ROAMING -->
+    </int-array>
+    <boolean name="imsvoice.use_carrier_specific_contact_header_for_options_response_bool" value="true"/>
+    <boolean name="imsvoice.use_carrier_specific_reject_phrase_for_incoming_call_during_no_registration_bool" value="true"/>
+    <int name="imsvoice.mo_call_request_timeout_for_eps_fallback_trigger_millis_int" value="6000"/>
+    <int name="imsvoice.eps_fallback_watchdog_time_millis_int" value="6000"/>
+    <boolean name="imsvoice.eps_fallback_trigger_by_rrc_reject_wait_time_bool" value="true"/>
+    <boolean name="imsvoice.require_registration_after_eps_fallback_trigger_for_silent_redial_bool" value="true"/>
+    <int name="imsvoice.send_udp_keep_alive_interval_time_millis_int" value="2000"/>
+    <int name="imsvoice.call_reject_code_for_not_acceptable_call_type_int" value="603"/>
+    <boolean name="imsvt.one_way_video_call_by_local_end_supported_bool" value="false"/>
+    <boolean name="imsvt.one_way_video_call_by_remote_end_supported_bool" value="false"/>
+    <boolean name="imsvoice.notify_conf_state_when_anonymous_user_bool" value="true"/>
+    <boolean name="imsvoice.call_mergeable_on_conference_on_hold_bool" value="true"/>
+    <boolean name="imsvoice.check_ui_condition_for_incoming_resume_bool" value="true"/>
+    <int name="imsvoice.policy_for_403_response_for_invite_int" value="0"/>
+    <string-array name="imsvoice.reject_code_and_action_set_string_array" num="64">
+        <item value="300:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="301:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="302:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="305:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="380:6,0"/> <!-- NON_UE_DETECTABLE_EMERGENCY_CALL, CSFB  -->
+        <item value="400:9"/> <!-- USSI_CSFB -->
+        <item value="401:9"/> <!-- USSI_CSFB -->
+        <item value="402:9"/> <!-- USSI_CSFB -->
+        <item value="403:9,8,13,7"/> <!-- USSI_CSFB, TERMINATE_BY_REASON_PHRASE, TERMINATE_BY_REASON_HEADER_TEXT, HANDLE_FORBIDDEN_BY_POLICY -->
+        <item value="404:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="405:9"/> <!-- USSI_CSFB -->
+        <item value="406:9"/> <!-- USSI_CSFB -->
+        <item value="407:9"/> <!-- USSI_CSFB -->
+        <item value="408:9"/> <!-- USSI_CSFB -->
+        <item value="410:9"/> <!-- USSI_CSFB -->
+        <item value="412:9"/> <!-- USSI_CSFB -->
+        <item value="413:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="414:9"/> <!-- USSI_CSFB -->
+        <item value="415:9"/> <!-- USSI_CSFB -->
+        <item value="416:9"/> <!-- USSI_CSFB -->
+        <item value="417:9"/> <!-- USSI_CSFB -->
+        <item value="420:9"/> <!-- USSI_CSFB -->
+        <item value="421:9"/> <!-- USSI_CSFB -->
+        <item value="422:9"/> <!-- USSI_CSFB -->
+        <item value="423:9"/> <!-- USSI_CSFB -->
+        <item value="424:9"/> <!-- USSI_CSFB -->
+        <item value="428:9"/> <!-- USSI_CSFB -->
+        <item value="429:9"/> <!-- USSI_CSFB -->
+        <item value="430:9"/> <!-- USSI_CSFB -->
+        <item value="433:9"/> <!-- USSI_CSFB -->
+        <item value="436:9"/> <!-- USSI_CSFB -->
+        <item value="437:9"/> <!-- USSI_CSFB -->
+        <item value="438:9"/> <!-- USSI_CSFB -->
+        <item value="439:9"/> <!-- USSI_CSFB -->
+        <item value="440:9"/> <!-- USSI_CSFB -->
+        <item value="469:9"/> <!-- USSI_CSFB -->
+        <item value="470:9"/> <!-- USSI_CSFB -->
+        <item value="480:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="481:9"/> <!-- USSI_CSFB -->
+        <item value="482:9"/> <!-- USSI_CSFB -->
+        <item value="483:9"/> <!-- USSI_CSFB -->
+        <item value="484:9"/> <!-- USSI_CSFB -->
+        <item value="485:9"/> <!-- USSI_CSFB -->
+        <item value="486:3"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER -->
+        <item value="487:"/>
+        <item value="488:2,9"/> <!-- SILENT_REINVITE_BY_SDP_CONTENT, USSI_CSFB -->
+        <item value="489:9"/> <!-- USSI_CSFB -->
+        <item value="491:9"/> <!-- USSI_CSFB -->
+        <item value="493:9"/> <!-- USSI_CSFB -->
+        <item value="494:0"/> <!-- CSFB -->
+        <item value="499:9"/> <!-- USSI_CSFB -->
+        <item value="500:3,12,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, TERMINATE_BY_RESPONSE_SOURCE, USSI_CSFB -->
+        <item value="501:9"/> <!-- USSI_CSFB -->
+        <item value="502:9"/> <!-- USSI_CSFB -->
+        <item value="503:10,9"/> <!-- BLOCK_CALL_BY_TIMER, USSI_CSFB -->
+        <item value="504:4,9"/> <!-- REGISTRATION_RESTORATION_ON_IMS3GPP_BY_POLICY, USSI_CSFB -->
+        <item value="505:9"/> <!-- USSI_CSFB -->
+        <item value="513:9"/> <!-- USSI_CSFB -->
+        <item value="580:9"/> <!-- USSI_CSFB -->
+        <item value="600:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="603:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="604:9"/> <!-- USSI_CSFB -->
+        <item value="606:2,9"/> <!-- SILENT_REINVITE_BY_SDP_CONTENT, USSI_CSFB -->
+        <item value="699:9"/> <!-- USSI_CSFB -->
+    </string-array>
+    <int-array name="imsvoice.csfb_block_condition_int_array" num="3">
+        <item value="0"/> <!-- CSFB_BLOCK_CONDITION_IF_EPS_ONLY_ATTACH -->
+        <item value="1"/> <!-- CSFB_BLOCK_CONDITION_IN_NR -->
+        <item value="2"/> <!-- CSFB_BLOCK_CONDITION_IN_WIFI -->
+    </int-array>
+    <int name="imswfc.policy_for_override_media_inactivity_to_wifi_lost_int" value="2"/>
+
+    <!-- MTC terminate reason -->
+    <string name="imsvoice.call_terminate_reason_header_user_ends_call_string">USER;text=&quot;User Triggered&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_user_ends_and_rtp_timeout_string">USER;text=&quot;User Triggered&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_user_ends_and_sip_response_timeout_string">USER;text=&quot;User Triggered&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_rtp_timeout_string">USER;text=&quot;RTP-RTCP Timeout&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_media_bearer_loss_string">USER;text=&quot;Media bearer loss&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_sip_timeout_string">USER;text=&quot;SIP timeout - no ACK&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_sip_response_timeout_string">USER;text=&quot;SIP response time-out&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_call_setup_timeout_string">USER;text=&quot;Call-setup time-out&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_terminating_earlydialog_string">USER;text=&quot;New Dialog Established&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_session_refresh_failure_string">USER;text=&quot;Session Expired&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_conference_call_joined_string">USER;text=&quot;Far Device Joined N-way Call&quot;</string>
+    <string name="imsemergency.call_terminate_reason_header_user_ends_and_sip_response_timeout_string">USER;text=&quot;User Triggered&quot;</string>
+
+    <!-- MTC reject phrase -->
+    <string name="imsvoice.call_reject_reason_phrase_user_reject_string">Call Rejected By User</string>
+    <string name="imsvoice.call_reject_reason_phrase_on_connecting_call_string">Establishing Another Call</string>
+    <string name="imsvoice.call_reject_reason_phrase_exceeds_max_call_count_string">Already On Two Calls</string>
+    <string name="imsvoice.call_reject_reason_phrase_no_answer_by_user_string">No Answer</string>
+    <string name="imsvoice.call_reject_reason_phrase_on_converting_string">Video Upgrade Request In Progress</string>
+    <string name="imsvoice.call_reject_reason_phrase_negotiation_failure_string">Codec not supported</string>
+    <string name="imsvoice.call_reject_reason_phrase_vowifi_off_string">VoWiFi OFF</string>
+    <string name="imsvoice.call_reject_reason_phrase_access_class_blocked_string">SSAC ON</string>
+    <string name="imsvoice.call_reject_reason_phrase_vops_off_string">VOPS OFF</string>
+
+    <!-- MTC conference call -->
+    <boolean name="imsvoice.check_conference_event_package_version_bool" value="true"/>
+    <boolean name="imsvoice.conference_refer_to_uri_source_paid_bool" value="true"/>
+    <int name="imsvoice.conference_drop_refer_to_uri_source_type_int" value="2"/>
+    <boolean name="imsvoice.use_matching_policy_user_entity_for_partial_update_bool" value="false"/>
+    <int name="imsvoice.conference_sip_flow_order_int" value="0"/>
+    <boolean name="imsvt.video_hold_with_direction_inactive_bool" value="true"/>
+    <boolean name="imsrtt.text_hold_with_direction_inactive_bool" value="true"/>
+    <boolean name="imsvoice.incoming_resume_event_support_bool" value="true"/>
+    <boolean name="imsvoice.support_conference_refer_subscribe_bool" value="true"/>
+    <int name="imsvoice.call_type_after_audio_and_video_call_merged_int" value="0"/>
+
+    <!-- MTC emergency call -->
+    <boolean name="imsemergency.emergency_call_over_emergency_pdn_on_cellular_bool" value="true"/>
+    <boolean name="imsemergency.exclude_uri_parameters_for_emergency_test_number_bool" value="true"/>
+    <int name="imsemergency.emergency_rtt_guard_timer_millis_int" value="-1"/>
+    <int-array name="imsvoice.registration_to_18x_timer_millis_int_array" num="2">
+        <item value="20000"/> <!-- EMERGENCY_LTE-->
+        <item value="20000"/> <!-- EMERGENCY_WIFI -->
+    </int-array>
+    <int-array name="imsemergency.policy_for_emergency_urn_int_array" num="1">
+        <item value="1"/> <!-- NOT_USE_SERVICE_CATEGORY -->
+    </int-array>
+    <string-array name="imsemergency.contact_header_address_in_invite_string_array" num="12">
+        <item value=""/> <!-- REG_MODE_NORMAL -->
+        <item value=""/> <!-- REG_MODE_ADMIN -->
+        <item value="sip:#IMSI#@#IP#:#PORT#"/> <!-- REG_MODE_INTERNAL -->
+        <item value="sip:user@#IP#:#PORT#"/> <!-- REG_MODE_NOUICC -->
+        <item value=""/> <!-- REG_MODE_NORMAL and domestic roaming -->
+        <item value=""/> <!-- REG_MODE_ADMIN and domestic roaming -->
+        <item value="sip:#IMSI#@#IP#:#PORT#"/> <!-- REG_MODE_INTERNAL and domestic roaming -->
+        <item value="sip:user@#IP#:#PORT#"/> <!-- REG_MODE_NOUICC and domestic roaming -->
+        <item value=""/> <!-- REG_MODE_NORMAL and international roaming -->
+        <item value=""/> <!-- REG_MODE_ADMIN and international roaming -->
+        <item value="sip:#IMSI#@#IP#:#PORT#"/> <!-- REG_MODE_INTERNAL and international roaming -->
+        <item value="sip:user@#IP#:#PORT#"/> <!-- REG_MODE_NOUICC and international roaming -->
+    </string-array>
+    <string-array name="imsemergency.p_preferred_identity_header_in_invite_string_array" num="4">
+        <item value=""/> <!-- REG_MODE_NORMAL -->
+        <item value=""/> <!-- REG_MODE_ADMIN -->
+        <item value="#PUID#"/> <!-- REG_MODE_INTERNAL -->
+        <item value="sip:#IMEIWITHHYPHEN#@#IP#:#PORT#"/> <!-- REG_MODE_NOUICC -->
+    </string-array>
+    <int name="imsemergency.emergency_tcall_timer_millis_int" value="-1"/>
+
+    <!-- Mts -->
+    <boolean name="imssms.sms_use_dialed_number_for_request_uri_bool" value="true"/>
+    <int name="imssms.sms_reg_policy_for_503_response_int" value="5"/>
+    <boolean name="imssms.sms_evaluate_radio_status_for_3rd_attempt_bool" value="true"/>
+
+    <!-- Uce -->
+    <int name="imsuce.expire_value_publish_sec_int" value="1200"/>
+    <int name="imsuce.extended_expire_value_publish_sec_int" value="86400"/>
+    <int name="imsuce.publish_refresh_ratio_int" value="90"/>
+    <int name="imsuce.expire_value_list_subscribe_sec_int" value="30"/>
+    <int name="imsuce.anonymous_fetch_method_int" value="1"/>
+    <int name="imsuce.immediately_retry_publish_response_max_count_int" value="1"/>
+    <int-array name="imsuce.variable_time_retry_publish_response_int_array" num="5">
+        <item value="408"/>
+        <item value="500"/>
+        <item value="503"/>
+        <item value="603"/>
+        <item value="0"/>
+    </int-array>
+    <int-array name="imsuce.variable_time_retry_publish_response_time_sec_int_array" num="5">
+        <item value="60"/>
+        <item value="120"/>
+        <item value="240"/>
+        <item value="480"/>
+        <item value="21600"/>
+    </int-array>
+    <int-array name="imsuce.reattempt_registration_publish_response_int_array" num="1">
+        <item value="403"/>
+    </int-array>
+    <int-array name="imsuce.reattempt_registration_subscribe_response_int_array" num="1">
+        <item value="403"/>
+    </int-array>
+
+    <!-- Media -->
+    <boolean name="imsvoice.media_anbr_capability_in_modem_bool" value="true"/>
+    <pbundle_as_map name="imsvt.hevc_payload_description_bundle">
+        <pbundle_as_map name="116">
+            <int name="imsvt.video_codec_attribute_packetization_mode_int" value="1"/>
+            <int-array name="imsvt.video_codec_attribute_resolution_int_array" num="2">
+                <item value="720"/>
+                <item value="1280"/>
+            </int-array>
+            <int name="imsvt.hevc_profile_int" value="1"/>
+            <int name="imsvt.hevc_level_int" value="93"/>
+        </pbundle_as_map>
+    </pbundle_as_map>
+    <string-array name="imsvt.video_codec_frame_size_string_array" num="4">
+        <item value="116 720 1280"/>
+        <item value="121 480 640"/>
+        <item value="122 480 640"/>
+        <item value="123 240 320"/>
+    </string-array>
+    <boolean name="imsvt.video_codec_hevc_priority_order_bool" value="true"/>
+    <int-array name="imsvoice.audio_rtp_port_range_int_array" num="2">
+        <item value="61184"/>
+        <item value="62208"/>
+    </int-array>
+    <boolean name="imsvoice.audio_bw_nego_option_bool" value="false"/>
+    <int name="imsvoice.audio_maxred_int" value="-1"/>
+    <int name="imsvoice.audio_ptime_millis_int" value="20"/>
+    <int name="imsvoice.audio_maxptime_millis_int" value="240"/>
+    <boolean name="imsvoice.audio_show_codec_attribute_dtx_bool" value="false"/>
+    <boolean name="imsvoice.audio_show_codec_attribute_amrwbio_modeset_bool" value="false"/>
+    <int name="imsvoice.evs_amrwb_io_mode_set_int" value="7"/>
+    <boolean name="imsvoice.audio_rtcpxr_enable_bool" value="true"/>
+    <boolean name="imsvoice.audio_rtcpxr_statistics_bool" value="true"/>
+    <boolean name="imsvoice.audio_rtcpxr_voip_metrics_bool" value="true"/>
+    <boolean name="imsvoice.audio_rtcpxr_packet_loss_rle_bool" value="false"/>
+    <boolean name="imsvoice.audio_rtcpxr_packet_duplicate_rle_bool" value="false"/>
+    <int-array name="imsvoice.audio_rtcp_interval_int_array" num="2">
+        <item value="5"/>
+        <item value="2"/>
+    </int-array>
+    <boolean name="imsvoice.media_recvonly_early_session_bool" value="false"/>
+    <boolean name="imsvoice.codec_based_dynamic_as_enabled_bool" value="false"/>
+    <int name="imsvt.video_iframe_interval_sec_int" value="1"/>
+    <int name="imsvt.video_cvo_value_int" value="4"/>
+    <int name="imsvt.video_sdp_offer_cap_nego_for_avpf_int" value="1"/>
+    <int name="imsvt.video_avpf_feature_int" value="30"/>
+    <int-array name="imsvt.video_rtp_port_range_int_array" num="2">
+        <item value="62464"/>
+        <item value="63488"/>
+    </int-array>
+    <string-array name="imsvt.video_codec_image_attr_string_array" num="1">
+        <item value="send [x=240,y=320] recv [x=240,y=320] "/>
+    </string-array>
+    <int-array name="imsvt.video_rtcp_interval_int_array" num="2">
+        <item value="5"/>
+        <item value="2"/>
+    </int-array>
+    <boolean name="imsrtt.text_codec_empty_redundant_bool" value="false"/>
+    <int-array name="imsrtt.text_rtp_port_range_int_array" num="2">
+        <item value="63744"/>
+        <item value="64768"/>
+    </int-array>
+    <int name="imsrtt.text_codec_redundancy_level_int" value="3"/>
+    <int-array name="imsrtt.text_rtcp_interval_int_array" num="2">
+        <item value="5"/>
+        <item value="2"/>
+    </int-array>
+    <int name="imsemergency.emergency_ringback_timer_millis_int" value="-1"/>
+    <int-array name="imsvoice.call_initiation_to_18x_timer_millis_int_array" num="2">
+        <item value="-1"/>
+        <item value="-1"/>
+    </int-array>
+    <boolean name="ims.allow_cellular_network_info_header_bool" value="false"/>
+</carrier_config>

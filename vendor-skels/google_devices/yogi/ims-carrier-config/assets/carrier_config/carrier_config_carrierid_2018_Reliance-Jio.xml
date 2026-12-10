@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2022 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <!-- Ims General -->
+    <boolean name="ims.allow_sip_instance_param_in_contact_for_non_register_request_bool" value="true"/>
+    <boolean name="ims.allow_unknown_country_element_in_geolocation_pidf_bool" value="false"/>
+
+    <!-- Aos -->
+    <int name="ims.reg_retry_default_policy_int" value="1"/>
+    <int-array name="imsemergency.epdn_reject_causes_for_cross_stack_redial_int_array" num="1">
+        <item value="5"/>
+    </int-array>
+    <int-array name="imsemergency.network_attach_reject_causes_for_cross_stack_redial_int_array" num="4">
+        <item value="3"/>
+        <item value="6"/>
+        <item value="7"/>
+        <item value="8"/>
+    </int-array>
+    <boolean name="imswfc.required_wfc_block_by_airplane_mode_bool" value="true"/>
+    <int name="imswfc.registration_private_header_int" value="2"/>
+
+    <!-- Ut/Xcap -->
+    <int name="imsss.ut_oir_network_default_operation_int" value="1"/>
+    <boolean name="imsss.ut_omit_namespace_of_document_element_bool" value="true"/>
+    <boolean name="imsss.ut_omit_namespace_cp_bool" value="true"/>
+    <boolean name="imsss.ut_insert_new_rule_bool" value="true"/>
+    <boolean name="imsss.ut_support_cf_action_erasure_bool" value="false"/>
+
+    <!-- MTC -->
+    <int name="imswfc.policy_for_tcall_timer_expiry_of_vowifi_call_int" value="4"/>
+    <int name="imsvoice.policy_for_tcall_timer_expiry_of_volte_call_int" value="4"/>
+    <int name="imsvoice.silent_redial_max_duration_millis_int" value="128000"/>
+    <int name="imsvoice.silent_redial_interval_millis_int" value="8000"/>
+    <int name="imsvoice.silent_redial_max_retry_count_int" value="100"/>
+    <int name="imsvoice.silent_redial_ultimate_failure_action_int" value="1"/>
+    <int name="imsemergency.silent_redial_interval_millis_int" value="2000"/>
+    <string-array name="imsvoice.reject_code_and_action_set_string_array" num="64">
+        <item value="300:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="301:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="302:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="305:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="380:6,0"/> <!-- NON_UE_DETECTABLE_EMERGENCY_CALL, CSFB  -->
+        <item value="400:9"/> <!-- USSI_CSFB -->
+        <item value="401:9"/> <!-- USSI_CSFB -->
+        <item value="402:9"/> <!-- USSI_CSFB -->
+        <item value="403:9,7"/> <!-- USSI_CSFB, HANDLE_FORBIDDEN_BY_POLICY -->
+        <item value="404:3,9,7"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB, HANDLE_FORBIDDEN_BY_POLICY  -->
+        <item value="405:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="406:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="407:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="408:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="410:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="412:9"/> <!-- USSI_CSFB -->
+        <item value="413:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="414:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="415:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="416:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="417:9"/> <!-- USSI_CSFB -->
+        <item value="420:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="421:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="422:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="423:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="424:9"/> <!-- USSI_CSFB -->
+        <item value="428:9"/> <!-- USSI_CSFB -->
+        <item value="429:9"/> <!-- USSI_CSFB -->
+        <item value="430:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="433:9"/> <!-- USSI_CSFB -->
+        <item value="436:9"/> <!-- USSI_CSFB -->
+        <item value="437:9"/> <!-- USSI_CSFB -->
+        <item value="438:9"/> <!-- USSI_CSFB -->
+        <item value="439:9"/> <!-- USSI_CSFB -->
+        <item value="440:9"/> <!-- USSI_CSFB -->
+        <item value="469:9"/> <!-- USSI_CSFB -->
+        <item value="470:9"/> <!-- USSI_CSFB -->
+        <item value="480:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="481:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="482:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="483:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="484:9"/> <!-- USSI_CSFB -->
+        <item value="485:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="486:"/>
+        <item value="487:3,1"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE-->
+        <item value="488:3,2,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE_BY_SDP_CONTENT, SILENT_REINVITE, USSI_CSFB -->
+        <item value="489:9"/> <!-- USSI_CSFB -->
+        <item value="491:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="493:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="494:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="499:9"/> <!-- USSI_CSFB -->
+        <item value="500:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="501:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="502:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="503:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="504:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="505:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="513:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="580:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="600:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="603:9"/> <!-- USSI_CSFB -->
+        <item value="604:3,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE, USSI_CSFB -->
+        <item value="606:3,2,1,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, SILENT_REINVITE_BY_SDP_CONTENT, SILENT_REINVITE, USSI_CSFB -->
+        <item value="699:9"/> <!-- USSI_CSFB -->
+    </string-array>
+    <string-array name="imsemergency.reject_code_and_action_set_string_array" num="2">
+        <item value="380:4"/> <!-- CROSS_SIM_TEMP_FAILURE -->
+        <item value="480:9"/> <!-- SILENT_REINVITE -->
+    </string-array>
+    <!-- MTC terminate reason -->
+    <string name="imsvoice.call_terminate_reason_header_user_ends_call_string">SIP;text=&quot;USER DISCONNECTED&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_rtp_timeout_string">SIP;text=&quot;No Media&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_media_bearer_loss_string">SIP;text=&quot;DRB LOST&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_sip_response_timeout_string">SIP;text=&quot;TIME OUT&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_call_setup_timeout_string">SIP;text=&quot;No RESPONSE&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_session_refresh_failure_string">SIP;text=&quot;EXPIRE&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_network_lost_string">SIP;text=&quot;NETWORK COVERAGE LOST&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_media_not_supported_string">SIP;text=&quot;Offer Refused&quot;</string>
+    <string name="imsvoice.call_terminate_reason_header_media_bearer_not_met_string">SIP;text=&quot;QOS&quot;</string>
+
+    <!-- Media -->
+    <boolean name="imsvoice.audio_bw_nego_option_bool" value="true"/>
+    <int name="imsvoice.audio_rtp_dscp_int" value="46"/>
+    <int name="imsvoice.audio_telephone_event_duration_millis_int" value="200"/>
+    <int name="imsvoice.evs_amrwb_io_mode_set_int" value="7"/>
+    <boolean name="imsvoice.codec_based_dynamic_as_enabled_bool" value="false"/>
+    <int name="imsvt.video_iframe_interval_sec_int" value="1"/>
+    <int name="imsvt.video_send_periodic_sps_pps_int" value="1"/>
+    <boolean name="imsvt.video_drop_p_frame_bool" value="true"/>
+    <int name="imsvt.video_cvo_value_int" value="4"/>
+    <int name="imsvt.video_sdp_offer_cap_nego_for_avpf_int" value="1"/>
+    <int name="imsvt.video_avpf_feature_int" value="7"/>
+    <int-array name="imsvt.video_codec_bitrate_int_array" num="1">
+        <item value="384"/>
+    </int-array>
+    <boolean name="imsvt.dynamic_video_quality_supported_bool" value="true"/>
+</carrier_config>

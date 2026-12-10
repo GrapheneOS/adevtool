@@ -55,6 +55,7 @@ export interface DeviceConfig {
     backport_radio_firmware: boolean
     prev_build_id: string
     has_cellular: boolean
+    import_ims_carrier_configs: boolean
     // ignored when undefined
     platform_security_patch_level_override?: string
     odm_skus: string[]
@@ -241,6 +242,7 @@ const DEFAULT_CONFIG_BASE = {
     is_beta_backport_build_id: false,
     backport_bootloader_firmware: false,
     backport_radio_firmware: false,
+    import_ims_carrier_configs: false,
     odm_skus: [],
     gservices_flags_inclusions: structuredClone(EMPTY_INCLUDE_FILTERS),
     gservices_flags_exclusions: structuredClone(EMPTY_INCLUDE_FILTERS),

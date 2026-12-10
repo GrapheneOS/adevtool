@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2022 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <!-- Ims General -->
+    <boolean name="ims.allow_unknown_country_element_in_geolocation_pidf_bool" value="false"/>
+
+    <!-- Aos -->
+    <boolean name="ims.block_reg_on_cs_call_bool" value="false"/>
+    <int-array name="ims.ims_identity_priority_int_array" num="1">
+        <item value="1"/>
+    </int-array>
+    <int name="imswfc.registration_private_header_int" value="2"/>
+
+    <!-- Ut/Xcap -->
+    <boolean name="imsss.ut_sync_with_cs_for_tb_ss_bool" value="false"/>
+    <boolean name="imsss.ut_omit_unrecognized_elements_in_cb_action_bool" value="true"/>
+
+    <!-- ImsMedia -->
+    <boolean name="imsvoice.audio_bw_nego_option_bool" value="true"/>
+    <int name="imsvoice.audio_rtp_dscp_int" value="46"/>
+    <int name="imsvoice.audio_telephone_event_duration_millis_int" value="200"/>
+    <int name="imsvoice.audio_maxred_int" value="220"/>
+    <boolean name="imsvoice.audio_show_codec_attribute_dtx_bool" value="false"/>
+    <boolean name="imsvoice.audio_show_codec_attribute_amrwbio_modeset_bool" value="false"/>
+</carrier_config>

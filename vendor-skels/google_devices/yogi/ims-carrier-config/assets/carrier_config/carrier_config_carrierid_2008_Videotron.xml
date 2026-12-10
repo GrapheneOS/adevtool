@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+ * Copyright (C) 2022 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+-->
+<carrier_config>
+    <!-- Aos -->
+    <int name="ims.reg_retry_305_policy_int" value="3"/>
+    <boolean name="imsemergency.reg_timer_for_ecall_timeout_as_failure_bool" value="false"/>
+    <int name="imsemergency.reg_timer_for_ecall_millis_int" value="4000"/>
+    <boolean name="imswfc.notify_ike_auth_failure_for_wfc_activation_bool" value="true"/>
+
+    <!-- MTC -->
+    <string-array name="imsvoice.reject_code_and_action_set_string_array" num="64">
+        <item value="300:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="301:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="302:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="305:5,9"/> <!-- REDIRECTION_BY_CONTACT, USSI_CSFB -->
+        <item value="380:6,0"/> <!-- NON_UE_DETECTABLE_EMERGENCY_CALL, CSFB  -->
+        <item value="400:9"/> <!-- USSI_CSFB -->
+        <item value="401:9"/> <!-- USSI_CSFB -->
+        <item value="402:9"/> <!-- USSI_CSFB -->
+        <item value="403:9,7"/> <!-- USSI_CSFB, HANDLE_FORBIDDEN_BY_POLICY -->
+        <item value="404:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="405:9"/> <!-- USSI_CSFB -->
+        <item value="406:9"/> <!-- USSI_CSFB -->
+        <item value="407:9"/> <!-- USSI_CSFB -->
+        <item value="408:9"/> <!-- USSI_CSFB -->
+        <item value="410:9"/> <!-- USSI_CSFB -->
+        <item value="412:9"/> <!-- USSI_CSFB -->
+        <item value="413:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="414:9"/> <!-- USSI_CSFB -->
+        <item value="415:9"/> <!-- USSI_CSFB -->
+        <item value="416:9"/> <!-- USSI_CSFB -->
+        <item value="417:9"/> <!-- USSI_CSFB -->
+        <item value="420:9"/> <!-- USSI_CSFB -->
+        <item value="421:9"/> <!-- USSI_CSFB -->
+        <item value="422:9"/> <!-- USSI_CSFB -->
+        <item value="423:9"/> <!-- USSI_CSFB -->
+        <item value="424:9"/> <!-- USSI_CSFB -->
+        <item value="428:9"/> <!-- USSI_CSFB -->
+        <item value="429:9"/> <!-- USSI_CSFB -->
+        <item value="430:9"/> <!-- USSI_CSFB -->
+        <item value="433:9"/> <!-- USSI_CSFB -->
+        <item value="436:9"/> <!-- USSI_CSFB -->
+        <item value="437:9"/> <!-- USSI_CSFB -->
+        <item value="438:9"/> <!-- USSI_CSFB -->
+        <item value="439:9"/> <!-- USSI_CSFB -->
+        <item value="440:9"/> <!-- USSI_CSFB -->
+        <item value="469:9"/> <!-- USSI_CSFB -->
+        <item value="470:9"/> <!-- USSI_CSFB -->
+        <item value="480:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="481:9"/> <!-- USSI_CSFB -->
+        <item value="482:9"/> <!-- USSI_CSFB -->
+        <item value="483:9"/> <!-- USSI_CSFB -->
+        <item value="484:9"/> <!-- USSI_CSFB -->
+        <item value="485:9"/> <!-- USSI_CSFB -->
+        <item value="486:3"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER -->
+        <item value="487:"/>
+        <item value="488:2,9"/> <!-- SILENT_REINVITE_BY_SDP_CONTENT, USSI_CSFB -->
+        <item value="489:9"/> <!-- USSI_CSFB -->
+        <item value="491:9"/> <!-- USSI_CSFB -->
+        <item value="493:9"/> <!-- USSI_CSFB -->
+        <item value="494:9"/> <!-- USSI_CSFB -->
+        <item value="499:9"/> <!-- USSI_CSFB -->
+        <item value="500:3,12,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, TERMINATE_BY_RESPONSE_SOURCE, USSI_CSFB -->
+        <item value="501:9"/> <!-- USSI_CSFB -->
+        <item value="502:9"/> <!-- USSI_CSFB -->
+        <item value="503:10,0"/> <!-- BLOCK_CALL_BY_TIMER, CSFB -->
+        <item value="504:4,0"/> <!-- REGISTRATION_RESTORATION_ON_IMS3GPP_BY_POLICY, CSFB -->
+        <item value="505:9"/> <!-- USSI_CSFB -->
+        <item value="513:9"/> <!-- USSI_CSFB -->
+        <item value="580:9"/> <!-- USSI_CSFB -->
+        <item value="600:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="603:3,9"/> <!-- SILENT_REINVITE_BY_RETRY_AFTER, USSI_CSFB -->
+        <item value="604:9"/> <!-- USSI_CSFB -->
+        <item value="606:2,9"/> <!-- SILENT_REINVITE_BY_SDP_CONTENT, USSI_CSFB -->
+        <item value="699:9"/> <!-- USSI_CSFB -->
+    </string-array>
+
+    <string-array name="imsemergency.reject_code_and_action_set_string_array" num="64">
+        <item value="300:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="301:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="302:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="305:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="380:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="400:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="401:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="402:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="403:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="404:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="405:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="406:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="407:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="408:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="410:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="412:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="413:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="414:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="415:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="416:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="417:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="420:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="421:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="422:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="423:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="424:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="428:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="429:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="430:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="433:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="436:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="437:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="438:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="439:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="440:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="469:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="470:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="480:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="481:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="482:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="483:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="484:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="485:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="486:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="487:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="488:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="489:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="491:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="493:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="494:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="499:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="500:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="501:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="502:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="503:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="504:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="505:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="513:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="580:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="600:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="603:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="604:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="606:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+        <item value="699:3"/> <!-- SILENT_REINVITE_ANONYMOUS -->
+    </string-array>
+    <int-array name="imsemergency.policy_for_emergency_urn_int_array" num="1">
+        <item value="1"/> <!-- NOT_USE_SERVICE_CATEGORY -->
+    </int-array>
+
+    <!-- Media -->
+    <boolean name="imsvoice.audio_bw_nego_option_bool" value="false"/>
+    <int name="imsvoice.audio_maxred_int" value="220"/>
+    <int name="imsvoice.policy_of_local_numbers_int" value="1"/>
+
+    <!-- SMS -->
+    <int name="imssms.sms_reg_policy_for_503_response_int" value="8"/>
+    <int name="imssms.sms_reg_policy_for_504_response_int" value="8"/>
+</carrier_config>
