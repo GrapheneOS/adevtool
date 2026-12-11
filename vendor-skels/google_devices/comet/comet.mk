@@ -4552,7 +4552,6 @@ PRODUCT_COPY_FILES += \
     vendor/google_devices/comet/proprietary/vendor/lib64/libcommand_fds.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcommand_fds.dylib.so \
     vendor/google_devices/comet/proprietary/vendor/lib64/libcppbor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppbor.so \
     vendor/google_devices/comet/proprietary/vendor/lib64/libcppcose_rkp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcppcose_rkp.so \
-    vendor/google_devices/comet/proprietary/vendor/lib64/libcurl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcurl.so \
     vendor/google_devices/comet/proprietary/vendor/lib64/libcustomgnss.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcustomgnss.so \
     vendor/google_devices/comet/proprietary/vendor/lib64/libcutils_bindgen.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcutils_bindgen.dylib.so \
     vendor/google_devices/comet/proprietary/vendor/lib64/libcxx.dylib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcxx.dylib.so \

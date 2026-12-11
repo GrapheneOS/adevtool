@@ -10,6 +10,8 @@ TRUSTY_KEYMINT_IMPL := rust
 
 PRODUCT_PACKAGES += GosOverlay
 
+PRODUCT_PACKAGES += libcurl.vendor
+
 PRODUCT_PACKAGES += init.zumapro.grapheneos.rc
 
 PRODUCT_CHECK_VENDOR_SEAPP_VIOLATIONS := true

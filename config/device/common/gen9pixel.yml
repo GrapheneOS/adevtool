@@ -7,3 +7,8 @@ device:
 generate_release_env:
   DISABLE_FIPS: true
   FASTBOOT_MAX_DOWNLOAD_SIZE: '0xf900000'
+
+filters:
+  file_exclusions:
+    match:
+      - vendor/lib64/libcurl.so
