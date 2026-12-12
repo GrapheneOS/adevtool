@@ -84,6 +84,9 @@ async function doDevice(
     await getHostBinPath('aapt2'),
     pathResolver.resolve(Partition.System, 'framework/framework-res.apk'),
     getFrameworkResStableIdsPath(dirs),
+    config.device.reconcile_framework_res_ids
+      ? path.join(OS_CHECKOUT_DIR, 'frameworks/base/core/res/res/values/public-final.xml')
+      : undefined,
   )
 
   // customSrc can point to a (directory containing) system state JSON

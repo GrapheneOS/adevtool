@@ -58,6 +58,7 @@ export interface DeviceConfig {
     import_ims_carrier_configs: boolean
     // ignored when undefined
     platform_security_patch_level_override?: string
+    reconcile_framework_res_ids?: boolean
     odm_skus: string[]
     // This information is required to make a GMS checkin. For some devices, these values are only
     // in the kernel / online specs, so not easily parsable from unpacked factory image.
