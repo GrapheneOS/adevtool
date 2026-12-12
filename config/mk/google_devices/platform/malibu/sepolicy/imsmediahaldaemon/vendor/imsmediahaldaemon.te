@@ -1,0 +1,2 @@
+# getifaddrs() needs nlmsg on 6.18. hal_telephony_server supplies the xperms.
+allow imsmediahaldaemon self:netlink_route_socket nlmsg;
