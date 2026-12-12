@@ -930,10 +930,12 @@ filters:
       - vendor/etc/init/hw/init.modem.rc
       - vendor/etc/init/hw/init.modem_data.rc
       - vendor/etc/init/hw/init.mustang.rc
+      - vendor/etc/init/hw/init.oriole.rc
       - vendor/etc/init/hw/init.pantah.rc
       - vendor/etc/init/hw/init.panther.rc
       - vendor/etc/init/hw/init.persist.rc
       - vendor/etc/init/hw/init.rango.rc
+      - vendor/etc/init/hw/init.raven.rc
       - vendor/etc/init/hw/init.raviole.rc
       - vendor/etc/init/hw/init.shiba.rc
       - vendor/etc/init/hw/init.stallion.rc
