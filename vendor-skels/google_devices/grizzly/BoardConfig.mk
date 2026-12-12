@@ -47,7 +47,6 @@ BOARD_KERNEL_CMDLINE += \
     rcutree.enable_rcu_lazy \
     swiotlb=noforce \
     disable_dma32=on \
-    rodata=on \
     sysctl.kernel.sched_pelt_multiplier=4 \
     arm64.nomops \
     aoc_core.aoc_panic_on_ssr_failure=1 \

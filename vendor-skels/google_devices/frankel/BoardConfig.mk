@@ -53,7 +53,6 @@ BOARD_KERNEL_CMDLINE += \
     disable_dma32=on \
     sysctl.kernel.sched_pelt_multiplier=4 \
     aoc_core.aoc_enable_gsa_boot=1 \
-    rodata=on \
     arm_smmu_v3_kvm.smc_s2=true \
     at24.write_timeout=100 \
     log_buf_len=1024K \
