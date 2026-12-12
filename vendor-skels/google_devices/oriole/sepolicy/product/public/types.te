@@ -1,0 +1,8 @@
+type camera_binder_service, protected_service, service_manager_type, hal_service_type;
+type camera_cameraidremapper_service, protected_service, service_manager_type, hal_service_type;
+type camera_lyricconfigprovider_service, protected_service, service_manager_type, hal_service_type;
+type vendor_pbcs_app, domain, coredomain;
+type vendor_pcs_app, domain, coredomain;
+type better_bug_app, domain, coredomain;
+type pixelsupport_app, domain, coredomain;
+type omadm_app, domain;

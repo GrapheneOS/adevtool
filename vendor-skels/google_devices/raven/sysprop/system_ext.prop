@@ -1,0 +1,2 @@
+remote_provisioning.use_cert_processor=false
+ro.camerax.extensions.enabled=true

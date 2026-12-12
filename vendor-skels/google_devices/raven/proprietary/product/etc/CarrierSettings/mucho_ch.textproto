@@ -1,0 +1,29 @@
+canonical_name: "mucho_ch"
+version: 79000000002
+apns {
+  apn {
+    name: "Mucho"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    user_editable: false
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    bearer_bitmask: "14|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "enabledMMS"
+    bool_value: false
+  }
+}
+last_updated {
+  seconds: 1756276427
+}

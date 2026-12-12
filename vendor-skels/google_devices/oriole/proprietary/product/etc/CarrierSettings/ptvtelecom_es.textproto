@@ -1,0 +1,55 @@
+canonical_name: "ptvtelecom_es"
+version: 79000000003
+apns {
+  apn {
+    name: "PTV Telecom"
+    value: "datos"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    user_editable: false
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    bearer_bitmask: "14|18|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "XCAP"
+    value: "xcap"
+    type: XCAP
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "unloggable_numbers_string_array"
+    text_array {
+      item: "900018018"
+      item: "016"
+      item: "021"
+      item: "024"
+      item: "028"
+      item: "116000"
+      item: "116111"
+      item: "900202010"
+    }
+  }
+  config {
+    key: "wfc_spn_format_idx_int"
+    int_value: 1
+  }
+  config {
+    key: "xcap_apn_name_string"
+    text_value: "xcap"
+  }
+}
+last_updated {
+  seconds: 1779887872
+}

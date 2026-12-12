@@ -1,0 +1,205 @@
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.authsecret-service.citadel.xml",
+    src: "android.hardware.authsecret-service.citadel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.contexthub-service.generic.xml",
+    src: "android.hardware.contexthub-service.generic.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.dumpstate-service.xml",
+    src: "android.hardware.dumpstate-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.gnss@2.1-service-brcm.xml",
+    src: "android.hardware.gnss@2.1-service-brcm.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.health-service.gs101.xml",
+    src: "android.hardware.health-service.gs101.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.neuralnetworks@service-darwinn-aidl.xml",
+    src: "android.hardware.neuralnetworks@service-darwinn-aidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.oemlock-service.citadel.xml",
+    src: "android.hardware.oemlock-service.citadel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.power-service.pixel.xml",
+    src: "android.hardware.power-service.pixel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.power.stats-service.pixel.xml",
+    src: "android.hardware.power.stats-service.pixel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.keymint-service-v3.citadel.xml",
+    src: "android.hardware.security.keymint-service-v3.citadel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.sharesecret-service.citadel.xml",
+    src: "android.hardware.security.sharesecret-service.citadel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.thermal-service.pixel.xml",
+    src: "android.hardware.thermal-service.pixel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.usb-service.xml",
+    src: "android.hardware.usb-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.usb.gadget-service.xml",
+    src: "android.hardware.usb.gadget-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.vibrator-service.cs40l25.xml",
+    src: "android.hardware.vibrator-service.cs40l25.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.weaver-service.citadel.xml",
+    src: "android.hardware.weaver-service.citadel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment { name: "adevtool_vintf_fragment_vendor_dmd.xml", src: "dmd.xml", soc_specific: true }
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_fingerprint-goodix.xml",
+    src: "fingerprint-goodix.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_flood_control.xml",
+    src: "flood_control.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_health-storage-default.xml",
+    src: "health-storage-default.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_manifest.xml",
+    src: "manifest.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_manifest_aocx.xml",
+    src: "manifest_aocx.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_manifest_gralloc_aidl2.xml",
+    src: "manifest_gralloc_aidl2.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_manifest_input.processor-service.xml",
+    src: "manifest_input.processor-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_manifest_radioext.xml",
+    src: "manifest_radioext.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_memtrack.xml",
+    src: "memtrack.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_pixel-display-default.xml",
+    src: "pixel-display-default.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_shared_modem_platform.xml",
+    src: "shared_modem_platform.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.dolby.media.c2-default-service.xml",
+    src: "vendor.dolby.media.c2-default-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.google.battery_mitigation-default.xml",
+    src: "vendor.google.battery_mitigation-default.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.google.edgetpu_vendor_service@1.0-service.xml",
+    src: "vendor.google.edgetpu_vendor_service@1.0-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.google.google_battery-default.xml",
+    src: "vendor.google.google_battery-default.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.google.wireless_charger-default.xml",
+    src: "vendor.google.wireless_charger-default.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.google.wireless_charger.service-default.xml",
+    src: "vendor.google.wireless_charger.service-default.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.samsung_slsi.hardware.tetheroffload@1.1-service.xml",
+    src: "vendor.samsung_slsi.hardware.tetheroffload@1.1-service.xml",
+    soc_specific: true,
+}

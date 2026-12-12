@@ -1,0 +1,2 @@
+export BUILD_ID_raven="CP3A.261005.002.A2"
+export PLATFORM_SECURITY_PATCH_raven="2026-11-01"

@@ -1,0 +1,127 @@
+canonical_name: "appalachian_us"
+version: 79000000004
+apns {
+  apn {
+    name: "Appalachian"
+    value: "4g.myawi.com"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: DUN
+    type: FOTA
+    bearer_bitmask: "14"
+    mmsc: "http://mms.ekn.com"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_editable: false
+  }
+  apn {
+    name: "Appalachian IMS"
+    value: "ims"
+    type: IMS
+    bearer_bitmask: "14|18"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "Appalachian Emergency"
+    value: "sos"
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "Appalachian XCAP"
+    value: "hos.myawi.com"
+    type: XCAP
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "Appalachian MMS"
+    value: "mms.myawi.com"
+    type: MMS
+    bearer_bitmask: "18"
+    mmsc: "http://mms.ekn.com"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+  config {
+    key: "carrier_default_wfc_ims_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "httpParams"
+    text_value: "X-MDN: ##LINE1##"
+  }
+  config {
+    key: "imsserviceentitlement.entitlement_server_url_string"
+    text_value: "https://aes.ekn.com"
+  }
+  config {
+    key: "imsserviceentitlement.show_vowifi_webview_bool"
+    bool_value: true
+  }
+  config {
+    key: "iwlan.diffie_hellman_groups_int_array"
+    int_array {
+      item: 14
+      item: 5
+      item: 2
+    }
+  }
+  config {
+    key: "iwlan.epdg_address_priority_int_array"
+    int_array {
+      item: 0
+    }
+  }
+  config {
+    key: "iwlan.epdg_static_address_string"
+    text_value: "epdg.myawi.com"
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 2432
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 4320
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 1228800
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 1
+  }
+  config {
+    key: "wfc_emergency_address_carrier_app_string"
+    text_value: "com.android.imsserviceentitlement/.WfcActivationActivity"
+  }
+  config {
+    key: "wfc_spn_format_idx_int"
+    int_value: 1
+  }
+}
+last_updated {
+  seconds: 1757597004
+}
