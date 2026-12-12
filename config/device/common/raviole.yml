@@ -1,0 +1,99 @@
+includes:
+  - gen6pixel.yml
+
+device:
+  build_id: CP3A.261005.002.A2
+  platform_security_patch_level_override: 2026-11-01
+  reconcile_framework_res_ids: true
+
+filters:
+  file_exclusions:
+    match:
+      # QPR2 only installs logpersist on debug builds.
+      - system/bin/logcatd
+      - system/bin/logpersist.cat
+      - system/bin/logpersist.start
+      - system/bin/logpersist.stop
+      - system/bin/mdnsd
+      - system/etc/init/hw/init.boringssl.no_zygote.rc
+      - system/etc/init/hw/init.boringssl.zygote32.rc
+      - system/etc/init/hw/init.boringssl.zygote64.rc
+      - system/etc/init/hw/init.boringssl.zygote64_32.rc
+      - system/etc/init/logcatd.rc
+      - system/etc/init/mdnsd.rc
+      - system/framework/appwidget.jar
+      # Private QPR1 platform dependencies. HALs use their vendor or APEX copies.
+      - system/lib/android.companion.virtualdevice.flags-aconfig-cc.so
+      - system/lib/android.hardware.audio.common-V5-ndk.so
+      - system/lib/android.hardware.audio.core-V4-ndk.so
+      - system/lib/android.hardware.audio.core.sounddose-V4-ndk.so
+      - system/lib/android.hardware.audio.effect-V4-ndk.so
+      - system/lib/android.hardware.audio.sounddose-V4-ndk.so
+      - system/lib/android.hardware.graphics.composer3-V5-ndk.so
+      - system/lib/android.hardware.tv.input-V3-ndk.so
+      - system/lib/android.media.audio.common.types-V5-cpp.so
+      - system/lib/android.media.audio.common.types-V5-ndk.so
+      - system/lib/android.media.audio.eraser.types-V2-ndk.so
+      - system/lib/libandroid_runtime_lazy.so
+      - system/lib/libaudio_aidl_conversion_common_cpp.so
+      - system/lib/libaudio_aidl_conversion_common_ndk.so
+      - system/lib/libaudio_aidl_conversion_common_ndk_cpp.so
+      - system/lib/libaudio_aidl_conversion_core_ndk.so
+      - system/lib/libaudio_aidl_conversion_effect_ndk.so
+      - system/lib/libevent.so
+      - system/lib/mediametricsservice-aidl-V1-cpp.so
+      - system/lib64/android.hardware.audio.common-V5-ndk.so
+      - system/lib64/android.hardware.audio.core-V4-ndk.so
+      - system/lib64/android.hardware.audio.core.sounddose-V4-ndk.so
+      - system/lib64/android.hardware.audio.effect-V4-ndk.so
+      - system/lib64/android.hardware.audio.sounddose-V4-ndk.so
+      - system/lib64/android.hardware.graphics.composer3-V5-ndk.so
+      - system/lib64/android.hardware.security.keymint-V5-ndk.so
+      - system/lib64/android.hardware.tv.input-V3-ndk.so
+      - system/lib64/android.media.audio.common.types-V5-cpp.so
+      - system/lib64/android.media.audio.common.types-V5-ndk.so
+      - system/lib64/android.media.audio.eraser.types-V2-ndk.so
+      - system/lib64/android.system.keystore2-V6-ndk.so
+      - system/lib64/libandroid_runtime_lazy.so
+      - system/lib64/libaudio_aidl_conversion_common_cpp.so
+      - system/lib64/libaudio_aidl_conversion_common_ndk.so
+      - system/lib64/libaudio_aidl_conversion_common_ndk_cpp.so
+      - system/lib64/libaudio_aidl_conversion_core_ndk.so
+      - system/lib64/libaudio_aidl_conversion_effect_ndk.so
+      - system/lib64/libppv_lite86.dylib.so
+      - system/lib64/librand_chacha.dylib.so
+      - system/lib64/logd_flags_c_lib.so
+      - system/lib64/mediametricsservice-aidl-V1-cpp.so
+
+  overlay_keys:
+    match:
+      - com.android.systemui:array/config_pluginAllowlist = com.android.systemui;com.android.systemui.plugin.globalactions.wallet;com.android.systemui.clocks;com.android.systemui.clocks.debug;com.android.systemui.clocks.bignum;com.android.systemui.clocks.calligraphy;com.android.systemui.clocks.flex;com.android.systemui.clocks.growth;com.android.systemui.clocks.handwritten;com.android.systemui.clocks.inflate;com.android.systemui.clocks.metro;com.android.systemui.clocks.numoverlap;com.android.systemui.clocks.weather
+
+sysprop_exclusions:
+  - persist.pcc.audit_mode.max_log_file_size_kb = 10240
+  - persist.pcc.audit_mode.max_log_files = 10
+
+replacement_module_inclusions:
+  - android.hardware.security.keymint-V5-ndk.vendor:64 # hardware/interfaces/security/keymint/aidl | vendor/lib64/android.hardware.security.keymint-V5-ndk.so
+
+# Also skip source replacements for the excluded system files during collect-state.
+replacement_module_exclusions:
+  - android.companion.virtualdevice.flags-aconfig-cc:32 # frameworks/base | system/lib/android.companion.virtualdevice.flags-aconfig-cc.so
+  - android.hardware.audio.common-V5-ndk # hardware/interfaces/audio/aidl | system/lib64/android.hardware.audio.common-V5-ndk.so
+  - android.hardware.audio.core-V4-ndk # hardware/interfaces/audio/aidl | system/lib64/android.hardware.audio.core-V4-ndk.so
+  - android.hardware.audio.core.sounddose-V4-ndk # hardware/interfaces/audio/aidl | system/lib64/android.hardware.audio.core.sounddose-V4-ndk.so
+  - android.hardware.audio.effect-V4-ndk # hardware/interfaces/audio/aidl | system/lib64/android.hardware.audio.effect-V4-ndk.so
+  - android.hardware.audio.sounddose-V4-ndk # hardware/interfaces/audio/aidl/sounddose | system/lib64/android.hardware.audio.sounddose-V4-ndk.so
+  - android.hardware.graphics.composer3-V5-ndk # hardware/interfaces/graphics/composer/aidl | system/lib64/android.hardware.graphics.composer3-V5-ndk.so
+  - android.hardware.security.keymint-V5-ndk:64 # hardware/interfaces/security/keymint/aidl | system/lib64/android.hardware.security.keymint-V5-ndk.so
+  - android.hardware.tv.input-V3-ndk # hardware/interfaces/tv/input/aidl | system/lib64/android.hardware.tv.input-V3-ndk.so
+  - android.media.audio.common.types-V5-cpp # system/hardware/interfaces/media | system/lib64/android.media.audio.common.types-V5-cpp.so
+  - android.media.audio.common.types-V5-ndk # system/hardware/interfaces/media | system/lib64/android.media.audio.common.types-V5-ndk.so
+  - android.media.audio.eraser.types-V2-ndk # system/hardware/interfaces/media | system/lib64/android.media.audio.eraser.types-V2-ndk.so
+  - android.system.keystore2-V6-ndk:64 # system/hardware/interfaces/keystore2/aidl | system/lib64/android.system.keystore2-V6-ndk.so
+  - libandroid_runtime_lazy # frameworks/native/libs/android_runtime_lazy | system/lib64/libandroid_runtime_lazy.so
+  - libevent:32 # external/libevent | system/lib/libevent.so
+  - libppv_lite86:64 # external/rust/android-crates-io/crates/ppv-lite86 | system/lib64/libppv_lite86.dylib.so
+  - logcatd # system/logging/logcat | system/bin/logcatd
+  - logpersist.start # system/logging/logcat | system/bin/logpersist.cat,system/bin/logpersist.start,system/bin/logpersist.stop,system/etc/init/logcatd.rc
+  - mediametricsservice-aidl-V1-cpp # frameworks/av/media/libmediametrics | system/lib64/mediametricsservice-aidl-V1-cpp.so
