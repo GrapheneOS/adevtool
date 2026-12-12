@@ -322,7 +322,6 @@ replacement_module_exclusions:
   - android.hardware.input.common-V1-ndk.vendor:64 # hardware/interfaces/input/common/aidl | vendor/lib64/android.hardware.input.common-V1-ndk.so
   - android.hardware.input.processor-V1-ndk.vendor:64 # hardware/interfaces/input/processor/aidl | vendor/lib64/android.hardware.input.processor-V1-ndk.so
   - android.hardware.keymaster-V4-ndk.vendor:64 # hardware/interfaces/keymaster/aidl | vendor/lib64/android.hardware.keymaster-V4-ndk.so
-  - android.hardware.location.gps.prebuilt.xml # frameworks/native/data/etc | vendor/etc/permissions/android.hardware.location.gps.prebuilt.xml
   - android.hardware.media.c2-V2-ndk.vendor:64 # hardware/interfaces/media/c2/aidl | vendor/lib64/android.hardware.media.c2-V2-ndk.so
   - android.hardware.media.omx@1.0.vendor:64 # hardware/interfaces/media/omx/1.0 | vendor/lib64/android.hardware.media.omx@1.0.so
   - android.hardware.media@1.0.vendor:64 # hardware/interfaces/media/1.0 | vendor/lib64/android.hardware.media@1.0.so
