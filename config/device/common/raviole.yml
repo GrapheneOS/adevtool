@@ -1,5 +1,6 @@
 includes:
   - gen6pixel.yml
+  - raviole-sysconfig-exclusion.yml
 
 device:
   build_id: CP3A.261005.002.A2
