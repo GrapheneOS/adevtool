@@ -407,6 +407,10 @@ export async function genBoardMakefile(
 ) {
   let blocks = startBlocks()
 
+  if (isForStateCollectionBuild) {
+    blocks.push('ADEVTOOL_STATE_COLLECTION := true')
+  }
+
   blocks.push(
     'include ' +
       path.join(
