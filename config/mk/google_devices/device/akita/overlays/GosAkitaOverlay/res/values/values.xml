@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="config_gnssPsdsType">samsung</string>
+    <bool name="config_gnssIonoProxySupported">true</bool>
 </resources>
