@@ -1,0 +1,7 @@
+# QPR1 Pixel Camera Services rejects subject segmentation, breaking extension enumeration.
+flag_value {
+  package: "com.android.internal.camera.flags"
+  name: "extension_green_screen"
+  state: DISABLED
+  permission: READ_ONLY
+}

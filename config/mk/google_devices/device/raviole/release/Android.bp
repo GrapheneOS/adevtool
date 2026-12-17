@@ -1,0 +1,10 @@
+aconfig_values {
+    name: "raviole_camera_flags",
+    package: "com.android.internal.camera.flags",
+    srcs: ["camera.textproto"],
+}
+
+aconfig_value_set {
+    name: "aconfig_value_set-raviole",
+    values: ["raviole_camera_flags"],
+}
