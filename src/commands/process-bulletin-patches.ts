@@ -37,10 +37,11 @@ export class ProcessBulletinPatches extends Command {
       }
     }
 
-    let [additionalPatchesDir, replacementPatchesDir, skippedPatchesDir] = await Promise.all([
-      readPatchesDir(path.join(flags.outDir, 'additional-patches'), true),
-      readPatchesDir(path.join(flags.outDir, 'replacement-patches'), false),
-      readPatchesDir(path.join(flags.outDir, 'patches-to-skip'), false),
+    let [additionalPatchesDir, prerequisitePatchesDir, replacementPatchesDir, skippedPatchesDir] = await Promise.all([
+      readPatchesDir(path.join(flags.outDir, 'additional-patches'), PatchType.Additional),
+      readPatchesDir(path.join(flags.outDir, 'prerequisite-patches'), PatchType.Prerequisite),
+      readPatchesDir(path.join(flags.outDir, 'replacement-patches'), PatchType.Replacement),
+      readPatchesDir(path.join(flags.outDir, 'patches-to-skip'), PatchType.Skipped),
     ])
 
     for (let [dir, replacementPatches] of replacementPatchesDir.patchMap) {
@@ -466,7 +467,7 @@ ${gpgOut}`
           repoPatches.push({
             patchContents: patchContents,
             srcFilePath: filePath,
-            isAdditional: false,
+            type: PatchType.Regular,
             replacementPatch: replacement,
           })
         }
@@ -491,18 +492,20 @@ ${gpgOut}`
 
     log('===========================')
 
-    for (let [repoPath, repoPatches] of additionalPatchesDir.patchMap) {
-      let repo = mapGet(repoPathProjectNameMap, repoPath)
-      let fullRepoPatches = fullRepoPatchesMap.get(repo)
-      if (fullRepoPatches === undefined) {
-        fullRepoPatches = []
-        fullRepoPatchesMap.set(repo, fullRepoPatches)
+    for (let extraPatchesDir of [prerequisitePatchesDir, additionalPatchesDir]) {
+      for (let [repoPath, repoPatches] of extraPatchesDir.patchMap) {
+        let repo = mapGet(repoPathProjectNameMap, repoPath)
+        let fullRepoPatches = fullRepoPatchesMap.get(repo)
+        if (fullRepoPatches === undefined) {
+          fullRepoPatches = []
+          fullRepoPatchesMap.set(repo, fullRepoPatches)
+        }
+        fullRepoPatches.push(
+          ...repoPatches.toSorted((a, b) => {
+            return compareStrings(a.srcFilePath, b.srcFilePath)
+          }),
+        )
       }
-      fullRepoPatches.push(
-        ...repoPatches.toSorted((a, b) => {
-          return compareStrings(a.srcFilePath, b.srcFilePath)
-        }),
-      )
     }
 
     let patchedRepos: PatchedRepo[] = []
@@ -518,55 +521,67 @@ ${gpgOut}`
       assert(baseRevision.endsWith('\n'))
       baseRevision = baseRevision.slice(0, -1)
 
+      let prerequisitePatches: Patch[] = []
       let additionalPatches: Patch[] = []
-      for (let patchObj of patches) {
-        if (patchObj.isAdditional) {
-          additionalPatches.push(patchObj)
-          continue
+      patches = patches.filter(patch => {
+        switch (patch.type) {
+          case PatchType.Additional:
+            additionalPatches.push(patch)
+            return false
+          case PatchType.Prerequisite:
+            prerequisitePatches.push(patch)
+            return false
         }
-        let patch = patchObj.patchContents
-        let subjectStartMarker = '\nSubject: '
-        let subjectStart = patch.indexOf(subjectStartMarker)
-        assert(subjectStart > 0)
-        subjectStart += subjectStartMarker.length
-        let headerEnd = patch.indexOf('\n\n')
-        assert(headerEnd > subjectStart)
-        let subject = patch.substring(subjectStart, headerEnd).replaceAll('\n', '')
+        return true
+      })
 
-        let amOut
-        try {
-          amOut = await spawnAsyncStdin(
-            'git',
-            ['-C', repoPath, 'am', '--3way', '--whitespace=nowarn'],
-            Buffer.from(patch),
-            line => line === 'warning: reading patches from stdin/tty...',
-          )
-        } catch (e) {
-          log(`\nUnable to apply "${subject}" (path: '${(patchObj.replacementPatch ?? patchObj).srcFilePath}')`)
-          await onPatchApplicationFailure(patchedRepos, repoPath, baseRevision, e)
-        }
-        assert(amOut.endsWith('\n'))
-        log(amOut.slice(0, -1))
-
-        if (amOut.includes('No changes -- Patch already applied.')) {
-          let replacement = patchObj.replacementPatch
-          if (replacement !== undefined) {
-            // original patch is already in patches-to-skip
-            await fs.rm(replacement.srcFilePath)
-            log(`removed already applied replacement patch ${replacement.srcFilePath}`)
-            continue
-          }
-          let dstDir = path.join(skippedPatchesDir.dirPath, repoPath)
-          await fs.mkdir(dstDir, { recursive: true })
-          let src = patchObj.srcFilePath
-          let dst = path.join(dstDir, path.basename(src))
-          await fs.copyFile(src, dst, fs.constants.COPYFILE_EXCL | fs.constants.COPYFILE_FICLONE)
-          log(`copied ${src} to ${dst}`)
-        }
-      }
-
+      // any failure past this point can leave the repo partially patched
       try {
-        await applyAdditionalPatches(repoPath, additionalPatches)
+        await applyExtraPatches(repoPath, prerequisitePatches)
+        let hasAppliedPrerequisites = (await spawnGit(repoPath, ['rev-parse', 'HEAD'])) !== baseRevision + '\n'
+
+        for (let patchObj of patches) {
+          let patch = patchObj.patchContents
+          let subjectStartMarker = '\nSubject: '
+          let subjectStart = patch.indexOf(subjectStartMarker)
+          assert(subjectStart > 0)
+          subjectStart += subjectStartMarker.length
+          let headerEnd = patch.indexOf('\n\n')
+          assert(headerEnd > subjectStart)
+          let subject = patch.substring(subjectStart, headerEnd).replaceAll('\n', '')
+
+          let amRes: AmResult
+          try {
+            amRes = await gitAm(repoPath, patch)
+          } catch (e) {
+            log(`\nUnable to apply "${subject}" (path: '${(patchObj.replacementPatch ?? patchObj).srcFilePath}')`)
+            throw e
+          }
+          log(amRes.out.slice(0, -1))
+
+          if (amRes.isAlreadyApplied) {
+            if (hasAppliedPrerequisites) {
+              // it's unknown whether the patch is in the base revision or in a prerequisite patch
+              log(`\nAlready applied: "${subject}" (path: '${(patchObj.replacementPatch ?? patchObj).srcFilePath}')`)
+              throw new Error(`already applied patch in ${repoPath}, which has prerequisite patches`)
+            }
+            let replacement = patchObj.replacementPatch
+            if (replacement !== undefined) {
+              // original patch is already in patches-to-skip
+              await fs.rm(replacement.srcFilePath)
+              log(`removed already applied replacement patch ${replacement.srcFilePath}`)
+              continue
+            }
+            let dstDir = path.join(skippedPatchesDir.dirPath, repoPath)
+            await fs.mkdir(dstDir, { recursive: true })
+            let src = patchObj.srcFilePath
+            let dst = path.join(dstDir, path.basename(src))
+            await fs.copyFile(src, dst, fs.constants.COPYFILE_EXCL | fs.constants.COPYFILE_FICLONE)
+            log(`copied ${src} to ${dst}`)
+          }
+        }
+
+        await applyExtraPatches(repoPath, additionalPatches)
       } catch (e) {
         await onPatchApplicationFailure(patchedRepos, repoPath, baseRevision, e)
       }
@@ -773,25 +788,45 @@ async function readPatchesFromFinalBulletinDir(dir: BulletinDir) {
   return res
 }
 
-async function applyAdditionalPatches(repoPath: string, patches: Patch[]) {
+interface AmResult {
+  out: string
+  isAlreadyApplied: boolean
+}
+
+async function gitAm(repoPath: string, patch: string): Promise<AmResult> {
+  let out: string
+  try {
+    out = await spawnAsyncStdin(
+      'git',
+      ['-C', repoPath, 'am', '--3way', '--whitespace=nowarn'],
+      Buffer.from(patch),
+      line => line === 'warning: reading patches from stdin/tty...',
+    )
+  } catch (e) {
+    try {
+      await spawnGit(repoPath, ['am', '--abort'])
+    } catch (err) {
+      log(`am --abort failed in ${repoPath}: ${err}`)
+    }
+    throw e
+  }
+  assert(out.endsWith('\n'))
+  return { out, isAlreadyApplied: out.includes('No changes -- Patch already applied.') }
+}
+
+async function applyExtraPatches(repoPath: string, patches: Patch[]) {
   for (let patchObj of patches) {
     try {
-      let amOut = await spawnAsyncStdin(
-        'git',
-        ['-C', repoPath, 'am', '--3way', '--whitespace=nowarn'],
-        Buffer.from(patchObj.patchContents),
-        line => line === 'warning: reading patches from stdin/tty...',
-      )
-      assert(amOut.endsWith('\n'))
-      if (amOut.includes('No changes -- Patch already applied.')) {
+      let amRes = await gitAm(repoPath, patchObj.patchContents)
+      if (amRes.isAlreadyApplied) {
         await fs.rm(patchObj.srcFilePath)
-        log(amOut)
+        log(amRes.out)
         log(`removed already applied patch ${patchObj.srcFilePath}`)
       } else {
-        log('Additional patch: ' + amOut.slice(0, -1))
+        log(`${PatchType[patchObj.type]} patch: ${amRes.out.slice(0, -1)}`)
       }
     } catch (e) {
-      log(`Unable to apply additional patch: '${patchObj.srcFilePath}'`)
+      log(`Unable to apply ${PatchType[patchObj.type].toLowerCase()} patch: '${patchObj.srcFilePath}'`)
       throw e
     }
   }
@@ -803,11 +838,6 @@ async function onPatchApplicationFailure(
   baseRevision: string,
   originalError: unknown,
 ): Promise<never> {
-  try {
-    await spawnGit(repoPath, ['am', '--abort'])
-  } catch (err) {
-    log(`am --abort failed in ${repoPath}: ${err}`)
-  }
   patchedRepos.push({ path: repoPath, baseRevision })
   if (await confirm({ message: 'Discard applied patches?' })) {
     try {
@@ -825,10 +855,18 @@ const CVE_INFO_ITEM_SEPARATOR = ' | '
 const CVE_INFO_SEVERITY_PREFIX = 'Severity: '
 const CVE_INFO_TYPE_PREFIX = 'Type: '
 
+enum PatchType {
+  Additional,
+  Regular,
+  Replacement,
+  Prerequisite,
+  Skipped,
+}
+
 interface Patch {
   patchContents: string // won't be same as contents of srcFilePath in some cases due to editing
   srcFilePath: string
-  isAdditional: boolean
+  type: PatchType
   replacementPatch?: Patch
 }
 
@@ -838,7 +876,7 @@ interface PatchesDir {
   patchMap: Map<string, Patch[]>
 }
 
-async function readPatchesDir(dirPath: string, isAdditional: boolean) {
+async function readPatchesDir(dirPath: string, type: PatchType) {
   if (!(await isDirectory(dirPath))) {
     return { dirPath, patchMap: new Map() } as PatchesDir
   }
@@ -851,7 +889,7 @@ async function readPatchesDir(dirPath: string, isAdditional: boolean) {
     let patch = {
       patchContents: await readFile(filePath),
       srcFilePath: filePath,
-      isAdditional,
+      type,
     } as Patch
     updateMultiMap(patchMap, path.dirname(path.relative(dirPath, filePath)), patch)
   }
