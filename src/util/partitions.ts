@@ -301,11 +301,7 @@ export const UNPACKABLE_BOOT_PARTITIONS = new Set<string>([
   Partition.VendorKernelBoot,
 ])
 
-export const NON_UNPACKABLE_BOOT_PARTITIONS = new Set<string>([
-  Partition.Dt,
-  Partition.Dtbo,
-  Partition.PvmFw,
-])
+export const NON_UNPACKABLE_BOOT_PARTITIONS = new Set<string>([Partition.Dt, Partition.Dtbo, Partition.PvmFw])
 
 export const UNPACKABLE_PARTITION_IMAGES = new Set<string>([
   Partition.System,

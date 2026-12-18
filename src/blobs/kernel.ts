@@ -41,7 +41,7 @@ export async function copyKernelInner(pathResolver: PathResolver, dstDir: string
       let { bytesRead } = await fileHandle.read(buf, 0, 4, 4)
       assert(bytesRead === 4)
       let dtboSize = buf.readUInt32BE()
-      assert(dtboSize > 8 && dtboSize < dtboStat.size, dtboPath)
+      assert(dtboSize > 8 && dtboSize <= dtboStat.size, dtboPath)
       let srcStream = fileHandle.createReadStream({ start: 0, end: dtboSize - 1 })
       let dstStream = createWriteStream(path.join(dstDir, 'dtbo.img'))
       await pipeline(srcStream, dstStream)

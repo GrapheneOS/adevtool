@@ -6,7 +6,6 @@ import { DEVICE_CONFIGS_FLAG_WITH_BUILD_ID, getDeviceBuildId, loadDeviceConfigs2
 import { prepareFactoryImages } from '../frontend/source'
 import { loadBuildIndex } from '../images/build-index'
 import { assertDefined } from '../util/data'
-import { isDirectory } from '../util/fs'
 import { PathResolver } from '../util/partitions'
 
 export default class ExtractKernel extends Command {
