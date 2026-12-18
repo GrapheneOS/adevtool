@@ -64,7 +64,7 @@ export function sanitizeBasename(path: string) {
 }
 
 function partPathToMakePath(pp: PartPath) {
-  let copyPart = pp.partition === Partition.System ? 'PRODUCT_OUT' : `TARGET_COPY_OUT_${pp.partition.toUpperCase()}`
+  let copyPart = `TARGET_COPY_OUT_${pp.partition.toUpperCase()}`
   let relPath = pp.relPath
   switch (pp.partition) {
     case Partition.Recovery:
