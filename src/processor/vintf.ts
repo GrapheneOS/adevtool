@@ -124,6 +124,9 @@ export async function processVintf(
         let jobs = (await fs.readdir(manifestDirPath, { withFileTypes: true })).map(async de => {
           assert(de.isFile())
           let filePath = path.join(manifestDirPath, de.name)
+          // The base manifest can supply the AOSP HAL while the same-named stock
+          // file adds vendor interfaces. Install those remaining entries separately.
+          let sharedName = customState.partitionFiles[partition]?.includes('etc/vintf/manifest/' + de.name)
           let cmd = getProcessManifestCmd(
             exclusions,
             inclusions,
@@ -132,7 +135,7 @@ export async function processVintf(
             unknownInterfaces,
             filePath,
             dstManifestDirPath,
-            de.name,
+            sharedName ? 'adevtool_' + de.name : de.name,
             partition,
           )
 
