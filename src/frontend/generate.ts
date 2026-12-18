@@ -549,11 +549,21 @@ export async function generateBuildFiles(
     writes.push(generateImsCarrierConfig(pathResolver, dirs.out))
   }
 
+  let modules: SoongModule[] = []
+  if (config.prebuilt_hidl_interfaces?.length) {
+    modules.push({
+      _type: 'prebuilt_hidl_interfaces',
+      name: `adevtool_${config.device.name}_hidl_interfaces`,
+      interfaces: config.prebuilt_hidl_interfaces,
+    })
+  }
+
   writes.push(
     fs.writeFile(
       path.join(dirs.out, 'Android.bp'),
       serializeBlueprint({
         namespace: true,
+        modules,
       }),
     ),
   )
