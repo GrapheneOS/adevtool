@@ -74,6 +74,10 @@ export async function processSepolicy(
   // Suffix of versioned platform types in vendor policy, e.g. "_202604"
   let versionedTypeSuffix = '_' + (await readPlatSepolicyVersion(pathResolver))
   let stockPublicPolicy = await loadStockPublicPolicy(pathResolver, versionedTypeSuffix)
+  // system_ext and product refer to the unversioned platform policy.
+  let platformCil = await readFile(path.join(getSelinuxDir(Partition.System, pathResolver), 'plat_sepolicy.cil'))
+  let definitions = platformCil.split('\n').filter(line => line.startsWith('(typeattributeset ' + BASE_TYPEATTR_PREFIX))
+  let platformAttrs = getBaseTypeattrs(await parseCil(Partition.System, definitions))
 
   for (let part of EXT_SYS_PARTITIONS) {
     let selinuxDir = getSelinuxDir(part, pathResolver)
@@ -249,7 +253,11 @@ export async function processSepolicy(
       for (let attr of parsedCil.typeAttrNames) {
         declareAttr(attr)
       }
-      let cilLines = renameBaseTypeattrs(part, parsedCil)
+      let cilLines = renameBaseTypeattrs(
+        part,
+        parsedCil,
+        part === Partition.Vendor ? stockPublicPolicy.baseTypeattrs : platformAttrs,
+      )
 
       let customCilLines = new Set<string>(customSepolicy.cil)
 
@@ -488,6 +496,7 @@ async function readPlatSepolicyVersion(pathResolver: PathResolver) {
 // Public policy of the stock OS that is exported to the vendor policy, i.e. the combined platform, system_ext and
 // product public policy. Based on the versioned public policy (vendor/etc/selinux/plat_pub_versioned.cil)
 interface StockPublicPolicy {
+  baseTypeattrs: Map<string, unknown[]>
   // unversioned names of public types
   types: Set<string>
   attrNames: Set<string>
@@ -495,10 +504,21 @@ interface StockPublicPolicy {
   typeAttrs: Map<string, Set<string>>
 }
 
+function getBaseTypeattrs(parsedCil: ParsedCil) {
+  let attrs = new Map<string, unknown[]>()
+  for (let expr of parsedCil.otherExprs) {
+    if (expr[0] === 'typeattributeset' && (expr[1] as string).startsWith(BASE_TYPEATTR_PREFIX)) {
+      attrs.set(expr[1] as string, expr)
+    }
+  }
+  return attrs
+}
+
 async function loadStockPublicPolicy(pathResolver: PathResolver, versionedTypeSuffix: string) {
   let filePath = path.join(getSelinuxDir(Partition.Vendor, pathResolver), 'plat_pub_versioned.cil')
   let parsedCil = await parseCil(Partition.Vendor, (await readFile(filePath)).split('\n'))
   let res: StockPublicPolicy = {
+    baseTypeattrs: getBaseTypeattrs(parsedCil),
     types: new Set<string>(),
     attrNames: new Set<string>(parsedCil.typeAttrNames.filter(name => !name.endsWith(versionedTypeSuffix))),
     typeAttrs: new Map<string, Set<string>>(),
@@ -626,7 +646,7 @@ export async function getCertDigests(apkPaths: string[], sdkVersion: string) {
   return map
 }
 
-function renameBaseTypeattrs(partition: Partition, cil: ParsedCil) {
+function renameBaseTypeattrs(partition: Partition, cil: ParsedCil, platformAttrs: Map<string, unknown[]>) {
   let map = new Map<string, string>()
 
   let index = 0
@@ -648,15 +668,23 @@ function renameBaseTypeattrs(partition: Partition, cil: ParsedCil) {
     }
   }
 
-  return cil.otherExprs.map(e => stringifyCilSexpr2(e, map))
-}
-
-function stringifyCilSexpr2(obj: unknown[], map: Map<string, string>) {
+  // Device rules can reference anonymous attributes declared in platform policy.
+  // Their numbers are local to the stock build. Import just the referenced expressions
+  // under local names so version_policy doesn't version the generated names a second time.
+  let imported = new Set<string>()
   let mapper = (token: string) => {
-    let res = map.get(token)
-    return res !== undefined ? res : token
+    if (!map.has(token) && platformAttrs.has(token)) {
+      map.set(token, `base_adevtool_${partition}_typeattr_` + index++)
+      imported.add(token)
+    }
+    return map.get(token) ?? token
   }
-  return stringifyCilSexpr(obj, mapper)
+  let lines = cil.otherExprs.map(e => stringifyCilSexpr(e, mapper))
+  for (let name of imported) {
+    lines.push(`(typeattribute ${map.get(name)})`)
+    lines.push(stringifyCilSexpr(assertDefined(platformAttrs.get(name)), mapper))
+  }
+  return lines
 }
 
 const CIL_SYMBOL_REGEX = new RegExp('^[a-zA-Z0-9.@=/\\-_$%+!|&ˆ:]+$')
