@@ -303,6 +303,11 @@ PRODUCT_MANUFACTURER := ${mapGet(productProps, 'ro.product.product.manufacturer'
       } else {
         addContBlock(blocks, cmVar, vintfPaths.compatMatrices)
       }
+      for (let [sku, manifest] of vintfPaths.skuManifests) {
+        let prefix = partition === Partition.Vendor ? 'DEVICE' : 'ODM'
+        blocks.push(prefix + '_MANIFEST_SKUS += ' + sku)
+        blocks.push(prefix + '_MANIFEST_' + sku.toUpperCase() + '_FILES += ' + manifest)
+      }
       if (vintfPaths.baseManifestFile !== null) {
         blocks.push(assertDefined(VINTF_MANIFEST_PARTITION_VARS[partition]) + ' += ' + vintfPaths.baseManifestFile)
       }
