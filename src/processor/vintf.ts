@@ -15,6 +15,7 @@ import { getRootElementChildrenAsStrings, getXmlProp, getXmlText, processXml, Pr
 
 export interface VintfPaths {
   compatMatrices: string[]
+  skuManifests: Map<string, string>
   baseManifestFile: string | null
   manifestFragments: string[]
 }
@@ -34,6 +35,7 @@ export async function processVintf(
 
     let vintfPaths: VintfPaths = {
       compatMatrices: [],
+      skuManifests: new Map(),
       baseManifestFile: null,
       manifestFragments: [],
     }
