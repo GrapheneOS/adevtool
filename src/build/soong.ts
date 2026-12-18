@@ -129,6 +129,7 @@ export type SoongModuleSpecific = {
   | SoongNamespace
   | RroModule
   | SymlinkModule
+  | { interfaces: string[] }
 )
 
 export type SoongModule = {

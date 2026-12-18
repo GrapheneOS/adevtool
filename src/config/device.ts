@@ -95,6 +95,7 @@ export interface DeviceConfig {
 
   package_exclusions: string[]
 
+  prebuilt_hidl_interfaces?: string[]
   vintf_exclusions: string[]
   vintf_inclusions: string[]
 
