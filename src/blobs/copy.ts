@@ -125,7 +125,7 @@ async function maybePatch(entry: BlobEntry, srcPath: string, device: string) {
       break
     }
     case Partition.VendorRamdisk:
-      if (relPath.startsWith('system/etc/fstab')) {
+      if (relPath.startsWith('system/etc/fstab') || relPath.startsWith('fstab.')) {
         return patchFstab(await readFile(srcPath))
       }
       break
