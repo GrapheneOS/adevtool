@@ -122,6 +122,7 @@ export async function processVintf(
         let dstManifestDirPath = path.join(dstDirPath, dirName)
         let fragmentFilePaths: string[] = []
         let jobs = (await fs.readdir(manifestDirPath, { withFileTypes: true })).map(async de => {
+          if (partition === Partition.Vendor && de.isDirectory() && de.name === 'qspa') return
           assert(de.isFile())
           let filePath = path.join(manifestDirPath, de.name)
           // The base manifest can supply the AOSP HAL while the same-named stock
@@ -226,6 +227,7 @@ export async function loadVintf(pathResolver: PathResolver) {
       let manifestDir = path.join(vintfDirPath, 'manifest')
       if (await isDirectory(manifestDir)) {
         let files = (await fs.readdir(manifestDir, { withFileTypes: true })).map(async de => {
+          if (partition === Partition.Vendor && de.isDirectory() && de.name === 'qspa') return []
           assert(de.isFile())
           assert(de.name.endsWith('.xml'))
           let xmlString = await fs.readFile(path.join(manifestDir, de.name))
