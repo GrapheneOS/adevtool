@@ -12,7 +12,7 @@ import {
   ApkParsingConfig_Flag,
 } from '../proto-ts/frameworks/base/proto/src/apk_parser_config'
 import { BriefPackageInfo } from '../proto-ts/frameworks/base/tools/aapt2/BriefPackageInfo'
-import { mapGet, mapSet, objSet } from '../util/data'
+import { mapGet, mapSet, objSet, updateMultiMap } from '../util/data'
 import { isDirectory } from '../util/fs'
 import { log } from '../util/log'
 import { Partition, PathResolver } from '../util/partitions'
@@ -47,7 +47,41 @@ export async function processApks(
   let packageInclusions = config.package_inclusions
   let packageExclusions = new Set(config.package_exclusions)
 
-  let allPackageNames = new Set<string>()
+  let apksByPkgName = new Map<string, BriefApkInfo[]>()
+  for (let info of infos) {
+    updateMultiMap(apksByPkgName, info.briefPackageInfo.packageName, info)
+  }
+
+  let packages = new Map<string, BriefApkInfo>()
+  for (let [pkgName, group] of apksByPkgName) {
+    if (group.length === 1) {
+      let baseApk = group[0]
+      assert(!baseApk.briefPackageInfo.isSplit, baseApk.apkPath)
+      packages.set(pkgName, baseApk)
+      continue
+    }
+    let baseApks = group.filter(info => !info.briefPackageInfo.isSplit)
+    assert(baseApks.length > 0, pkgName)
+    if (installablePkgsConfig.has(pkgName)) {
+      assert(baseApks.length === 1, pkgName)
+    } else {
+      assert(packageExclusions.has(pkgName), pkgName)
+    }
+    packages.set(pkgName, baseApks[baseApks.length - 1])
+  }
+
+  function setOwner(owners: Record<string, string>, id: string, ownerPkg: string) {
+    let curOwnerPkg = owners[id]
+    if (curOwnerPkg !== undefined) {
+      if (packageExclusions.has(ownerPkg)) {
+        return
+      }
+      assert(packageExclusions.has(curOwnerPkg), id)
+      owners[id] = ownerPkg
+    } else {
+      objSet(owners, id, ownerPkg)
+    }
+  }
 
   let apc = {
     permissions: {},
@@ -58,7 +92,9 @@ export async function processApks(
     installablePackages: {},
   } as ApkParserConfig
 
-  let installablePkgs = infos.filter(info => installablePkgsConfig.has(info.briefPackageInfo.packageName))
+  let installablePkgs = Array.from(packages.values()).filter(info =>
+    installablePkgsConfig.has(info.briefPackageInfo.packageName),
+  )
   let certDigestsMap = await getCertDigests(
     installablePkgs.map(pkg => pkg.apkPath),
     sdkVersion,
@@ -66,11 +102,9 @@ export async function processApks(
 
   let sdkVersionNum = parseInt(sdkVersion)
 
-  for (let bpiExt of infos) {
+  for (let bpiExt of packages.values()) {
     let bpi = bpiExt.briefPackageInfo
     let pkgName = bpi.packageName
-    assert(!allPackageNames.has(pkgName))
-    allPackageNames.add(pkgName)
 
     let inclusionConfig = packageInclusions[pkgName]
     if (inclusionConfig === undefined) {
@@ -138,7 +172,7 @@ export async function processApks(
     pkgToCertDigest.set(pkgName, '')
 
     for (let auth of new Set(bpi.contentProviderAuthority)) {
-      objSet(apc.contentProviderAuthorities, auth, pkgName)
+      setOwner(apc.contentProviderAuthorities, auth, pkgName)
     }
 
     // some apps have duplicate permission declarations
@@ -160,7 +194,7 @@ export async function processApks(
       }
     }
     for (let perm of perms) {
-      objSet(apc.permissions, perm, pkgName)
+      setOwner(apc.permissions, perm, pkgName)
     }
     for (let permGroup of bpi.permissionGroup) {
       objSet(apc.permissionGroups, permGroup, pkgName)
@@ -299,7 +333,7 @@ export async function processApks(
     parserConfigModuleName: moduleName,
     packageNameMapping,
     presentBasePackages,
-    allPackageNames,
+    allPackageNames: new Set(packages.keys()),
   } as ApkProcessorResult
 }
 
