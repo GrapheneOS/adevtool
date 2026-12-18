@@ -1,0 +1,74 @@
+filters:
+  overlay_files:
+    match:
+      - DisplayCutoutEmulationNoCutoutOverlay
+      # Nothing in the OS enables this overlay.
+      - NavigationBarModeHideGesturalOverlay
+    prefix:
+      - IconShape
+  overlay_keys:
+    match:
+      - android:array/config_availableColorModes = 0;1;300 # mode 300 is currently not supported
+      - android:array/config_mappedColorModes = 0;1;300
+      - android:bool/config_dozeAlwaysOnDisplayAvailable = true # Motorola AoD needs platform changes which aren't currently implemented
+      - android:bool/config_enableMultiUserUI = false
+      - com.android.settings:string/help_uri_accessibility = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_accessibility;end
+      - com.android.settings:string/help_uri_apps = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_apps;end
+      - com.android.settings:string/help_uri_beam = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_beam;end
+      - com.android.settings:string/help_uri_bluetooth_screen = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_bluetooth_screen;end
+      - com.android.settings:string/help_uri_display = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_display;end
+      - com.android.settings:string/help_uri_interruptions = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_interruptions;end
+      - com.android.settings:string/help_uri_nfc_and_payment_settings = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_nfc;end
+      - com.android.settings:string/help_uri_printing = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_printing;end
+      - com.android.settings:string/help_uri_restricted_apps = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_restricted_apps;end
+      - com.android.settings:string/help_uri_smart_battery_settings = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_smart_battery_settings;end
+      - com.android.settings:string/help_uri_storage = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_uri_storage;end
+      - com.android.settings:string/help_uri_wifi_calling = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_wifi_calling;end
+      - com.android.settings:string/help_url_accessibility_shortcut = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_accessibility_shortcut;end
+      - com.android.settings:string/help_url_account_detail = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_account_detail;end
+      - com.android.settings:string/help_url_accounts = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_accounts;end
+      - com.android.settings:string/help_url_app_usage_settings = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_app_usage_settings;end
+      - com.android.settings:string/help_url_apps_and_notifications = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_apps_and_notifications;end
+      - com.android.settings:string/help_url_auto_brightness = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_auto_brightness;end
+      - com.android.settings:string/help_url_backup_reset = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_backup_reset;end
+      - com.android.settings:string/help_url_battery = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_battery;end
+      - com.android.settings:string/help_url_battery_saver_settings = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_battery_saver_settings;end
+      - com.android.settings:string/help_url_bluetooth = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_bluetooth;end
+      - com.android.settings:string/help_url_caption = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_caption;end
+      - com.android.settings:string/help_url_choose_lockscreen = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_choose_lockscreen;end
+      - com.android.settings:string/help_url_color_correction = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_color_correction;end
+      - com.android.settings:string/help_url_color_inversion = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_color_inversion;end
+      - com.android.settings:string/help_url_connected_devices = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_connected_devices;end
+      - com.android.settings:string/help_url_dark_theme = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_dark_theme;end
+      - com.android.settings:string/help_url_data_saver = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_data_saver;end
+      - com.android.settings:string/help_url_data_usage = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_data_usage;end
+      - com.android.settings:string/help_url_display_size = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_display_size;end
+      - com.android.settings:string/help_url_fingerprint = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help-fps-unlock;end
+      - com.android.settings:string/help_url_font_size = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_font_size;end
+      - com.android.settings:string/help_url_gestures = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_gestures;end
+      - com.android.settings:string/help_url_icc_lock = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_icc_lock;end
+      - com.android.settings:string/help_url_location_access = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_location_access;end
+      - com.android.settings:string/help_url_lockscreen = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_lockscreen;end
+      - com.android.settings:string/help_url_magnification = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_magnification;end
+      - com.android.settings:string/help_url_manage_storage = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_manage_storage;end
+      - com.android.settings:string/help_url_network_dashboard = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_network_dashboard;end
+      - com.android.settings:string/help_url_night_display = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_night_display;end
+      - com.android.settings:string/help_url_previously_connected_devices = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_previously_connected_devices;end
+      - com.android.settings:string/help_url_privacy_dashboard = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_privacy;end
+      - com.android.settings:string/help_url_remote_display = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_remote_display;end
+      - com.android.settings:string/help_url_screen_pinning = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_screen_pinning;end
+      - com.android.settings:string/help_url_screen_saver = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_screen_saver;end
+      - com.android.settings:string/help_url_security = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_security;end
+      - com.android.settings:string/help_url_sound = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_sound;end
+      - com.android.settings:string/help_url_storage_dashboard = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_storage_dashboard;end
+      - com.android.settings:string/help_url_system_dashboard = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_system_dashboard;end
+      - com.android.settings:string/help_url_tether = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_tether;end
+      - com.android.settings:string/help_url_trust_agent = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_trust_agent;end
+      - com.android.settings:string/help_url_unrestricted_data_access = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_unrestricted_data_access;end
+      - com.android.settings:string/help_url_usage_access = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_usage_access;end
+      - com.android.settings:string/help_url_user_and_account_dashboard = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_user_and_account_dashboard;end
+      - com.android.settings:string/help_url_users = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_users;end
+      - com.android.settings:string/help_url_vpn = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_vpn;end
+      - com.android.settings:string/help_url_wifi = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_wifi;end
+      - com.android.settings:string/help_url_wifi_p2p = intent:#Intent;action=com.motorola.help.VIEW_HELP;S.topic=help_url_wifi_p2p;end
+      - com.android.settings:string/oem_preferred_feedback_reporter = com.motorola.help

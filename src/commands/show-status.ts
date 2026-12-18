@@ -92,6 +92,9 @@ class ImageStatus {
 
   async update(config: DeviceConfig, buildId: string) {
     for (let type of ImageStatus.imageTypes) {
+      if (config.device.vendor === 'moto' && type === ImageType.Ota) {
+        continue
+      }
       let image: DeviceImage
       try {
         image = DeviceImage.get(this.buildIndex, config, buildId, type)

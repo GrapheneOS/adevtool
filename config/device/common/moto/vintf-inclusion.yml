@@ -1,0 +1,2 @@
+vintf_inclusions:
+  - android.hardware.media.c2.IComponentStore/software

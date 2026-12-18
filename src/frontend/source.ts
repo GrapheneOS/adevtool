@@ -192,6 +192,8 @@ async function unpackFactoryImage(factoryImagePath: string, image: DeviceImage, 
   let baseFwDir = path.join(out, BASE_FIRMWARE_DIR)
   await fs.mkdir(baseFwDir)
 
+  let moto = !image.isGrapheneOS && image.deviceConfig.device.vendor === 'moto'
+  let sparseChunks: string[] = []
   let fd = await fs.open(factoryImagePath, 'r')
   try {
     let fdSize = (await fd.stat()).size
@@ -203,6 +205,19 @@ async function unpackFactoryImage(factoryImagePath: string, image: DeviceImage, 
       let entry: yauzl.Entry = entryP
       let entryName = entry.filename
       let basename = path.basename(entryName)
+
+      if (moto) {
+        // Motorola ships a flat flashfile archive with sparse super chunks and loose firmware.
+        assert(entryName === basename, entryName)
+        let isChunk = /^super\.img_sparsechunk\.\d+$/.test(basename)
+        let isPartition = basename.endsWith('.img') && !['bootloader.img', 'radio.img'].includes(basename)
+        let dst = path.join(isChunk || isPartition ? out : baseFwDir, basename)
+        if (isChunk) {
+          sparseChunks.push(basename)
+        }
+        jobs.push(pipeline(await entry.openReadStream(), (await fs.open(dst, 'wx')).createWriteStream()))
+        continue
+      }
 
       if (entryName.endsWith('.img')) {
         if (image.isGrapheneOS && !basename.startsWith('bootloader-') && !basename.startsWith('radio-')) {
@@ -254,15 +269,26 @@ async function unpackFactoryImage(factoryImagePath: string, image: DeviceImage, 
     await fd.close()
   }
 
-  if (image.isGrapheneOS) {
-    await unpackGrapheneOSOptimizedFactoryImage(out)
+  if (moto) {
+    sparseChunks.sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))
+    assert(sparseChunks.length > 0, 'missing sparse super image')
+    for (let [i, name] of sparseChunks.entries()) {
+      assert(name === 'super.img_sparsechunk.' + i, 'missing super chunk ' + i)
+    }
+    await unpackSplitSuperImage(
+      out,
+      sparseChunks.map(name => path.join(out, name)),
+      true,
+    )
+  } else if (image.isGrapheneOS) {
+    let splitSuperImages = (await fs.readdir(out, { withFileTypes: true }))
+      .filter(e => e.name.startsWith('super_') && e.isFile())
+      .map(e => path.join(out, e.name))
+    await unpackSplitSuperImage(out, splitSuperImages)
   }
 }
 
-async function unpackGrapheneOSOptimizedFactoryImage(baseDir: string) {
-  let splitSuperImages = (await fs.readdir(baseDir, { withFileTypes: true }))
-    .filter(e => e.name.startsWith('super_') && e.isFile())
-    .map(e => path.join(baseDir, e.name))
+async function unpackSplitSuperImage(baseDir: string, splitSuperImages: string[], saveMetadata = false) {
   let superImgPath = path.join(baseDir, 'super.img')
   {
     assert(!(await exists(superImgPath)), superImgPath)
@@ -271,11 +297,16 @@ async function unpackGrapheneOSOptimizedFactoryImage(baseDir: string) {
   }
   let lpunpackOutDir = path.join(baseDir, 'super.img-split')
   {
+    if (saveMetadata) {
+      // Motorola doesn't ship super_empty.img. Save the layout before removing super.img.
+      let metadata = await spawnAsync(await getHostBinPath('lpdump'), ['--json', superImgPath])
+      await fs.writeFile(path.join(baseDir, BASE_FIRMWARE_DIR, 'super.json'), metadata)
+    }
     let lpunpackStdout = await spawnAsync(await getHostBinPath('lpunpack'), [superImgPath, lpunpackOutDir])
     for (let line of lpunpackStdout.split('\n')) {
       assert(
         line.startsWith('Attempting to extract partition ') ||
-          line === '  Dealing with extent 0 from target source 0...' ||
+          /^  Dealing with extent \d+ from target source 0\.\.\.$/.test(line) ||
           line === '',
         lpunpackStdout,
       )

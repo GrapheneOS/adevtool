@@ -313,9 +313,9 @@ export async function processSepolicy(
       }
       let disassembled = await disassemblePolicy(pathResolver)
       let custom = assertDefined(customSepolicy.disassembled)
-      let customRecovery = new Set(custom.recovery)
+      let excludedRecovery = new Set(custom.recovery.concat(exclusions.recoveryOnlyPolicy))
       let recoveryBody = disassembled.recovery
-        .filter(e => !customRecovery.has(e))
+        .filter(e => !excludedRecovery.has(e))
         // dispol prints filename transitions without the quotes required by checkpolicy.
         .map(line => line.replace(/^(type_transition \S+ \S+ :\S+ \S+) ([^";]+);$/, '$1 "$2";'))
         .join('\n')

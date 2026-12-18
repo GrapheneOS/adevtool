@@ -1,0 +1,20 @@
+sysconfig_inclusions:
+  - <allow-package-shareduid package="vendor.qti.framework.utils" shareduid="android.uid.utils"/>
+  - <feature name="android.hardware.hardware_keystore" version="500"/>
+  - <feature name="android.hardware.keystore.app_attest_key"/>
+  - <feature name="android.hardware.sensor.ambient_temperature"/>
+  - <feature name="android.hardware.sensor.relative_humidity"/>
+  - <feature name="android.hardware.telephony.mbms"/>
+  - <feature name="android.hardware.vulkan.version" version="4198400"/>
+  - <feature name="com.android.se"/>
+  - <feature name="com.motorola.hardware.active_stylus"/>
+  - <feature name="com.motorola.hardware.display_refresh_rate_v3"/>
+  - <feature name="com.motorola.hardware.wireless_power_share"/>
+  - <feature name="com.qualcomm.qti.feature.DCF_OFFLOAD"/>
+  - <library name="androidx.camera.extensions.impl" file="/vendor/framework/com.motorola.camera.extensions.jar"/>
+  - <oem-defined-uid name="android.uid.qtidataservices" uid="2918"/>
+  - <oem-defined-uid name="android.uid.utils" uid="2920"/>
+  - <unavailable-feature name="android.hardware.sensor.ambient_temperature"/>
+  - <unavailable-feature name="android.hardware.sensor.barometer"/>
+  - <unavailable-feature name="android.hardware.sensor.hifi_sensors"/>
+  - <unavailable-feature name="android.hardware.sensor.relative_humidity"/>

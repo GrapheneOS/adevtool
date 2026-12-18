@@ -32,11 +32,25 @@ device:
       # schedule recurring metrics upload jobs that eventually attempt those GMS APIs.
       - euiccpixel.experiment.Ota__support_metrics_upload
 
+replacement_module_exclusions:
+  - wpa_supplicant # wpa_supplicant build is configured by unavailable soong variables
+
 filters:
+  overlay_inclusions:
+    match:
+      - android:array/config_availableColorModes = 0;256;3
+      - android:array/config_mappedColorModes = 0;256;3;3
+      - android:bool/config_dozeAlwaysOnDisplayAvailable = true
+      - android:string/config_mms_user_agent_profile_url|*
+      - android:string/config_mms_user_agent|*
   partitions:
     match:
       - vbmeta_system
       - vbmeta_vendor
+
+# GrapheneOS forces MTE on supported Pixels instead of using the boot toggle.
+sysprop_exclusions:
+  - ro.arm64.memtag.bootctl_supported = 1
 
 # Variables for GrapheneOS script/generate-release.sh and script/generate-delta.sh
 generate_release_env:

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_isDesktopModeSupported">true</bool>
+    <integer name="setting_default_display_color_mode">0</integer> <!-- COLOR_MODE_NATURAL -->
+
+    <!-- AOSP default is 0.0, which makes the stock config_screenBrightnessDoze value ignored. -->
+    <item name="config_screenBrightnessDozeFloat" format="float" type="dimen">-2</item>
+
+    <!-- Same as stock: the alternative ambient light sensor on the back
+         (com.motorola.sensor.alternate_light), with its values scaled by 0.6 and limited. -->
+    <integer name="config_autoBrightnessRearLightSensorType">65578</integer>
+    <item name="config_autoBrightnessRearLightSensorScale" format="float" type="dimen">0.6</item>
+    <item name="config_autoBrightnessRearLightSensorMaxLux" format="float" type="dimen">5500</item>
+
+    <!-- Same as stock: 135px in portrait, 28dp in landscape. -->
+    <dimen name="status_bar_height_default">@*android:dimen/status_bar_height</dimen>
+
+    <!-- Measured corner radius of the panel. Stock has a generic 24dp, which makes the AOSP shade
+         header put the clock and the status icons too close to the display corners. -->
+    <dimen name="rounded_corner_radius">180px</dimen>
+</resources>

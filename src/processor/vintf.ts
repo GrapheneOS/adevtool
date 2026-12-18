@@ -2,7 +2,7 @@ import assert from 'assert'
 import { promises as fs } from 'fs'
 import path from 'path'
 import { VendorDirectories } from '../blobs/build'
-import { appendPartitionProps, serializeModule, SoongModule } from '../build/soong'
+import { appendPartitionProps, serializeBlueprint, serializeModule, SoongModule } from '../build/soong'
 import { DeviceConfig } from '../config/device'
 import { SystemState } from '../config/system-state'
 import { maybePlural } from '../util/cli'
@@ -16,6 +16,7 @@ import { getRootElementChildrenAsStrings, getXmlProp, getXmlText, processXml, Pr
 export interface VintfPaths {
   compatMatrices: string[]
   skuManifests: Map<string, string>
+  skuManifestsModule: string | null
   baseManifestFile: string | null
   manifestFragments: string[]
 }
@@ -36,6 +37,7 @@ export async function processVintf(
     let vintfPaths: VintfPaths = {
       compatMatrices: [],
       skuManifests: new Map(),
+      skuManifestsModule: null,
       baseManifestFile: null,
       manifestFragments: [],
     }
@@ -43,13 +45,17 @@ export async function processVintf(
     let dstDirPath = path.join(rootDstDir, partition)
 
     let compatMatrixJob = (async () => {
-      if (partition === Partition.System) {
+      if (partition === Partition.System && deviceConfig.device.vendor !== 'moto') {
         return
       }
       if (!(await isDirectory(vintfDirPath))) {
         return
       }
       for (let de of await fs.readdir(vintfDirPath, { withFileTypes: true })) {
+        // Motorola puts its device HAL matrix on system. Keep platform FCMs from source.
+        if (partition === Partition.System && de.name !== compatMatrixFileName(partition)) {
+          continue
+        }
         if (!de.name.includes('compatibility_matrix')) {
           continue
         }
@@ -87,6 +93,33 @@ export async function processVintf(
         partition,
       )
       let inclusions = getInclusions(deviceConfig.vintf_manifest_inclusions, partition)
+
+      // Qualcomm devices select different HAL declarations at boot. An empty
+      // override in an ODM SKU manifest disables the corresponding vendor HAL.
+      if (deviceConfig.device.vendor === 'moto' && (partition === Partition.Vendor || partition === Partition.Odm)) {
+        for (let name of (await fs.readdir(vintfDirPath)).sort()) {
+          if (!name.startsWith('manifest_') || !name.endsWith('.xml')) continue
+          let match = /^manifest_([a-z0-9]+)\.xml$/.exec(name)
+          assert(match, 'Unsupported SKU manifest name: ' + name)
+          await fs.mkdir(dstDirPath, { recursive: true })
+          let dst = path.join(dstDirPath, name)
+          await fs.copyFile(path.join(vintfDirPath, name), dst)
+          vintfPaths.skuManifests.set(match[1], dst)
+        }
+
+        // The build system installs *_MANIFEST_SKUS only if Make packaging is used
+        if (vintfPaths.skuManifests.size > 0) {
+          let module = {
+            _type: 'prebuilt_etc',
+            name: `adevtool_vintf_sku_manifests_${partition}`,
+            srcs: Array.from(vintfPaths.skuManifests.values(), p => path.basename(p)),
+            relative_install_path: 'vintf',
+          } as SoongModule
+          appendPartitionProps(module, partition)
+          vintfPaths.skuManifestsModule = module.name!
+          await fs.writeFile(path.join(dstDirPath, 'Android.bp'), serializeBlueprint({ modules: [module] }))
+        }
+      }
 
       let baseFileJob = (async () => {
         const fileName = 'manifest.xml'

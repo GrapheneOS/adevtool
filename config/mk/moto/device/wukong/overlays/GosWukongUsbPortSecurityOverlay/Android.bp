@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "GosWukongUsbPortSecurityOverlay",
+    product_specific: true,
+}

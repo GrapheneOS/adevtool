@@ -1,10 +1,11 @@
 import assert from 'assert'
 import _ from 'lodash'
 import path from 'path'
+import { DeviceConfig, FsType } from '../config/device'
 import { getHostBinPath } from '../config/paths'
-import { getFsType, getPartitionSize, hasStandardPartition } from '../frontend/source'
+import { BASE_FIRMWARE_DIR, getFsType, getPartitionSize, hasStandardPartition } from '../frontend/source'
 import { assertDefined, objGet } from '../util/data'
-import { isFile } from '../util/fs'
+import { isFile, readFile } from '../util/fs'
 import { Partition, STANDARD_PARTITION_IMAGES } from '../util/partitions'
 import { spawnAsync } from '../util/process'
 
@@ -39,11 +40,12 @@ interface SuperDeviceInfo {
   total_size: number
 }
 
-export async function getPartitionMakefileLines(unpackedOsImagePath: string) {
+export async function getPartitionMakefileLines(unpackedOsImagePath: string, config: DeviceConfig) {
   let superEmptyImg = path.join(unpackedOsImagePath, 'super_empty.img')
-  assert(await isFile(superEmptyImg), superEmptyImg)
-  let lpdumpBin = await getHostBinPath('lpdump')
-  let dumpJson = await spawnAsync(lpdumpBin, ['--json', superEmptyImg])
+  let hasEmptyImage = await isFile(superEmptyImg)
+  let dumpJson = hasEmptyImage
+    ? await spawnAsync(await getHostBinPath('lpdump'), ['--json', superEmptyImg])
+    : await readFile(path.join(unpackedOsImagePath, BASE_FIRMWARE_DIR, 'super.json'))
   let dump = JSON.parse(dumpJson, (key, value) => {
     switch (key) {
       case 'alignment':
@@ -60,7 +62,7 @@ export async function getPartitionMakefileLines(unpackedOsImagePath: string) {
   let slots = ['_a', '_b']
 
   let res: string[] = []
-  const PARTITION_GROUP_NAME = 'google_dynamic_partitions'
+  const PARTITION_GROUP_NAME = hasEmptyImage ? 'google_dynamic_partitions' : 'mot_dp_group'
   {
     assert(dump.super_device.name === 'super', superEmptyImg)
     assert(dump.block_devices.length === 1, superEmptyImg)
@@ -124,7 +126,11 @@ export async function getPartitionMakefileLines(unpackedOsImagePath: string) {
       }
     }
     let fsTypeLines = baseLpNames.map(async partition => {
-      let fsType = await getFsType(unpackedOsImagePath, partition)
+      // Stock wukong uses ext4 only for system. Its fstab also supports EROFS there.
+      let fsType =
+        config.device.name === 'wukong' && partition === Partition.System
+          ? FsType.EROFS
+          : await getFsType(unpackedOsImagePath, partition)
       return 'BOARD_' + partition.toUpperCase() + 'IMAGE_FILE_SYSTEM_TYPE := ' + fsType
     })
     res.push('')

@@ -1,0 +1,6 @@
+vintf_exclusions:
+  # Implemented by omitted stock apps.
+  - vendor.qti.hardware.radio.atcmdfwd.IAtCmdFwd/AtCmdFwdAidl
+  - vendor.qti.qesdsys.IQesdSys/default
+  # Served by the excluded QCC services.
+  - vendor.qti.qccsyshal_aidl.IQccsyshal/default

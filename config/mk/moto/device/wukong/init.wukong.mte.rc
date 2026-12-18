@@ -1,0 +1,31 @@
+# Firmware allocates tag storage before Linux starts. Require MTE after
+# coldboot creates the misc device and before mounting userdata.
+on late-init
+    exec_start wukong-mte
+
+service wukong-mte /system/bin/mtectrl -e
+    user root
+    disabled
+    oneshot
+    reboot_on_failure reboot
+
+# Motorola's charger path mounts userdata without late-init. A normal
+# reboot here would power up into Android without a power button press.
+on post-early-init && property:ro.bootmode=charger
+    exec_start wukong-mte-charger
+
+service wukong-mte-charger /system/bin/mtectrl -e
+    user root
+    disabled
+    oneshot
+    reboot_on_failure shutdown
+
+on init
+    write /sys/devices/system/cpu/cpu0/mte_tcf_preferred asymm
+    write /sys/devices/system/cpu/cpu1/mte_tcf_preferred asymm
+    write /sys/devices/system/cpu/cpu2/mte_tcf_preferred asymm
+    write /sys/devices/system/cpu/cpu3/mte_tcf_preferred asymm
+    write /sys/devices/system/cpu/cpu4/mte_tcf_preferred asymm
+    write /sys/devices/system/cpu/cpu5/mte_tcf_preferred asymm
+    write /sys/devices/system/cpu/cpu6/mte_tcf_preferred asymm
+    write /sys/devices/system/cpu/cpu7/mte_tcf_preferred asymm

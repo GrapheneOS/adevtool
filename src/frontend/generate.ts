@@ -24,6 +24,7 @@ import {
 } from '../build/make'
 import {
   blobToSoongModule,
+  odmFilesToSoongModules,
   serializeBlueprint,
   SharedLibraryModule,
   SoongModule,
@@ -36,6 +37,7 @@ import { Filters, filterValue } from '../config/filters'
 import { getHostBinPath } from '../config/paths'
 import { parseSystemState, SystemState } from '../config/system-state'
 import { extractFactoryFirmware, writeFirmwareImages } from '../images/firmware'
+import { extractMotoFirmware } from '../images/moto'
 import { BriefApkInfo } from '../processor/apk-processor'
 import { SystemServerClasspathJar } from '../processor/classpath'
 import { generateGservicesFlags } from '../processor/gservices-flags'
@@ -48,7 +50,7 @@ import { EntryFilter2Cmd, filterEntries2, FilterResult } from '../util/exact-fil
 import { isFile, listFilesRecursive, readFile } from '../util/fs'
 import { log } from '../util/log'
 import { ALL_SYS_PARTITIONS, Partition, PathResolver } from '../util/partitions'
-import { UNPACKED_APEXES_DIR_NAME } from './source'
+import { BASE_FIRMWARE_DIR, UNPACKED_APEXES_DIR_NAME } from './source'
 
 export interface PropResults {
   stockProps: PartitionProps
@@ -177,6 +179,13 @@ export async function enumerateFiles(
       excludedPartFiles.delete('system/lib64/librecovery_ui_ext.so')
     }
 
+    if (config.device.name === 'wukong' && partition === Partition.Vendor) {
+      // Qualcomm's display, audio and power HALs embed the stock TinyXML2
+      // class layout. Keep its other vendor client on the same ABI too.
+      excludedPartFiles.delete('lib64/libtinyxml2.so')
+      excludedPartFiles.delete('lib64/libeffectsconfig.so')
+    }
+
     let filteredPartPaths = await filterAsync(allPartFiles, async partPath => {
       // filter out files that have special handling
       let relPath = partPath.relPath
@@ -216,6 +225,10 @@ export async function enumerateFiles(
       let entry = {
         partPath,
       } as BlobEntry
+      if (config.device.name === 'wukong' && pseudoPath === 'vendor/bin/rkp_factory_extraction_tool64') {
+        // AOSP already owns the Soong symbols path for this executable.
+        entry.disableSoong = true
+      }
       if (pseudoPath.endsWith('.apk')) {
         entry.apkInfo = mapGet(packageInfos, partPath.resolve(pathResolver)).briefPackageInfo
       }
@@ -336,7 +349,7 @@ export async function processProps(
   let missingProps = customState !== null ? filterProps(stockProps, exclusions, inclusions) : undefined
 
   // A/B OTA partitions
-  let stockOtaParts = assertDefined(getAbOtaPartitions(stockProps))
+  let stockOtaParts = assertDefined(getAbOtaPartitions(stockProps, config.device.vendor))
   let customOtaParts =
     customState !== null ? new Set(getAbOtaPartitions(customState.partitionProps) ?? []) : new Set<string>()
   let missingOtaParts = stockOtaParts.filter(p => !customOtaParts.has(p) && filterValue(config.filters.partitions, p))
@@ -353,23 +366,47 @@ export function getSdkVersion(propResults: PropResults) {
   return mapGet(mapGet(propResults.stockProps, Partition.System), 'ro.build.version.sdk')
 }
 
-export function getAbOtaPartitions(props: PartitionProps): string[] | undefined {
+export function getAbOtaPartitions(props: PartitionProps, vendor?: string): string[] | undefined {
+  // Motorola's product property only lists the partitions built with the system image.
+  if (vendor === 'moto') {
+    return props.get(Partition.Vendor)?.get('ro.vendor.build.ab_ota_partitions')?.split(',')
+  }
   return props.get(Partition.Product)?.get('ro.product.ab_ota_partitions')?.split(',')
 }
 
 export async function extractFirmware(
   config: DeviceConfig,
   dirs: VendorDirectories,
-  stockProps: PartitionProps,
+  props: PropResults,
   pathResolver: PathResolver,
 ) {
-  let fwImages = await extractFactoryFirmware(config, stockProps, pathResolver)
+  let fwImages =
+    config.device.vendor === 'moto'
+      ? await extractMotoFirmware(path.join(pathResolver.basePath, BASE_FIRMWARE_DIR), props.missingOtaParts)
+      : await extractFactoryFirmware(config, props.stockProps, pathResolver)
   return await writeFirmwareImages(fwImages, dirs.firmware)
 }
 
 function nameDepKey(entry: BlobEntry) {
   let ext = path.extname(entry.partPath.relPath)
   return `${ext == '.xml' ? 1 : 0}${entry.partPath.asPseudoPath()}`
+}
+
+// init registers this file's actions before processing its imports. Mount firmware
+// before init.qti.kernel.rc starts vendor.modprobe and init.mmi.rc waits for SKU detection.
+export function moveWukongFirmwareMount(rc: string) {
+  let early = 'on early-init\n'
+  let setup =
+    '    wait /dev/block/platform/soc/${ro.boot.bootdevice}\n' +
+    '    symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice\n'
+  let mount = '    mount_all /vendor/etc/fstab.qcom --early\n'
+  for (let block of [early, setup, mount]) {
+    assert(rc.split(block).length === 2, `Unexpected wukong init.target.rc layout for ${block.trim()}`)
+  }
+  return rc
+    .replace(setup, '')
+    .replace(mount, '')
+    .replace(early, early + setup + mount)
 }
 
 export async function generateBuildFiles(
@@ -395,6 +432,7 @@ export async function generateBuildFiles(
 
   // Create Soong modules, Make rules, and symlink modules
   let copyFiles: string[] = []
+  let odmFiles: PartPath[] = []
   let symlinkModules = new Map<string, SoongModule>()
   let namedModules = new Map<string, SoongModule>()
   let apexNames = new Set<string>()
@@ -521,8 +559,28 @@ export async function generateBuildFiles(
 
     // Other files -> Kati Makefile
 
+    if (config.device.name === 'wukong' && entry.partPath.asPseudoPath() === 'vendor/etc/init/hw/init.target.rc') {
+      let stock = path.join(dirs.proprietary, entry.partPath.asPseudoPath())
+      let patched = path.join(dirs.out, 'init.target.rc')
+      await fs.writeFile(patched, moveWukongFirmwareMount(await readFile(srcPath)))
+      let src = `$(if $(filter true,$(USE_STOCK_KERNEL)),${stock},${patched})`
+      copyFiles.push(`${src}:$(TARGET_COPY_OUT_VENDOR)/${entry.partPath.relPath}`)
+      continue
+    }
+
+    if (entry.partPath.partition === Partition.Odm) {
+      odmFiles.push(entry.partPath)
+      continue
+    }
+
     // Simple PRODUCT_COPY_FILES line
     copyFiles.push(blobToFileCopy(entry, dirs.proprietary))
+  }
+
+  for (let module of odmFilesToSoongModules(config.device.vendor, odmFiles)) {
+    let name = assertDefined(module.name)
+    assert(!namedModules.has(name), name)
+    namedModules.set(name, module)
   }
 
   let gservicesFlags = await generateGservicesFlags(config, dirs.out)
@@ -581,7 +639,7 @@ export async function generateBuildFiles(
 
   writes.push(genModulesMakefile(config, fwPaths, dirs))
   if (fwPaths !== null) {
-    writes.push(writeGenerateReleaseEnv(config, dirs, propResults, Array.from(apexNames)))
+    writes.push(writeGenerateReleaseEnv(config, dirs, propResults.stockProps, Array.from(apexNames)))
   }
   writes.push(genBoardMakefile(config, sepolicyDirs, propResults, fwPaths, dirs, pathResolver, customState === null))
 
@@ -626,17 +684,28 @@ export async function writeEnvsetupCommands(config: DeviceConfig, dirs: VendorDi
 export async function writeGenerateReleaseEnv(
   config: DeviceConfig,
   dirs: VendorDirectories,
-  propResults: PropResults,
+  stockProps: PartitionProps,
   stockApexes: string[],
 ) {
-  let stockProps = propResults.stockProps
   let env = new Map<string, GenerateReleaseEnvValue>(Object.entries(config.generate_release_env))
 
-  let vendorProps = mapGet(stockProps, Partition.Vendor)
-  env.set('BOOTLOADER', mapGet(vendorProps, BOOTLOADER_VERSION_PROP).toLowerCase())
-  let basebandVersion = vendorProps.get(BASEBAND_VERSION_PROP)
-  if (basebandVersion !== undefined) {
-    env.set('RADIO', basebandVersion.toLowerCase())
+  if (config.device.vendor === 'moto') {
+    // Use the version from the packaged bootloader and the stock build ID for the radio container.
+    for (let file of ['bootloader.img', 'radio.img']) {
+      assert(await isFile(path.join(dirs.firmware, file)), 'Missing Motorola firmware: ' + file)
+    }
+    let esp = await fs.readFile(path.join(dirs.firmware, 'android_esp.img'), 'latin1')
+    let versions = esp.match(/MBM-[A-Za-z0-9_.-]+/g)
+    assert(versions?.length === 1 && versions[0].includes(`-${config.device.name}_`), 'Unexpected MBM version')
+    env.set('BOOTLOADER', versions[0])
+    env.set('RADIO', config.device.build_id)
+  } else {
+    let vendorProps = mapGet(stockProps, Partition.Vendor)
+    env.set('BOOTLOADER', mapGet(vendorProps, BOOTLOADER_VERSION_PROP).toLowerCase())
+    let basebandVersion = vendorProps.get(BASEBAND_VERSION_PROP)
+    if (basebandVersion !== undefined) {
+      env.set('RADIO', basebandVersion.toLowerCase())
+    }
   }
 
   // Stock OS APEXes are signed with the same keys as APEXes that are built from source

@@ -1,0 +1,34 @@
+filters:
+  overlay_keys:
+    match:
+      - android:array/config_brightnessSdrHdrNits = 1.0;2.0;3.0;5.0;10.0;50.0;100.0;200.0;300.0;400.0;500.0;600.0;700.0;800.0;900.0;1000.0;2000.0;8000.0
+      - android:array/config_brightnessSdrHdrNitsHighLux = 1.0;2.0;3.0;5.0;10.0;50.0;100.0;200.0;300.0;400.0;500.0;600.0;700.0;800.0;900.0;1000.0;2000.0;8000.0
+      - android:array/config_brightnessSdrHdrRatio = 7.0;7.0;7.0;5.0;3.96;4.03;4.15;4.15;4.15;4.0;3.4;2.838;2.434;2.13;2.0;2.0;2.0;2.0
+      - android:array/config_brightnessSdrHdrRatioHighLux = 7.0;7.0;7.0;5.0;3.96;4.03;4.15;4.15;4.15;4.0;3.4;2.838;2.434;2.13;2.0;2.0;2.0;2.0
+      - android:bool/config_MotoBoostModeEnhanced = false
+      - android:bool/config_bluetooth_hfp_inband_ringing_support = true
+      - android:bool/config_bluetooth_le_peripheral_mode_supported = true
+      - android:bool/config_dual_bar|mcc454-mnc3 = true
+      - android:bool/config_dual_bar|mcc454-mnc4 = true
+      - android:bool/config_dual_bar|mcc455-mnc2 = true
+      - android:bool/config_dual_bar|mcc455-mnc7 = true
+      - android:bool/config_dual_bar|mcc460-mnc11 = true
+      - android:bool/config_dual_bar|mcc460-mnc3 = true
+      - android:bool/config_enableCornerSuppressionNormalMode = true
+      - android:bool/config_gesture_stow_mode_supported = true
+      - android:bool/config_isSupportHighAccuracyAutoBrightness = true
+      - android:bool/config_never_powered_off_on_wfd = true
+      - android:bool/config_nightDisplayAvailableMoto = false
+      - android:bool/config_nightDisplayMotoAlgo = false
+      - android:bool/config_wifi_background_scan_support = true
+      - android:bool/config_wifi_batched_scan_supported = true
+      - android:bool/config_wifi_softap_acs_supported = true
+      - android:dimen/config_apl_hbm_lux_threshold = 20000.0
+      - android:dimen/config_extremeHbmLuxThreshold = 150000.0
+      - android:dimen/config_screenBrightnessThrottleDefaultNits = 1800.0
+      - android:dimen/config_suw_brightness_boost_ratio = 1.3
+      - android:integer/config_defaultFixedOnPeakRefreshRate = 0
+      - android:integer/config_defaultMinRefreshRate = 24
+      - android:integer/config_dtmf_tone_volume = 60
+      - android:integer/config_exponentDefaultDisplayBrightness = 128
+      - android:integer/config_hbmThresholdLux = 6000

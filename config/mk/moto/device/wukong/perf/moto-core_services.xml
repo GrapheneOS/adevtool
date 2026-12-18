@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<permissions>
+    <library
+        name="wukong-moto-perf-compat"
+        file="/system/framework/wukong-moto-perf-compat.jar"
+    />
+    <library
+        name="moto-core_services"
+        file="/system/framework/moto-core_services.jar"
+        dependency="wukong-moto-perf-compat"
+    />
+</permissions>

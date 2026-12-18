@@ -41,7 +41,6 @@ sysprop_exclusions:
   - pm.dexopt.post-boot = verify
   - repair_mode.init_completed.
   - ro.appsearch.feature.enable_isolated_storage = true # TODO
-  - ro.arm64.memtag.bootctl_supported = 1
   - ro.atrace.core.services = com.google.android.gms,com.google.android.gms.ui,com.google.android.gms.persistent
   - ro.bionic.2nd_arch = arm
   - ro.bionic.2nd_cpu_variant = cortex-a53

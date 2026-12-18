@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same as persist.sys.systemui.disable_hwc_screen_decorations=true of stock. The composer
+         always reports support, but the hardware for it is off (vendor.display.enable_rounded_corner
+         is 0), so the GPU would compose the full screen layer. -->
+    <bool name="config_useHwcScreenDecorations">false</bool>
+</resources>
