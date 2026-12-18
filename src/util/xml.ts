@@ -102,6 +102,15 @@ export interface ProcessXmlCmd {
   filterSpec: EntryFilter2Spec<Record<string, unknown>>
 }
 
+// Some Qualcomm files declare a nonexistent XML version. Keep their original
+// formatting and comments when no other transformation is needed.
+export function fixXmlVersion(xml: string | Buffer) {
+  if (xml.indexOf('<?xml version="2.0"') === 0) {
+    return xml.toString().replace(/^<\?xml version="2.0"/, '<?xml version="1.0"')
+  }
+  return undefined
+}
+
 export async function processXml(cmd: ProcessXmlCmd) {
   let srcFileContents = await fs.readFile(cmd.xmlFilePath)
 
@@ -138,7 +147,7 @@ export async function processXml(cmd: ProcessXmlCmd) {
     entries.size === filterRes.entries.length &&
     cmd.split === undefined
   ) {
-    dstFileContents = srcFileContents
+    dstFileContents = fixXmlVersion(srcFileContents) ?? srcFileContents
   } else {
     let header = cmd.dstFileHeader ?? '<?xml version="1.0" encoding="utf-8" ?>\n'
     let rootElementName = cmd.dstRootElementName ?? rootName
