@@ -71,7 +71,7 @@ function partPathToMakePath(pp: PartPath) {
       relPath = path.join('root', relPath)
       break
     case Partition.VendorRamdisk:
-      relPath = path.join('first_stage_ramdisk', relPath)
+      if (!relPath.startsWith('lib/modules/')) relPath = path.join('first_stage_ramdisk', relPath)
       break
   }
   return `$(${copyPart})/${relPath}`
