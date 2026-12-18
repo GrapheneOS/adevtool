@@ -68,11 +68,20 @@ export interface PropFilters {
   prefixes?: Array<string>
 }
 
-export function parseProps(file: string) {
-  let props = new Map<string, string>()
+// Imports remain in the file until init can expand the bootloader properties.
+// Keep them out of the static map used by state collection and property diffs.
+type PropLine = { key: string; value: string } | { import: string }
+export type OrderedPropFiles = Map<string, PropLine[]>
+
+function* parsePropLines(file: string): Generator<PropLine> {
   for (let line of parseLines(file)) {
-    let [key, value] = line.split('=', 2)
-    if (value === undefined) {
+    if (line.startsWith('#')) continue
+    if (line.startsWith('import ')) {
+      yield { import: line }
+      continue
+    }
+    let separator = line.indexOf('=')
+    if (separator === -1) {
       switch (line) {
         // a bug in sysprop files on tangorpro and felix
         case 'setprop':
@@ -84,16 +93,103 @@ export function parseProps(file: string) {
           throw new Error('unexpected line in sysprop file: ' + line)
       }
     }
-    props.set(key, value)
+    yield { key: line.slice(0, separator).trimEnd(), value: line.slice(separator + 1).trimStart() }
   }
+}
 
+export function parseProps(file: string, orderedFiles?: OrderedPropFiles, partition?: string) {
+  let props = new Map<string, string>()
+  let lines = Array.from(parsePropLines(file))
+  for (let line of lines) {
+    if ('key' in line) props.set(line.key, line.value)
+  }
+  if (orderedFiles && partition && lines.some(line => 'import' in line)) {
+    orderedFiles.set(partition, lines)
+  }
   return props
+}
+
+export function validateRecoveryImports(files: OrderedPropFiles) {
+  if (!files.has(Partition.Recovery)) return
+
+  // build/make/core/Makefile constructs prop.default by concatenating these
+  // build.prop files. Only recovery-specific imports lack a generation path.
+  let imports = (part: Partition) => (files.get(part) ?? []).flatMap(line => ('import' in line ? [line.import] : []))
+  let partitions = [Partition.System, Partition.Vendor, Partition.Odm, Partition.Product, Partition.SystemExt]
+  assert.deepStrictEqual(
+    imports(Partition.Recovery),
+    partitions.flatMap(imports),
+    'Unexpected imports in recovery prop.default',
+  )
+}
+
+type PropImports = NonNullable<DeviceConfig['sysprop_imports']>
+
+function checkedImport(line: string, imports: PropImports, directory?: string) {
+  let [, file, filter, ...extra] = line.split(/ +/)
+  let dir = path.dirname(file).slice(1)
+  // Only import other filtered files. Keep the filename substitutions literal.
+  assert(file.startsWith('/') && imports.directories.includes(dir) && (!directory || dir === directory), line)
+  assert(/^(?:[a-zA-Z0-9_.-]|\$\{ro\.boot\.[a-zA-Z0-9_.-]+\})+\.prop$/.test(path.basename(file)), line)
+  assert(extra.length === 0 && (!filter || /^[a-zA-Z0-9_.-]*\*?$/.test(filter)), line)
+  return line
+}
+
+function sortedProps(props: Map<string, string>) {
+  return Array.from(props.entries())
+    .sort()
+    .map(([k, v]) => `${k}=${v}`)
+}
+
+export function formatPartitionProps(props: Map<string, string>, lines?: PropLine[], imports?: PropImports): string[] {
+  if (!lines) return sortedProps(props)
+  assert(imports, 'Stock build.prop contains imports. Configure sysprop_imports before generating the vendor module.')
+
+  // Keep assignments on the correct side of each import. The last assignment
+  // wins for duplicate static keys, including any overrides from the generator.
+  let last = new Map<string, PropLine>()
+  for (let line of lines) {
+    if ('key' in line) last.set(line.key, line)
+  }
+  let result: string[] = []
+  let group = new Map<string, string>()
+  for (let line of lines) {
+    if ('import' in line) {
+      result.push(...sortedProps(group), checkedImport(line.import, imports))
+      group.clear()
+    } else if (last.get(line.key) === line && props.has(line.key)) {
+      group.set(line.key, mapGet(props, line.key))
+    }
+  }
+  for (let [key, value] of props) {
+    if (!last.has(key)) group.set(key, value)
+  }
+  return result.concat(sortedProps(group))
+}
+
+export function filterImportedProps(file: string, directory: string, imports: PropImports, exclusions: Set<string>) {
+  let lines = []
+  for (let line of parsePropLines(file)) {
+    if ('import' in line) {
+      lines.push(checkedImport(line.import, imports, directory))
+      continue
+    }
+    let { key, value } = line
+    if (!imports.keys.includes(key) || exclusions.has(key) || exclusions.has(stringifySysProp(key, value))) continue
+    lines.push(`${key}=${value}`)
+  }
+  return lines.join('\n') + '\n'
+}
+
+export function stringifySysProp(key: string, value: string) {
+  return value.length === 0 ? key + ' =' : key + ' = ' + value
 }
 
 export async function loadPartitionProps(
   pathResolver: PathResolver,
   config: DeviceConfig | null = null,
   isForPrepModule: boolean = false,
+  orderedFiles?: OrderedPropFiles,
 ) {
   let partProps = new Map<string, Map<string, string>>() as PartitionProps
 
@@ -122,7 +218,7 @@ export async function loadPartitionProps(
     if (partition === Partition.SystemDlkm && !(await isFile(propPath))) {
       continue
     }
-    let props = parseProps(await readFile(propPath))
+    let props = parseProps(await readFile(propPath), orderedFiles, partition)
     if (
       !isForPrepModule &&
       config !== null &&
@@ -152,6 +248,7 @@ export async function loadPartitionProps(
     partProps.set(partition, props)
   }
 
+  if (orderedFiles) validateRecoveryImports(orderedFiles)
   return partProps
 }
 

@@ -7,6 +7,7 @@ import { PartPath } from '../blobs/file-list'
 import { IMS_CARRIER_CONFIG_MODULE } from '../blobs/ims-carrier-config'
 import { KERNEL_DIR_RELATIVE_PATH } from '../blobs/kernel'
 import { getPartitionMakefileLines } from '../blobs/partition-images'
+import { formatPartitionProps } from '../blobs/props'
 import { DeviceConfig } from '../config/device'
 import { RELATIVE_ADEVTOOL_PATH } from '../config/paths'
 import { SystemState } from '../config/system-state'
@@ -366,12 +367,9 @@ PRODUCT_MANUFACTURER := ${mapGet(productProps, 'ro.product.product.manufacturer'
     let writes: Promise<void>[] = []
     let propFiles: string[] = []
     for (let [partition, props] of missingProps.entries()) {
-      if (props.size === 0 || partition === Partition.Recovery) {
-        continue
-      }
-      let propLines = Array.from(props.entries())
-        .sort()
-        .map(([k, v]) => `${k}=${v}`)
+      if (partition === Partition.Recovery) continue
+      let propLines = formatPartitionProps(props, propResults.orderedPropFiles.get(partition), config.sysprop_imports)
+      if (propLines.length === 0) continue
       propLines.push('')
       let propFileName = partition + '.prop'
 

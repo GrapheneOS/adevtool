@@ -136,6 +136,8 @@ async function doDevice(
     dirs.proprietary,
     config.device.name,
     config.pixel_modem_carrier_info_overrides,
+    new Set(config.sysprop_exclusions),
+    config.sysprop_imports,
   )
 
   if (verbose) log('Extracting vintf manifests')
