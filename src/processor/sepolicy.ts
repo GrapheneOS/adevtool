@@ -577,8 +577,12 @@ export interface DisassembledSepolicy {
 }
 
 async function disassemblePolicy(pathResolver: PathResolver) {
+  let policy = path.join(getSelinuxDir(Partition.Odm, pathResolver), 'precompiled_sepolicy')
+  if (!(await maybeStat(policy))?.isFile()) {
+    policy = path.join(getSelinuxDir(Partition.Vendor, pathResolver), 'precompiled_sepolicy')
+  }
   let [regular, recovery] = await Promise.all([
-    disassemblePolicyFile(path.join(getSelinuxDir(Partition.Vendor, pathResolver), 'precompiled_sepolicy')),
+    disassemblePolicyFile(policy),
     disassemblePolicyFile(pathResolver.resolve(Partition.Recovery, 'sepolicy')),
   ])
 
