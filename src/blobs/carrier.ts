@@ -182,16 +182,16 @@ export async function decodeCarrierConfigs(cfgPath: string, outDir: string) {
           break
         default:
           numMessages += 1
-          aprotocCmd.writeUInt32LE(filePath.length)
+          aprotocCmd.writeUInt32LE(Buffer.byteLength(filePath))
           aprotocCmd.writeString(filePath)
-          aprotocCmd.writeUInt32LE(outPath.length)
+          aprotocCmd.writeUInt32LE(Buffer.byteLength(outPath))
           aprotocCmd.writeString(outPath)
           break
       }
-      assert(numMessages > 0)
-      aprotocCmd.writeUInt32LE(numMessages, 0)
     }
 
+    assert(numMessages > 0)
+    aprotocCmd.writeUInt32LE(numMessages, 0)
     // decoding hundreds of protobufs one by one is very slow, even when it's parallelized
     let out = await spawnAsync2({
       command: await getHostBinPath('aprotoc'),
