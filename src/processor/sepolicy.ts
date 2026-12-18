@@ -306,7 +306,11 @@ export async function processSepolicy(
       let disassembled = await disassemblePolicy(pathResolver)
       let custom = assertDefined(customSepolicy.disassembled)
       let customRecovery = new Set(custom.recovery)
-      let recoveryBody = disassembled.recovery.filter(e => !customRecovery.has(e)).join('\n')
+      let recoveryBody = disassembled.recovery
+        .filter(e => !customRecovery.has(e))
+        // dispol prints filename transitions without the quotes required by checkpolicy.
+        .map(line => line.replace(/^(type_transition \S+ \S+ :\S+ \S+) ([^";]+);$/, '$1 "$2";'))
+        .join('\n')
       let recovery = 'recovery_only(`\n' + recoveryBody + "\n')"
       await mkdirAndWriteFile(sepolicyDirPath, 'recovery_sepolicy_ext.te', recovery)
       writtenAny = true
