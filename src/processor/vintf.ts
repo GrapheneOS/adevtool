@@ -271,6 +271,10 @@ function getProcessCompatMatrixCmd(
     filterSpec: {
       process: (_, entry) => {
         let hal = entry['hal']
+        // assemble_vintf supplies the platform's SELinux and AVB requirements.
+        if (partition === Partition.System && hal === undefined) {
+          return FilterResult.EXCLUDE
+        }
         let attrs = entry[':@']
         let format = attrs !== undefined ? (getXmlProp(attrs, '@_format') as string) : null
         if (hal !== undefined) {
