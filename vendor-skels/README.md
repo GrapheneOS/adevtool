@@ -1,4 +1,5 @@
 This directory contains adevtool-generated text files from vendor modules for every supported device.
+It includes the final contents of all text files patched by `src/blobs/copy.ts`.
 
 These files are stored here to record their changes to Git history. They are not used for vendor module generation.
 

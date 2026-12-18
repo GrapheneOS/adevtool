@@ -17,6 +17,7 @@ export async function copyBlobs(
   device: string,
   pixelModemCarrierInfoOverrides: PixelModemCarrierInfoOverride[],
 ) {
+  let patchedTextFiles = new Set<string>()
   let promises = Array.from(entries).map(async entry => {
     let srcPath = entry.partPath.resolve(pathResolver)
 
@@ -58,6 +59,10 @@ export async function copyBlobs(
     await fs.mkdir(path.dirname(outPath), { recursive: true })
 
     if (patched !== undefined) {
+      patchedTextFiles.add(outPath)
+      if (outPath.endsWith('.rc')) {
+        patched = patched.trimEnd() + '\n'
+      }
       await fs.writeFile(outPath, patched)
     } else {
       await fs.copyFile(srcPath, outPath, fs.constants.COPYFILE_FICLONE)
@@ -68,6 +73,7 @@ export async function copyBlobs(
     }
   })
   await Promise.all(promises)
+  return patchedTextFiles
 }
 
 // Only supports the Pixel modem cfg.db schema, not arbitrary vendor carrier databases.

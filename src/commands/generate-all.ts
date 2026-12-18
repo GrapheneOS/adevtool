@@ -151,7 +151,7 @@ async function doDevice(
     { type: 'generated overlays', names: await overlayPkgs },
   ]
 
-  await copyBlobsPromise
+  let patchedTextFiles = await copyBlobsPromise
   await updatePresignedPromise
 
   await generateBuildFiles(
@@ -174,6 +174,7 @@ async function doDevice(
     kernelCopy,
     frameworkResStableIds,
   ])
+  return patchedTextFiles
 }
 
 export default class GenerateFull extends Command {
@@ -271,7 +272,7 @@ export default class GenerateFull extends Command {
         // Prepare output directories
         let vendorDirs = await createVendorDirs(config.device.vendor, config.device.name)
 
-        await doDevice(vendorDirs, config, pathResolver, flags.customSrc, flags.verbose)
+        let patchedTextFiles = await doDevice(vendorDirs, config, pathResolver, flags.customSrc, flags.verbose)
 
         if (!flags.doNotReplaceCarrierSettings) {
           if (flags.updateSpec && config.device.has_cellular && !flags.doNotDownloadCarrierSettings) {
@@ -318,7 +319,7 @@ export default class GenerateFull extends Command {
           let skelDir = getVendorModuleSkelDir(config)
           await fs.rm(skelDir, { force: true, recursive: true })
           await Promise.all([
-            copyVendorSkel(skelDir, vendorDirs),
+            copyVendorSkel(skelDir, vendorDirs, patchedTextFiles),
             writeVendorFileTreeSpec(vendorDirs, config, flags.verbose),
           ])
           let decodedCarrierSettingsDir = path.join(skelDir, 'proprietary', CARRIER_SETTINGS_FACTORY_PATH)
@@ -425,7 +426,7 @@ async function writeVendorFileTreeSpec(dirs: VendorDirectories, config: DeviceCo
 }
 
 // see readme in vendor-skels/ dir
-async function copyVendorSkel(skelDir: string, dirs: VendorDirectories) {
+async function copyVendorSkel(skelDir: string, dirs: VendorDirectories, patchedTextFiles: Set<string>) {
   let apkParserConfigDir = path.join(dirs.out, APK_PARSER_CONFIG_DIR_NAME)
   let copyOptions = {
     errorOnExist: true,
@@ -433,6 +434,7 @@ async function copyVendorSkel(skelDir: string, dirs: VendorDirectories) {
     preserveTimestamps: false,
     recursive: true,
     async filter(source: string): Promise<boolean> {
+      if (source === path.join(dirs.out, 'stock-kernel', 'Image')) return false
       if (source.endsWith('.img') || source.endsWith('.ko') || source.endsWith('.dtb') || source.endsWith('.lz4')) {
         return false
       }
@@ -442,11 +444,8 @@ async function copyVendorSkel(skelDir: string, dirs: VendorDirectories) {
           return true
         }
 
-        if (source.endsWith('gnss/gps.xml') || source.endsWith('gnss/gps.cfg')) {
-          return true
-        }
-
         if (
+          patchedTextFiles.has(source) ||
           source.endsWith('android.hardware.usb-service.rc') ||
           source.endsWith('android.hardware.usb-service-i2c6.rc')
         ) {
