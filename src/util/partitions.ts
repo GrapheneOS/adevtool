@@ -1,5 +1,5 @@
 import assert from 'assert'
-import { promises as fs } from 'fs'
+import { existsSync, promises as fs, readlinkSync } from 'fs'
 import path from 'path'
 import { PartPath } from '../blobs/file-list'
 import { UNPACKED_APEXES_DIR_NAME } from '../frontend/source'
@@ -38,14 +38,37 @@ export interface OverlayConfig {
 
 export class PathResolver {
   overlay?: OverlayConfig
+  private readonly recoveryRamdisk: string
+  private overlayResolver?: PathResolver
 
   constructor(
     readonly basePath: string,
     readonly context: PathResolverContext = PathResolverContext.UNPACKED_IMAGE,
-  ) {}
+  ) {
+    let recovery = path.join(basePath, 'vendor_boot/vendor-ramdisk-by-name/ramdisk_recovery')
+    this.recoveryRamdisk =
+      context === PathResolverContext.UNPACKED_IMAGE && existsSync(recovery)
+        ? path.basename(readlinkSync(recovery)) + '__unpacked'
+        : 'vendor_ramdisk00__unpacked'
+  }
 
-  resolve(part: Partition, relPath: string | null = null) {
+  resolve(part: Partition, relPath: string | null = null): string {
     let partPath = partitionRelativePath(part, this.context)
+    if (part === Partition.Recovery && this.context === PathResolverContext.UNPACKED_IMAGE) {
+      partPath = path.join('vendor_boot', this.recoveryRamdisk)
+    }
+
+    if (
+      part === Partition.VendorRamdisk &&
+      (this.recoveryRamdisk !== 'vendor_ramdisk00__unpacked' ||
+        this.context === PathResolverContext.BUILD_OUTPUT_DIR) &&
+      (relPath === 'lib/modules' || relPath?.startsWith('lib/modules/'))
+    ) {
+      partPath =
+        this.context === PathResolverContext.BUILD_OUTPUT_DIR
+          ? 'vendor_ramdisk'
+          : 'vendor_boot/vendor_ramdisk00__unpacked'
+    }
 
     if (relPath !== null) {
       let overlay = this.overlay
@@ -77,7 +100,10 @@ export class PathResolver {
           }
         }
         if (shouldOverlay) {
-          return path.join(overlay.basePath, partPath, relPath)
+          if (this.overlayResolver?.basePath !== overlay.basePath) {
+            this.overlayResolver = new PathResolver(overlay.basePath, this.context)
+          }
+          return this.overlayResolver.resolve(part, relPath)
         }
       }
       return path.join(this.basePath, partPath, relPath)
@@ -87,6 +113,15 @@ export class PathResolver {
   }
 
   async *listRecursively(part: Partition, relPath: string | null): AsyncGenerator<PartPath> {
+    // The platform fragment can contain both first-stage files and kernel modules.
+    if (
+      part === Partition.VendorRamdisk &&
+      relPath === null &&
+      !this.resolve(part, 'lib/modules').endsWith('/first_stage_ramdisk/lib/modules') &&
+      existsSync(this.resolve(part, 'lib/modules'))
+    ) {
+      yield* this.listRecursively(part, 'lib/modules')
+    }
     let dirPath = this.resolve(part, relPath)
     let overlaidFiles = new Set<string>()
     if (this.overlay !== undefined) {
@@ -120,7 +155,7 @@ export class PathResolver {
   }
 
   backResolve(fullPath: string): PartPath | null {
-    return backResolvePath(path.relative(this.basePath, fullPath), this.context)
+    return backResolvePath(path.relative(this.basePath, fullPath), this.context, this.recoveryRamdisk)
   }
 
   getUnpackedApexDir() {
@@ -166,9 +201,9 @@ export function partitionRelativePath(
   }
 }
 
-function backResolvePath(path: string, context: PathResolverContext): PartPath | null {
+function backResolvePath(path: string, context: PathResolverContext, recoveryRamdisk: string): PartPath | null {
   let parts = path.split('/')
-  let res = partitionFromPath(parts, context)
+  let res = partitionFromPath(parts, context, recoveryRamdisk)
   if (res === null) {
     return null
   }
@@ -198,7 +233,11 @@ function isInnerPartitionPath(part: Partition, relPath: string, context: PathRes
   return false
 }
 
-function partitionFromPath(parts: string[], context: PathResolverContext): [Partition, number] | null {
+function partitionFromPath(
+  parts: string[],
+  context: PathResolverContext,
+  recoveryRamdisk = 'vendor_ramdisk00__unpacked',
+): [Partition, number] | null {
   assert(parts.length >= 1)
   let part1 = parts[0]
   let part2 = parts.length >= 2 ? parts[1] : null
@@ -234,11 +273,14 @@ function partitionFromPath(parts: string[], context: PathResolverContext): [Part
       }
       break
     case Partition.VendorBoot:
-      if (context === PathResolverContext.UNPACKED_IMAGE && part2 === 'vendor_ramdisk00__unpacked') {
-        if (parts[2] === 'first_stage_ramdisk') {
+      if (context === PathResolverContext.UNPACKED_IMAGE) {
+        if (part2 === 'vendor_ramdisk00__unpacked' && parts[2] === 'first_stage_ramdisk') {
           return [Partition.VendorRamdisk, 3]
         }
-        return [Partition.Recovery, 2]
+        if (part2 === recoveryRamdisk) return [Partition.Recovery, 2]
+        if (part2 === 'vendor_ramdisk00__unpacked' && parts[2] === 'lib' && parts[3] === 'modules') {
+          return [Partition.VendorRamdisk, 2]
+        }
       }
       break
     case Partition.SystemExt:
@@ -261,6 +303,9 @@ function partitionFromPath(parts: string[], context: PathResolverContext): [Part
       }
       break
     case 'vendor_ramdisk':
+      if (context === PathResolverContext.BUILD_OUTPUT_DIR && part2 === 'lib' && parts[2] === 'modules') {
+        return [Partition.VendorRamdisk, 1]
+      }
       if (context === PathResolverContext.BUILD_OUTPUT_DIR && part2 === 'first_stage_ramdisk') {
         return [Partition.VendorRamdisk, 2]
       }
