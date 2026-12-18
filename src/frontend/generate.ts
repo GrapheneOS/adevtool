@@ -6,7 +6,14 @@ import { GENERATE_RELEASE_ENV_FILE_NAME, VendorDirectories } from '../blobs/buil
 import { ApkSigningMode, BlobEntry, blobNeedsSoong } from '../blobs/entry'
 import { listPart, PartPath, PseudoPath } from '../blobs/file-list'
 import { generateImsCarrierConfig } from '../blobs/ims-carrier-config'
-import { BASEBAND_VERSION_PROP, BOOTLOADER_VERSION_PROP, loadPartitionProps, PartitionProps } from '../blobs/props'
+import {
+  BASEBAND_VERSION_PROP,
+  BOOTLOADER_VERSION_PROP,
+  loadPartitionProps,
+  OrderedPropFiles,
+  PartitionProps,
+  stringifySysProp,
+} from '../blobs/props'
 import {
   blobToFileCopy,
   BuildSystemPackages,
@@ -46,6 +53,7 @@ import { UNPACKED_APEXES_DIR_NAME } from './source'
 export interface PropResults {
   stockProps: PartitionProps
   missingProps?: PartitionProps
+  orderedPropFiles: OrderedPropFiles
 
   missingOtaParts: Array<string>
 }
@@ -300,17 +308,6 @@ function filterProps(partProps: PartitionProps, exclusions: Set<string>, inclusi
   return filteredPartProps
 }
 
-function stringifySysProp(key: string, value: string) {
-  if (value === undefined) {
-    log(key)
-    return key
-  }
-  if (value.length === 0) {
-    return key + ' =' // omit trailing space to ease YAML handling
-  }
-  return key + ' = ' + value
-}
-
 export async function processProps(
   config: DeviceConfig,
   customState: SystemState | null,
@@ -328,7 +325,13 @@ export async function processProps(
 
   let inclusions = new Set(config.sysprop_inclusions)
 
-  let stockProps = await loadPartitionProps(pathResolver, config, isForPrepModule)
+  let orderedPropFiles: OrderedPropFiles = new Map()
+  let stockProps = await loadPartitionProps(
+    pathResolver,
+    config,
+    isForPrepModule,
+    customState === null ? undefined : orderedPropFiles,
+  )
 
   let missingProps = customState !== null ? filterProps(stockProps, exclusions, inclusions) : undefined
 
@@ -341,6 +344,7 @@ export async function processProps(
   return {
     stockProps,
     missingProps,
+    orderedPropFiles,
     missingOtaParts,
   } as PropResults
 }

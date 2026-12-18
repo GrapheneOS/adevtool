@@ -2,13 +2,14 @@ import { promises as fs } from 'fs'
 
 import assert from 'assert'
 import path from 'path'
-import type { PixelModemCarrierInfoOverride } from '../config/device'
+import type { DeviceConfig, PixelModemCarrierInfoOverride } from '../config/device'
 import { getHostBinPath } from '../config/paths'
 import { readFile } from '../util/fs'
 import { Partition, PathResolver } from '../util/partitions'
 import { spawnAsync, spawnAsyncNoOut } from '../util/process'
 import { fixXmlVersion } from '../util/xml'
 import { BlobEntry } from './entry'
+import { filterImportedProps } from './props'
 
 export async function copyBlobs(
   entries: Iterable<BlobEntry>,
@@ -16,6 +17,8 @@ export async function copyBlobs(
   destDir: string,
   device: string,
   pixelModemCarrierInfoOverrides: PixelModemCarrierInfoOverride[],
+  syspropExclusions: Set<string>,
+  imports?: DeviceConfig['sysprop_imports'],
 ) {
   let patchedTextFiles = new Set<string>()
   let promises = Array.from(entries).map(async entry => {
@@ -30,7 +33,10 @@ export async function copyBlobs(
     let patched: string | undefined
 
     // Some files need patching
-    if (entry.partPath.relPath.endsWith('.xml')) {
+    let directory = path.dirname(entry.partPath.asPseudoPath())
+    if (imports?.directories.includes(directory) && entry.partPath.relPath.endsWith('.prop')) {
+      patched = filterImportedProps(await readFile(srcPath), directory, imports, syspropExclusions)
+    } else if (entry.partPath.relPath.endsWith('.xml')) {
       let xml = await readFile(srcPath)
       // Fix Qualcomm XMLs
       patched = fixXmlVersion(xml) ?? patched

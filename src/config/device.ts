@@ -109,6 +109,10 @@ export interface DeviceConfig {
 
   sysprop_exclusions: string[]
   sysprop_inclusions: string[]
+  sysprop_imports?: {
+    directories: string[]
+    keys: string[]
+  }
 
   sysconfig_exclusions: string[]
   sysconfig_inclusions: string[]
