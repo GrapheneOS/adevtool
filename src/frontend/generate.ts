@@ -178,7 +178,9 @@ export async function enumerateFiles(
       let relPath = partPath.relPath
       if (relPath.startsWith('etc/')) {
         let components = relPath.split('/', 3)
-        if (etcExclusions.has(components[1])) {
+        // QSPA overrides are stored under a subdirectory, outside the active manifest fragments.
+        let qspa = partition === Partition.Vendor && relPath.startsWith('etc/vintf/manifest/qspa/')
+        if (!qspa && etcExclusions.has(components[1])) {
           return false
         }
       } else if (relPath.startsWith('overlay/')) {
