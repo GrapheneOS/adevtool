@@ -7,6 +7,7 @@ import { getHostBinPath } from '../config/paths'
 import { readFile } from '../util/fs'
 import { Partition, PathResolver } from '../util/partitions'
 import { spawnAsync, spawnAsyncNoOut } from '../util/process'
+import { fixXmlVersion } from '../util/xml'
 import { BlobEntry } from './entry'
 
 export async function copyBlobs(
@@ -31,9 +32,8 @@ export async function copyBlobs(
     if (entry.partPath.relPath.endsWith('.xml')) {
       let xml = await readFile(srcPath)
       // Fix Qualcomm XMLs
-      if (xml.startsWith('<?xml version="2.0"')) {
-        patched = xml.replace(/^<\?xml version="2.0"/, '<?xml version="1.0"')
-      } else if (xml.startsWith('/*')) {
+      patched = fixXmlVersion(xml) ?? patched
+      if (xml.startsWith('/*')) {
         patched = xml
           .split('\n')
           .map(line => {
