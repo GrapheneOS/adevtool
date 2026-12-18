@@ -115,6 +115,9 @@ export async function getPartitionMakefileLines(unpackedOsImagePath: string) {
     res.push(`BOARD_${PARTITION_GROUP_NAME.toUpperCase()}_PARTITION_LIST := ` + baseLpNames.join(' '))
     res.push('')
     for (let partition of baseLpNames) {
+      if (partition === Partition.Odm) {
+        res.push('TARGET_COPY_OUT_ODM := odm')
+      }
       if (partition.endsWith('_dlkm')) {
         res.push('BOARD_USES_' + partition.toUpperCase() + 'IMAGE := true')
         res.push('TARGET_COPY_OUT_' + partition.toUpperCase() + ' := ' + partition)

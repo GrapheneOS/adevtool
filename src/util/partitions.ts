@@ -54,6 +54,7 @@ export class PathResolver {
 
   resolve(part: Partition, relPath: string | null = null): string {
     let partPath = partitionRelativePath(part, this.context)
+    if (part === Partition.Odm && existsSync(path.join(this.basePath, 'odm/etc/build.prop'))) partPath = 'odm'
     if (part === Partition.Recovery && this.context === PathResolverContext.UNPACKED_IMAGE) {
       partPath = path.join('vendor_boot', this.recoveryRamdisk)
     }
@@ -284,6 +285,7 @@ function partitionFromPath(
       }
       break
     case Partition.SystemExt:
+    case Partition.Odm:
     case Partition.Product:
     case Partition.SystemDlkm:
     case Partition.VendorDlkm:
