@@ -104,7 +104,7 @@ export async function enumerateFiles(
   excludedFiles: { [part: string]: string[] } | null,
   pathResolver: PathResolver,
   sdkVersion: string,
-) {
+): Promise<EnumerateFilesResult> {
   let unknownPaths: PartPath[] = []
   let excludedPackages = getExcludedPackages(config)
   let apkPaths: string[] = []
@@ -130,8 +130,6 @@ export async function enumerateFiles(
     }
   }
 
-  let res: EnumerateFilesResult | null = null
-
   for await (let filePath of listFilesRecursive(path.join(pathResolver.basePath, UNPACKED_APEXES_DIR_NAME))) {
     if (filePath.endsWith('.apk')) {
       apkPaths.push(filePath)
@@ -151,8 +149,6 @@ export async function enumerateFiles(
       }),
     ),
   )
-
-  res = { apkInfos: Array.from(packageInfos.values()) } as EnumerateFilesResult
 
   let etcExclusions = new Set(['selinux', 'vintf', ...SYSCONFIG_DIR_NAMES])
 
@@ -236,7 +232,7 @@ export async function enumerateFiles(
     }
   }
 
-  return res
+  return { apkInfos: Array.from(packageInfos.values()) }
 }
 
 export async function updatePresigned(entries: BlobEntry[], pathResolver: PathResolver, sdkVersion: string) {

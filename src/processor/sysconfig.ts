@@ -115,8 +115,7 @@ export async function processSysconfig(
 
   let partJobs = Array.from(ALL_SYS_PARTITIONS).map(async partition => {
     let dirJobs = SYSCONFIG_DIR_NAMES.map(async sysconfigDirName => {
-      let partSysconfigDirRelPath = path.join('etc', sysconfigDirName)
-      let partSysconfigDirPath = pathResolver.resolve(partition, partSysconfigDirRelPath)
+      let partSysconfigDirPath = pathResolver.resolve(partition, path.join('etc', sysconfigDirName))
       if (!(await isDirectory(partSysconfigDirPath))) {
         return null
       }
