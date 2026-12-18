@@ -1,0 +1,52 @@
+// Init cannot create these mount points on read-only /vendor. The vendor image module that Soong
+// generates can't be configured to have empty directories, so there's a symlink in each of them.
+// Soong leaves out dotfiles from the target files package.
+
+install_symlink {
+    name: "wukong_mount_point_bt_firmware",
+    installed_location: "bt_firmware/mount_point",
+    symlink_target: "/dev/null",
+    soc_specific: true,
+}
+
+install_symlink {
+    name: "wukong_mount_point_dcp_firmware",
+    installed_location: "dcp_firmware/mount_point",
+    symlink_target: "/dev/null",
+    soc_specific: true,
+}
+
+install_symlink {
+    name: "wukong_mount_point_dsp",
+    installed_location: "dsp/mount_point",
+    symlink_target: "/dev/null",
+    soc_specific: true,
+}
+
+install_symlink {
+    name: "wukong_mount_point_firmware_mnt",
+    installed_location: "firmware_mnt/mount_point",
+    symlink_target: "/dev/null",
+    soc_specific: true,
+}
+
+install_symlink {
+    name: "wukong_mount_point_fsg",
+    installed_location: "fsg/mount_point",
+    symlink_target: "/dev/null",
+    soc_specific: true,
+}
+
+install_symlink {
+    name: "wukong_mount_point_soccp_firmware",
+    installed_location: "soccp_firmware/mount_point",
+    symlink_target: "/dev/null",
+    soc_specific: true,
+}
+
+install_symlink {
+    name: "wukong_mount_point_vm-system",
+    installed_location: "vm-system/mount_point",
+    symlink_target: "/dev/null",
+    soc_specific: true,
+}

@@ -1,0 +1,91 @@
+# States of the USB-C port security setting. The port controls are two attributes and a parameter
+# of the dwc3-msm, altmode-glink and qti_glink_charger_v2 modules of the GrapheneOS kernel:
+# - data_path_enable (USB data) and alt_modes_enable (DisplayPort): 0 ends the current connection
+#   and refuses later ones, -1 keeps the current one and refuses later ones, 1 allows them. A USB
+#   connection that a DisplayPort session uses ends with the session, so both are written.
+# - disable_cc_toggling_by_default, a module parameter: 1 turns port detection off in the charger
+#   firmware and suspends its USB input, so the port doesn't charge either. The write waits for
+#   the firmware, so USB data is disabled before it. The driver has a cc_toggle_enable attribute
+#   too, but its device is made only when the charger firmware is attached, and the parameter
+#   sets the state both of the device that is there and of one that comes later.
+# During normal boot of non-debuggable builds, modprobe loads the modules with all three disabled.
+#
+# The modules are loaded by a service, and the alt_modes_enable attribute is made only when the
+# charger firmware is attached after that. A state that is set before that would be lost, so each
+# write waits for its attribute, and the state is applied once more when boot completes.
+#
+# The Embedded USB Debugger is a USB device of its own on the port, which only the bootloader
+# enables. It can't be kept for the current connection only, so it is turned off, until the next
+# boot, in all states but ports_enabled.
+
+# The framework enables the port again 1.5 s later to have devices reconnect. Ending a DisplayPort
+# session can take long, so port detection is turned off before it.
+on property:sys.port_security_mode=ports_disabled
+    wait /sys/devices/platform/soc/a600000.ssusb/data_path_enable
+    write /sys/devices/platform/soc/a600000.ssusb/data_path_enable 0
+    write /sys/module/eud/parameters/enable 0
+    write /sys/module/qti_glink_charger_v2/parameters/disable_cc_toggling_by_default 1
+    wait /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable 0
+
+on property:sys.port_security_mode=charging-only_immediate
+    wait /sys/devices/platform/soc/a600000.ssusb/data_path_enable
+    write /sys/devices/platform/soc/a600000.ssusb/data_path_enable 0
+    write /sys/module/eud/parameters/enable 0
+    wait /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable 0
+    write /sys/module/qti_glink_charger_v2/parameters/disable_cc_toggling_by_default 0
+
+on property:sys.port_security_mode=charging-only
+    wait /sys/devices/platform/soc/a600000.ssusb/data_path_enable
+    write /sys/devices/platform/soc/a600000.ssusb/data_path_enable -1
+    write /sys/module/eud/parameters/enable 0
+    wait /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable -1
+    write /sys/module/qti_glink_charger_v2/parameters/disable_cc_toggling_by_default 0
+
+# The display driver waits for the USB host role of a dock, so the data path is enabled first.
+on property:sys.port_security_mode=ports_enabled
+    wait /sys/devices/platform/soc/a600000.ssusb/data_path_enable
+    write /sys/devices/platform/soc/a600000.ssusb/data_path_enable 1
+    wait /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable 1
+    write /sys/module/qti_glink_charger_v2/parameters/disable_cc_toggling_by_default 0
+
+on property:sys.boot_completed=1
+    setprop vendor.usb.port_security.reapply 1
+
+on property:vendor.usb.port_security.reapply=1 && property:sys.port_security_mode=ports_disabled
+    wait /sys/devices/platform/soc/a600000.ssusb/data_path_enable
+    write /sys/devices/platform/soc/a600000.ssusb/data_path_enable 0
+    write /sys/module/eud/parameters/enable 0
+    write /sys/module/qti_glink_charger_v2/parameters/disable_cc_toggling_by_default 1
+    wait /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable 0
+    setprop vendor.usb.port_security.reapply 0
+
+on property:vendor.usb.port_security.reapply=1 && property:sys.port_security_mode=charging-only_immediate
+    wait /sys/devices/platform/soc/a600000.ssusb/data_path_enable
+    write /sys/devices/platform/soc/a600000.ssusb/data_path_enable 0
+    write /sys/module/eud/parameters/enable 0
+    wait /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable 0
+    write /sys/module/qti_glink_charger_v2/parameters/disable_cc_toggling_by_default 0
+    setprop vendor.usb.port_security.reapply 0
+
+on property:vendor.usb.port_security.reapply=1 && property:sys.port_security_mode=charging-only
+    wait /sys/devices/platform/soc/a600000.ssusb/data_path_enable
+    write /sys/devices/platform/soc/a600000.ssusb/data_path_enable -1
+    write /sys/module/eud/parameters/enable 0
+    wait /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable -1
+    write /sys/module/qti_glink_charger_v2/parameters/disable_cc_toggling_by_default 0
+    setprop vendor.usb.port_security.reapply 0
+
+on property:vendor.usb.port_security.reapply=1 && property:sys.port_security_mode=ports_enabled
+    wait /sys/devices/platform/soc/a600000.ssusb/data_path_enable
+    write /sys/devices/platform/soc/a600000.ssusb/data_path_enable 1
+    wait /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:altmode-glink/alt_modes_enable 1
+    write /sys/module/qti_glink_charger_v2/parameters/disable_cc_toggling_by_default 0
+    setprop vendor.usb.port_security.reapply 0

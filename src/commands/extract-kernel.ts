@@ -26,6 +26,6 @@ export default class ExtractKernel extends Command {
     let pathResolver = new PathResolver(images.unpackedFactoryImageDir)
 
     await fs.mkdir(flags.outDir, { recursive: true })
-    await copyKernelInner(pathResolver, flags.outDir)
+    await copyKernelInner(pathResolver, flags.outDir, devices[0])
   }
 }

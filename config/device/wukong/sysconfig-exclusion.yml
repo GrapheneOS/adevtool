@@ -1,0 +1,16 @@
+sysconfig_exclusions:
+  # SystemConfig doesn't read the directories that hold these.
+  - <unavailable-feature name="android.hardware.telephony"/>
+  - <unavailable-feature name="android.hardware.telephony.calling"/>
+  - <unavailable-feature name="android.hardware.telephony.cdma"/>
+  - <unavailable-feature name="android.hardware.telephony.data"/>
+  - <unavailable-feature name="android.hardware.telephony.euicc"/>
+  - <unavailable-feature name="android.hardware.telephony.euicc.mep"/>
+  - <unavailable-feature name="android.hardware.telephony.gsm"/>
+  - <unavailable-feature name="android.hardware.telephony.ims"/>
+  - <unavailable-feature name="android.hardware.telephony.ims.singlereg"/>
+  - <unavailable-feature name="android.hardware.telephony.mbms"/>
+  - <unavailable-feature name="android.hardware.telephony.messaging"/>
+  - <unavailable-feature name="android.hardware.telephony.radio.access"/>
+  - <unavailable-feature name="android.hardware.telephony.satellite"/>
+  - <unavailable-feature name="android.hardware.telephony.subscription"/>

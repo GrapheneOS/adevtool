@@ -1,0 +1,11 @@
+type audio_parameter_parser, domain, coredomain;
+type audio_parameter_parser_exec, exec_type, system_file_type, file_type;
+type audio_parameter_parser_service, service_manager_type;
+
+init_daemon_domain(audio_parameter_parser)
+binder_use(audio_parameter_parser)
+add_service(audio_parameter_parser, audio_parameter_parser_service)
+get_prop(audio_parameter_parser, system_audio_config_prop)
+
+allow audioserver audio_parameter_parser_service:service_manager find;
+binder_call(audioserver, audio_parameter_parser)

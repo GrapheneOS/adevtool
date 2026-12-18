@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="config_satellite_service_package" translatable="false">vendor.qti.data.ntnsatapp</string>
+</resources>

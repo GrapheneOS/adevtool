@@ -38,6 +38,14 @@ export async function copyBlobs(
       patched = filterImportedProps(await readFile(srcPath), directory, imports, syspropExclusions)
     } else if (entry.partPath.relPath.endsWith('.xml')) {
       let xml = await readFile(srcPath)
+      if (
+        device === 'wukong' &&
+        entry.partPath.asPseudoPath() === 'vendor/etc/aidl/hfp/hfp_codec_capabilities_qti.xml'
+      ) {
+        // The stock APTX path is missing its closing slash.
+        xml = xml.replace(/(<pathConfiguration name="APTX_SWB_Q0_IO" [^<>]*")>/, '$1 />')
+        patched = xml
+      }
       // Fix Qualcomm XMLs
       patched = fixXmlVersion(xml) ?? patched
       if (xml.startsWith('/*')) {
@@ -115,8 +123,75 @@ async function patchPixelModemCarrierInfo(dbPath: string, device: string, overri
 async function maybePatch(entry: BlobEntry, srcPath: string, device: string) {
   let relPath = entry.partPath.relPath
   switch (entry.partPath.partition) {
+    case Partition.Product:
+      if (device === 'wukong' && relPath === 'etc/init/init.mmi.product.rc') {
+        // MTE is mandatory. Don't advertise Motorola's Settings toggle.
+        return (await readFile(srcPath)).replace(
+          /^(?:[ \t]*# Mark MTE as supported in AAPM menu\n)?[ \t]*setprop ro\.arm64\.memtag\.bootctl_settings_toggle true\n/m,
+          '',
+        )
+      }
+      break
+    case Partition.System:
+      if (device === 'wukong' && relPath === 'etc/init/mmi.carrier.2026.rc') {
+        let script = path.resolve(path.dirname(srcPath), '../../bin/init.mmi.carrier_2026_nongms.sh')
+        return filterCarrierInit(await readFile(srcPath), await readFile(script))
+      }
+      if (device === 'wukong' && relPath === 'etc/init/init.system.mmi.rc') {
+        // Keep the platform provisioning policy on every build variant.
+        let rc = (await readFile(srcPath)).replace(
+          /^on boot && [^\n]+\n(?:[ \t]+setprop remote_provisioning\.(?:tee|strongbox)\.rkp_only 0\n)+/gm,
+          '',
+        )
+        // setup_shutdown.sh is excluded.
+        return rc
+          .replace(
+            /^(?:service setup_shutdown |on property:persist\.sys\.setup\.shutdown=).*\n(?:[ \t]+.*\n)*\n*/gm,
+            '',
+          )
+          .replace(/^[ \t]+# Store setup_shutdown\.sh disabled flag\n[ \t]+mkdir \/data\/misc\/setupcheck .*\n\n?/m, '')
+      }
+      break
     case Partition.Vendor: {
       switch (relPath) {
+        case 'etc/init/hw/init.mmi.tcmd.rc':
+        case 'etc/init/hw/init.mmi.usb.rc':
+        case 'etc/init/qfp-daemon.rc':
+        case 'etc/init/android.hardware.security.keymint-service.strongbox-thales.rc':
+          if (device === 'wukong') return removeTcmd(await readFile(srcPath))
+          break
+        case 'etc/init/hw/init.mmi.rc':
+          if (device === 'wukong') {
+            // These actions only start and stop the excluded boot log services.
+            return (await readFile(srcPath)).replace(
+              /^on .*property:ro\.boot\.mmi\.bootlog=true.*\n(?:[ \t]+(?:start|stop) mmi-bootlog.*\n)+\n*/gm,
+              '',
+            )
+          }
+          break
+        case 'etc/init/hw/init.mmi.overlay.rc':
+          if (device === 'wukong') {
+            // ro.carrier defaults to "unknown". Use the bootloader channel directly
+            // to select the audio calibration set.
+            return (await readFile(srcPath)).replace(/^(on\s.*?property:)ro\.carrier=/gm, '$1ro.boot.carrier=')
+          }
+          break
+        case 'etc/init/feature_enabler_client.rc':
+          if (device === 'wukong') {
+            // Keep the persist directory setup. The service binary is absent.
+            return (await readFile(srcPath)).replace(/^service feature_enabler_client .*(?:\n[ \t].*)*/m, '')
+          }
+          break
+        case 'etc/init/vendor.qti.camera.provider-service_64.rc':
+          if (device === 'wukong') {
+            // The HAL takes heap addresses above 2^47 for non-pointers and crashes on camera open.
+            // The option also gives the service the 39-bit address space of the stock kernel.
+            return (await readFile(srcPath)).replace(
+              /^service vendor\.camera-provider .*\n/m,
+              '$&    disable_hardened_malloc\n',
+            )
+          }
+          break
         case 'etc/gnss/ca.pem':
           return patchGnssCert(await readFile(srcPath))
         case 'etc/gnss/gps.xml':
@@ -125,24 +200,89 @@ async function maybePatch(entry: BlobEntry, srcPath: string, device: string) {
           return patchGpsCfg(await readFile(srcPath))
       }
       if (relPath.startsWith('etc/fstab')) {
-        return patchFstab(await readFile(srcPath))
+        return patchFstab(await readFile(srcPath), device)
       }
       break
     }
     case Partition.Recovery: {
       switch (relPath) {
         case 'system/etc/recovery.fstab':
-          return patchFstab(await readFile(srcPath))
+          return patchFstab(await readFile(srcPath), device)
       }
       break
     }
     case Partition.VendorRamdisk:
       if (relPath.startsWith('system/etc/fstab') || relPath.startsWith('fstab.')) {
-        return patchFstab(await readFile(srcPath))
+        return patchFstab(await readFile(srcPath), device)
       }
       break
   }
   return undefined
+}
+
+function filterCarrierInit(rc: string, script: string) {
+  // Drop services backed by the excluded provisioning scripts and the Google
+  // attribution properties. The language service shares their early-fs action.
+  let excluded = new Set(
+    Array.from(rc.matchAll(/^service\s+(\S+)\s+\/system\/bin\/init\.mmi\.carrier_2026\S*/gm), m => m[1]),
+  )
+  let sections: string[] = []
+  for (let section of rc.split(/(?=^(?:on|service|import)\s)/m)) {
+    let [header, ...body] = section.trimEnd().split('\n')
+    if (header.startsWith('service ') && excluded.has(header.split(/\s+/)[1])) continue
+    if (header.startsWith('on ')) {
+      body = body.filter(line => {
+        let [command, arg] = line.trim().split(/\s+/)
+        if (command === 'setprop') return !/^ro\.(?:com\.google|mot\.gms|opa)\./.test(arg)
+        return !excluded.has(arg)
+      })
+      if (!body.some(line => line.trim() && !line.trimStart().startsWith('#'))) continue
+    }
+    sections.push([header, ...body].join('\n'))
+  }
+
+  return [...sections, ...carrierHardwareActions(script)].join('\n\n') + '\n'
+}
+
+// Extract literal settings from the stock carrier cases without running the
+// provisioning scripts. ro.carrier can be "unknown" even on a branded device.
+function carrierHardwareActions(script: string) {
+  let triggers = new Map([
+    ['cdma.operator.numeric', 'early-fs'],
+    ['ro.cdma.home.operator.numeric', 'early-fs'],
+    ['ro.cdma.home.operator.alpha', 'early-fs'],
+    ['ro.sys.force_max_chrg_temp', 'post-fs-data'],
+  ])
+  let actions = new Map<string, string[]>()
+  for (let block of script.matchAll(/^\s*case\s+"?\$carrier"?\s+in\b([\s\S]*?)^\s*esac\b/gm)) {
+    for (let arm of block[1].split(';;')) {
+      let [selector, ...lines] = arm.trim().split('\n')
+      for (let line of lines) {
+        let [cmd, prop] = line.trim().split(/\s+/)
+        let event = triggers.get(prop)
+        if (cmd !== 'setprop' || !event) continue
+        let match = selector.match(/^([\w-]+(?:\s*\|\s*[\w-]+)*)\s*\)$/)
+        assert(match, 'Unexpected Motorola carrier selector: ' + selector)
+        for (let channel of match[1].split(/\s*\|\s*/)) {
+          let header = `on ${event} && property:ro.boot.carrier=${channel}`
+          if (!actions.has(header)) actions.set(header, [header])
+          actions.get(header)!.push('    ' + line.trim())
+        }
+      }
+    }
+  }
+  return Array.from(actions.values(), lines => lines.join('\n'))
+}
+
+function removeTcmd(rc: string) {
+  // These files also initialize hardware on normal boots. Keep those actions
+  // and the vendor_tcmd group used for device node ownership.
+  return rc
+    .split(/(?=^(?:on|service|import)\s)/m)
+    .filter(section => !/^service\s+(?:vendor\.tcmd(?:help)?|tcmd_system|mot_rkp_csr_tcmd)\s/.test(section))
+    .filter(section => !/^on\s+.*property:vendor\.tcmd(?:\.|_system\.)/.test(section))
+    .join('')
+    .replace(/^[ \t]+start[ \t]+vendor\.tcmd[ \t]*\r?\n/gm, '')
 }
 
 function patchGnssCert(orig: string) {
@@ -197,7 +337,11 @@ function patchGnssCert(orig: string) {
   )
 }
 
-function patchFstab(orig: string) {
+function patchFstab(orig: string, device: string) {
+  if (device === 'wukong') {
+    // Only the excluded boot log services use this partition.
+    orig = orig.replace(/^\S+[ \t]+\/mnt\/product\/logks[ \t].*\n/m, '')
+  }
   let replacements = new Map<string, string>([
     // enable regular AVB for dlkm images
     ['avb_keys=no_such_key,', ''],
@@ -213,6 +357,15 @@ function patchFstab(orig: string) {
       assert(end > avbPrefixIdx)
       // disable chained vbmeta
       line = line.replace(line.substring(avbPrefixIdx, end), ',avb=vbmeta')
+    }
+    if (device === 'wukong' && /^\s*system\s+\/system\s/.test(line)) {
+      // First-stage init tries standalone GSI keys before the system hashtree in vbmeta.
+      line = line.replace(/,avb_keys=([^,\s]+)/, (_, paths: string) => {
+        let keys = paths.split(':').filter(key => !/^\/avb\/[a-z]-gsi\.avbpubkey$/.test(key))
+        if (keys.length) return ',avb_keys=' + keys.join(':')
+        assert(line.includes(',avb=vbmeta,'), line)
+        return ''
+      })
     }
     return line
   })

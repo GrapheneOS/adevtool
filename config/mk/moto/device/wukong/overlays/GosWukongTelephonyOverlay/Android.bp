@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "GosWukongTelephonyOverlay",
+    product_specific: true,
+}

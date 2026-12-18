@@ -2,3 +2,4 @@ includes:
   - build-index-main.yml
   - build-index-beta.yml
   - build-index-canary.yml
+  - build-index-moto.yml

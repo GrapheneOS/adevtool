@@ -38,7 +38,6 @@ filters:
       - android:array/config_autoBrightnessLevelsIdle|*
       - android:array/config_autoBrightnessLevels|*
       - android:array/config_availableColorModes = 0;3
-      - android:array/config_availableColorModes|*
       - android:array/config_availableEMValueOptions = 0;1
       - android:array/config_brightnessThresholdsOfPeakRefreshRate|*
       - android:array/config_cameraPrivacyLightAlsLuxThresholds|*
@@ -85,7 +84,6 @@ filters:
       - android:array/config_highRefreshRateBlacklist|*
       - android:array/config_mainBuiltInDisplayCutoutSideOverride = 1;1;3;3
       - android:array/config_mappedColorModes = 0;3;3;3
-      - android:array/config_mappedColorModes|*
       - android:array/config_mobile_tcp_buffers|*
       - android:array/config_nightDisplayColorTemperatureCoefficients|*
       - android:array/config_notificationPriorityLightColorsMap = teal,#00D4A3;yellow,#DEA902;pink,#EE2496;purple,#8465F2;white,#FFFFFF
@@ -163,7 +161,6 @@ filters:
       - android:bool/config_displayWhiteBalanceEnabledDefault = true
       - android:bool/config_displayWhiteBalanceHighLightAmbientDisabled = true
       - android:bool/config_dozeAlwaysOnDisplayAvailable = false
-      - android:bool/config_dozeAlwaysOnDisplayAvailable = true
       - android:bool/config_dozeAlwaysOnEnabled = false
       - android:bool/config_dozePickupGestureEnabled = false
       - android:bool/config_dozePulsePickup = true
@@ -262,7 +259,7 @@ filters:
       - android:bool/config_screen_off_udfps_enabled = false
       - android:bool/config_screen_off_udfps_enabled = true
       - android:bool/config_setColorTransformAccelerated = true
-      - android:bool/config_settingsHelpLinksEnabled = true
+      - android:bool/config_settingsHelpLinksEnabled|*
       - android:bool/config_showMenuShortcutsWhenKeyboardPresent = true
       - android:bool/config_showNavigationBar = true
       - android:bool/config_showUserSwitcherByDefault = false
@@ -515,8 +512,6 @@ filters:
       - android:string/config_mainBuiltInDisplayCutoutRectApproximation|*
       - android:string/config_mainBuiltInDisplayCutout|*
       - android:string/config_mainDisplayShape|*
-      - android:string/config_mms_user_agent_profile_url|*
-      - android:string/config_mms_user_agent|*
       - android:string/config_pluginsProviderJarPath = /system_ext/framework/laguna-plugin-provider.jar
       - android:string/config_pluginsProviderJarPath = /system_ext/framework/malibu-plugin-provider.jar
       - android:string/config_qualified_networks_service_package = com.android.qns

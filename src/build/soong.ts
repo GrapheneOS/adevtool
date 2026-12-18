@@ -1,3 +1,4 @@
+import path from 'path'
 import util from 'util'
 
 import assert from 'assert'
@@ -89,6 +90,12 @@ export interface EtcModule {
   sub_dir?: string
 }
 
+export interface MultiSrcPrebuiltModule {
+  srcs: string[]
+  relative_install_path?: string
+  compile_multilib?: string
+}
+
 export interface EtcXmlModule {
   src: string
   filename_from_src: boolean
@@ -124,6 +131,7 @@ export type SoongModuleSpecific = {
   | ApexModule
   | JarModule
   | EtcModule
+  | MultiSrcPrebuiltModule
   | EtcXmlModule
   | DspModule
   | SoongNamespace
@@ -405,6 +413,46 @@ export function symlinkToSoongModule(name: string, vendor: string, linkPartPath:
   } as SoongModule
   appendPartitionProps(sm, partition)
   return sm
+}
+
+// Soong-only builds don't install PRODUCT_COPY_FILES of the odm partition. Returns modules, one per
+// directory, that install the same files.
+export function odmFilesToSoongModules(vendor: string, partPaths: PartPath[]) {
+  let dirs = new Map<string, string[]>()
+  for (let partPath of partPaths) {
+    assert(partPath.partition === Partition.Odm, partPath.asPseudoPath())
+    let dir = path.dirname(partPath.relPath)
+    let srcs = dirs.get(dir) ?? []
+    srcs.push(partPath.asPseudoPath())
+    dirs.set(dir, srcs)
+  }
+
+  return Array.from(dirs, ([dir, srcs]) => {
+    let [topDir, ...subDirs] = dir.split('/')
+    let sm = {
+      name: 'adevtool_odm_' + dir.replaceAll('/', '_'),
+      owner: vendor,
+      srcs: srcs.toSorted(),
+      ...(subDirs.length > 0 && { relative_install_path: subDirs.join('/') }),
+    } as SoongModule & MultiSrcPrebuiltModule
+    switch (topDir) {
+      case 'etc':
+        sm._type = 'prebuilt_etc'
+        break
+      case 'lib':
+        sm._type = 'prebuilt_lib'
+        break
+      case 'lib64':
+        // The only prebuilt type for non-ELF files that can install to lib64
+        sm._type = 'prebuilt_renderscript_bitcode'
+        sm.compile_multilib = '64'
+        break
+      default:
+        throw new Error(`Unsupported odm directory ${dir}: ${srcs.join(' ')}`)
+    }
+    appendPartitionProps(sm, Partition.Odm)
+    return sm
+  })
 }
 
 export function appendPartitionProps(sm: SoongModule, part: Partition) {

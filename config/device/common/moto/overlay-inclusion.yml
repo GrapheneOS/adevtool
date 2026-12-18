@@ -1,0 +1,33 @@
+filters:
+  overlay_inclusions:
+    match:
+      - android:bool/config_auto_attach_data_on_creation = false
+      - android:bool/config_cellBroadcastAppLinks = true
+      - android:bool/config_enhanced_iwlan_handover_check = false
+      - android:bool/config_switch_phone_on_voice_reg_state_change = false
+      - android:integer/config_autoPowerModeAnyMotionSensor = 30 # Sensor.TYPE_MOTION_DETECT
+      - android:integer/config_mobile_mtu = 1410
+      - android:integer/config_valid_wappush_index|mcc311-mnc870 = 4
+      - android:integer/max_allowed_data_mode = 2
+      - android:string/config_qualified_networks_service_package = vendor.qti.iwlan
+      - android:string/config_wlan_data_service_package = vendor.qti.iwlan
+      - android:string/config_wlan_network_service_package = vendor.qti.iwlan
+      - com.android.phone:bool/hac_enabled = false
+      - com.android.systemui:bool/config_hspa_data_distinguishable = false
+      - com.android.systemui:bool/doze_suspend_display_state_supported = true
+      - com.android.wifi.resources/WifiCustomization:array/config_wifiCharsetsForSsidTranslation = zh,GBK
+      - com.android.wifi.resources/WifiCustomization:array/config_wifiDisconnectedScanIntervalScheduleSec = 20;40;80;80
+      - com.android.wifi.resources/WifiCustomization:array/config_wifiEapFailureConfig = 1915, 16385, 0, 3, 1
+      - com.android.wifi.resources/WifiCustomization:array/config_wifiRssiLevelThresholds = -88;-82;-75;-65
+      - com.android.wifi.resources/WifiCustomization:bool/config_wifiFrameworkMaxNumSpatialStreamDeviceOverrideEnable = false
+      - com.android.wifi.resources/WifiCustomization:bool/config_wifiSoftapPassphraseAsciiEncodableCheck = false
+      - com.android.wifi.resources/WifiCustomization:bool/config_wifi_revert_country_code_on_cellular_loss = true
+      - com.android.wifi.resources/WifiCustomization:integer/config_wifiDelayDisconnectOnImsLostMs = 1000
+      - com.android.wifi.resources/WifiCustomization:integer/config_wifiDisableReasonAssociationRejectionDurationMs = 180000
+      - com.android.wifi.resources/WifiCustomization:integer/config_wifiDisableReasonAuthenticationFailureDurationMs = 180000
+      - com.android.wifi.resources/WifiCustomization:integer/config_wifiDisableReasonConsecutiveFailuresDurationMs = 180000
+      - com.android.wifi.resources/WifiCustomization:integer/config_wifiDisableReasonDhcpFailureDurationMs = 180000
+      - com.android.wifi.resources/WifiCustomization:integer/config_wifiDisableReasonNetworkNotFoundDurationMs = 180000
+      - com.android.wifi.resources/WifiCustomization:integer/config_wifiHardwareSoftapMaxClientCount = 10
+      - com.android.wifi.resources/WifiCustomization:string/config_wifiSoftap5gChannelList = 36-161
+      - com.android.wifi.resources/WifiCustomization:string/config_wifi_tcp_buffers = 524288,2097152,4194304,262144,524288,1048576

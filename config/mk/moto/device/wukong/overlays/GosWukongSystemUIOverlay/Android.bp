@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "GosWukongSystemUIOverlay",
+    product_specific: true,
+}

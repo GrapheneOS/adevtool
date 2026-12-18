@@ -1,0 +1,43 @@
+sysconfig_inclusions:
+  - <allow-implicit-broadcast action="org.codeaurora.intent.action.PRE_ALERTING_CALL_INFO"/>
+  - <allow-in-power-save package="com.qualcomm.qcrilmsgtunnel"/>
+  - <allow-in-power-save package="vendor.qti.framework.utils"/>
+  - <backup-transport-whitelisted-service service="android/com.android.internal.backup.LocalTransport"/>
+  - |-
+    <exception package="com.android.phone">
+      <permission name="android.permission.ACCESS_LOCAL_NETWORK" fixed="false"/>
+    </exception>
+  - <hidden-api-whitelisted-app package="com.qti.phone"/>
+  - <hidden-api-whitelisted-app package="com.qualcomm.qcrilmsgtunnel"/>
+  - <hidden-api-whitelisted-app package="org.codeaurora.ims"/>
+  - |-
+    <install-in-user-type package="com.qti.phone">
+      <install-in user-type="SYSTEM"/>
+      <install-in user-type="FULL"/>
+    </install-in-user-type>
+  - |-
+    <install-in-user-type package="com.qualcomm.qcrilmsgtunnel">
+      <install-in user-type="SYSTEM"/>
+      <install-in user-type="FULL"/>
+    </install-in-user-type>
+  - |-
+    <install-in-user-type package="org.codeaurora.ims">
+      <install-in user-type="SYSTEM"/>
+      <install-in user-type="FULL"/>
+    </install-in-user-type>
+  - <library name="com.motorola.motosignature" file="/system/framework/com.motorola.motosignature.jar"/>
+  - <library name="com.qti.extphone.extphonelib" file="/system_ext/framework/extphonelib.jar"/>
+  - <library name="com.qualcomm.qcrilhook" file="/system_ext/framework/qcrilhook.jar" dependency="qti-telephony-utils:qti-telephony-hidl-wrapper"/>
+  - <library name="ims-ext-common" file="/product/framework/ims-ext-common.jar"/>
+  - <library name="moto-ims-ext" file="/system/framework/moto-ims-ext.jar"/>
+  - <library name="moto-telephony" file="/system/framework/moto-telephony.jar"/>
+  - <library name="qti-telephony-hidl-wrapper" file="/system_ext/framework/qti-telephony-hidl-wrapper.jar"/>
+  - <library name="qti-telephony-utils" file="/system_ext/framework/qti-telephony-utils.jar"/>
+  - |-
+    <permission name="com.qti.permission.AUDIO">
+      <group gid="audio"/>
+    </permission>
+  - |-
+    <permission name="com.qti.permission.DIAG">
+      <group gid="oem_2901"/>
+    </permission>

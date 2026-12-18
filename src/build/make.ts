@@ -167,7 +167,8 @@ $(call soong_config_set,imsstack_namespace,device_carrier_config,//${dirs.out}:$
 
   let productProps = mapGet(propResults.stockProps, Partition.Product)
 
-  let productName = mapGet(productProps, 'ro.product.product.name')
+  let productName =
+    config.device.vendor === 'moto' ? config.device.name : mapGet(productProps, 'ro.product.product.name')
   if (productName.endsWith('_beta')) {
     productName = productName.slice(0, -'_beta'.length)
   }
@@ -223,19 +224,17 @@ PRODUCT_MANUFACTURER := ${mapGet(productProps, 'ro.product.product.manufacturer'
 
   addBlock(blocks, propConfigs)
 
-  let emptyFsConfigFiles = ['etc/fs_config_dirs', 'etc/fs_config_files']
+  let fsConfigFiles = ['etc/fs_config_dirs', 'etc/fs_config_files']
 
   let fsConfigLines = []
+  let aids = new Map<number, string>([
+    [0, 'root'],
+    [1000, 'system'],
+    [1001, 'radio'],
+    [1002, 'bluetooth'],
+  ])
 
   for (let partition of EXT_SYS_PARTITIONS) {
-    for (let configFile of emptyFsConfigFiles) {
-      let configPath = pathResolver.resolve(partition, configFile)
-      let stat = await maybeStat(configPath)
-      if (stat !== null) {
-        // fs_config_dirs and fs_config_files are unused on Pixels as of 17 QPR1
-        assert(stat.size == 0, configPath)
-      }
-    }
     let groupStr = await readFile(pathResolver.resolve(partition, 'etc/group'))
     for (let group of groupStr.split('\n')) {
       if (group.length === 0) {
@@ -249,8 +248,37 @@ PRODUCT_MANUFACTURER := ${mapGet(productProps, 'ro.product.product.manufacturer'
       let uid = parseInt(parts[2])
       assert(uid > 0, group)
       assert(parts[3].length === 0, group)
+      aids.set(uid, name)
       fsConfigLines.push(`[AID_${name.toUpperCase()}]`)
       fsConfigLines.push(`value: ${uid}`)
+    }
+    for (let configFile of fsConfigFiles) {
+      let configPath = pathResolver.resolve(partition, configFile)
+      let stat = await maybeStat(configPath)
+      if (!stat || stat.size === 0) continue
+      assert(config.device.vendor === 'moto', configPath)
+      // Packed fs_path_config records produced by fs_config_generator.py.
+      let data = await fs.readFile(configPath)
+      for (let offset = 0; offset < data.length; ) {
+        let length = data.readUInt16LE(offset)
+        assert(length > 16 && offset + length <= data.length, configPath)
+        let name = data.toString('utf8', offset + 16, offset + length).split('\0')[0]
+        if (name.startsWith(partition + '/')) {
+          assert(/^[\w./@+-]+\*?$/.test(name), name)
+          fsConfigLines.push(
+            `[${name}]`,
+            'mode: ' +
+              data
+                .readUInt16LE(offset + 2)
+                .toString(8)
+                .padStart(4, '0'),
+            'user: ' + mapGet(aids, data.readUInt16LE(offset + 4)),
+            'group: ' + mapGet(aids, data.readUInt16LE(offset + 6)),
+            'caps: ' + data.readBigUInt64LE(offset + 8),
+          )
+        }
+        offset += length
+      }
     }
   }
 
@@ -308,6 +336,9 @@ PRODUCT_MANUFACTURER := ${mapGet(productProps, 'ro.product.product.manufacturer'
         let prefix = partition === Partition.Vendor ? 'DEVICE' : 'ODM'
         blocks.push(prefix + '_MANIFEST_SKUS += ' + sku)
         blocks.push(prefix + '_MANIFEST_' + sku.toUpperCase() + '_FILES += ' + manifest)
+      }
+      if (vintfPaths.skuManifestsModule !== null) {
+        blocks.push('PRODUCT_PACKAGES += ' + vintfPaths.skuManifestsModule)
       }
       if (vintfPaths.baseManifestFile !== null) {
         blocks.push(assertDefined(VINTF_MANIFEST_PARTITION_VARS[partition]) + ' += ' + vintfPaths.baseManifestFile)
@@ -427,7 +458,7 @@ export async function genBoardMakefile(
       ),
   )
 
-  blocks.push((await getPartitionMakefileLines(pathResolver.basePath)).join('\n'))
+  blocks.push((await getPartitionMakefileLines(pathResolver.basePath, config)).join('\n'))
 
   for (let part of [Partition.VendorBoot, Partition.InitBoot]) {
     let filePath = path.join(pathResolver.basePath, part, MKBOOTIMG_ARGS_FILE_NAME)
@@ -509,14 +540,16 @@ export async function genBoardMakefile(
   }
 
   if (fwPaths !== null) {
-    // Generate android-info.txt from device and versions
-    let androidInfo = generateAndroidInfo(config.device.name, propResults.stockProps)
-    let androidInfoPath = path.join(dirs.firmware, 'android-info.txt')
-    await fs.writeFile(androidInfoPath, androidInfo)
-    addBlock(blocks, [
-      makeKvLine('TARGET_BOARD_INFO_FILE', androidInfoPath),
-      makeKvLine('TARGET_GENERATE_RELEASE_ENV_FILE', path.join(dirs.out, GENERATE_RELEASE_ENV_FILE_NAME)),
-    ])
+    let boardInfo = []
+    if (config.device.vendor !== 'moto') {
+      // Generate android-info.txt from device and versions
+      let androidInfo = generateAndroidInfo(config.device.name, propResults.stockProps)
+      let androidInfoPath = path.join(dirs.firmware, 'android-info.txt')
+      await fs.writeFile(androidInfoPath, androidInfo)
+      boardInfo.push(makeKvLine('TARGET_BOARD_INFO_FILE', androidInfoPath))
+    }
+    boardInfo.push(makeKvLine('TARGET_GENERATE_RELEASE_ENV_FILE', path.join(dirs.out, GENERATE_RELEASE_ENV_FILE_NAME)))
+    addBlock(blocks, boardInfo)
     blocks.push(`# firmware images that are added to the RADIO/ directory of the target files package
 TARGET_RADIO_FILES := \\
     ${fwPaths.toSorted().join(CONT_SEPARATOR)}`)

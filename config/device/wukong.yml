@@ -1,0 +1,346 @@
+# Motorola Signature 27
+includes:
+  - common/moto.yml
+  - common/moto/synthetic-overlays.yml
+  - wukong/file-exclusion.yml
+  - wukong/file-inclusion.yml
+  - wukong/overlay-exclusion.yml
+  - wukong/overlay-inclusion.yml
+  - wukong/sepolicy-exclusion.yml
+  - wukong/sepolicy-inclusion.yml
+  - wukong/sysconfig-exclusion.yml
+  - wukong/sysconfig-inclusion.yml
+  - wukong/sysprop-exclusion.yml
+  - wukong/sysprop-inclusion.yml
+  - wukong/vintf-exclusion.yml
+  - wukong/vintf-inclusion.yml
+
+device:
+  name: wukong
+  platform: art
+  build_id: A172CW.36-35-1
+  reconcile_framework_res_ids: true
+
+generate_release_env:
+  FASTBOOT_MAX_DOWNLOAD_SIZE: '0x30000000'
+  MOTO_CIDS: '0x0032|0x0000'
+
+package_inclusions:
+  com.qualcomm.qti.cne:
+    pregrantable_permissions:
+      - android.permission.ACCESS_COARSE_LOCATION
+      - android.permission.NEARBY_WIFI_DEVICES
+      - android.permission.PACKAGE_USAGE_STATS
+      - android.permission.READ_PHONE_STATE
+  com.qualcomm.timeservice: {}
+  vendor.qti.framework.utils: {}
+  vendor.qti.data.txpwradmin:
+    pregrantable_permissions:
+      - android.permission.READ_PHONE_STATE
+
+package_exclusions:
+  - com.motorola.imagertuning_a17
+  - com.qualcomm.qti.gpudrivers.art.api37 # Empty prerelease driver package.
+  - com.signatureclub.prod
+  - vendor.qti.hardware.cacert.server # Gives the system and user-installed CA certificates to location daemons and the modem.
+
+filters:
+  overlay_inclusions:
+    match:
+      - android:string/config_mms_user_agent = Android-Mms/2.0
+      - android:string/config_mms_user_agent_profile_url = http://www.google.com/oha/rdf/ua-profile-kila.xml
+  overlay_keys:
+    match:
+      - android:array/cmf_phone_background_colors = coalsmoke,#5A5659;capuletolive,#6D7057
+      - android:array/config_udfps_sensor_props = 611;2066;91
+      - android:array/default_theme_colors = capuletolive,#6D7057,false
+      - android:array/zz_moto_config_ambientBrighteningThresholds = 39000;19000;12330;9000;7000;5670;4710;4000;3440;3000;2000;1670;1380;1100;920;790;690;610;550;400;330;250;200;170;140;130;110;100;100
+      - android:array/zz_moto_config_ambientDarkeningThresholds = 853;853;853;853;853;853;853;853;853;853;700;683;666;650;640;630;620;610;600;500;500;440;385;348;311;274;237;200;200
+      - android:array/zz_moto_config_ambientThresholdLevels = 0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9;1;2;3;4;5;6;7;8;9;10;20;30;40;50;60;70;80;90;100
+      - android:bool/config_enableWifiDisplay|*
+      - android:bool/config_isCombineFrontRearLightSensor = true
+      - android:bool/config_isSupportQuickButton = true
+      - android:bool/config_moto_wlc_supported = true
+      - android:bool/config_refresh_rate_auto_lite_supported = true
+      - android:bool/config_support_moto_ext_prox_sensor_by_wakelock = true
+      - android:bool/config_udfps_full_keys_supported = true
+      - android:bool/config_wifiDisplaySupportsProtectedBuffers = true # Wi-Fi display is disabled.
+      - android:bool/zz_moto_config_hbm_extra_transition_support = true
+      - android:bool/zz_moto_config_support_always_full_aod = true
+      - android:bool/zz_moto_support_hdr_wallpaper = true
+      - android:dimen/config_ai_key_position = 620.0
+      - android:dimen/config_rearThresholdLuxMaximum = 5500.0
+      - android:dimen/status_bar_padding_top_portrait|*
+      - android:dimen/zz_moto_config_hbm_minimumHdrPercentOfScreen = 0.25
+      - android:integer/config_ai_key_location = 1
+      - android:integer/config_bluetooth_operating_voltage_mv = 3300
+      - android:integer/config_cameraLaunchGestureSensorType = 65540
+      - android:integer/config_extraFreeKbytesAbsolute = 100000
+      - android:integer/zz_moto_config_hbm_extra_transitionNits = 1000
+      - android:integer/zz_moto_config_hbm_timeMax = 7200000
+      - android:integer/zz_moto_config_hbm_transitionNits = 750
+      - android:string/config_cameraLaunchGestureSensorStringType = com.motorola.sensor.camera_activate
+      - android:string/config_motoCameraAppPackageName = com.motorola.camera5
+      - android:string/config_optionalPackageVerifierName = seemp.service
+      - com.android.systemui:bool/under_screen_p_sensor = true
+      - com.android.systemui:bool/zz_moto_configSupportHigherBrightness = true
+      - com.android.systemui:bool/zz_moto_privacy_right_of_system_icons = true
+
+      - com.android.systemui:dimen/zz_moto_shade_header_qqs_top_space_height = 36.0px
+      - com.android.uwb.resources/UwbCustomization:array/technology_preference_list = UWB;CS;RTT;RSSI
+      - com.android.uwb.resources/UwbCustomization:bool/ccc_supported_sync_codes_little_endian = true
+      - com.android.uwb.resources/UwbCustomization:bool/fira_supported_extension_ccc = true
+      - com.android.uwb.resources/UwbCustomization:integer/timesync_clock_skew_ppm = 0
+      - com.android.wifi.resources/WifiCustomization:string/config_wifiP2pDeviceNamePrefix = motorola signature 27_ # Tells nearby devices the model.
+      - com.motorola.coresettingsext:array/supported_refresh_rate_value = 0;60;120;144
+      - vendor.qti.bluetooth.xpan:bool/profile_supported_btvs = true
+      - vendor.qti.bluetooth.xpan:bool/profile_supported_xpan = false
+  file_inclusions:
+    match:
+      - vendor/lib64/libeffectsconfig.so
+      - vendor/lib64/libtinyxml2.so
+  file_exclusions:
+    match:
+      - recovery/product
+      # Host Java classes for the sensor tool, without Android DEX code.
+      - vendor/etc/sensors/javalibs/odpmanagerlib.jar
+      - vendor/apex/com.motorola.modules.attiqi-signed.apex
+      - vendor/bin/libcamxnodecomplianceunittest.so
+      - vendor/bin/qprof
+      - vendor/odm
+      - recovery/system_ext
+      - product/priv-app/AiCore/lib/arm64/libQnnHtp.so
+      - product/priv-app/AiCore/lib/arm64/libQnnHtpNetRunExtensions.so
+      - product/priv-app/AiCore/lib/arm64/libQnnHtpNetRunExtensions_2-47.so
+      - product/priv-app/AiCore/lib/arm64/libQnnHtpV85Skel.so
+      - product/priv-app/AiCore/lib/arm64/libQnnHtpV85Skel_2-47.so
+      - product/priv-app/AiCore/lib/arm64/libQnnHtpV85Stub.so
+      - product/priv-app/AiCore/lib/arm64/libQnnHtpV85Stub_2-47.so
+      - product/priv-app/AiCore/lib/arm64/libQnnHtp_2-47.so
+    prefix:
+      - vendor_ramdisk/lib/modules/ # BoardConfig installs modules from the selected kernel.
+      - vendor/qprof/ # Plugins for the excluded Qualcomm profiler.
+      - system_ext/apex/ # Use platform builds of system extensions. The vendor image uses no VNDK APEX.
+
+sysconfig_inclusions:
+  # Hardware support markers for a user-installed Motorola Camera.
+  - <feature name="com.motorola.camera5.wukong"/>
+  - |-
+    <privapp-permissions package="com.qualcomm.qti.cne">
+      <deny-permission name="android.permission.PACKAGE_USAGE_STATS"/>
+      <deny-permission name="android.permission.INTERACT_ACROSS_USERS"/>
+      <deny-permission name="android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS"/>
+      <deny-permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+      <deny-permission name="android.permission.WRITE_SECURE_SETTINGS"/>
+      <deny-permission name="android.permission.PACKET_KEEPALIVE_OFFLOAD"/>
+    </privapp-permissions>
+  - |-
+    <privapp-permissions package="vendor.qti.framework.utils">
+      <deny-permission name="android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS"/>
+      <deny-permission name="android.permission.REAL_GET_TASKS"/>
+    </privapp-permissions>
+
+sysconfig_exclusions:
+  # The device registration adds the missing performance manager type.
+  - <library name="moto-core_services" file="/system/framework/moto-core_services.jar"/>
+  - <feature name="com.google.android.feature.AICORE_QC"/>
+  - <feature name="com.google.android.feature.AICORE_QC_SM8975"/>
+  - <feature name="com.motorola.aicore.wukong"/>
+  - <feature name="com.motorola.imagertuning.a17"/>
+  - <feature name="com.motorola.imagertuning.a17.wukong"/>
+
+sepolicy_exclusions:
+  system_ext:
+    contexts:
+      # The Qualcomm parser runs in its own process on GrapheneOS.
+      system_ext_service_contexts:
+        - android.media.audio.IHalAdapterVendorExtension/default u:object_r:audioserver_service:s0
+  vendor:
+    # The platform limits fastbootd reads of boot partitions to debug builds.
+    recoveryOnlyPolicy:
+      - 'allow fastbootd boot_block_device : blk_file { ioctl read write getattr lock append map open watch watch_reads };'
+
+# These legacy declarations use <interface> instead of <fqname>.
+vintf_manifest_inclusions:
+  vendor:
+    - |-
+      <hal format="aidl">
+        <name>android.hardware.weaver</name>
+        <version>2</version>
+        <interface>
+          <name>IWeaver</name>
+          <instance>default</instance>
+        </interface>
+      </hal>
+    - |-
+      <hal format="aidl">
+        <name>vendor.qti.hardware.camera.offlinecamera</name>
+        <version>4</version>
+        <interface>
+          <name>IOfflineCameraService</name>
+          <instance>default</instance>
+        </interface>
+      </hal>
+
+vintf_exclusions:
+  # The platform provides OMAPI in the framework manifest.
+  - android.se.omapi.ISecureElementService/default
+  # The platform supplicant implements the standard Android service only.
+  - vendor.qti.hardware.wifi.supplicant.ISupplicantVendor/default
+
+prebuilt_hidl_interfaces:
+  - vendor.qti.hardware.wigig.netperftuner@1.0::INetPerfTuner
+
+kernel_cmdline_exclusions:
+  - kasan=off
+  # No driver in the kernel has this parameter.
+  - qcom_geni_serial.con_enabled=0
+  # The kernel is built without the virtual framebuffer driver.
+  - video=vfb:640x400,bpp=32,memsize=3072000
+
+kernel_cmdline_inclusions:
+  - bootconfig
+  - console=ttynull
+  - cpufreq.default_governor=powersave
+  - firmware_class.path=/vendor/firmware_mnt/image
+  - nosoftlockup
+  - printk.devkmsg=on
+  - pstore.compress=none
+  - sched_walt.midpoint_freq=2500000
+  - sched_walt.qos_timeout_ms=0
+
+replacement_module_inclusions:
+  - android.hardware.fastboot-service.example_recovery
+  - android.hardware.vulkan.compute-0.prebuilt.xml
+  - android.hardware.vulkan.level-1.prebuilt.xml
+  - android.hardware.wifi-service.xml
+  - android.software.sip.voip.prebuilt.xml
+  - libpasn
+  - wpa_supplicant
+
+replacement_module_exclusions:
+  - android.automotive.watchdog-V2-ndk.vendor
+  - android.frameworks.cameraservice.common-V1-ndk.vendor
+  - android.frameworks.cameraservice.device-V3-ndk.vendor
+  - android.frameworks.cameraservice.service-V3-ndk.vendor
+  - android.frameworks.location.altitude-V2-ndk.vendor
+  - android.hardware.audio.common-V2-ndk.vendor
+  - android.hardware.authsecret@1.0.vendor
+  - android.hardware.automotive.vehicle@2.0-manager-lib
+  - android.hardware.automotive.vehicle@2.0.vendor
+  - android.hardware.biometrics.common-V4-ndk.vendor
+  - android.hardware.biometrics.face-V4-ndk.vendor
+  - android.hardware.bluetooth.audio-V3-ndk.vendor
+  - android.hardware.bluetooth.audio@2.0-impl
+  - android.hardware.camera.common-V1-ndk.vendor
+  - android.hardware.camera.device-V2-ndk.vendor
+  - android.hardware.camera.device-V3-ndk.vendor
+  - android.hardware.camera.device-V4-ndk.vendor
+  - android.hardware.camera.metadata-V2-ndk.vendor
+  - android.hardware.camera.metadata-V3-ndk.vendor
+  - android.hardware.camera.metadata-V4-ndk.vendor
+  - android.hardware.camera.provider-V4-ndk.vendor
+  - android.hardware.gatekeeper-V1-ndk.vendor
+  - android.hardware.gatekeeper@1.0.vendor
+  - android.hardware.graphics.common-V5-ndk.vendor
+  - android.hardware.graphics.composer3-V2-ndk.vendor
+  - android.hardware.graphics.composer3-V3-ndk.vendor
+  - android.hardware.health@1.0.vendor
+  - android.hardware.health@2.0.vendor
+  - android.hardware.health@2.1.vendor
+  - android.hardware.identity-V5-ndk.vendor
+  - android.hardware.keymaster-V3-ndk.vendor
+  - android.hardware.keymaster@3.0.vendor
+  - android.hardware.keymaster@4.0.vendor
+  - android.hardware.keymaster@4.1.vendor
+  - android.hardware.nfc@1.0.vendor
+  - android.hardware.nfc@1.1.vendor
+  - android.hardware.nfc@1.2.vendor
+  - android.hardware.radio-V4-ndk.vendor
+  - android.hardware.radio.data-V4-ndk.vendor
+  - android.hardware.radio.modem-V4-ndk.vendor
+  - android.hardware.radio.network-V4-ndk.vendor
+  - android.hardware.radio.voice-V4-ndk.vendor
+  - android.hardware.renderscript@1.0-impl
+  - android.hardware.renderscript@1.0.vendor
+  - android.hardware.security.keymint-V2-ndk.vendor
+  - android.hardware.security.keymint-V5-ndk.vendor
+  - android.hardware.security.secureclock-V1-ndk.vendor
+  - android.hardware.soundtrigger3-V1-ndk.vendor
+  - android.hardware.tetheroffload-V1-ndk.vendor
+  - android.hardware.usb.gadget@1.1.vendor
+  - android.hardware.uwb-V1-ndk.vendor
+  - android.hardware.wifi-V4-ndk.vendor
+  - android.hardware.wifi-service
+  - android.hardware.wifi.common-V1-ndk.vendor
+  - android.hardware.wifi.hostapd-V2-ndk.vendor
+  - android.hardware.wifi.supplicant-V3-ndk.vendor
+  - android.media.audio.common.types-V2-ndk.vendor
+  - android.media.soundtrigger.types-V1-ndk.vendor
+  - android.se.omapi-V1-ndk.vendor
+  - android.system.net.netd-V1-ndk.vendor
+  - android.system.wifi.keystore@1.0.vendor
+  - cplay
+  - hs20-osu-client
+  - libRSCpuRef.vendor
+  - libRSDriver.vendor
+  - libRS_internal.vendor
+  - lib_android_keymaster_keymint_utils.vendor
+  - lib_android_keymaster_keymint_utils_V4.vendor
+  - libandroid_runtime_lazy.vendor
+  - libasyncio.vendor
+  - libaudioroute.vendor
+  - libbcinfo.vendor
+  - libbinder_ndk_compat_bindgen.vendor
+  - libbinder_ndk_sys.vendor
+  - libbinder_rs.vendor
+  - libbinder_rs_ndk_compat.vendor
+  - libblas.vendor
+  - libcamera2ndk_vendor
+  - libchrome.vendor
+  - libcodec2_hidl@1.1.vendor
+  - libcodec2_hidl@1.2.vendor
+  - libcompiler_rt.vendor
+  - libcppbor_external.vendor
+  - libdmabufheap.vendor
+  - libdowncast_rs.vendor
+  - libexif.vendor
+  - libgatekeeper.vendor
+  - libhardware.vendor
+  - libitoa.vendor
+  - libkeymint.vendor
+  - libkeystore-wifi-hidl
+  - liblz4.vendor
+  - libnetfilter_conntrack
+  - libnfnetlink
+  - libpsi.vendor
+  - libpuresoftkeymasterdevice.vendor
+  - libryu.vendor
+  - libserde_json.vendor
+  - libsgutils2
+  - libsoft_attestation_cert.vendor
+  - libstatic_assertions.vendor
+  - libsuspend.vendor
+  - libwifi-hal
+  - libwifi-system-iface.vendor
+  - libzerocopy.vendor
+  - rkp_factory_extraction_tool
+  - sg_write_buffer
+  - system_core_charger_res_images_battery_fail.png_default_vendor
+  - system_core_charger_res_images_battery_overheat.png_default_vendor
+  - system_core_charger_res_images_battery_scale.png_default_vendor
+  - wifi_legacy.vendor
+  - wpa_cli
+  # Nothing in the OS uses the files that these modules install.
+  - com.android.vndk.v31
+  - com.android.vndk.v32
+  - com.android.vndk.v33
+  - com.android.vndk.v34
+  # libvintf drops the only HAL of this manifest at the FCM level of this device.
+  - android.hidl.allocator@1.0-service.xml
+
+sysprop_exclusions:
+  # Early init owns the MTE request, including across shutdown and factory resets.
+  - ro.arm64.memtag.bootctl_supported = 1
+  - persist.sys.sf.native_mode = 300 # Motorola's default color mode
+  - ro.gfx.driver.1 = com.qualcomm.qti.gpudrivers.art.api37

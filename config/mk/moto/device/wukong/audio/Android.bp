@@ -1,0 +1,6 @@
+cc_library_shared {
+    name: "libwukong_audio_parameter_parser",
+    system_ext_specific: true,
+    srcs: ["AudioParameterParser.cpp"],
+    shared_libs: ["libbinder_ndk", "libdl", "liblog"],
+}

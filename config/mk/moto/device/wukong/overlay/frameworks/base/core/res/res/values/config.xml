@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stock framework-res values used by QtiRadioUtils and ImsUtils. -->
+    <integer name="config_maximumDelayTimeToDeactivateDataCall">7000</integer>
+    <bool name="config_device_vce_available">true</bool>
+
+    <!-- Stock defines an extra color mode 300, which doesn't currently work -->
+    <array name="config_availableColorModes">
+        <item>0</item>
+        <item>1</item>
+    </array>
+    <array name="config_mappedColorModes">
+        <item>0</item>
+        <item>1</item>
+    </array>
+
+    <bool name="config_allow_moto_camera_hidden_apis">true</bool>
+    <bool name="config_duress_wipe_weaver_slots">true</bool>
+    <bool name="config_use_moto_charge_limit">true</bool>
+    <bool name="config_use_qcom_radio_tunnel">true</bool>
+</resources>

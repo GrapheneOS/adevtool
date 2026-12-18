@@ -1,0 +1,5 @@
+# On debug builds qmipriod exits if it cannot open the log created by qmipriod.debug.rc.
+userdebug_or_eng(`
+allow vendor_qmipriod vendor_qmipriod_data_file:dir search;
+allow vendor_qmipriod vendor_qmipriod_data_file:file { getattr open write };
+')

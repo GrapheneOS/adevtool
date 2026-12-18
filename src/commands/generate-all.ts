@@ -77,7 +77,7 @@ async function doDevice(
   customSrc: string,
   verbose: boolean,
 ) {
-  let kernelCopy = copyKernel(pathResolver, dirs)
+  let kernelCopy = copyKernel(pathResolver, dirs, config)
 
   // framework-res is built with --stable-ids to make its resource IDs match the stock OS ones
   let frameworkResStableIds = dumpResourceIds(
@@ -97,6 +97,9 @@ async function doDevice(
 
   if (verbose) log('Extracting properties')
   let propResults = await processProps(config, customState, pathResolver)
+
+  if (verbose) log('Extracting firmware')
+  let fwPaths = extractFirmware(config, dirs, propResults, pathResolver)
 
   if (verbose) log('Enumerating files')
   let sdkVersion = getSdkVersion(propResults)
@@ -142,9 +145,6 @@ async function doDevice(
 
   if (verbose) log('Extracting vintf manifests')
   let vintfPaths = processVintf(config, pathResolver, customState, dirs)
-
-  if (verbose) log('Extracting firmware')
-  let fwPaths = extractFirmware(config, dirs, propResults.stockProps, pathResolver)
 
   let buildPkgs: BuildSystemPackages[] = [
     { type: 'AOSP overrides for missing proprietary files', names: customState.extraModules },
@@ -276,7 +276,7 @@ export default class GenerateFull extends Command {
 
         let patchedTextFiles = await doDevice(vendorDirs, config, pathResolver, flags.customSrc, flags.verbose)
 
-        if (!flags.doNotReplaceCarrierSettings) {
+        if (config.device.vendor !== 'moto' && !flags.doNotReplaceCarrierSettings) {
           if (flags.updateSpec && config.device.has_cellular && !flags.doNotDownloadCarrierSettings) {
             log(chalk.bold(`Downloading carrier settings updates`))
             const csBuildId = getCarrierSettingsBuildId(config)

@@ -1,0 +1,143 @@
+sepolicy_exclusions:
+  product:
+    contexts:
+      product_file_contexts:
+        - /(product|system/product)/bin/fsck\.exfat u:object_r:fsck_exec:s0
+        - /(product|system/product)/bin/mkfs\.exfat u:object_r:e2fs_exec:s0
+        - /(product|system/product)/bin/sg_write_buffer u:object_r:uncrypt_exec:s0
+        - /(product|system/product)/etc/cdrom u:object_r:mmi_cdrom_file:s0
+        - /(product|system/product)/etc/motorola/aicore(/.*)? u:object_r:moto_ai_core_file:s0
+        - /(product|system/product)/etc/msft/copilot(/.*)? u:object_r:msft_ltw_file:s0
+        - /(product|system/product)/etc/vzw_cdrom u:object_r:mmi_cdrom_file:s0
+        - /(product|system/product)/vm-system(/.*)? u:object_r:vendor_vm_qti_system_file:s0
+        - /(product|system|system_ext)/bin/qvirtmgr u:object_r:vendor_qvirtmgr_exec:s0
+      product_property_contexts:
+        - product.faceauth.image.glasses.disabled u:object_r:product_tetras_prop:s0
+  system_ext:
+    contexts:
+      system_ext_file_contexts:
+        - /(product|system/product)/etc/init\.qcom\.testscripts\.sh u:object_r:qti-testscripts_exec:s0
+        - /(system_ext|system/system_ext)/bin/adaptivemmd u:object_r:adaptivemmd_exec:s0
+        - /(system_ext|system/system_ext)/bin/bt_logger u:object_r:vendor_bt_logger_exec:s0
+        - /(system_ext|system/system_ext)/bin/dun-server u:object_r:vendor_dun-server_exec:s0
+        - /(system_ext|system/system_ext)/bin/frameworks_utils_service\.sh u:object_r:vendor_frameworksutils_launcher_exec:s0
+        - /(system_ext|system/system_ext)/bin/fsck\.exfat u:object_r:fsck_exec:s0
+        - /(system_ext|system/system_ext)/bin/hw/motorola\.hardware\.tcmd@1\.0-service u:object_r:hal_mottcmd_default_exec:s0
+        - /(system_ext|system/system_ext)/bin/hw/motorola\.hardware\.tcmdaidl-service u:object_r:hal_mot_tcmd_aidl_default_exec:s0
+        - /(system_ext|system/system_ext)/bin/init.mmi.bootlog-clean.sh u:object_r:mmi_bootlog_exec:s0
+        - /(system_ext|system/system_ext)/bin/init.mmi.bootlog-dmesg.sh u:object_r:mmi_bootlog_exec:s0
+        - /(system_ext|system/system_ext)/bin/init.mmi.bootlog-logcat.sh u:object_r:mmi_bootlog_exec:s0
+        - /(system_ext|system/system_ext)/bin/init.mmi.bootlog.sh u:object_r:mmi_bootlog_exec:s0
+        - /(system_ext|system/system_ext)/bin/mkfs\.exfat u:object_r:e2fs_exec:s0
+        - /(system_ext|system/system_ext)/bin/mmi u:object_r:vendor_mmi_sys_exec:s0
+        - /(system_ext|system/system_ext)/bin/mmi_diag u:object_r:vendor_mmi_sys_exec:s0
+        - /(system_ext|system/system_ext)/bin/nfc_cfg_service u:object_r:vendor_nfc_cfg_service_exec:s0
+        - /(system_ext|system/system_ext)/bin/perfetto_dump\.sh u:object_r:vendor_perfetto_dump_exec:s0
+        - /(system_ext|system/system_ext)/bin/qccsyshal@[1-9]\.[1-9]-service u:object_r:vendor_qccsyshal_qti_exec:s0
+        - /(system_ext|system/system_ext)/bin/qccsyshal_aidl-service u:object_r:vendor_qccsyshal_qti_exec:s0
+        - /(system_ext|system/system_ext)/bin/qccsyshalservice u:object_r:vendor_qccsyshal_qti_exec:s0
+        - /(system_ext|system/system_ext)/bin/qdtservice u:object_r:vendor_qdtservice_exec:s0
+        - /(system_ext|system/system_ext)/bin/qxrsplitauxservice u:object_r:vendor_sys_sxrauxd_exec:s0
+        - /(system_ext|system/system_ext)/bin/sg_write_buffer u:object_r:uncrypt_exec:s0
+        - /(system_ext|system/system_ext)/bin/tcmd u:object_r:vendor_tcmd_exec:s0
+        - /(system_ext|system/system_ext)/bin/tcmd_system u:object_r:tcmd_system_exec:s0
+        - /(system_ext|system/system_ext)/bin/ufs-tool u:object_r:uncrypt_exec:s0
+        - /(system_ext|system/system_ext)/bin/usc_wtbuf u:object_r:uncrypt_exec:s0
+        - /(system_ext|system/system_ext)/bin/wlan_sniffer\.sh u:object_r:wlan_sniffer_exec:s0
+        - /(system|system_ext|system/system_ext)/bin/(wfdservice|wfdservice64) u:object_r:vendor_wfdservice_exec:s0
+        - /data/misc/(qcc|qdma)(/.*)? u:object_r:vendor_qcc_data_file:s0
+        - /data/misc/.nosetupcheck u:object_r:setupshutdown_data_file:s0
+        - /data/misc/setupcheck(/.*)? u:object_r:setupshutdown_data_file:s0
+        - /data/misc/sxraux(/.*)? u:object_r:vendor_sys_sxrauxd_data_file:s0
+        - /dev/socket/(qcc_app|qdma_app)(/.*)? u:object_r:vendor_qcc_app_socket:s0
+        - /mnt/product/logks(/.*)? u:object_r:mmi_bootlog_data_file:s0
+        - /system/bin/coredump u:object_r:coredump_exec:s0
+        - /system/bin/emmc_ffu u:object_r:uncrypt_exec:s0
+        - /system/bin/emmc_ffu_start.sh u:object_r:uncrypt_exec:s0
+        - /system/bin/gppservice u:object_r:vendor_gppservice_exec:s0
+        - /system/bin/init.mmi.carrier.sh u:object_r:mmi_carrier_exec:s0
+        - /system/bin/init.mmi.carrier_2026.sh u:object_r:mmi_carrier_exec:s0
+        - /system/bin/init.mmi.carrier_2026_common.sh u:object_r:mmi_carrier_exec:s0
+        - /system/bin/init.mmi.carrier_2026_gms.sh u:object_r:mmi_carrier_exec:s0
+        - /system/bin/init.mmi.carrier_2026_nongms.sh u:object_r:mmi_carrier_exec:s0
+        - /system/bin/motoproxyd u:object_r:motoproxyd_exec:s0
+        - /system/bin/perfmonitornative u:object_r:perfmonitornative_exec:s0
+        - /system/bin/seempd u:object_r:vendor_seempd_exec:s0
+        - /system/bin/setup_shutdown.sh u:object_r:setupshutdown_exec:s0
+        - /system/bin/vpsservice u:object_r:vendor_vpsservice_exec:s0
+        - /system_ext/bin/aapm_enable_mte.sh u:object_r:aapm_enable_mte_exec:s0
+        - /system_ext/bin/init.mmi.sar-getNfcVdd.sh u:object_r:mmi_nfc_exec:s0
+        - /system_ext/bin/usbudev u:object_r:vendor_usbudev_qti_exec:s0
+      system_ext_seapp_contexts:
+        - user=smartcard domain=platform_app type=smartcard_data_file
+      system_ext_service_contexts:
+        - MinkBinderSvc u:object_r:vendor_MinkBinderSvc:s0
+        - checkin_mot u:object_r:mot_app_service:s0
+        - cneservice u:object_r:vendor_cne_service:s0
+        - com.broadcom.nfc.Factory u:object_r:nfc_service:s0
+        - com.motorola.aon.glimpse_service u:object_r:mot_app_service:s0
+        - com.qti.snapdragon.sdk.display.IColorService u:object_r:vendor_color_service:s0
+        - com.qualcomm.location.izat.IzatService u:object_r:vendor_izat_service:s0
+        - com.qualcomm.qti.ustaservice.USTAServiceImpl u:object_r:vendor_usta_app_service:s0
+        - com.vzw.nfc.AidFilter u:object_r:nfc_service:s0
+        - display.smomoservice u:object_r:surfaceflinger_service:s0
+        - display_roll u:object_r:mot_system_service:s0
+        - locationproxy u:object_r:mot_system_service:s0
+        - media.camera_bgproc u:object_r:mot_bgproc_service:s0
+        - media.eqservice u:object_r:audioserver_service:s0
+        - mot_device_policy u:object_r:device_policy_service:s0
+        - mot_device_policy_adapter u:object_r:device_policy_service:s0
+        - mot_enhanced_connectivity_service u:object_r:mot_system_service:s0
+        - mot_ent_license_service u:object_r:device_policy_service:s0
+        - mot_secure_proxy u:object_r:mot_system_service:s0
+        - mot_security u:object_r:mot_system_service:s0
+        - moto_ai_tune u:object_r:mot_system_service:s0
+        - moto_battery_care_service u:object_r:mot_system_service:s0
+        - moto_desktop_service u:object_r:mot_system_service:s0
+        - moto_ext_sensor_service u:object_r:mot_system_service:s0
+        - moto_networkstats u:object_r:mot_networkstats_service:s0
+        - moto_pers_data_block u:object_r:mot_system_service:s0
+        - moto_sensor_monitor u:object_r:mot_system_service:s0
+        - moto_smart_actions u:object_r:mot_system_service:s0
+        - moto_wireless_service u:object_r:mot_system_service:s0
+        - motodisplay_int_service u:object_r:mot_system_service:s0
+        - motorola.hardware.tcmdaidl.IMotTcmd/default u:object_r:hal_mot_tcmd_aidl_service:s0
+        - motorola_maya_performance u:object_r:mot_app_service:s0
+        - nfc.st_ext u:object_r:nfc_service:s0
+        - nfc_settings u:object_r:nfc_service:s0
+        - partial_display_service u:object_r:mot_app_service:s0
+        - payjoy_access_service u:object_r:payjoy_access_service:s0
+        - qti.radio.extphone u:object_r:radio_service:s0
+        - qti.security.seempspa u:object_r:vendor_seemp_service:s0
+        - singlehand_fold_service u:object_r:mot_system_service:s0
+        - sms-sec u:object_r:radio_service:s0
+        - vendor.audio.vrservice u:object_r:audioserver_service:s0
+        - vendor.gppservice u:object_r:vendor_gpp_service:s0
+        - vendor.imsdcservice u:object_r:vendor_imsdc_service:s0
+        - vendor.qdtservice u:object_r:vendor_qdt_service:s0
+        - vendor.qti.hardware.radio.atcmdfwd.IAtCmdFwd/AtCmdFwdAidl u:object_r:radio_service:s0
+        - vendor.qti.qccsyshal_aidl.IQccsyshal/default u:object_r:vendor_qccsyshal_service:s0
+        - vendor.qvirtmgr u:object_r:vendor_qvirtmgr_service:s0
+        - vendor.vpsservice u:object_r:vendor_vps_service:s0
+        - vzwconnectivity u:object_r:mot_system_service:s0
+        - wfdservice u:object_r:vendor_wfdservice_service:s0
+        - wfdservice64 u:object_r:vendor_wfdservice_service:s0
+        - wigigp2p u:object_r:vendor_wigigp2p_service:s0
+        - vendor.qti.qesdsys.IQesdSys/default u:object_r:vendor_qesdk_service:s0
+      system_ext_property_contexts:
+        - persist.sys.mmi_bootlog.cleaned u:object_r:mmi_bootlog_prop:s0 exact string
+        - persist.vendor.debug.wfd.wfdsvc u:object_r:vendor_wfd_sys_debug_prop:s0
+        - persist.vendor.debug.wfdcdbg u:object_r:vendor_wfd_sys_debug_prop:s0
+        - persist.vendor.debug.wfdcdbgv u:object_r:vendor_wfd_sys_debug_prop:s0
+        - persist.vendor.setWFDInfo.R2 u:object_r:vendor_wfd_sys_prop:s0
+        - persist.vendor.sys.debug.mux. u:object_r:vendor_wfd_sys_debug_prop:s0
+        - persist.vendor.sys.debug.rtp. u:object_r:vendor_wfd_sys_debug_prop:s0
+        - persist.vendor.sys.debug.wfd. u:object_r:vendor_wfd_sys_debug_prop:s0
+        - ro.mot.enable_motonotes_features u:object_r:system_prop:s0 exact string
+        - ro.product.motodesktop u:object_r:build_prop:s0 exact int
+        - vendor.gpp. u:object_r:vendor_sys_gpp_prop:s0
+        - vendor.sxrauxd u:object_r:vendor_xrcb_prop:s0
+        - vendor.sys.debug.wfd. u:object_r:vendor_wfd_sys_debug_prop:s0
+        - vendor.sys.video.disable.ubwc u:object_r:vendor_sys_video_prop:s0
+        - vendor.wfdservice u:object_r:vendor_wfd_service_prop:s0
+        - vendor.xrcb. u:object_r:vendor_xrcb_prop:s0

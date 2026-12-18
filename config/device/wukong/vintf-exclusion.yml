@@ -1,0 +1,272 @@
+vintf_exclusions:
+  # HIDL manifest and matrix entries. hwservicemanager disables itself at boot on this device, so there are no HIDL services.
+  - android.hardware.automotive.evs::IEvsEnumerator/default
+  - android.hardware.gnss::IGnss/default
+  - android.hardware.gnss::IGnss/gnss_vendor
+  - android.hardware.media.c2::IComponentStore/default
+  - android.hardware.media.c2::IComponentStore/software
+  - android.hardware.nfc::INfc/default
+  - android.hardware.radio.config::IRadioConfig/default
+  - android.hardware.radio::IRadio/slot1
+  - android.hardware.radio::IRadio/slot2
+  - android.hardware.radio::ISap/slot1
+  - android.hardware.radio::ISap/slot2
+  - android.hardware.wifi.supplicant::ISupplicant/default
+  - android.hardware.wifi.supplicant::ISupplicant/wigigp2p
+  - android.hidl.allocator::IAllocator/ashmem
+  - com.dsi.ant::IAnt/default
+  - com.motorola.hardware.biometric.fingerprint::IMotoFingerPrint/default
+  - com.motorola.hardware.biometric.fingerprint::IMotoFingerPrintSensorTest/default
+  - com.motorola.hardware.display.panel::IDisplayPanel/default
+  - com.motorola.hardware.display.rollable::IRollableDisplay/default
+  - com.motorola.hardware.display.stylus::IMotStylus/default
+  - com.motorola.hardware.display.touch::IMotTouch/default
+  - com.qualcomm.qti.dpm.api::IdpmQmi/dpmQmiService
+  - com.qualcomm.qti.imscmservice::IImsCmService/qti.ims.connectionmanagerservice
+  - com.qualcomm.qti.uceservice::IUceService/com.qualcomm.qti.uceservice
+  - com.quicinc.cne.api::IApiService/cnd
+  - com.quicinc.cne.server::IServer/cnd
+  - motorola.hardware.audio.adspd::IADSP/default
+  - motorola.hardware.audio.radar::IAudioRadar/default
+  - motorola.hardware.camera.desktop::ICameraDesktop/default
+  - motorola.hardware.camera.imgtuner::IImageTuning/default
+  - motorola.hardware.fdrcontrol::IFdrControl/default
+  - motorola.hardware.fmradio::IMotFMRadio/default
+  - motorola.hardware.health.storage::IMotStorage/default
+  - motorola.hardware.health::IMotHealth/default
+  - motorola.hardware.input::IMotInput/default
+  - motorola.hardware.light::IMotLight/default
+  - motorola.hardware.paramupdater::IParamUpdater/default
+  - motorola.hardware.uwb::IMotUwb/default
+  - motorola.hardware.vibrator::IMotVibrator/default
+  - motorola.hardware.wifi.supplicant::ISupplicantMot/default
+  - motorola.hardware.wireless.powershare::IMotPowerShare/default
+  - motorola.hardware.wireless.wlc::IMotWlc/default
+  - vendor.aks.gamepad::IGamepad/default
+  - vendor.display.color::IDisplayColor/default
+  - vendor.display.config::IDisplayConfig/default
+  - vendor.display.postproc::IDisplayPostproc/default
+  - vendor.dolby.dvs::IDvs/dvs-hal-service
+  - vendor.egistec.hardware.fingerprint::IBiometricsFingerprintRbs/default
+  - vendor.goodix.hardware.biometrics.fingerprint::IGoodixFingerprintDaemon/default
+  - vendor.nxp.hardware.nfc::INqNfc/default
+  - vendor.nxp.hardware.uwb::IUwb/default
+  - vendor.nxp.nxpnfc::INxpNfc/default
+  - vendor.nxp.nxpnfclegacy::INxpNfcLegacy/default
+  - vendor.qti.automotive.qcarcam::IQcarCamera/default
+  - vendor.qti.data.factory::IFactory/default
+  - vendor.qti.diaghal::Idiag/default
+  - vendor.qti.esepowermanager::IEsePowerManager/default
+  - vendor.qti.hardware.AGMIPC::IAGM/default
+  - vendor.qti.hardware.ListenSoundModel::IListenSoundModel/default
+  - vendor.qti.hardware.alarm::IAlarm/default
+  - vendor.qti.hardware.bluetooth_audio::IBluetoothAudioProvidersFactory/default
+  - vendor.qti.hardware.bluetooth_sar::IBluetoothSar/default
+  - vendor.qti.hardware.btconfigstore::IBTConfigStore/default
+  - vendor.qti.hardware.cacert::IService/default
+  - vendor.qti.hardware.camera.aon::IAONService/aoncameraservice
+  - vendor.qti.hardware.camera.postproc::IPostProcService/camerapostprocservice
+  - vendor.qti.hardware.capabilityconfigstore::ICapabilityConfigStore/default
+  - vendor.qti.hardware.cryptfshw::ICryptfsHw/default
+  - vendor.qti.hardware.cvp::ICvp/cvphalservice
+  - vendor.qti.hardware.data.connection::IDataConnection/slot1
+  - vendor.qti.hardware.data.connection::IDataConnection/slot2
+  - vendor.qti.hardware.data.iwlan::IIWlan/slot1
+  - vendor.qti.hardware.data.iwlan::IIWlan/slot2
+  - vendor.qti.hardware.data.latency::ILinkLatency/default
+  - vendor.qti.hardware.debugutils::IDebugUtils/default
+  - vendor.qti.hardware.display.allocator::IQtiAllocator/default
+  - vendor.qti.hardware.display.composer::IQtiComposer/default
+  - vendor.qti.hardware.display.demura::IDemuraFileFinder/default
+  - vendor.qti.hardware.display.mapper::IQtiMapper/default
+  - vendor.qti.hardware.dpmservice::IDpmService/DpmService
+  - vendor.qti.hardware.dsp::IDspService/dspservice
+  - vendor.qti.hardware.eid::IEid/default
+  - vendor.qti.hardware.embmssl::IEmbms/embmsslServer0
+  - vendor.qti.hardware.fingerprint::IQtiExtendedFingerprint/default
+  - vendor.qti.hardware.fm::IFmHci/default
+  - vendor.qti.hardware.improvetouch.touchcompanion::ITouchCompanion/TouchCompanionService
+  - vendor.qti.hardware.iop::IIop/default
+  - vendor.qti.hardware.limits::ILimits/default
+  - vendor.qti.hardware.mwqemadapter::IMwqemAdapter/MwqemAdapter
+  - vendor.qti.hardware.pal::IPAL/default
+  - vendor.qti.hardware.perf::IPerf/default
+  - vendor.qti.hardware.power.powermodule::IPowerModule/default
+  - vendor.qti.hardware.qccsyshal::IQccsyshal/qccsyshal
+  - vendor.qti.hardware.qccvndhal::IQccvndhal/qccvndhal
+  - vendor.qti.hardware.qconfig::IQConfig/default
+  - vendor.qti.hardware.qdutils_disp::IQdutilsDisp/default
+  - vendor.qti.hardware.qseecom::IQSEECom/default
+  - vendor.qti.hardware.qteeconnector::IAppConnector/default
+  - vendor.qti.hardware.qteeconnector::IGPAppConnector/default
+  - vendor.qti.hardware.radio.am::IQcRilAudio/slot1
+  - vendor.qti.hardware.radio.am::IQcRilAudio/slot2
+  - vendor.qti.hardware.radio.atcmdfwd::IAtCmdFwd/AtCmdFwdService
+  - vendor.qti.hardware.radio.ims::IImsRadio/imsradio0
+  - vendor.qti.hardware.radio.ims::IImsRadio/imsradio1
+  - vendor.qti.hardware.radio.internal.deviceinfo::IDeviceInfo/deviceinfo
+  - vendor.qti.hardware.radio.lpa::IUimLpa/UimLpa0
+  - vendor.qti.hardware.radio.lpa::IUimLpa/UimLpa1
+  - vendor.qti.hardware.radio.qcrilhook::IQtiOemHook/oemhook0
+  - vendor.qti.hardware.radio.qcrilhook::IQtiOemHook/oemhook1
+  - vendor.qti.hardware.radio.qtiradio::IQtiRadio/slot1
+  - vendor.qti.hardware.radio.qtiradio::IQtiRadio/slot2
+  - vendor.qti.hardware.radio.uim::IUim/Uim0
+  - vendor.qti.hardware.radio.uim::IUim/Uim1
+  - vendor.qti.hardware.radio.uim_remote_client::IUimRemoteServiceClient/uimRemoteClient0
+  - vendor.qti.hardware.radio.uim_remote_client::IUimRemoteServiceClient/uimRemoteClient1
+  - vendor.qti.hardware.radio.uim_remote_server::IUimRemoteServiceServer/uimRemoteServer0
+  - vendor.qti.hardware.radio.uim_remote_server::IUimRemoteServiceServer/uimRemoteServer1
+  - vendor.qti.hardware.scve.objecttracker::IObjectTracker/objectTracker
+  - vendor.qti.hardware.scve.panorama::IPanoramaStitching/panoStitching
+  - vendor.qti.hardware.scve.panorama::IPanoramaTracking/panoTracking
+  - vendor.qti.hardware.seccam::ISecCam/default
+  - vendor.qti.hardware.secureprocessor.device::ISecureProcessor/qti-tee
+  - vendor.qti.hardware.secureprocessor.device::ISecureProcessor/qti-tvm
+  - vendor.qti.hardware.sensorscalibrate::ISensorsCalibrate/default
+  - vendor.qti.hardware.servicetracker::IServicetracker/default
+  - vendor.qti.hardware.sigma_miracast::Isigma_miracast/sigmahal
+  - vendor.qti.hardware.sigma_miracast::Isigma_miracast/sigmahal64
+  - vendor.qti.hardware.slmadapter::ISlmAdapter/SlmAdapter
+  - vendor.qti.hardware.soter::ISoter/default
+  - vendor.qti.hardware.sxrhal::ISxrCrypto/sxrhalservice
+  - vendor.qti.hardware.systemhelper::ISystemEvent/default
+  - vendor.qti.hardware.systemhelper::ISystemResource/default
+  - vendor.qti.hardware.trustedui::ITrustedInput/default
+  - vendor.qti.hardware.trustedui::ITrustedInput/qtee-vm
+  - vendor.qti.hardware.trustedui::ITrustedUI/default
+  - vendor.qti.hardware.trustedui::ITrustedUI/qtee-vm
+  - vendor.qti.hardware.tui_comm::ITuiComm/default
+  - vendor.qti.hardware.vpp::IHidlVppService/vppService
+  - vendor.qti.hardware.wifi.hostapd::IHostapdVendor/default
+  - vendor.qti.hardware.wifi.hostapd::IHostapdVendor/wigighostapd
+  - vendor.qti.hardware.wifi.supplicant::ISupplicantVendor/default
+  - vendor.qti.hardware.wifi.wificfr::IWificfr/wificfr
+  - vendor.qti.hardware.wifi.wifilearner::IWifiStats/wifiStats
+  - vendor.qti.hardware.wifi.wifimyftm::IWifiMyFtm/default
+  - vendor.qti.hardware.wifidisplaysession::IWifiDisplaySession/wifidisplaysession
+  - vendor.qti.hardware.wifidisplaysession::IWifiDisplaySessionAudioTrack/wifidisplaysessionaudiotrack
+  - vendor.qti.hardware.wifidisplaysession::IWifiDisplaySessionImageTrack/wifidisplaysessionimagetrack
+  - vendor.qti.hardware.wifidisplaysession::IWifiDisplaySessionVideoTrack/wifidisplaysessionvideotrack
+  - vendor.qti.hardware.wipower::IWipower/default
+  - vendor.qti.ims.callinfo::IService/default
+  - vendor.qti.ims.factory::IImsFactory/default
+  - vendor.qti.imsrtpservice::IRTPService/imsrtpservice
+  - vendor.qti.memory.pasrmanager::IPasrManager/pasrhal
+  - vendor.qti.mstatservice::IMStatService/mstatservice
+  - vendor.qti.power.pasrmanager::IPasrManager/default
+  - vendor.qti.qesdhal::IQesdhal/default
+  - vendor.qti.qspmhal::IQspmhal/default
+  - vendor.qti.spu::ISPUManager/default
+  - vendor.trustonic.tee.tui::ITui/default
+  - vendor.trustonic.tee::ITee/default
+  - vendor.trustonic.teeregistry::ITeeRegistry/default
+  - vendor.zui.hardware.ifaa::IIFAADevice/default
+  - vendor.zuialarm.hardware.alarm::IAlarm/default
+  # Framework compatibility matrix entries for HALs that the device doesn't declare.
+  - android.hardware.authsecret.qti.spu.IAuthSecret/default
+  - com.motorola.hardware.ifaa.IIFAADevice/default
+  - com.motorola.motqms.IMotQms/default
+  - com.motorola.multimodal.npu.IMotNNRuntime/virtual
+  - com.motorola.thermalstatus.IThermalStatus/default
+  - com.qualcomm.qti.voiceai.lifelogger.service.control.IVoiceAILifeLoggerService/default
+  - motorola.hardware.fm.IMotFMRadio/default
+  - motorola.hardware.haptic.IMotHaptic/default
+  - motorola.hardware.lpsensing.ILpSensing/default
+  - motorola.hardware.mtk.fm.IFM/default
+  - motorola.hardware.pccsec.IPccSec/default
+  - motorola.hardware.sarwifi.IMtkWifi/default
+  - motorola.hardware.thermal.ext.IThermalExt/default
+  - vendor.arcsoft.hardware.camera.postproc.IPostProcService/default
+  - vendor.qti.coreif.ICoreInterfaceAdaptation/default
+  - vendor.qti.hardware.agm.ICodecIpc/default
+  - vendor.qti.hardware.bhs.Ibhs/default
+  - vendor.qti.hardware.bluetooth_fmd.IBtFmd/default
+  - vendor.qti.hardware.camera.postproc.IPostProcService/camerapostprocservice
+  - vendor.qti.hardware.capabilityconfigstore.ICapabilityConfigStore/default
+  - vendor.qti.hardware.debugutils.IDebugUtils/default
+  - vendor.qti.hardware.display.composer3.IQtiComposer3Client/default
+  - vendor.qti.hardware.display.snapallocext.ISnapAllocExt/default
+  - vendor.qti.hardware.qrs.qrsprovider.IQrsProvider/default
+  - vendor.qti.hardware.qseecom.IQSEECom/default
+  - vendor.qti.hardware.qteeconnector.IAppConnector/default
+  - vendor.qti.hardware.qteeconnector.IGPAppConnector/default
+  - vendor.qti.hardware.qxr.IQXRAudioService/default
+  - vendor.qti.hardware.qxr.IQXRCamService/default
+  - vendor.qti.hardware.qxr.IQXRCommService/default
+  - vendor.qti.hardware.qxr.IQXRCoreService/default
+  - vendor.qti.hardware.qxr.IQXRModService/default
+  - vendor.qti.hardware.qxr.IQXRSplitService/default
+  - vendor.qti.hardware.spu.ISPUManager/default
+  - vendor.qti.hardware.systemhelperaidl.ISystemEvent/default
+  - vendor.qti.hardware.systemhelperaidl.ISystemResource/default
+  - vendor.qti.hardware.vpp.IVppService/default
+  - vendor.qti.hardware.wifi.wificfr.IWificfr/default
+  - vendor.qti.hardware.wifi.wifilearner.IWifiStats/default
+  - vendor.qti.hardware.wifi.wifimyftm.IWifiMyFtm/default
+  - vendor.qti.ims.imscmaidlservice.IImsCmService/default
+  - vendor.qti.ims.uceaidlservice.IUceService/default
+  - vendor.qti.memory.pasrmanager.IPasrManager/default
+  - vendor.qti.qaior.screen_understanding.IScreenUnderstandingService/default
+  - vendor.qti.qccvndhal_aidl.IQccvndhal/qccvndhal
+  - vendor.qti.qepi.IQEPI/qepi
+  - vendor.qti.qspmhal.IQspmhal/default
+  - vendor.qti.qvirtvendor.IVendorVM/default
+  - vendor.qti.screen_understanding.display_capture.IDisplayCaptureControl/default
+  - vendor.qti.screen_understanding.display_capture.IDisplayCaptureData/default
+  - vendor.qti.snapdragonServices.mpamService.IMpamService/default
+  - vendor.qti.snapdragonServices.qape.IQape/default
+  - vendor.qti.snapdragonServices.sanityService.ISanityADK/default
+  - vendor.qti.snapdragonServices.sanityService.ISanityService/default
+  - vendor.qti.sub.ICoreInterfaceRegistration/default
+  - vendor.tms.tmsnfc_aidl.ITmsNfc/default
+  - vendor.zuialarm.hardware.alarm.IAlarm/default
+  # Served by the excluded CA certificate app.
+  - vendor.qti.hardware.cacertaidlservice.IService/default
+  # Served by the excluded sensor data collection service.
+  - vendor.qti.AmbientDataControl.IAmbientDataControl/default
+  - vendor.qti.AmbientDataReporting.IAmbientDataReporting/default
+  - vendor.qti.SensorDataCollectionControl.IAmbientDataRegisterService/default
+  # Served by the excluded face unlock HAL.
+  - android.hardware.biometrics.face.IFace/default
+  # Served by the excluded motosxf service.
+  - motorola.hardware.sxf.IMotoSxf/default
+  # Served by the excluded camera image tuning service.
+  - motorola.hardware.camera.imgtuner.aidl.IImageTuning/default
+  # Served by the excluded Wi-Fi display stack. MediaDrm waits for every declared IDrmFactory.
+  - android.hardware.drm.IDrmFactory/wfdhdcp
+  - vendor.qti.hardware.wifidisplaysession_aidl.IWifiDisplaySession/default
+  - vendor.qti.hardware.wifidisplaysession_aidl.IWifiDisplaySessionAudioTrack/default
+  - vendor.qti.hardware.wifidisplaysession_aidl.IWifiDisplaySessionImageTrack/default
+  - vendor.qti.hardware.wifidisplaysession_aidl.IWifiDisplaySessionVideoTrack/default
+  # Declared for services that nothing starts: they are disabled and have no start trigger or client in the OS.
+  - vendor.nxp.nxpnfc_aidl.INxpNfc/default
+  - vendor.qti.MemHal.IMemHal/default
+  - vendor.qti.hardware.alarm.IAlarm/default
+  - vendor.qti.hardware.embmssl.IEmbms/default
+  - vendor.qti.hardware.minkipcbinder.IMinkServer/default
+  - vendor.qti.hardware.qspa.IQspa/default
+  - vendor.qti.hardware.sensorscalibrate.ISensorsCalibrate/default
+  - vendor.qti.hardware.sigma_miracast_aidl.ISigma_miracast/default
+  - vendor.qti.hardware.soter.ISoter/default
+  - vendor.qti.qvirt.IVirtualizationService/default
+
+# The platform build has no VNDK APEXes: the vendor image uses none.
+vintf_manifest_exclusions:
+  system_ext:
+    - |-
+      <vendor-ndk>
+        <version>31</version>
+      </vendor-ndk>
+    - |-
+      <vendor-ndk>
+        <version>32</version>
+      </vendor-ndk>
+    - |-
+      <vendor-ndk>
+        <version>33</version>
+      </vendor-ndk>
+    - |-
+      <vendor-ndk>
+        <version>34</version>
+      </vendor-ndk>

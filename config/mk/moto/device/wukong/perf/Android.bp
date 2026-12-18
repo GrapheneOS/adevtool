@@ -1,0 +1,14 @@
+java_library {
+    name: "wukong-moto-perf-compat",
+    srcs: ["MotoPerfManager.java"],
+    sdk_version: "current",
+    installable: true,
+    required: ["wukong-moto-core-services.xml"],
+}
+
+prebuilt_etc {
+    name: "wukong-moto-core-services.xml",
+    src: "moto-core_services.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+}

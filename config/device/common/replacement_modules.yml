@@ -504,7 +504,6 @@ replacement_module_exclusions:
   - r-developer-gsi.avbpubkey # system/core/rootdir/avb | vendor_ramdisk/avb/r-developer-gsi.avbpubkey
   - s-developer-gsi.avbpubkey # system/core/rootdir/avb | vendor_ramdisk/avb/s-developer-gsi.avbpubkey
   - sensors.dynamic_sensor_hal # hardware/libhardware/modules/sensors/dynamic_sensor | vendor/lib64/hw/sensors.dynamic_sensor_hal.so
-  - wpa_supplicant # wpa_supplicant build is configured by unavailable soong variables
 
 replacement_module_inclusions:
   - android.hardware.bluetooth.audio-impl # hardware/interfaces/bluetooth/audio/aidl/default | vendor/etc/vintf/manifest/bluetooth_audio.xml,vendor/lib64/android.hardware.bluetooth.audio-impl.so

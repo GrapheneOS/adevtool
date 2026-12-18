@@ -1,0 +1,19 @@
+synthetic_overlays:
+  MotoActionsSyntheticOverlay:
+    sourcePaths:
+      - product/priv-app/MotoActions/MotoActions.apk
+    targetPackage: com.android.settings
+    resourcesToInclude:
+      string:
+        - battery_protection_summary
+        - battery_protection_title
+        - battery_protection_use_toggle_title
+        - european_union_smart_battery_aosp_overcharge_protection_settings_summary
+
+filters:
+  overlay_inclusions:
+    match:
+      - com.android.settings:string/battery_protection_summary|*
+      - com.android.settings:string/battery_protection_title|*
+      - com.android.settings:string/battery_protection_use_toggle_title|*
+      - com.android.settings:string/european_union_smart_battery_aosp_overcharge_protection_settings_summary|*

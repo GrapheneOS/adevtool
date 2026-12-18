@@ -1,0 +1,53 @@
+sysconfig_exclusions:
+  # SystemConfig doesn't know this tag.
+  - |-
+    <qti-allow-implicit-broadcast action="android.intent.action.PACKAGE_ADDED">
+      <package-name packagename="com.qualcomm.qti.workloadclassifier"/>
+    </qti-allow-implicit-broadcast>
+  - |-
+    <qti-allow-implicit-broadcast action="android.intent.action.PACKAGE_REMOVED">
+      <package-name packagename="com.qualcomm.qti.workloadclassifier"/>
+    </qti-allow-implicit-broadcast>
+  - |-
+    <qti-allow-implicit-broadcast action="android.intent.action.PACKAGE_REPLACED">
+      <package-name packagename="com.qualcomm.qti.workloadclassifier"/>
+    </qti-allow-implicit-broadcast>
+  - |-
+    <qti-allow-implicit-broadcast action="com.qualcomm.qti.workloadclassifier.RESCAN_ALL">
+      <package-name packagename="com.qualcomm.qti.workloadclassifier"/>
+    </qti-allow-implicit-broadcast>
+  # No app in the OS requests these permissions.
+  - |-
+    <permission name="com.motorola.permission.ACCESS_DCI">
+      <group gid="oem_2901"/>
+    </permission>
+  - |-
+    <permission name="com.motorola.permission.ACCESS_PAKS">
+      <group gid="vendor_tcmd"/>
+    </permission>
+  - |-
+    <permission name="com.motorola.permission.QCOM_DIAG">
+      <group gid="oem_2901"/>
+    </permission>
+  - |-
+    <permission name="com.qti.qcc.permission.VENDOR_QCC">
+      <group gid="misc"/>
+      <group gid="system"/>
+    </permission>
+  - |-
+    <permission name="com.qualcomm.permission.IZAT">
+      <group gid="gps"/>
+      <group gid="system"/>
+      <group gid="diag"/>
+      <group gid="sdcard_rw"/>
+      <group gid="media_rw"/>
+      <group gid="wifi"/>
+    </permission>
+  - |-
+    <permission name="com.qualcomm.permission.READPROC">
+      <group gid="readproc"/>
+    </permission>
+  - |-
+    <permission name="com.qualcomm.permission.qti.VENDORSSGTZD">
+      <group gid="oem_2912"/>
+    </permission>
