@@ -2,7 +2,8 @@ TARGET_BOARD_PLATFORM := malibu
 
 include vendor/adevtool/config/mk/google_devices/common/device-common-gs201-plus.mk
 
-AB_OTA_POSTINSTALL_CONFIG += FILESYSTEM_TYPE_system=erofs
+AB_OTA_POSTINSTALL_CONFIG += FILESYSTEM_TYPE_system=erofs FILESYSTEM_TYPE_vendor=erofs \
+	POSTINSTALL_PATH_vendor=bin/pixel_postinstall_vendor
 
 PRODUCT_SOONG_NAMESPACES += vendor/adevtool/config/mk/google_devices/platform/malibu
 

@@ -3,6 +3,13 @@ AB_OTA_POSTINSTALL_CONFIG += \
 	POSTINSTALL_PATH_system=system/bin/otapreopt_script \
 	POSTINSTALL_OPTIONAL_system=true
 
+# Run f2fs GC on userdata after an update is installed, as stock Pixel OTAs do. It reduces the time
+# that the checkpoint=disable mount of userdata may take during the first boot into the update.
+# POSTINSTALL_PATH_vendor is set per platform.
+AB_OTA_POSTINSTALL_CONFIG += \
+	RUN_POSTINSTALL_vendor=true \
+	POSTINSTALL_OPTIONAL_vendor=true
+
 # Enforce the Product interface
 PRODUCT_PRODUCT_VNDK_VERSION := current
 PRODUCT_ENFORCE_PRODUCT_PARTITION_INTERFACE := true
