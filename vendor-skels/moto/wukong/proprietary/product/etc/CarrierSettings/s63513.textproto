@@ -1,0 +1,12 @@
+canonical_name: "s63513"
+version: 370920800
+apns {
+  apn {
+    name: "Tigo"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Atingeți și mențineți apăsată pictograma senzorului, pentru a începe înregistrarea amprentei.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Acum puteți să deblocați, să vă conectați și să faceți plăți cu amprenta</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Atingeți senzorul de la baza ecranului</string>
+</resources>

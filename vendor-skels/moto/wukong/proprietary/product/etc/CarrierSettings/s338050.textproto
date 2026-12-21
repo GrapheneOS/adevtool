@@ -1,0 +1,29 @@
+canonical_name: "s338050"
+version: 370920800
+apns {
+  apn {
+    name: "Jamaica:Digicel:Modem"
+    value: "wap"
+    type: DUN
+    proxy: "172.16.7.12"
+    port: "8080"
+    authtype: 1
+  }
+  apn {
+    name: "Jamaica:Digicel:Mms"
+    value: "wap"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.digicelgroup.com"
+    mmsc_proxy: "172.16.7.12"
+    mmsc_proxy_port: "9201"
+  }
+  apn {
+    name: "Jamaica:Digicel:Internet"
+    value: "web.digiceljamaica.com"
+    type: DEFAULT
+    authtype: 1
+  }
+}
+configs {
+}

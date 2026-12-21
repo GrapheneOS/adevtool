@@ -1,0 +1,25 @@
+canonical_name: "s37413"
+version: 370920800
+apns {
+  apn {
+    name: "MMS Trinidad"
+    value: "wap.digiceltt.com"
+    type: MMS
+    user: "wap"
+    password: "wap"
+    authtype: 1
+    mmsc: "http://mmc.digiceltt.com/servlets/mms"
+    mmsc_proxy: "172.20.6.12"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "INTERNET Trinidad"
+    value: "web.digiceltt.com"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    authtype: 1
+  }
+}
+configs {
+}

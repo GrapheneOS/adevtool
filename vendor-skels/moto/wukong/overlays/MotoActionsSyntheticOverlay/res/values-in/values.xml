@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Baterai Anda akan lebih cepat rusak jika dayanya selalu terisi hingga 100%. Jagalah kesehatan baterai Anda dengan membatasi pengisian daya secara teratur hingga 80%.</string>
+    <string name="battery_protection_title">Perlindungan baterai</string>
+    <string name="battery_protection_use_toggle_title">Gunakan Perlindungan baterai</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Pengisian daya dibatasi hingga 80%</string>
+</resources>

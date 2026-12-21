@@ -1,0 +1,12 @@
+canonical_name: "s62601"
+version: 370920800
+apns {
+  apn {
+    name: "CSTmovel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

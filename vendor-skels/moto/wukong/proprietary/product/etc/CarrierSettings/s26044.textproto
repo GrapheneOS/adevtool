@@ -1,0 +1,16 @@
+canonical_name: "s26044"
+version: 370920800
+apns {
+  apn {
+    name: "Rebtel"
+    value: "rebtel"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    mmsc: "http://mmsc.rebtel.com"
+    mmsc_proxy: "185.114.248.80"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

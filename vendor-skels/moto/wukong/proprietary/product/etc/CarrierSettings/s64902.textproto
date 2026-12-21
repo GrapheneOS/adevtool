@@ -1,0 +1,12 @@
+canonical_name: "s64902"
+version: 370920800
+apns {
+  apn {
+    name: "switch"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

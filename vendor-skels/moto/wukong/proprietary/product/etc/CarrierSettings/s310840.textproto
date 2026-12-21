@@ -1,0 +1,28 @@
+canonical_name: "s310840"
+version: 370920800
+apns {
+  apn {
+    name: "Internet"
+    value: "isp"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "MMS"
+    value: "mms"
+    type: MMS
+    mmsc: "http://mms.edgemobile.net/mmsc"
+    mmsc_proxy: "12.108.12.13"
+    mmsc_proxy_port: "3128"
+  }
+  apn {
+    name: "Edge MMS Prepay"
+    value: "ppmms"
+    type: MMS
+    mmsc: "http://mms.edgemobile.net/mmsc"
+    mmsc_proxy: "12.108.12.13"
+    mmsc_proxy_port: "3128"
+  }
+}
+configs {
+}

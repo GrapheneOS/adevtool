@@ -1,0 +1,12 @@
+canonical_name: "s55201"
+version: 370920800
+apns {
+  apn {
+    name: "PNCC"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

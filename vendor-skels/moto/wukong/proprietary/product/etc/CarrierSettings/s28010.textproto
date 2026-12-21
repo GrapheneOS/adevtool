@@ -1,0 +1,22 @@
+canonical_name: "s28010"
+version: 370920800
+apns {
+  apn {
+    name: "MTN MMS"
+    value: "mms"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    mmsc: "http://mms.mtn.com.cy/mmsc"
+    mmsc_proxy: "172.24.97.1"
+    mmsc_proxy_port: "3130"
+  }
+  apn {
+    name: "MTN Internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

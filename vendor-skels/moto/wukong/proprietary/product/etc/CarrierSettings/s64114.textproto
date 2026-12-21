@@ -1,0 +1,15 @@
+canonical_name: "s64114"
+version: 370920800
+apns {
+  apn {
+    name: "Orange UG Internet"
+    value: "orange.ug"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+}
+configs {
+}

@@ -1,0 +1,102 @@
+canonical_name: "s21417spn_3d_mobil_20_r"
+version: 370920800
+configs {
+  config {
+    key: "allow_merging_rtt_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "21401"
+      item: "21402"
+      item: "21403"
+      item: "21404"
+      item: "21405"
+      item: "21406"
+      item: "21407"
+      item: "21408"
+      item: "21409"
+      item: "21410"
+      item: "21411"
+      item: "21412"
+      item: "21413"
+      item: "21414"
+      item: "21415"
+      item: "21416"
+      item: "21417"
+      item: "21418"
+      item: "21419"
+      item: "21420"
+      item: "21421"
+      item: "21438"
+    }
+  }
+  config {
+    key: "roaming_operator_string_array"
+    text_array {
+      item: "404"
+      item: "405"
+    }
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_settings_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsUsesSimpleCharactersOnly"
+    bool_value: true
+  }
+}

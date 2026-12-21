@@ -1,0 +1,20 @@
+canonical_name: "s310100"
+version: 370920800
+apns {
+  apn {
+    name: "PLATWEB"
+    value: "isp.plateau"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "PLATMMS"
+    value: "mms.plateau"
+    type: MMS
+    mmsc: "http://mms"
+    mmsc_proxy: "172.23.253.206"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

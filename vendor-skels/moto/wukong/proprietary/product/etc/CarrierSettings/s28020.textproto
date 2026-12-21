@@ -1,0 +1,14 @@
+canonical_name: "s28020"
+version: 370920800
+apns {
+  apn {
+    name: "PrimeTel"
+    value: "ip.primetel"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    mmsc: "http://mms.primetel"
+  }
+}
+configs {
+}

@@ -1,0 +1,30 @@
+canonical_name: "s70804"
+version: 370920800
+apns {
+  apn {
+    name: "Honduras:Digicel:Modem"
+    value: "wap.digicelhn.com"
+    type: DUN
+    proxy: "172.26.5.12"
+    port: "8080"
+    authtype: 1
+    mmsc: "http://www.digicelive.com"
+  }
+  apn {
+    name: "Honduras:Digicel:Mms"
+    value: "wap.digicelhn.com"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.digicelsv.com/servlets/mms"
+    mmsc_proxy: "172.26.5.12"
+    mmsc_proxy_port: "9201"
+  }
+  apn {
+    name: "Honduras:Digicel:Internet"
+    value: "web.digicelhn.com"
+    type: DEFAULT
+    authtype: 1
+  }
+}
+configs {
+}

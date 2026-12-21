@@ -1,0 +1,12 @@
+canonical_name: "s64803"
+version: 370920800
+apns {
+  apn {
+    name: "Telecel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,24 @@
+canonical_name: "s63907"
+version: 370920800
+apns {
+  apn {
+    name: "Orange KE Internet"
+    value: "bew.orange.co.ke"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "Orange KE MMS"
+    value: "mms.orange.co.ke"
+    type: MMS
+    authtype: 0
+    mmsc: "http://10.36.16.5/servlets/mms"
+    mmsc_proxy: "10.36.16.5"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

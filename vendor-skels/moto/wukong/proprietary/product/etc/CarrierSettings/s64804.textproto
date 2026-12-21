@@ -1,0 +1,12 @@
+canonical_name: "s64804"
+version: 370920800
+apns {
+  apn {
+    name: "Econet"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

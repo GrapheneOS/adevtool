@@ -1,0 +1,25 @@
+canonical_name: "s311190"
+version: 370920800
+apns {
+  apn {
+    name: "ISP"
+    value: "isp.cellular1.net"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Tether"
+    value: "broadband.cellular1.net"
+    type: DUN
+  }
+  apn {
+    name: "MMS"
+    value: "mms.cellular1.net"
+    type: MMS
+    mmsc: "http://mms.cellular1.net"
+    mmsc_proxy: "10.10.0.97"
+    mmsc_proxy_port: "9201"
+  }
+}
+configs {
+}

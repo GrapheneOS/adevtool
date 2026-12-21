@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Η μπαταρία σας εξαντλείται πιο γρήγορα αν φορτίζεται πάντα στο 100%. Διατηρήστε την εύρυθμη λειτουργία της μπαταρίας περιορίζοντας τακτικά τη φόρτιση στο 80%.</string>
+    <string name="battery_protection_title">Προστασία μπαταρίας</string>
+    <string name="battery_protection_use_toggle_title">Χρήση προστασίας μπαταρίας</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Η φόρτιση περιορίζεται στο 80%</string>
+</resources>

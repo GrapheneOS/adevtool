@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Докоснете и задръжте иконката на сензора, за да започнете да записвате пръстовия си отпечатък.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Сега вече можете да отключвате, да влизате и да извършвате плащания с пръстовия си отпечатък</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Докоснете сензора в долната част на екрана</string>
+</resources>

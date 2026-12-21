@@ -1,0 +1,186 @@
+canonical_name: "s53001"
+version: 370920800
+apns {
+  apn {
+    name: "One NZ PXT"
+    value: "mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://pxt.one.nz/pxtsend"
+    mmsc_proxy: "172.30.38.3"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "One NZ Internet"
+    value: "web"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+}
+configs {
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "call_barring_supports_deactivate_all_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_barring_supports_password_change_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_barring_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_roaming_satellite_default_services_int_array"
+    int_array {
+      item: 3
+    }
+  }
+  config {
+    key: "carrier_supported_satellite_services_per_provider_bundle"
+    bundle {
+      config {
+        key: "53013"
+        int_array {
+          item: 2
+          item: 3
+        }
+      }
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_wfc_mode_bool"
+    bool_value: false
+  }
+  config {
+    key: "emergency_call_to_satellite_t911_handover_timeout_millis_int"
+    int_value: 20000
+  }
+  config {
+    key: "emergency_messaging_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "imsserviceentitlement.entitlement_server_url_string"
+    text_value: "https://aes.mnc001.mcc530.pub.3gppnetwork.org/rcs-entitlement/"
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wfc_spn"
+    text_value: "Wifi Calling"
+  }
+  config {
+    key: "override_wfc_roaming_mode_while_using_ntn_bool"
+    bool_value: true
+  }
+  config {
+    key: "prefer_2g_bool"
+    bool_value: false
+  }
+  config {
+    key: "prefer_3g_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "remove_satellite_plmn_in_manual_network_scan_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_attach_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_connection_hysteresis_sec_int"
+    int_value: 180
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_ignore_data_roaming_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_information_redirect_url_string"
+    text_value: "https://one.nz/why-choose-us/satellite/"
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+  config {
+    key: "wfc_spn_format_idx_int"
+    int_value: 0
+  }
+}

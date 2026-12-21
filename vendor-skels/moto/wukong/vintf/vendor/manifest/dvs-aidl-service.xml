@@ -1,0 +1,11 @@
+<!--
+    Input:
+        vendor/dolby/vision/vendor/capture/service/dvs-aidl-service/dvs-aidl-service.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>vendor.dolby.dvs</name>
+        <version>2</version>
+        <fqname>IDvs/default</fqname>
+    </hal>
+</manifest>

@@ -1,0 +1,31 @@
+canonical_name: "s45210spn_3d_pottel"
+version: 370920800
+apns {
+  apn {
+    name: "Pottel"
+    value: "pottel"
+    type: DEFAULT
+    type: SUPL
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "Pottel MMS"
+    value: "mms"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    mmsc: "http://mms.vinaphone.com.vn"
+    mmsc_proxy: "10.1.10.46"
+    mmsc_proxy_port: "8000"
+    protocol: IP
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Pottel IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV6
+    roaming_protocol: IPV4V6
+  }
+}

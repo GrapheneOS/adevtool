@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Buka kunci menggunakan cap jari anda</string>
+    <string name="sound_settings">Bunyi &amp; getaran</string>
+</resources>

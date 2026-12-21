@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Dodirnite i zadržite ikonu senzora kako biste pokrenuli snimanje otiska prsta.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Sada možete otključavati, prijavljivati se i plaćati upotrebom otiska prsta</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Dodirnite senzor na dnu zaslona</string>
+</resources>

@@ -1,0 +1,20 @@
+canonical_name: "s41702"
+version: 370920800
+apns {
+  apn {
+    name: "MTN WAP"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "MTN MMS"
+    value: "mms"
+    type: MMS
+    mmsc: "http://mms/"
+    mmsc_proxy: "10.110.0.134"
+    mmsc_proxy_port: "8799"
+  }
+}
+configs {
+}

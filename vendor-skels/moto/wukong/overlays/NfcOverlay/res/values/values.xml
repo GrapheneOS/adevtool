@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="enable_secure_nfc_support">true</bool>
+    <bool name="polling_disable_allowed">true</bool>
+</resources>

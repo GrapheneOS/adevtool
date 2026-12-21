@@ -1,0 +1,12 @@
+canonical_name: "s63514"
+version: 370920800
+apns {
+  apn {
+    name: "Airtel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

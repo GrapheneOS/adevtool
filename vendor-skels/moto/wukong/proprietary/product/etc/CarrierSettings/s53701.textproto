@@ -1,0 +1,12 @@
+canonical_name: "s53701"
+version: 370920800
+apns {
+  apn {
+    name: "BeMobile"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

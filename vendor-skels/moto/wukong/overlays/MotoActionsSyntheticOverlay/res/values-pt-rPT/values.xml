@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">A vida útil da bateria é inferior se for sempre carregada a 100%. Mantenha a bateria saudável ao limitar o carregamento regular a 80%.</string>
+    <string name="battery_protection_title">Proteção da bateria</string>
+    <string name="battery_protection_use_toggle_title">Utilizar proteção da bateria</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">O carregamento está limitado a 80%</string>
+</resources>

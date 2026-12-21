@@ -1,0 +1,28 @@
+# Copyright (c) 2023 Qualcomm Technologies, Inc.
+# All Rights Reserved.
+# Confidential and Proprietary - Qualcomm Technologies, Inc.
+
+service vendor.camera-provider /vendor/bin/hw/vendor.qti.camera.provider-service_64
+    disable_hardened_malloc
+    interface aidl android.hardware.camera.provider.ICameraProvider/vendor_qti/0
+    interface aidl vendor.qti.hardware.camera.offlinecamera.IOfflineCameraService/default
+    interface aidl vendor.qti.hardware.camera.aon.IAONService/default
+    class hal
+    user cameraserver
+    group audio camera input drmrpc oem_2907 oem_2912 wakelock
+    ioprio rt 4
+    capabilities SYS_NICE BLOCK_SUSPEND
+    task_profiles CameraServiceCapacity HighPerformance ProcessCapacityHigh
+
+on post-fs-data
+    # Requires /dev/cpuctl/walt to exist (created during post-fs in init.qti.kernel.target.rc).
+    # post-fs-data runs after post-fs completes, guaranteeing /dev/cpuctl/walt is present.
+    # Create the camera-framework cgroup under the walt hierarchy.
+    # chown/chmod make cgroup.procs writable by the camera HAL (user cameraserver, group audio).
+    mkdir /dev/cpuctl/walt/camera-framework
+    chown cameraserver audio /dev/cpuctl/walt/camera-framework
+    chown cameraserver audio /dev/cpuctl/walt/camera-framework/cgroup.procs
+    chmod 0640 /dev/cpuctl/walt/camera-framework/cgroup.procs
+
+on boot
+    chown cameraserver camera /sys/module/camera/parameters/cam_event_inject

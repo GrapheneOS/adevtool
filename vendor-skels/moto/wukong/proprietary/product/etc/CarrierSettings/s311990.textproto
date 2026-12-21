@@ -1,0 +1,11 @@
+canonical_name: "s311990"
+version: 370920800
+apns {
+  apn {
+    name: "Vtel Wireless"
+    value: "internet.vtelwireless.com"
+    type: DEFAULT
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+canonical_name: "s40004"
+version: 370920800
+apns {
+  apn {
+    name: "Nar Mobile"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

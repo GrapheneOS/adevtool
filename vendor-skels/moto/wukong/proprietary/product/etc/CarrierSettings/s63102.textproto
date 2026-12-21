@@ -1,0 +1,130 @@
+canonical_name: "s63102"
+version: 370920800
+apns {
+  apn {
+    name: "internet"
+    value: "internet.unitel.co.ao"
+    type: DEFAULT
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "ims"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "Unitel MMS"
+    value: "mms.unitel.co.ao"
+    type: MMS
+    mmsc: "http://10.128.4.10/wapenc"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "XCAP"
+    value: "xcap.unitel.co.ao"
+    type: XCAP
+    bearer_bitmask: "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "hos"
+    value: "hos"
+    type: XCAP
+    bearer_bitmask: "18"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+  config {
+    key: "carrier_allow_transfer_ims_call_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+      item: 2
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_use_ims_first_for_emergency_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_wfc_roaming_mode_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "imssms.sms_max_retry_over_ims_count_int"
+    int_value: 0
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_prefer_cs_sms_over_ims_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "support_pause_ims_video_calls_bool"
+    bool_value: true
+  }
+  config {
+    key: "supports_video_back_tone_bool"
+    bool_value: true
+  }
+}

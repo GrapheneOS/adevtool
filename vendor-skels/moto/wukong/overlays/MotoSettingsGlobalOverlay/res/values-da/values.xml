@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Find sensoren</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Lås op med dit fingeraftryk</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Fantastisk! Bliv ved</string>
+    <string name="sound_settings">Lyd og vibration</string>
+</resources>

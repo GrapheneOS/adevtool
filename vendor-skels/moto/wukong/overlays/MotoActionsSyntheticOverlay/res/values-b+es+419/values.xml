@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">La batería se agota más rápido si está siempre cargada al 100 %. Limita regularmente la carga al 80 % para proteger la batería.</string>
+    <string name="battery_protection_title">Protección de la batería</string>
+    <string name="battery_protection_use_toggle_title">Usar Protección de la batería</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">La carga está limitada al 80%</string>
+</resources>

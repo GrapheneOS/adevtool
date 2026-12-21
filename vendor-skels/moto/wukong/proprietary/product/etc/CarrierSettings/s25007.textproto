@@ -1,0 +1,25 @@
+canonical_name: "s25007"
+version: 370920800
+apns {
+  apn {
+    name: "internet"
+    value: "internet.smarts.ru"
+    type: DEFAULT
+    type: SUPL
+    user: ""
+    password: ""
+  }
+  apn {
+    name: "mms"
+    value: "mms.smarts.ru"
+    type: MMS
+    user: "n@k"
+    password: "nok"
+    authtype: 1
+    mmsc: "http://mmsc:8002"
+    mmsc_proxy: "172.24.121.5"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

@@ -1,0 +1,22 @@
+canonical_name: "s310080"
+version: 370920800
+apns {
+  apn {
+    name: "Corr Wap"
+    value: "corrgprs"
+    type: DEFAULT
+    server: "http://w.iot1.com/corr/wml.php"
+    proxy: "74.112.57.172"
+    port: "9201"
+  }
+  apn {
+    name: "Corr MMS"
+    value: "corrmms"
+    type: MMS
+    mmsc: "http://m.iot1.com/corr/mms.php"
+    mmsc_proxy: "74.112.57.173"
+    mmsc_proxy_port: "9201"
+  }
+}
+configs {
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_wifi5ghzSupport">true</bool>
+    <bool name="config_wifiMultiStaLocalOnlyConcurrencyEnabled">false</bool>
+    <bool name="config_wifiMultiStaNetworkSwitchingMakeBeforeBreakEnabled">false</bool>
+    <bool name="config_wifiMultiStaRestrictedConcurrencyEnabled">false</bool>
+    <bool name="config_wifiSoftap5ghzSupported">true</bool>
+    <bool name="config_wifiSoftapHeSuBeamformeeSupported">true</bool>
+    <bool name="config_wifiSoftapHeSuBeamformerSupported">true</bool>
+    <bool name="config_wifiSoftapIeee80211axSupported">true</bool>
+    <bool name="config_wifi_softap_acs_supported">true</bool>
+    <integer name="config_wifi_framework_wifi_score_bad_rssi_threshold_24GHz">-78</integer>
+    <integer name="config_wifi_framework_wifi_score_bad_rssi_threshold_5GHz">-78</integer>
+    <integer name="config_wifi_framework_wifi_score_entry_rssi_threshold_24GHz">-76</integer>
+    <integer name="config_wifi_framework_wifi_score_entry_rssi_threshold_5GHz">-76</integer>
+</resources>

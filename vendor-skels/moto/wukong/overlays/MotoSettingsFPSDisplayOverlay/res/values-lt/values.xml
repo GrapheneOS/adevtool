@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Palieskite ir palaikykite jutiklio piktogramą ekrane. Norint įrašyti piršto atspaudą, jutiklį reikia paliesti kelis kartus.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Dabar galite atrakinti, prisijungti ir atlikti mokėjimus naudodami piršto atspaudą</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Palieskite jutiklį ekrano apačioje</string>
+</resources>

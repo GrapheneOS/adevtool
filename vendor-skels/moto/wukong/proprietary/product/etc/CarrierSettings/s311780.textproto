@@ -1,0 +1,28 @@
+canonical_name: "s311780"
+version: 370920800
+apns {
+  apn {
+    name: "ASTCA SOS"
+    value: "sos"
+    type: EMERGENCY
+    roaming_protocol: IPV4V6
+    mtu: 1460
+    user_visible: false
+  }
+  apn {
+    name: "ASTCA"
+    value: "internet.astca"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    mtu: 1460
+  }
+  apn {
+    name: "ASTCA IMS"
+    value: "ims"
+    type: IMS
+    mtu: 1460
+  }
+}
+configs {
+}

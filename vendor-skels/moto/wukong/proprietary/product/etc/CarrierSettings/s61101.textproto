@@ -1,0 +1,53 @@
+canonical_name: "s61101"
+version: 370920800
+apns {
+  apn {
+    name: "Orange S.A."
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "internet"
+    value: "internetogn"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    user: "orange"
+    password: "orange"
+    authtype: 0
+  }
+}
+configs {
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "b67affcda89e3193b1595036d7c6cdbe22be5ca24c9f6cf93fc6b48f91d7310d:com.orange.myorange.ogn,com.orange.phone.mea,com.orange.update"
+    }
+  }
+  config {
+    key: "config_plans_package_override_string"
+    text_value: "com.orange.myorange.ogn"
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+}

@@ -1,0 +1,13 @@
+canonical_name: "s64122"
+version: 370920800
+apns {
+  apn {
+    name: "Warid Telecom Internet UG"
+    value: "web.waridtel.co.ug"
+    type: DEFAULT
+    proxy: "10.5.27.80"
+    port: "8080"
+  }
+}
+configs {
+}

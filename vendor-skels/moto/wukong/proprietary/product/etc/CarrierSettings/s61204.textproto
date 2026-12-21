@@ -1,0 +1,15 @@
+canonical_name: "s61204"
+version: 370920800
+apns {
+  apn {
+    name: "Koz Internet CI"
+    value: "gprs.koz.ci"
+    type: DEFAULT
+    proxy: "10.20.3.10"
+    port: "8080"
+    user: "web"
+    password: "web"
+  }
+}
+configs {
+}

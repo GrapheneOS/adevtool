@@ -1,0 +1,18 @@
+canonical_name: "s62140"
+version: 370920800
+apns {
+  apn {
+    name: "ntel"
+    value: "ntel"
+    type: DEFAULT
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IP
+    roaming_protocol: IP
+  }
+}
+configs {
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Ã materija tỹ kófãn tỹ mrẽnh ke tĩ ti tỹ 100% ki fãn gej fã kỹ. Materija tỹ há kã nĩj ge ki rĩr nĩ ti fãn tỹ 80% kã nỹj ge ẽn ki.</string>
+    <string name="battery_protection_title">Materija to fa</string>
+    <string name="battery_protection_use_toggle_title">Materija to fã tỹ kã saj ge</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Ti fór tỹ 80% ke to kãmun kỹ nĩm ge</string>
+</resources>

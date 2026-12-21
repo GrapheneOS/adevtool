@@ -1,0 +1,29 @@
+canonical_name: "s37004"
+version: 370920800
+apns {
+  apn {
+    name: "Dominican Rep:Viva:Internet"
+    value: "edge.viva.net.do"
+    type: DEFAULT
+    type: DUN
+    proxy: "192.168.16.10"
+    port: "9401"
+    user: "viva"
+    password: "viva"
+    authtype: 1
+    mmsc: "http://wap.viva.net.do/WapDeck/"
+  }
+  apn {
+    name: "Dominican Rep:Viva:MMS"
+    value: "mms.viva.net.do"
+    type: MMS
+    user: "viva"
+    password: "viva"
+    authtype: 1
+    mmsc: "http://10.200.16.4/mms/wapenc"
+    mmsc_proxy: "192.168.16.10"
+    mmsc_proxy_port: "9401"
+  }
+}
+configs {
+}

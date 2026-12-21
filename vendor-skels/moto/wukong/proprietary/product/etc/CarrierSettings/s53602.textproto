@@ -1,0 +1,15 @@
+canonical_name: "s53602"
+version: 370920800
+apns {
+  apn {
+    name: "Digicel Nauru"
+    value: "web.digicelpacific.com"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

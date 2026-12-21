@@ -1,0 +1,28 @@
+canonical_name: "s62701"
+version: 370920800
+apns {
+  apn {
+    name: "Orange GQ MMS"
+    value: "orangemms"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    authtype: 0
+    mmsc: "http://192.168.17.34/servlets/mms"
+    mmsc_proxy: "192.168.17.2"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Orange GQ Internet"
+    value: "orangenet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    user: "net"
+    password: "net"
+    authtype: 0
+  }
+}
+configs {
+}

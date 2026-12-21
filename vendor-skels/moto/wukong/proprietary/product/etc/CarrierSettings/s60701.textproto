@@ -1,0 +1,12 @@
+canonical_name: "s60701"
+version: 370920800
+apns {
+  apn {
+    name: "Gamcel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,10 @@
+<!--
+    Input:
+        vendor/qcom/proprietary/qesdk-noship/FrameworksUtilsVendorService/vendor.qti.frameworks.utils.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>vendor.qti.frameworks.utils</name>
+        <fqname>IFrameworksUtils/default</fqname>
+    </hal>
+</manifest>

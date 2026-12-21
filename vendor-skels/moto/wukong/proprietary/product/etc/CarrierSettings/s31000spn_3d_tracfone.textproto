@@ -1,0 +1,17 @@
+canonical_name: "s31000spn_3d_tracfone"
+version: 370920800
+apns {
+  apn {
+    name: "Verizon CDMA HRPD"
+    value: ""
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: DUN
+    authtype: 3
+    mmsc: "http://mms.vzwreseller.com/servlets/mms"
+    mtu: 1428
+  }
+}
+configs {
+}

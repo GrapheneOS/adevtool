@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">సెన్సార్‌ను కనుగొనండి</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">మీ ఫింగర్‌ప్రింట్‌తో అన్‌లాక్ చేయండి</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">అద్భుతం! కొనసాగించండి</string>
+    <string name="sound_settings">సౌండ్ &amp; వైబ్రేషన్</string>
+</resources>

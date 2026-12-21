@@ -1,0 +1,32 @@
+canonical_name: "s52504"
+version: 370920800
+apns {
+  apn {
+    name: "M1 WAP"
+    value: "miworld"
+    type: DEFAULT
+    type: SUPL
+    proxy: "172.16.1.23"
+    port: "8081"
+    user: "65"
+    password: "user123"
+  }
+  apn {
+    name: "M1 MMS(3G)"
+    value: "miworld"
+    type: MMS
+    user: "65"
+    password: "user123"
+    mmsc: "http://mmsgw:8002"
+    mmsc_proxy: "172.16.14.10"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Sunsurf Mobile"
+    value: "sunsurf"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

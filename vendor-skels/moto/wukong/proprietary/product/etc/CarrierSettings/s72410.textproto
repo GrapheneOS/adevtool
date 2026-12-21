@@ -1,0 +1,337 @@
+canonical_name: "s72410"
+version: 370920800
+apns {
+  apn {
+    name: "Vivo MMS"
+    value: "mms.vivo.com.br"
+    type: MMS
+    user: "vivo"
+    password: "vivo"
+    authtype: 1
+    mmsc: "http://termnat.vivomms.com.br:8088/mms"
+    mmsc_proxy: "200.142.130.104"
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Vivo IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IP
+    mtu: 1500
+  }
+  apn {
+    name: "Vivo Internet"
+    value: "zap.vivo.com.br"
+    type: DEFAULT
+    user: "vivo"
+    password: "vivo"
+    authtype: 1
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Vivo XCAP"
+    value: "xcap.ims"
+    type: XCAP
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Vivo Emergency"
+    value: "ims.sos"
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+}
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,connected_rrc_idle:5G,not_restricted_rrc_idle:5G,not_restricted_rrc_con:5G"
+  }
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "call_redirection_service_component_name_string"
+    text_value: "com.motorola.callredirectionservice/com.motorola.callredirectionservice.common.MoliCallRedirectionService"
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "406D7DE3DF7F58F4DDE4758ED79280566D9BB8CACF46DB725D6AFCB7E3D6EE8E:br.com.vivo"
+      item: "45A8BFA55CA3B9DB73D35F0C9961803A47BC9B539053C0CB820DF0DB839EE85A:br.com.vivo.meuvivoempresas"
+    }
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+      item: 2
+    }
+  }
+  config {
+    key: "carrier_roaming_satellite_default_services_int_array"
+    int_array {
+      item: 2
+      item: 3
+    }
+  }
+  config {
+    key: "carrier_supported_satellite_services_per_provider_bundle"
+    bundle {
+      config {
+        key: "72435"
+        int_array {
+          item: 2
+          item: 3
+        }
+      }
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "emergency_messaging_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "enable_update_address_for_mo"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gsm_cdma_calls_can_be_hd_audio"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "key_moto_wfc_tile_available_on_quick_settings"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_custom_rcd_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_disable_5GSA_during_wfc_call"
+    bool_value: true
+  }
+  config {
+    key: "moto_enable_bcch_location_service"
+    bool_value: true
+  }
+  config {
+    key: "moto_ims_call_priority_over_ussd_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_ims_callcomposer_default_usersetting_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_nr_adv_minimum_nr_ca_bandwidth_int"
+    int_value: 115000
+  }
+  config {
+    key: "moto_one_way_video_early_calling_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_override_ip_protocol_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_prefix_block"
+    text_array {
+      item: "0303 - Telemarketing"
+    }
+  }
+  config {
+    key: "moto_prefix_block_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_report_nr_advanced_for_nr_multi_ca_int"
+    int_value: 3
+  }
+  config {
+    key: "moto_should_restore_unknown_participant_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_brazil_settings"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_vonr_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_stir_shaken_common_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "72406"
+      item: "72410"
+      item: "72411"
+      item: "72423"
+    }
+  }
+  config {
+    key: "override_wfc_roaming_mode_while_using_ntn_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "remove_satellite_plmn_in_manual_network_scan_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_attach_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_data_support_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "satellite_display_name_string"
+    text_value: "VIVO STARLINK"
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+  config {
+    key: "smsUsesSimpleCharactersOnly"
+    bool_value: true
+  }
+  config {
+    key: "support_no_reply_timer_for_cfnry_bool"
+    bool_value: false
+  }
+  config {
+    key: "unloggable_numbers_string_array"
+    text_array {
+      item: "180"
+      item: "181"
+    }
+  }
+  config {
+    key: "voicemail_notification_persistent_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_setting_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "wifi.carrier_profiles_version_int"
+    int_value: 1
+  }
+  config {
+    key: "wifi.network_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>VIVO-WIFI</SSID><Credential><SIM><EAPType>23</EAPType></SIM></Credential></WifiNetwork>"
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>MOVISTAR WIFI</SSID><Credential><SIM><EAPType>23</EAPType></SIM></Credential></WifiNetwork>"
+    }
+  }
+}

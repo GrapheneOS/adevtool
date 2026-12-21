@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Trova il sensore</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">"Sblocca il dispositivo con l'impronta digitale"</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Fantastico! Continua così</string>
+    <string name="sound_settings">Suoni e vibrazione</string>
+</resources>

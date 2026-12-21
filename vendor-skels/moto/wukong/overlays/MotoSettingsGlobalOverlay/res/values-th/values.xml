@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">ค้นหาเซ็นเซอร์</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">ปลดล็อกด้วยลายนิ้วมือ</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">ยอดเยี่ยม! ทำต่อไป</string>
+    <string name="sound_settings">เสียงและการสั่น</string>
+</resources>

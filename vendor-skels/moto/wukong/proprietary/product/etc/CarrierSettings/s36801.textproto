@@ -1,0 +1,23 @@
+canonical_name: "s36801"
+version: 370920800
+apns {
+  apn {
+    name: "Internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    authtype: 1
+  }
+  apn {
+    name: "Cubacel MMS"
+    value: "mms"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.cubacel.cu/"
+    mmsc_proxy: "200.13.145.52"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

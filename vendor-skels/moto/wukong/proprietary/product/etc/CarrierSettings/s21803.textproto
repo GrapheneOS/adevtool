@@ -1,0 +1,26 @@
+canonical_name: "s21803"
+version: 370920800
+apns {
+  apn {
+    name: "ERONET WEB"
+    value: "web.eronet.ba"
+    type: DEFAULT
+    port: "8080"
+  }
+  apn {
+    name: "ERONET START"
+    value: "gprs.eronet.ba"
+    type: DEFAULT
+    port: "8080"
+  }
+  apn {
+    name: "MMS-ERONET"
+    value: "mms.eronet.ba"
+    type: MMS
+    mmsc: "http://mms.gprs.eronet.ba/mms/wapenc"
+    mmsc_proxy: "10.12.3.11"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

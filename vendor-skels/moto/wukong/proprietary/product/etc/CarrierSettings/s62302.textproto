@@ -1,0 +1,12 @@
+canonical_name: "s62302"
+version: 370920800
+apns {
+  apn {
+    name: "TC"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

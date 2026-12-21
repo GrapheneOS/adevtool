@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Az ujjlenyomat rögzítésének megkezdéséhez érintse meg és tartsa lenyomva az érzékelő ikonját.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Most már feloldhatja a zárolást, bejelentkezhet és fizethet az ujjlenyomatával</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Érintse meg a képernyő alján lévő érzékelőt</string>
+</resources>

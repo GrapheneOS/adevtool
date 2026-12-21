@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">แตะไอคอนเซ็นเซอร์บนหน้าจอค้างไว้ คุณจำเป็นจะต้องแตะเซ็นเซอร์หลายๆ ครั้งเพื่อบันทึกลายนิ้วมือของคุณ</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">ตอนนี้คุณสามารถปลดล็อก เข้าสู่ระบบ และชำระเงินด้วยลายนิ้วมือของคุณได้แล้ว</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">แตะเซ็นเซอร์ที่ส่วนล่างของหน้าจอ</string>
+</resources>

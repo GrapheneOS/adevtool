@@ -1,0 +1,27 @@
+canonical_name: "s42102"
+version: 370920800
+apns {
+  apn {
+    name: "MTN Net YE"
+    value: "fast-internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    port: "8080"
+    user: "net"
+    authtype: 0
+  }
+  apn {
+    name: "MTN MMS YE"
+    value: "fast-mms"
+    type: MMS
+    user: "mms"
+    authtype: 0
+    mmsc: "http://192.168.97.1/mmsc"
+    mmsc_proxy: "192.168.97.1"
+    mmsc_proxy_port: "3130"
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+canonical_name: "s60902"
+version: 370920800
+apns {
+  apn {
+    name: "Chinguitel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,11 @@
+canonical_name: "s310110"
+version: 370920800
+apns {
+  apn {
+    name: "ITE"
+    value: "mbr.ite.net"
+    type: DEFAULT
+  }
+}
+configs {
+}

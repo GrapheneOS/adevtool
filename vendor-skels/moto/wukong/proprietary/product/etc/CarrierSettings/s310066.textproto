@@ -1,0 +1,14 @@
+canonical_name: "s310066"
+version: 370920800
+apns {
+  apn {
+    name: "UScellular"
+    value: "internet"
+    server: "*"
+    user: "*"
+    password: "*"
+    mmsc: "http://mmsc1.uscc.net/mmsc/MMS"
+  }
+}
+configs {
+}

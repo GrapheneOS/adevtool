@@ -1,0 +1,18 @@
+canonical_name: "s311210"
+version: 370920800
+apns {
+  apn {
+    name: "Farmers GPRS"
+    value: "internet.farmerswireless.com"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Farmers MMS"
+    value: "mms.farmers.com"
+    type: MMS
+    mmsc: "172.16.0.37:8514"
+  }
+}
+configs {
+}

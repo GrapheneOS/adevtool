@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">แบตเตอรี่ของคุณจะหมดเร็วขึ้นหากชาร์จถึง 100% ตลอดเวลา รักษาแบตเตอรี่ของคุณให้มีสุขภาพดีโดยจำกัดการชาร์จให้เหลือ 80% เป็นประจำ</string>
+    <string name="battery_protection_title">การป้องกันแบตเตอรี่</string>
+    <string name="battery_protection_use_toggle_title">ใช้งานการป้องกันแบตเตอรี่</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">การชาร์จถูกจำกัดไว้ที่ 80%</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_LTE_eri_for_network_name">false</bool>
+    <bool name="config_auto_attach_data_on_creation">false</bool>
+    <bool name="config_buttonTextAllCaps">false</bool>
+    <bool name="config_cellBroadcastAppLinks">true</bool>
+    <bool name="config_enableMultiUserUI">true</bool>
+    <bool name="config_performantAuthDefault">true</bool>
+    <bool name="config_setColorTransformAccelerated">true</bool>
+    <bool name="config_showNavigationBar">true</bool>
+    <bool name="config_supportsMicToggle">true</bool>
+    <bool name="config_suspendWhenScreenOffDueToProximity">true</bool>
+    <bool name="config_switch_phone_on_voice_reg_state_change">false</bool>
+    <bool name="config_update_operator_name_after_carrier_config_loaded">true</bool>
+    <integer name="config_autoPowerModeAnyMotionSensor">30</integer>
+    <integer name="config_mobile_mtu">1410</integer>
+    <integer name="max_allowed_data_mode">2</integer>
+</resources>

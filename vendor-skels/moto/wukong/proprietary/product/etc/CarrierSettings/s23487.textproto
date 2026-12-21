@@ -1,0 +1,31 @@
+canonical_name: "s23487"
+version: 370920800
+apns {
+  apn {
+    name: "Lebara"
+    value: "uk.lebara.mobi"
+    type: DEFAULT
+    type: SUPL
+    authtype: 0
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "Lebara Xcap"
+    value: "xcap"
+    type: XCAP
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "Lebara IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+}

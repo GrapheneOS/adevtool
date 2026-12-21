@@ -1,0 +1,27 @@
+canonical_name: "s24404"
+version: 370920800
+apns {
+  apn {
+    name: "DNA 1"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+    protocol: IPV4V6
+  }
+  apn {
+    name: "DNA MMS 1"
+    value: "mms"
+    type: MMS
+    user: "dna"
+    password: "mms"
+    authtype: 0
+    mmsc: "http://mmsc.dnafinland.fi/"
+    mmsc_proxy: "10.1.1.2"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

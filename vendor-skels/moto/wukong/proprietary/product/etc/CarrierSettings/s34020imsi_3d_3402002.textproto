@@ -1,0 +1,16 @@
+canonical_name: "s34020imsi_3d_3402002"
+version: 370920800
+apns {
+  apn {
+    name: "Internet Wizzee"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: IA
+    authtype: 1
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

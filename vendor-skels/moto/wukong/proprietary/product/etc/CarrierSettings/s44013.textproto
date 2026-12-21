@@ -1,0 +1,24 @@
+canonical_name: "s44013"
+version: 370920800
+apns {
+  apn {
+    name: "OCN \343\203\242\343\203\220\343\202\244\343\203\253ONE(\343\203\207\343\203\274\343\202\277 SIM)"
+    value: "lte.ocn.ne.jp"
+    type: DEFAULT
+    type: SUPL
+    user: "mobileid@ocn"
+    password: "mobile"
+    authtype: 2
+  }
+  apn {
+    name: "OCN \343\203\242\343\203\220\343\202\244\343\203\253ONE(LTE)(\343\203\207\343\203\274\343\202\277 SIM)"
+    value: "lte-d.ocn.ne.jp"
+    type: DEFAULT
+    type: SUPL
+    user: "mobileid@ocn"
+    password: "mobile"
+    authtype: 2
+  }
+}
+configs {
+}

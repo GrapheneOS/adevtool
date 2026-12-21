@@ -1,0 +1,25 @@
+canonical_name: "s42502"
+version: 370920800
+apns {
+  apn {
+    name: "Cellcom_mms"
+    value: "mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms.cellcom.co.il"
+    mmsc_proxy: "172.31.29.38"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Cellcom_Internet"
+    value: "sphone"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    port: "8080"
+    authtype: 0
+  }
+}
+configs {
+}

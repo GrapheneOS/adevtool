@@ -1,0 +1,12 @@
+<!--
+    Input:
+        vendor/qcom/proprietary/qcril-nr/qcril_core/../modules/aidl/proprietary_hals/qti_radio/qtiradio-saidl.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>vendor.qti.hardware.radio.qtiradio</name>
+        <version>18</version>
+        <fqname>IQtiRadioStable/slot1</fqname>
+        <fqname>IQtiRadioStable/slot2</fqname>
+    </hal>
+</manifest>

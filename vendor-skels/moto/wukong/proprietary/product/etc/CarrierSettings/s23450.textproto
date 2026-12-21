@@ -1,0 +1,22 @@
+canonical_name: "s23450"
+version: 370920800
+apns {
+  apn {
+    name: "Jersey Telecom"
+    value: "mms"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    mmsc: "http://mms.surfmail.com/mmsc"
+    mmsc_proxy: "212.9.19.199"
+    mmsc_proxy_port: "3130"
+  }
+  apn {
+    name: "pepperWEB (Jersey)"
+    value: "pepper"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">اسکرین پر موجود سینسر شبیہ کو چھوکر ہولڈ کریں۔ اپنی فنگرپرنٹ ریکارڈ کرنے کے لیے آپ کو سینسر کو مختلف بار چھونے کی ضرورت پڑے گی۔</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">اب آپ اپنی فنگرپرنٹ سے انلاک، لاگ ان، اور ادائیگی کرسکتے ہیں</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">اسکرین کے نچلے حصہ میں سینسر کو چھوئیں</string>
+</resources>

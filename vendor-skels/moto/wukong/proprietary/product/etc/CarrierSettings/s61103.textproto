@@ -1,0 +1,12 @@
+canonical_name: "s61103"
+version: 370920800
+apns {
+  apn {
+    name: "Telecel Guinee"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

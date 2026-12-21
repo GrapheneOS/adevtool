@@ -1,0 +1,83 @@
+canonical_name: "s42507"
+version: 370920800
+apns {
+  apn {
+    name: "MMS HOT mobile"
+    value: "mms.hotm"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms.hotmobile.co.il"
+    mmsc_proxy: "80.246.131.99"
+    mmsc_proxy_port: "80"
+  }
+  apn {
+    name: "Net HOT mobile"
+    value: "net.hotm"
+    type: DEFAULT
+    type: SUPL
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "PC HOT mobile"
+    value: "pc.hotm"
+    type: DUN
+    authtype: 0
+  }
+}
+configs {
+  config {
+    key: "carrier_name_override_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_name_string"
+    text_value: "HOT mobile"
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "42503"
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "sim_country_iso_override_string"
+    text_value: "il"
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+}

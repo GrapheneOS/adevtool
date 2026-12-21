@@ -1,0 +1,12 @@
+canonical_name: "s43709"
+version: 370920800
+apns {
+  apn {
+    name: "O!"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

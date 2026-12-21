@@ -1,0 +1,12 @@
+canonical_name: "s62502"
+version: 370920800
+apns {
+  apn {
+    name: "T+"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

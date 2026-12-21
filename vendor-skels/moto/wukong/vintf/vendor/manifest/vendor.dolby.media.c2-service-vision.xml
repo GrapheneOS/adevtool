@@ -1,0 +1,10 @@
+<!--
+    Input:
+        vendor/dolby/vision/vendor/capture/codec2/codec-service/vendor.dolby.media.c2-service-vision.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>android.hardware.media.c2</name>
+        <fqname>IComponentStore/default8</fqname>
+    </hal>
+</manifest>

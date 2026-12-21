@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Az akkumulátor gyorsabban használódik el, ha mindig 100%-ra töltik fel. Védje akkumulátora állapotát azáltal, hogy a töltést 80%-ra korlátozza.</string>
+    <string name="battery_protection_title">"Akkumulátor-
+védelem"</string>
+    <string name="battery_protection_use_toggle_title">Az akkumulátorvédelem használata</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">A töltés 80%-ra van korlátozva</string>
+</resources>

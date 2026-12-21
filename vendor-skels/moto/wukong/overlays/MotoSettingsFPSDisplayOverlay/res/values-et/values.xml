@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Puudutage ekraanil anduri ikooni ja hoidke seda all. Sõrmejälje salvestamiseks peate andurit mitu korda puudutama.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Nüüd saate sõrmejäljega seadme lukust avada, sisse logida ja makseid teha</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Puudutage ekraani alumises servas olevat andurit</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Dotykom a podržaním ikony snímača spustite nahrávanie odtlačku prsta.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Teraz môžete pomocou odtlačku prsta telefón odomknúť, prihlásiť sa a uskutočňovať platby</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Dotknite sa snímača v dolnej časti obrazovky</string>
+</resources>

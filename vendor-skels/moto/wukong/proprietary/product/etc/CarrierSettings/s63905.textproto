@@ -1,0 +1,28 @@
+canonical_name: "s63905"
+version: 370920800
+apns {
+  apn {
+    name: "Yu Internet"
+    value: "Internet"
+    type: DEFAULT
+    type: SUPL
+    proxy: "10.4.16.6"
+    port: "8080"
+  }
+  apn {
+    name: "Yu mms"
+    value: "Yu"
+    type: MMS
+    mmsc: "http://10.4.16.22/servlets/mms"
+    mmsc_proxy: "10.4.16.6"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Yu WAP"
+    value: "Yu internet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

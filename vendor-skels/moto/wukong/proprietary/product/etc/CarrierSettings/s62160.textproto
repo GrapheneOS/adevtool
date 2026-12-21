@@ -1,0 +1,14 @@
+canonical_name: "s62160"
+version: 370920800
+apns {
+  apn {
+    name: "9mobile"
+    value: "9mobile"
+    authtype: 0
+    mmsc: "http://10.71.170.30:38090/was"
+    mmsc_proxy: "10.71.170.5"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

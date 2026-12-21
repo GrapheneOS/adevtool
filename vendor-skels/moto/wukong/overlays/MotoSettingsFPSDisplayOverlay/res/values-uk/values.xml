@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Щоб почати запис відбитка пальця, торкніться значка сканера й утримуйте на ньому палець.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Тепер ви можете розблоковувати екран, виконувати вхід і здійснювати оплату одним дотиком</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Торкніться датчика внизу екрана</string>
+</resources>

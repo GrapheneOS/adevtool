@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Sẽsor ikonĩ kri vẽnhgỹ ka nĩm nĩ ã nĩgé to jãn tỹ kã sa tỹ ki rã jé.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Uri ã vỹ róm ke jé há nĩ, login han ketũmỹr nén ũ kygjãm ge ti ã nĩgé to jãn tỹ vóg kỹ.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Téra krẽm ke ki sẽsor ti vóg</string>
+</resources>

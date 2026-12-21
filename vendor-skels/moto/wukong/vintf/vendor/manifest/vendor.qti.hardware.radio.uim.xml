@@ -1,0 +1,11 @@
+<!--
+    Input:
+        vendor/qcom/proprietary/qcril-nr/modules/aidl/proprietary_hals/vendor_qti_hardware_radio_uimservice/vendor.qti.hardware.radio.uim.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>vendor.qti.hardware.radio.uim</name>
+        <fqname>IUim/Uim0</fqname>
+        <fqname>IUim/Uim1</fqname>
+    </hal>
+</manifest>

@@ -1,0 +1,12 @@
+canonical_name: "s70267"
+version: 370920800
+apns {
+  apn {
+    name: "DigiCell"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">আপনার ব্যাটারি যদি সবসময় 100%-এ চার্জ করা হয়, তাহলে দ্রুত পুরনো হবে। নিয়মিত চার্জ 80%-এ সীমাবদ্ধ করে আপনার ব্যাটারির অবস্থা ভালো রাখুন।</string>
+    <string name="battery_protection_title">ব্যাটারি সুরক্ষা</string>
+    <string name="battery_protection_use_toggle_title">ব্যাটারি সুরক্ষা ব্যবহার করুন</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">চার্জিং 80% পর্যন্ত সীমিত</string>
+</resources>

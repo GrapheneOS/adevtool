@@ -1,0 +1,26 @@
+canonical_name: "s60600"
+version: 370920800
+apns {
+  apn {
+    name: "Libyana MMS"
+    value: "mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://62.240.62.180:80"
+    mmsc_proxy: "192.168.8.148"
+    mmsc_proxy_port: "8000"
+  }
+  apn {
+    name: "Libyana GPRS"
+    value: "wap"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    proxy: "192.168.8.148"
+    port: "8000"
+    authtype: 0
+  }
+}
+configs {
+}

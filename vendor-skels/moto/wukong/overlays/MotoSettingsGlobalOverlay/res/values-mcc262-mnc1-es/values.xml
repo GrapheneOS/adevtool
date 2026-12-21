@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_calling_off_explanation">Cuando la función Llamada WLAN está activada, el teléfono puede dirigir llamadas a través de redes Wi-Fi o la red de tu operador en función de tus preferencias y de la señal más fuerte. Antes de activar esta función, consulta a tu operador para conocer las tarifas y otros detalles.</string>
+    <string name="wifi_calling_settings_title">Llamada WLAN</string>
+</resources>

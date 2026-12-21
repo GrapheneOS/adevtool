@@ -1,0 +1,21 @@
+canonical_name: "s70602"
+version: 370920800
+apns {
+  apn {
+    name: "El Salvador:Digicel:Internet"
+    value: "wap.digicelsv.com"
+    type: DEFAULT
+    authtype: 1
+  }
+  apn {
+    name: "El Salvador:Digicel:Mms"
+    value: "wap.digicelsv.com"
+    type: MMS
+    authtype: 1
+    mmsc: "http://172.26.5.132/servlets/mms"
+    mmsc_proxy: "172.26.5.12"
+    mmsc_proxy_port: "9201"
+  }
+}
+configs {
+}

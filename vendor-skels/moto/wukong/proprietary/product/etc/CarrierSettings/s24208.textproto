@@ -1,0 +1,34 @@
+canonical_name: "s24208"
+version: 370920800
+apns {
+  apn {
+    name: "Telia Internet"
+    value: "telia"
+    type: DEFAULT
+    type: SUPL
+    authtype: 0
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "Telia MMS"
+    value: "mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mm/"
+    mmsc_proxy: "212.169.66.4"
+    mmsc_proxy_port: "8080"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "Telia IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="config_tether_ncm_regexs">
+        <item>"usb\\d"</item>
+        <item>"ncm\\d"</item>
+    </array>
+    <array name="config_tether_usb_regexs">
+        <item>"usb\\d"</item>
+        <item>"rndis\\d"</item>
+    </array>
+    <integer name="config_tether_usb_functions">1</integer>
+</resources>

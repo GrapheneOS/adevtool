@@ -1,0 +1,14 @@
+canonical_name: "s31000"
+version: 370920800
+apns {
+  apn {
+    name: "Metro By T-Mobile"
+    value: "internet"
+    server: "*"
+    user: "*"
+    password: "*"
+    mmsc: "http://mms.metropcs.net:3128/mmsc"
+  }
+}
+configs {
+}

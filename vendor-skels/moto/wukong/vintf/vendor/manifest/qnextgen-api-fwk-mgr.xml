@@ -1,0 +1,16 @@
+<!--
+    Input:
+        vendor/qcom/proprietary/qesdk-noship/qesdk-manager/qnextgen-api-fwk-mgr.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>vendor.qti.qesdhalaidl</name>
+        <version>3</version>
+        <fqname>IQesdhal/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.qti.snapdragonServices</name>
+        <version>2</version>
+        <fqname>ISnapdragonServices/default</fqname>
+    </hal>
+</manifest>

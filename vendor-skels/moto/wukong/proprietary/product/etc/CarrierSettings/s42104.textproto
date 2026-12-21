@@ -1,0 +1,12 @@
+canonical_name: "s42104"
+version: 370920800
+apns {
+  apn {
+    name: "HiTS-UNITEL"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,21 @@
+canonical_name: "s363020"
+version: 370920800
+apns {
+  apn {
+    name: "Aruba:Digicel:Mms:2"
+    value: "wap"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.digicelgroup.com"
+    mmsc_proxy: "172.16.7.12"
+    mmsc_proxy_port: "9201"
+  }
+  apn {
+    name: "Aruba:Digicel:Internet:2"
+    value: "web.digicelaruba.com"
+    type: DEFAULT
+    authtype: 1
+  }
+}
+configs {
+}

@@ -1,0 +1,13 @@
+canonical_name: "s23401"
+version: 370920800
+apns {
+  apn {
+    name: "UBIQUISYS"
+    value: "internet"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+  }
+}
+configs {
+}

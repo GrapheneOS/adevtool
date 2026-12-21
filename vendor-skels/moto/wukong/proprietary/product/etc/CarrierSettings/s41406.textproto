@@ -1,0 +1,20 @@
+canonical_name: "s41406"
+version: 370920800
+apns {
+  apn {
+    name: "Telenor INTERNET"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Telenor MMS"
+    value: "mms"
+    type: MMS
+    mmsc: "http://10.3.3.38:19090/was"
+    mmsc_proxy: "10.3.0.13"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

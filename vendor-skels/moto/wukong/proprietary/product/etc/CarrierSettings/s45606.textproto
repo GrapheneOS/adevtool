@@ -1,0 +1,12 @@
+canonical_name: "s45606"
+version: 370920800
+apns {
+  apn {
+    name: "Smart"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">ប៉ះរូបសិនស័រឱ្យជាប់នៅលើអេក្រង់។ អ្នកនឹងត្រូវប៉ះសិនស័រជាច្រើនដង ដើម្បីថតស្នាមម្រាមដៃរបស់អ្នក។</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">ឥឡូវនេះ អ្នកអាចដោះសោ ចូល និងទូទាត់ប្រាក់ដោយប្រើស្នាមម្រាមដៃរបស់អ្នកបានហើយ។</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">ប៉ះឧបករណ៍ចាប់សញ្ញានៅផ្នែកខាងក្រោមនៃអេក្រង់</string>
+</resources>

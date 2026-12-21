@@ -1,0 +1,12 @@
+canonical_name: "s42891"
+version: 370920800
+apns {
+  apn {
+    name: "Skytel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

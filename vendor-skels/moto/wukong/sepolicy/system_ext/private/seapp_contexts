@@ -1,0 +1,3 @@
+user=radio seinfo=platform name=.dataservices domain=vendor_dataservice_app type=radio_data_file
+user=_app seinfo=platform name=org.codeaurora.ims isPrivApp=true domain=vendor_qtelephony type=app_data_file levelFrom=all
+user=_app seinfo=platform name=com.qti.phone domain=vendor_qtelephony type=app_data_file levelFrom=all

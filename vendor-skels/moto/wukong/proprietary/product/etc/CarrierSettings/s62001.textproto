@@ -1,0 +1,24 @@
+canonical_name: "s62001"
+version: 370920800
+apns {
+  apn {
+    name: "MTN"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "MTN MMS"
+    value: "mtn mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://172.17.3.7"
+    mmsc_proxy: "172.17.3.7"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

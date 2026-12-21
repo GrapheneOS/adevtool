@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">請輕觸並按住感應器圖示，開始錄製您的指紋。</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">現在您能用指紋解鎖、登入和付款了</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">輕觸螢幕底部的感應器</string>
+</resources>

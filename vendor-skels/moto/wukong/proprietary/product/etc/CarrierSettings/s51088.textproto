@@ -1,0 +1,11 @@
+canonical_name: "s51088"
+version: 370920800
+apns {
+  apn {
+    name: "internet"
+    value: "internet"
+    type: DEFAULT
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+canonical_name: "s62202"
+version: 370920800
+apns {
+  apn {
+    name: "Tawali"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

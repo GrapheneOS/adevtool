@@ -1,0 +1,12 @@
+canonical_name: "s41303"
+version: 370920800
+apns {
+  apn {
+    name: "Etisalat"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

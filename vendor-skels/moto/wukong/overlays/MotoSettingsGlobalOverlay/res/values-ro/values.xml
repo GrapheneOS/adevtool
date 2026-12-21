@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Găsiți senzorul</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Deblocați folosind amprenta</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Perfect! Continuați</string>
+    <string name="sound_settings">Sunete și vibrații</string>
+</resources>

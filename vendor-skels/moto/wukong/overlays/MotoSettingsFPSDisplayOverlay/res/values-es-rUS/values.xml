@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Mantén presionado el ícono del sensor para comenzar a grabar tu huella digital.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Ahora puedes desbloquear el dispositivo, iniciar sesión y realizar pagos con tu huella digital</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Toca el sensor en la parte inferior de la pantalla.</string>
+</resources>

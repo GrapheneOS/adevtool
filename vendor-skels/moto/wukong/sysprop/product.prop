@@ -1,0 +1,56 @@
+aaudio.hw_burst_min_usec=2000
+aaudio.mmap_exclusive_policy=2
+aaudio.mmap_policy=2
+af.fast_track_multiplier=1
+audio.deep_buffer.media=true
+audio.timecheck.timeout_duration_ms=8000
+bluetooth.device_id.vendor_id=0x001D
+bluetooth.profile.a2dp.source.enabled=true
+bluetooth.profile.asha.central.enabled=true
+bluetooth.profile.avrcp.controller.enabled=true
+bluetooth.profile.avrcp.target.enabled=true
+bluetooth.profile.bas.client.enabled=true
+bluetooth.profile.gatt.enabled=true
+bluetooth.profile.hfp.ag.enabled=true
+bluetooth.profile.hid.device.enabled=false
+bluetooth.profile.hid.host.enabled=true
+bluetooth.profile.map.server.enabled=true
+bluetooth.profile.opp.enabled=true
+bluetooth.profile.pan.nap.enabled=true
+bluetooth.profile.pan.panu.enabled=true
+bluetooth.profile.pbap.server.enabled=true
+esim.enable_esim_system_ui_by_default=true
+masterclear.allow_retain_esim_profiles_after_fdr=true
+media.stagefright.audio.deep=false
+persist.sys.bootanim.play_sound=0
+persist.sys.dolby.upmapping.filter.enable=false
+persist.vendor.cne.feature=1
+persist.vendor.cne.logging.qxdm=3974
+persist.vendor.ims.display_delay=40
+persist.vendor.ims.playout_delay=50
+persist.vendor.radio.force_gba_over_isim_app=1
+persist.vendor.rcs.singlereg.feature=1
+remote_provisioning.hostname=remoteprovisioning.googleapis.com
+remote_provisioning.strongbox.rkp_only=1
+remote_provisioning.tee.rkp_only=1
+ril.subscription.types=RUIM
+ro.camera.notify_nfc=1
+ro.config.alarm_alert=Helium.ogg
+ro.config.dual_pulse_enabled=true
+ro.mot.MepEnabled=true
+ro.mot.build.customerid=global
+ro.mot.satellite=true
+ro.opa.eligible_device=true
+ro.quick_start.device_id=wukong
+ro.quick_start.oem_id=0008
+ro.support_one_handed_mode=true
+ro.telephony.default_network=26,26
+ro.telephony.esim_slot_id=1
+ro.vendor.radio.imei.sv=1
+import /product/etc/motorola/props/sku.${ro.boot.sku_variant}.prop
+import /product/etc/motorola/props/hardware.sku.${ro.boot.hardware.sku}.prop
+import /product/etc/motorola/props/sku.variant.${ro.boot.hardware.sku}.${ro.boot.sku_variant}.prop
+import /product/etc/motorola/props/gms.${ro.boot.carrier}.prop
+import /product/etc/motorola/props/carrier.${ro.boot.carrier}.prop
+import /product/etc/motorola/props/carrier.${ro.boot.carrier}.${ro.boot.device}.prop
+import /product/etc/motorola/props/carrier.${ro.boot.carrier}.sku.${ro.boot.hardware.sku}.prop

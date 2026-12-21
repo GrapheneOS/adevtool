@@ -1,0 +1,30 @@
+canonical_name: "s60502"
+version: 370920800
+apns {
+  apn {
+    name: "MobiNet TUN"
+    value: "gprs.tn"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    proxy: "213.150.186.106"
+    port: "8080"
+    user: "gprs"
+    password: "gprs"
+    authtype: 1
+  }
+  apn {
+    name: "Tuntel MMS"
+    value: "mms.tn"
+    type: MMS
+    user: "mms@tt1"
+    password: "mms"
+    authtype: 0
+    mmsc: "http://mms/"
+    mmsc_proxy: "213.150.186.106"
+    mmsc_proxy_port: "9201"
+  }
+}
+configs {
+}

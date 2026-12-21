@@ -1,0 +1,46 @@
+canonical_name: "s73402"
+version: 370920800
+apns {
+  apn {
+    name: "Venezuela:Digitel:MMS:2"
+    value: "expresate.digitel.ve"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.412.com.ve/servlets/mms"
+    mmsc_proxy: "10.99.0.10"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Venezuela:Digitel:WEB:2"
+    value: "gprsweb.digitel.ve"
+    type: DEFAULT
+    type: DUN
+    authtype: 1
+  }
+}
+configs {
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_one_way_video_early_calling_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+}

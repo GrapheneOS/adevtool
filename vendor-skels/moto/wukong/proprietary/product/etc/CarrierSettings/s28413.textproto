@@ -1,0 +1,12 @@
+canonical_name: "s28413"
+version: 370920800
+apns {
+  apn {
+    name: "MAX TELECOM"
+    value: "apn.maxtelecom.bg"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

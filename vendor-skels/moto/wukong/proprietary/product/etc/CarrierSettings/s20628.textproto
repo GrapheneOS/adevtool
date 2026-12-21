@@ -1,0 +1,12 @@
+canonical_name: "s20628"
+version: 370920800
+apns {
+  apn {
+    name: "BICS Internet"
+    value: "bicsapn"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Tryck och håll kvar på sensorikonen för att börja spela in ditt fingeravtryck.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Du kan nu låsa upp, logga in och genomföra betalningar med hjälp av ditt fingeravtryck</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Tryck på sensorn längst ned på skärmen</string>
+</resources>

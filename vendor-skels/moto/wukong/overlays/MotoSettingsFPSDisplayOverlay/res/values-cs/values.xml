@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Začněte zaznamenávat otisk prstu přidržením prstu na ikoně snímače.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Nyní můžete pomocí otisku svého prstu odemknout zařízení, přihlásit se do svých účtů a provádět platby</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Přiložte prst ke snímači ve spodní části obrazovky</string>
+</resources>

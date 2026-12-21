@@ -1,0 +1,25 @@
+canonical_name: "s25502"
+version: 370920800
+apns {
+  apn {
+    name: "Beeline UKR Internet"
+    value: "internet.beeline.ua"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    port: "8080"
+    authtype: 0
+  }
+  apn {
+    name: "Beeline UKR MMS"
+    value: "mms.beeline.ua"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms/"
+    mmsc_proxy: "172.29.18.192"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

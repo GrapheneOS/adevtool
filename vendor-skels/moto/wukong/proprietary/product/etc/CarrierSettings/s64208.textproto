@@ -1,0 +1,12 @@
+canonical_name: "s64208"
+version: 370920800
+apns {
+  apn {
+    name: "HiTs Telecom"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

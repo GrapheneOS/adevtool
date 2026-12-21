@@ -1,0 +1,16 @@
+canonical_name: "s62007"
+version: 370920800
+apns {
+  apn {
+    name: "Glo Internet GH"
+    value: "glowap"
+    type: DEFAULT
+    proxy: "10.161.85.4"
+    port: "8799"
+    user: "glo"
+    password: "glo"
+    authtype: 1
+  }
+}
+configs {
+}

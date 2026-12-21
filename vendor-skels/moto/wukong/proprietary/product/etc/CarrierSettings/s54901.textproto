@@ -1,0 +1,12 @@
+canonical_name: "s54901"
+version: 370920800
+apns {
+  apn {
+    name: "Digicel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

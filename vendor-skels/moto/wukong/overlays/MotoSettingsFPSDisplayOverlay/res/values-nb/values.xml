@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Hold inne sensorikonet for å begynne å registrere fingeravtrykket ditt.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Nå kan du låse opp, logge deg på og utføre betalinger med fingeravtrykket ditt</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Berør sensoren nederst på skjermen</string>
+</resources>

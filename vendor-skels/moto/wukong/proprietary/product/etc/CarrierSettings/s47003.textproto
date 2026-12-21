@@ -1,0 +1,12 @@
+canonical_name: "s47003"
+version: 370920800
+apns {
+  apn {
+    name: "Banglalink"
+    value: "internet"
+    type: DEFAULT
+    protocol: IPV4V6
+  }
+}
+configs {
+}

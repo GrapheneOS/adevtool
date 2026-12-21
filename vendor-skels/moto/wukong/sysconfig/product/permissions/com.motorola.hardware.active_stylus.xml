@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+    Copyright (C) 2026. Motorola Mobility LLC.
+    All Rights Reserved.
+    Motorola Mobility Confidential Restricted.
+-->
+
+<permissions>
+    <!-- Active stylus feature flag -->
+    <feature name="com.motorola.hardware.active_stylus" />
+</permissions>

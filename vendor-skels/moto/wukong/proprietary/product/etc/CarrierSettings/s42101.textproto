@@ -1,0 +1,30 @@
+canonical_name: "s42101"
+version: 370920800
+apns {
+  apn {
+    name: "Sabafon GPRS"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    proxy: "192.168.6.193"
+    port: "3128"
+    user: "internet"
+    password: "internet"
+    authtype: 0
+  }
+  apn {
+    name: "Sabafon MMS"
+    value: "mms"
+    type: MMS
+    user: "wap"
+    password: "wap"
+    authtype: 0
+    mmsc: "http://mms.sabafon.com/"
+    mmsc_proxy: "192.168.30.174"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

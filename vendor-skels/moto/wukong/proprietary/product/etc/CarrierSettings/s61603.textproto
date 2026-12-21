@@ -1,0 +1,12 @@
+canonical_name: "s61603"
+version: 370920800
+apns {
+  apn {
+    name: "MTN"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

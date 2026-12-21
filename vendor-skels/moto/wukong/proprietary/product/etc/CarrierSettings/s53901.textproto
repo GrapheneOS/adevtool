@@ -1,0 +1,12 @@
+canonical_name: "s53901"
+version: 370920800
+apns {
+  apn {
+    name: "U-Call"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

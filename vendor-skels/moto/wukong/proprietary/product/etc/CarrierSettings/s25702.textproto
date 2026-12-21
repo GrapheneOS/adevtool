@@ -1,0 +1,14 @@
+canonical_name: "s25702"
+version: 370920800
+apns {
+  apn {
+    name: "mts"
+    value: "mts"
+    type: DEFAULT
+    user: "mts"
+    password: "mts"
+    authtype: 1
+  }
+}
+configs {
+}

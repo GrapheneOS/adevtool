@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">තිරයෙහි සංවේදක අයිකනය ස්පර්ශ කර සිටින්න. ඔබට ඔබේ ඇඟිලි සලකුණ පටිගත කිරීමට කිහිප වතාවක් සංවේදකය ස්පර්ශ කිරීමට අවශ්‍ය වනු ඇත.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">දැන් ඔබට ඔබේ ඇඟිලි සලකුණ සමඟ අගුළු ඇරීමට, පිවිසීමට සහ ගෙවීම් කිරීමට හැකිය</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">තිරයෙහි පහළින් ඇති සංවේදකය ස්පර්ශ කරන්න</string>
+</resources>

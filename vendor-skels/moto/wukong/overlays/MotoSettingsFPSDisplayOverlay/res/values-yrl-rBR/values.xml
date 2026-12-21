@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Remãteri ikũni sẽsuru yara kamirika uyupirũ arã rejistru ne dedu rãgawa suí.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Kuíri ĩde repuderi repirari, remunhã login asúi remunhã sepimẽgawa-ita ĩperesãu dijitawa rupí.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">E tukari sẽsori upé tela suaxara wiripé</string>
+</resources>

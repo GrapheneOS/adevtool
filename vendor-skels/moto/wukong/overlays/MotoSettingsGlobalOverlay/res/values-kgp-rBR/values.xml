@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Sẽsor jãvãnh ra</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Ã nĩjuja to jãn tỹ róm ge</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">há kãfór Hã ki tĩg</string>
+    <string name="sound_settings">Ti kyr mré ti vo</string>
+</resources>

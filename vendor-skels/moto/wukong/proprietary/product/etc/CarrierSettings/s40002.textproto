@@ -1,0 +1,12 @@
+canonical_name: "s40002"
+version: 370920800
+apns {
+  apn {
+    name: "Bakcell"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

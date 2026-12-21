@@ -1,0 +1,28 @@
+canonical_name: "s41006"
+version: 370920800
+apns {
+  apn {
+    name: "Telenor Internet (410.06)"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    user: "Telenor"
+    password: "Telenor"
+    authtype: 0
+  }
+  apn {
+    name: "Telenor MMS (410.06)"
+    value: "mms"
+    type: MMS
+    user: "Telenor"
+    password: "Telenor"
+    authtype: 0
+    mmsc: "http://mmstelenor"
+    mmsc_proxy: "172.18.19.11"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

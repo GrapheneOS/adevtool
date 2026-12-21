@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">எப்போதும் 100% சார்ஜ் செய்யப்பட்டால், உங்கள் பேட்டரி அதன் திறனை விரைவாக இழக்கும். உங்கள் பேட்டரியை வழக்கமாக 80% அளவிற்கு வரம்பிடுவதன் மூலம் பேட்டரியின் ஆரோக்கியத்தைப் பராமரிக்கவும்.</string>
+    <string name="battery_protection_title">பேட்டரி பாதுகாப்பு</string>
+    <string name="battery_protection_use_toggle_title">பேட்டரி பாதுகாப்பை உபயோகித்தல்</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">சார்ஜிங் 80%-ஆக வரம்பிடப்பட்டுள்ளது</string>
+</resources>

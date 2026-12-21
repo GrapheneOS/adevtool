@@ -1,0 +1,35 @@
+canonical_name: "s62150"
+version: 370920800
+apns {
+  apn {
+    name: "Glo Internet"
+    value: "gloflat"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    user: "flat"
+    password: "flat"
+  }
+  apn {
+    name: "Glo MMS"
+    value: "glomms"
+    type: MMS
+    user: "wap"
+    password: "wap"
+    authtype: 1
+    mmsc: "http://mms.gloworld.com/mmsc"
+    mmsc_proxy: "10.100.114.144"
+    mmsc_proxy_port: "3130"
+  }
+  apn {
+    name: "Glo"
+    value: "glosecure"
+    type: DEFAULT
+    type: SUPL
+    proxy: "10.100.82.4"
+    port: "8080"
+  }
+}
+configs {
+}

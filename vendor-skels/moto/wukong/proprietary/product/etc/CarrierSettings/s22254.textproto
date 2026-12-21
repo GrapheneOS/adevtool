@@ -1,0 +1,18 @@
+canonical_name: "s22254"
+version: 370920800
+apns {
+  apn {
+    name: "Plintron"
+    value: "data.plintron.it"
+    type: DEFAULT
+    authtype: 1
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    user_visible: false
+  }
+}
+configs {
+}

@@ -1,0 +1,19 @@
+canonical_name: "s43219"
+version: 370920800
+apns {
+  apn {
+    name: "MCCI MMS"
+    value: "MCI-GPRS"
+    type: MMS
+    mmsc: "http://192.168.193.134"
+    mmsc_proxy_port: "38090"
+  }
+  apn {
+    name: "MCI-GPRS"
+    value: "mcinet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

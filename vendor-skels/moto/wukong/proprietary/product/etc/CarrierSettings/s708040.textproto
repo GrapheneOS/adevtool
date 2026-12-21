@@ -1,0 +1,21 @@
+canonical_name: "s708040"
+version: 370920800
+apns {
+  apn {
+    name: "Honduras:Digicel:Mms:2"
+    value: "wap.digicelhn.com"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.digicelsv.com/servlets/mms"
+    mmsc_proxy: "172.26.5.12"
+    mmsc_proxy_port: "9201"
+  }
+  apn {
+    name: "Honduras:Digicel:Internet:2"
+    value: "web.digicelhn.com"
+    type: DEFAULT
+    authtype: 1
+  }
+}
+configs {
+}

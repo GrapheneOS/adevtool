@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Halte das Sensor-Symbol gedrückt, um mit der Erfassung deines Fingerabdrucks zu beginnen.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Sie können nun mit Ihrem Fingerabdruck das Gerät entsperren, sich anmelden und Zahlungen vornehmen.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Berühren Sie den Sensor unten im Bildschirm</string>
+</resources>

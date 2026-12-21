@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Akku vanhenee nopeammin, jos sen lataus on aina 100 %. Pidä akku kunnossa rajoittamalla lataus säännöllisesti 80 %:iin.</string>
+    <string name="battery_protection_title">Akun suojaus</string>
+    <string name="battery_protection_use_toggle_title">Käytä akun suojausta</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Latausraja on 80 %</string>
+</resources>

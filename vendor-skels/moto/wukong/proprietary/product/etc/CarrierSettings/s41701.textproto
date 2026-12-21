@@ -1,0 +1,20 @@
+canonical_name: "s41701"
+version: 370920800
+apns {
+  apn {
+    name: "Syriatel MMS"
+    value: "mms.syriatel.com"
+    type: MMS
+    mmsc: "http://mymms.syriatel.com/"
+    mmsc_proxy: "172.20.5.6"
+    mmsc_proxy_port: "80"
+  }
+  apn {
+    name: "Syriatel Net"
+    value: "net.syriatel.com"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

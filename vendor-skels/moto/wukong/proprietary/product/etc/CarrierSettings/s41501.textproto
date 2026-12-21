@@ -1,0 +1,28 @@
+canonical_name: "s41501"
+version: 370920800
+apns {
+  apn {
+    name: "Alfa GPRS"
+    value: "internet.mic1.com.lb"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    user: "mic1"
+    password: "mic1"
+    authtype: 1
+  }
+  apn {
+    name: "Alfa MMS"
+    value: "mms.mic1.com.lb"
+    type: MMS
+    user: "mic1"
+    password: "mic1"
+    authtype: 0
+    mmsc: "http://mms.mic1.com.lb"
+    mmsc_proxy: "192.168.23.51"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

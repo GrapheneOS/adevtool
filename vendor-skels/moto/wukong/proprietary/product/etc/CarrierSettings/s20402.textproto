@@ -1,0 +1,16 @@
+canonical_name: "s20402"
+version: 370920800
+apns {
+  apn {
+    name: "Tele2"
+    value: "internet.tele2.nl"
+    type: DEFAULT
+    type: MMS
+    type: HIPRI
+    mmsc: "http://mmsc.tele2.nl"
+    mmsc_proxy: "193.12.40.64"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

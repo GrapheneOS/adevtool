@@ -1,0 +1,20 @@
+canonical_name: "s310570"
+version: 370920800
+apns {
+  apn {
+    name: "Cellular One MMS"
+    value: "clearsky"
+    type: MMS
+    mmsc: "http://mmsc.mtpcs.csky.us:6672/"
+    mmsc_proxy: "209.4.229.229"
+    mmsc_proxy_port: "9201"
+  }
+  apn {
+    name: "Cellular One Smartphone"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

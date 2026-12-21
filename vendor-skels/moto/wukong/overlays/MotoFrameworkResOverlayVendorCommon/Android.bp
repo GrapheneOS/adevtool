@@ -1,0 +1,1 @@
+runtime_resource_overlay { name: "MotoFrameworkResOverlayVendorCommon", soc_specific: true, }

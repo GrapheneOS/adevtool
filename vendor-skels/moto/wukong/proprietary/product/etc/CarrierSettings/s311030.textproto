@@ -1,0 +1,13 @@
+canonical_name: "s311030"
+version: 370920800
+apns {
+  apn {
+    name: "Indigo"
+    value: "internet.indigo"
+    type: DEFAULT
+    user: "user1@internet.indigo"
+    password: "indigo"
+  }
+}
+configs {
+}

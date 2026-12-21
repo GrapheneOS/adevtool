@@ -1,0 +1,24 @@
+canonical_name: "s62002"
+version: 370920800
+apns {
+  apn {
+    name: "Vodafone"
+    value: "browse"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "Vodafone_mms"
+    value: "mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms.vodaphone.com.gh/mms"
+    mmsc_proxy: "172.24.97.1"
+    mmsc_proxy_port: "9201"
+  }
+}
+configs {
+}

@@ -1,0 +1,20 @@
+# Copyright (c) 2023 Qualcomm Technologies, Inc.
+# All Rights Reserved.
+# Confidential and Proprietary - Qualcomm Technologies, Inc.
+
+service qfp-daemon /vendor/bin/hw/qfp-daemon
+    interface aidl android.hardware.biometrics.fingerprint.IFingerprint/default
+    interface aidl vendor.qti.hardware.fingerprint.IQfpExtendedFingerprint/default
+    class hal
+    user system
+    group system drmrpc input wakelock
+    capabilities BLOCK_SUSPEND WAKE_ALARM
+
+on post-fs-data
+    #Create directories for Fingerprint
+    mkdir /data/vendor/misc 01771 system system
+    mkdir /data/vendor/misc/qti_fp 0770 system system
+    mkdir /persist/qti_fp 0770 system system
+    mkdir /mnt/vendor/persist/qti_fp 0770 system system
+
+# moto

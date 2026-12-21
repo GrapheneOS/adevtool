@@ -1,0 +1,215 @@
+canonical_name: "s45005"
+version: 370920800
+apns {
+  apn {
+    name: "SKT IA"
+    value: ""
+    type: IA
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "SKT IMS"
+    value: "IMS"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "SKT 3G INTERNET"
+    value: "web.sktelecom.com"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: FOTA
+    bearer_bitmask: "1|2|3|4|5|6|7|8|9|10|11|12|13|15|16|17"
+    mmsc: "http://omms.nate.com:9082/oma_mms"
+    mmsc_proxy: "lteoma.nate.com"
+    mmsc_proxy_port: "9093"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "SKT LTE INTERNET"
+    value: "lte.sktelecom.com"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: DUN
+    bearer_bitmask: "14|19"
+    mmsc: "http://omms.nate.com:9082/oma_mms"
+    mmsc_proxy: "lteoma.nate.com"
+    mmsc_proxy_port: "9093"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "SKT 5G INTERNET"
+    value: "5g.sktelecom.com"
+    type: DEFAULT
+    type: SUPL
+    bearer_bitmask: "20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "SKT Emergency"
+    value: "sos"
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+  config {
+    key: "additional_settings_call_waiting_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "allow_emergency_video_calls_bool"
+    bool_value: true
+  }
+  config {
+    key: "bandwidth_string_array"
+    text_array {
+      item: "GPRS:24,24"
+      item: "EDGE:70,18"
+      item: "UMTS:115,115"
+      item: "CDMA-IS95A:14,14"
+      item: "CDMA-IS95B:14,14"
+      item: "1xRTT:30,30"
+      item: "EvDo-rev.0:750,48"
+      item: "EvDo-rev.A:950,550"
+      item: "HSDPA:4300,620"
+      item: "HSUPA:4300,1800"
+      item: "HSPA:4300,1800"
+      item: "EvDo-rev.B:1500,550"
+      item: "eHRPD:750,48"
+      item: "HSPAP:13000,3400"
+      item: "TD-SCDMA:115,115"
+      item: "LTE:30000,15000"
+      item: "NR_NSA:563200,61440"
+      item: "NR_NSA_MMWAVE:563200,614400"
+      item: "NR_SA:563200,61440"
+    }
+  }
+  config {
+    key: "call_forwarding_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "59DFFFDDCCC1929A5C089E53B05A27A42F6517B1:com.skt.prod.dialer,com.skt.thug.hazard,kr.co.safet.sk.guardian"
+      item: "3576E9C87B534762F00B19FBA9F9DD5F37FA799974D3FFA52BE6D9AAA4558275:com.skp.seio,com.sktelecom.smartcard.SmartcardService"
+    }
+  }
+  config {
+    key: "carrier_instant_lettering_encoding_string"
+    text_value: ""
+  }
+  config {
+    key: "carrier_instant_lettering_escaped_chars_string"
+    text_value: ""
+  }
+  config {
+    key: "carrier_instant_lettering_invalid_chars_string"
+    text_value: ""
+  }
+  config {
+    key: "carrier_instant_lettering_length_limit_int"
+    int_value: 64
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1440
+  }
+  config {
+    key: "enableMMSDeliveryReports"
+    bool_value: false
+  }
+  config {
+    key: "enableMMSReadReports"
+    bool_value: false
+  }
+  config {
+    key: "enableSMSDeliveryReports"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enable_2g_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 1048576
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 1
+  }
+  config {
+    key: "support_conference_call_bool"
+    bool_value: false
+  }
+}

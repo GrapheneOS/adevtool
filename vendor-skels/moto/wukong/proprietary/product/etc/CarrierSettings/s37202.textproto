@@ -1,0 +1,34 @@
+canonical_name: "s37202"
+version: 370920800
+apns {
+  apn {
+    name: "Haiti:Digicel:Internet"
+    value: "wap.digicelha.com"
+    type: DEFAULT
+    authtype: 1
+  }
+  apn {
+    name: "Haiti:Digicel:Modem"
+    value: "wap.digicelha.com"
+    type: DUN
+    proxy: "172.20.200.12"
+    port: "8080"
+    user: "wapha"
+    password: "wap01ha"
+    authtype: 1
+    mmsc: "http://wapdigicel.com"
+  }
+  apn {
+    name: "Haiti:Digicel:Mms"
+    value: "wap.digicelha.com"
+    type: MMS
+    user: "wapha"
+    password: "wap01ha"
+    authtype: 1
+    mmsc: "http://mmc.digicelhaiti.com/servlets/mms"
+    mmsc_proxy: "172.20.200.12"
+    mmsc_proxy_port: "9201"
+  }
+}
+configs {
+}

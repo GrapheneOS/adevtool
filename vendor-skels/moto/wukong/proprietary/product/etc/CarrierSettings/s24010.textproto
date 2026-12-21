@@ -1,0 +1,20 @@
+canonical_name: "s24010"
+version: 370920800
+apns {
+  apn {
+    name: "Spring data"
+    value: "data.springmobil.se"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Spring MMS"
+    value: "mms.springmobil.se"
+    type: MMS
+    mmsc: "http://mms.springmobil.se"
+    mmsc_proxy: "213.88.184.37"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

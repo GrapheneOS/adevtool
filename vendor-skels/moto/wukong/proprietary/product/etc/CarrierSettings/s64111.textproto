@@ -1,0 +1,13 @@
+canonical_name: "s64111"
+version: 370920800
+apns {
+  apn {
+    name: "UTL Internet UG"
+    value: "utweb"
+    type: DEFAULT
+    proxy: "10.76.101.51"
+    port: "8080"
+  }
+}
+configs {
+}

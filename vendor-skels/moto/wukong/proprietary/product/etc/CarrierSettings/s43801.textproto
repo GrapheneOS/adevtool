@@ -1,0 +1,12 @@
+canonical_name: "s43801"
+version: 370920800
+apns {
+  apn {
+    name: "MTS (BARASH Communication)"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

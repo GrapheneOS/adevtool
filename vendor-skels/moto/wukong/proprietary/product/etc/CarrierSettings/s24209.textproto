@@ -1,0 +1,12 @@
+canonical_name: "s24209"
+version: 370920800
+apns {
+  apn {
+    name: "Com4"
+    value: "com4"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

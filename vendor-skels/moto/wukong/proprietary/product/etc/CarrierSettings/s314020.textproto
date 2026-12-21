@@ -1,0 +1,213 @@
+canonical_name: "s314020"
+version: 370920800
+apns {
+  apn {
+    name: "Spectrum"
+    value: "spectrum"
+    type: DEFAULT
+    protocol: IPV4V6
+    user_editable: false
+  }
+  apn {
+    name: "Spectrum.ota"
+    value: "spectrum.ota"
+    type: FOTA
+    protocol: IPV4V6
+    user_visible: false
+    user_editable: false
+  }
+}
+configs {
+  config {
+    key: "5g_nr_ssrsrp_thresholds_int_array"
+    int_array {
+      item: -140
+      item: -115
+      item: -105
+      item: -95
+      item: -85
+    }
+  }
+  config {
+    key: "allow_adding_apns_bool"
+    bool_value: false
+  }
+  config {
+    key: "allow_resetting_apns_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_name_override_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_name_string"
+    text_value: "Spectrum"
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 2
+    }
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_mdn_required_bool"
+    bool_value: true
+  }
+  config {
+    key: "cellular_usage_setting_int"
+    int_value: 2
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "default_vm_number_string"
+    text_value: "*86"
+  }
+  config {
+    key: "enable_emergency_call_test_number_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_additional_international_roaming_network_string_array"
+    text_array {
+      item: "310110"
+      item: "310140"
+      item: "310400"
+      item: "310470"
+      item: "311170"
+    }
+  }
+  config {
+    key: "moto_carrier_specific_rtt_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_custom_config_string_tmo_nr_config"
+    text_value: "\n            <moto_config wave_at_least=\"2025.1\">\n                <boolean name=\"vonr_setting_visibility_bool\" value=\"false\" />\n            </moto_config>\n        "
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_hide_delete_action_for_non_user_deletable_apn"
+    bool_value: true
+  }
+  config {
+    key: "moto_modem_diagnostics_and_performance_tuning_location_string"
+    text_value: "enable=true,number=5"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_operator_name_replace_string_array"
+    text_array {
+      item: "HOME|Spectrum"
+    }
+  }
+  config {
+    key: "moto_set_mno_sim_as_dds_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wifi_cellular_switch_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "opportunistic.5g_backoff_time_long"
+    long_value: 5000
+  }
+  config {
+    key: "opportunistic.5g_data_switch_exit_hysteresis_time_long"
+    long_value: 2000
+  }
+  config {
+    key: "opportunistic.5g_data_switch_hysteresis_time_long"
+    long_value: 2000
+  }
+  config {
+    key: "opportunistic.5g_max_backoff_time_long"
+    long_value: 25000
+  }
+  config {
+    key: "opportunistic.5g_ping_pong_time_long"
+    long_value: 60000
+  }
+  config {
+    key: "opportunistic.entry_threshold_ss_rsrp_int"
+    int_value: -111
+  }
+  config {
+    key: "opportunistic.entry_threshold_ss_rsrq_double"
+    double_value: -18.5
+  }
+  config {
+    key: "opportunistic.exit_threshold_ss_rsrp_int"
+    int_value: -120
+  }
+  config {
+    key: "opportunistic.exit_threshold_ss_rsrq_double"
+    double_value: -18.5
+  }
+  config {
+    key: "ping_test_before_data_switch_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_for_vt_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "use_rcs_presence_bool"
+    bool_value: false
+  }
+}

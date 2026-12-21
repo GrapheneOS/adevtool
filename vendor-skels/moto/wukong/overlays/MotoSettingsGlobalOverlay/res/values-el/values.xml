@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Βρείτε τον αισθητήρα</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Ξεκλείδωμα με το δακτυλικό σας αποτύπωμα</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Τέλεια! Συνεχίστε</string>
+    <string name="sound_settings">Ήχος και δόνηση</string>
+</resources>

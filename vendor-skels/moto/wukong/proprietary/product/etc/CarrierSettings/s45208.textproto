@@ -1,0 +1,28 @@
+canonical_name: "s45208"
+version: 370920800
+apns {
+  apn {
+    name: "e-internet"
+    value: "e-internet"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "e-mms"
+    value: "e-mms"
+    type: MMS
+    mmsc: "http://10.18.2.172:38090"
+    mmsc_proxy: "10.18.2.183"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "e-wap"
+    value: "e-wap"
+    type: DEFAULT
+    type: SUPL
+    proxy: "10.18.2.183"
+    port: "8080"
+  }
+}
+configs {
+}

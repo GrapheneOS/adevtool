@@ -1,0 +1,12 @@
+canonical_name: "s27002"
+version: 370920800
+apns {
+  apn {
+    name: "MTXC"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

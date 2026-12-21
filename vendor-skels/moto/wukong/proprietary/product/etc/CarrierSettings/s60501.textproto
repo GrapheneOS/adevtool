@@ -1,0 +1,62 @@
+canonical_name: "s60501"
+version: 370920800
+apns {
+  apn {
+    name: "Orange TUN MMS"
+    value: "mms.otun"
+    type: MMS
+    authtype: 0
+    mmsc: "https://mms.orange.tn"
+    mmsc_proxy: "10.12.1.52"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Orange TUN Internet"
+    value: "weborange"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+}
+configs {
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "b67affcda89e3193b1595036d7c6cdbe22be5ca24c9f6cf93fc6b48f91d7310d:com.orange.myorange.otn,com.orange.phone.mea,com.orange.update"
+    }
+  }
+  config {
+    key: "config_plans_package_override_string"
+    text_value: "com.orange.myorange.otn"
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+}

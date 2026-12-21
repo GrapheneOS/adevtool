@@ -1,0 +1,26 @@
+canonical_name: "s405839"
+version: 370920800
+apns {
+  apn {
+    name: "Videocon MMS"
+    value: "vgprs.com"
+    type: MMS
+    mmsc: "http://10.202.4.119:10021/mmsc/"
+    mmsc_proxy: "10.202.5.145"
+    mmsc_proxy_port: "8799"
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Videocon Internet"
+    value: "vinternet.com"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+}
+configs {
+}

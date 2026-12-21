@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">જો તમારી બેટરી હંમેશા 100% પર ચાર્જ કરવામાં આવે તો તે ઝડપથી જૂની થાય છે. નિયમિતપણે 80% સુધી ચાર્જિંગ મર્યાદિત કરીને તમારી બેટરીને સ્વસ્થ રાખો.</string>
+    <string name="battery_protection_title">બેટરી સુરક્ષા</string>
+    <string name="battery_protection_use_toggle_title">બેટરી સુરક્ષા વાપરો</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">ચાર્જિંગ 80% સુધી મર્યાદિત છે</string>
+</resources>

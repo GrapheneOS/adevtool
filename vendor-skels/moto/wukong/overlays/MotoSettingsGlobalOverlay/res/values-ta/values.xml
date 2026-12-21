@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">உணர்வியைக் கண்டறிக</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">கைரேகை மூலம் திறக்கலாம்</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">நன்று! தொடர்ந்து செய்க</string>
+    <string name="sound_settings">ஒலி &amp; அதிர்வு</string>
+</resources>

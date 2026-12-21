@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="config_ambientThresholdsOfPeakRefreshRate">
+        <item>-1</item>
+    </array>
+    <array name="config_angleAllowList">
+        <item>air.com.buffalo_studios.newflashbingo</item>
+        <item>com.JindoBlu.OfflineGames</item>
+        <item>com.JindoBlu.TwoPlayerGamesChallenge</item>
+        <item>com.MelsoftGames.FamilyIslandFarm</item>
+        <item>com.Rohit.IndianBikes</item>
+        <item>com.a3.topgirl.gplay</item>
+        <item>com.aim.racing</item>
+        <item>com.amelosinteractive.snake</item>
+        <item>com.aniplex.fategrandorder</item>
+        <item>com.billiards.city.pool.nation.club</item>
+        <item>com.block.juggle</item>
+        <item>com.blockpuzzle.comboblastmaster.freegame</item>
+        <item>com.camelgames.aoz</item>
+        <item>com.ction.playergames</item>
+        <item>com.devsisters.ck</item>
+        <item>com.diamondlife.slots.vegas.free</item>
+        <item>com.dino.race.master</item>
+        <item>com.dreamgames.royalkingdom</item>
+        <item>com.dreamgames.royalmatch</item>
+        <item>com.everywear.game5</item>
+        <item>com.football.soccer.league</item>
+        <item>com.fun.lastwar.gp</item>
+        <item>com.funplus.kingofavalon</item>
+        <item>com.funtomic.matchmasters</item>
+        <item>com.gamovation.tileclub</item>
+        <item>com.global.ztmslg</item>
+        <item>com.grandegames.slots.dafu.casino</item>
+        <item>com.greenmushroom.boomblitz.gp</item>
+        <item>com.imangi.templerun2</item>
+        <item>com.imangi.templerun</item>
+        <item>com.joycastle.mergematch</item>
+        <item>com.justgame.jails</item>
+        <item>com.kakaogames.odin</item>
+        <item>com.kiloo.subwaysurf</item>
+        <item>com.king.candycrushsaga</item>
+        <item>com.king.candycrushsodasaga</item>
+        <item>com.kingsgroup.dcdly</item>
+        <item>com.kitkagames.fallbuddies</item>
+        <item>com.kr.firegp</item>
+        <item>com.kurogame.wutheringwaves.global</item>
+        <item>com.ludo.king</item>
+        <item>com.mergegames.gossipharbor</item>
+        <item>com.miniclip.eightballpool</item>
+        <item>com.mobile.legends</item>
+        <item>com.moonactive.coinmaster</item>
+        <item>com.ncsoft.lineage2m19</item>
+        <item>com.ncsoft.lineagem19</item>
+        <item>com.nexters.herowars</item>
+        <item>com.outfit7.herodash</item>
+        <item>com.outfit7.mytalkingangela2</item>
+        <item>com.outfit7.mytalkingangelafree</item>
+        <item>com.outfit7.mytalkingtomfree</item>
+        <item>com.outfit7.mytalkingtomfriends</item>
+        <item>com.outfit7.talkingtomgoldrun</item>
+        <item>com.pixel.art.coloring.color.number</item>
+        <item>com.playrix.gardenscapes</item>
+        <item>com.playrix.homescapes</item>
+        <item>com.productmadness.cashmancasino</item>
+        <item>com.productmadness.lightninglink</item>
+        <item>com.pronetis.ironball2</item>
+        <item>com.proximabeta.nikke</item>
+        <item>com.readygo.barrel.gp</item>
+        <item>com.rioo.runnersubway</item>
+        <item>com.riotgames.league.wildrift</item>
+        <item>com.rubygames.assassin</item>
+        <item>com.run.tower.defense</item>
+        <item>com.scopely.monopolygo</item>
+        <item>com.screenshake.dominodreams</item>
+        <item>com.smallgiantgames.empires</item>
+        <item>com.snake.io.slither.worms</item>
+        <item>com.soccer.score.star</item>
+        <item>com.solou.catendless.run</item>
+        <item>com.starplay.spider.fighter.openworld</item>
+        <item>com.sukhavati.gotoplaying.bubble.BubbleShooter.mint</item>
+        <item>com.supercell.clashofclans</item>
+        <item>com.supercell.clashroyale</item>
+        <item>com.supercell.hayday</item>
+        <item>com.superplaystudios.dicedreams</item>
+        <item>com.superplaystudios.disneysolitairedreams</item>
+        <item>com.tencent.ig</item>
+        <item>com.tocaboca.tocalifeworld</item>
+        <item>com.topgamesinc.evony</item>
+        <item>com.totalbattle</item>
+        <item>com.uc.minigame.relax</item>
+        <item>com.unicostudio.braintest</item>
+        <item>com.vincentb.MobControl</item>
+        <item>com.vitastudio.mahjong</item>
+        <item>com.vizorapps.klondike</item>
+        <item>com.wildspike.wormszone</item>
+        <item>com.williamsinteractive.jackpotparty</item>
+        <item>com.xq.archeroii</item>
+        <item>com.yalla.yallagames</item>
+        <item>com.zzsjkr.google</item>
+        <item>io.randomco.travel</item>
+        <item>io.voodoo.holeio</item>
+        <item>jp.co.cygames.umamusume</item>
+        <item>net.peakgames.match</item>
+        <item>net.peakgames.toonblast</item>
+        <item>net.wooga.junes_journey_hidden_object_mystery_game</item>
+        <item>slots.pcg.casino.games.free.android</item>
+    </array>
+    <array name="config_autoBrightnessDisplayValuesNits">
+        <item>5</item>
+        <item>10</item>
+        <item>16</item>
+        <item>32</item>
+        <item>64</item>
+        <item>82</item>
+        <item>90</item>
+        <item>110</item>
+        <item>235</item>
+        <item>650</item>
+        <item>750</item>
+        <item>800</item>
+        <item>1000</item>
+        <item>1100</item>
+        <item>1300</item>
+        <item>1500</item>
+        <item>1600</item>
+        <item>1800</item>
+        <item>2500</item>
+    </array>
+    <array name="config_autoBrightnessLevels">
+        <item>2</item>
+        <item>4</item>
+        <item>10</item>
+        <item>20</item>
+        <item>40</item>
+        <item>100</item>
+        <item>325</item>
+        <item>1250</item>
+        <item>3500</item>
+        <item>5000</item>
+        <item>6000</item>
+        <item>9000</item>
+        <item>10000</item>
+        <item>30000</item>
+        <item>50000</item>
+        <item>80000</item>
+        <item>100000</item>
+        <item>200000</item>
+    </array>
+    <array name="config_brightnessThresholdsOfPeakRefreshRate">
+        <item>-1</item>
+    </array>
+    <array name="config_mobile_tcp_buffers">
+        <item>5gnr:2097152,6291456,16777216,512000,2097152,8388608</item>
+        <item>lte:2097152,4194304,8388608,262144,524288,1048576</item>
+        <item>lte_ca:4096,6291456,12582912,4096,1048576,2097152</item>
+        <item>umts:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hspa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hsupa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hsdpa:4094,87380,1220608,4096,16384,1220608</item>
+        <item>hspap:4094,87380,1220608,4096,16384,1220608</item>
+        <item>edge:4093,26280,35040,4096,16384,35040</item>
+        <item>gprs:4092,8760,11680,4096,8760,11680</item>
+        <item>evdo:4094,87380,524288,4096,16384,262144</item>
+    </array>
+    <array name="config_oemUsbModeOverride">
+        <item>bp-tools:mtp:diag,serial,rmnet:mtp</item>
+        <item>bp-tools:mtp,adb:diag,serial,rmnet,adb:mtp,adb</item>
+        <item>bp-tools:adb:diag,serial,rmnet,adb:adb</item>
+        <item>bp-tools:ptp:diag,serial,rmnet:ptp</item>
+        <item>bp-tools:ptp,adb:diag,serial,rmnet,adb:ptp,adb</item>
+        <item>bp-tools:rndis:rndis,diag,serial:mtp</item>
+        <item>bp-tools:rndis,adb:rndis,diag,serial,adb:mtp,adb</item>
+        <item>qcom:adb:diag,serial_cdev,rmnet,dpl,qdss,adb:adb</item>
+        <item>qcom:mtp:diag,serial_cdev,rmnet,dpl,qdss:mtp</item>
+        <item>qcom:mtp,adb:diag,serial_cdev,rmnet,dpl,qdss,adb:mtp,adb</item>
+        <item>qcom:ptp:diag,serial_cdev,rmnet,dpl,qdss:ptp</item>
+        <item>qcom:ptp,adb:diag,serial_cdev,rmnet,dpl,qdss,adb:ptp,adb</item>
+        <item>qcom:rndis:diag,serial_cdev,rmnet,dpl,qdss:mtp</item>
+        <item>qcom:rndis,adb:diag,serial_cdev,rmnet,dpl,qdss,adb:mtp,adb</item>
+        <item>mot-factory:mtp:diag,usbnet:mtp</item>
+        <item>mot-factory:mtp,adb:diag,usbnet,adb:mtp,adb</item>
+        <item>mot-factory:adb:diag,usbnet,adb:adb</item>
+        <item>mot-factory:ptp:diag,usbnet:ptp</item>
+        <item>mot-factory:ptp,adb:diag,usbnet,adb:ptp,adb</item>
+        <item>mot-factory:rndis:diag,usbnet:mtp</item>
+        <item>mot-factory:rndis,adb:diag,usbnet,adb:mtp,adb</item>
+    </array>
+    <array name="config_screenBrightnessBacklight">
+        <item>7</item>
+        <item>16</item>
+        <item>25</item>
+        <item>32</item>
+        <item>45</item>
+        <item>64</item>
+        <item>72</item>
+        <item>75</item>
+        <item>82</item>
+        <item>116</item>
+        <item>182</item>
+        <item>195</item>
+        <item>201</item>
+        <item>224</item>
+        <item>226</item>
+        <item>231</item>
+        <item>236</item>
+        <item>239</item>
+        <item>241</item>
+        <item>255</item>
+    </array>
+    <array name="config_screenBrightnessNits">
+        <item>3</item>
+        <item>5</item>
+        <item>10</item>
+        <item>16</item>
+        <item>32</item>
+        <item>64</item>
+        <item>82</item>
+        <item>90</item>
+        <item>110</item>
+        <item>235</item>
+        <item>650</item>
+        <item>750</item>
+        <item>800</item>
+        <item>1000</item>
+        <item>1100</item>
+        <item>1300</item>
+        <item>1500</item>
+        <item>1600</item>
+        <item>1800</item>
+        <item>2500</item>
+    </array>
+    <array name="config_tether_bluetooth_regexs">
+        <item>"bnep\\d"</item>
+        <item>bt-pan</item>
+    </array>
+    <array name="config_tether_dhcp_range">
+        <item>"192.168.42.2"</item>
+        <item>"192.168.42.254"</item>
+        <item>"192.168.43.2"</item>
+        <item>"192.168.43.254"</item>
+        <item>"192.168.44.2"</item>
+        <item>"192.168.44.254"</item>
+        <item>"192.168.45.2"</item>
+        <item>"192.168.45.254"</item>
+        <item>"192.168.46.2"</item>
+        <item>"192.168.46.254"</item>
+        <item>"192.168.47.2"</item>
+        <item>"192.168.47.254"</item>
+        <item>"192.168.48.2"</item>
+        <item>"192.168.48.254"</item>
+        <item>"192.168.49.2"</item>
+        <item>"192.168.49.254"</item>
+        <item>"192.168.50.2"</item>
+        <item>"192.168.50.254"</item>
+        <item>"192.168.51.2"</item>
+        <item>"192.168.51.254"</item>
+    </array>
+    <array name="config_tether_upstream_types">
+        <item>0</item>
+        <item>1</item>
+        <item>5</item>
+        <item>7</item>
+    </array>
+    <array name="config_tether_usb_regexs">
+        <item>"rndis\\d"</item>
+    </array>
+    <array name="networkAttributes">
+        <item>wifi,1,1,1,-1,true</item>
+        <item>mobile,0,0,0,-1,true</item>
+        <item>mobile_mms,2,0,4,60000,true</item>
+        <item>mobile_supl,3,0,2,60000,true</item>
+        <item>mobile_dun,4,0,2,60000,true</item>
+        <item>mobile_hipri,5,0,3,60000,true</item>
+        <item>mobile_fota,10,0,2,60000,true</item>
+        <item>mobile_ims,11,0,2,60000,true</item>
+        <item>mobile_cbs,12,0,2,60000,true</item>
+        <item>bluetooth,7,7,2,-1,true</item>
+        <item>mobile_emergency,15,0,5,-1,true</item>
+    </array>
+    <array name="radioAttributes">
+        <item>1,1</item>
+        <item>0,1</item>
+        <item>7,1</item>
+    </array>
+    <bool name="config_automatic_brightness_available">true</bool>
+    <bool name="config_camera_sound_forced">false</bool>
+    <bool name="config_carrier_volte_available">true</bool>
+    <bool name="config_cellBroadcastAppLinks">true</bool>
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_device_vt_available">true</bool>
+    <bool name="config_device_wfc_ims_available">true</bool>
+    <bool name="config_enableMultiUserUI">true</bool>
+    <bool name="config_hotswapCapable">true</bool>
+    <bool name="config_nightDisplayAvailable">true</bool>
+    <bool name="config_showNavigationBar">true</bool>
+    <bool name="config_speed_up_audio_on_mt_calls">true</bool>
+    <bool name="config_supportAudioSourceUnprocessed">true</bool>
+    <bool name="config_supportsCamToggle">true</bool>
+    <bool name="config_sustainedPerformanceModeSupported">true</bool>
+    <bool name="config_switch_phone_on_voice_reg_state_change">false</bool>
+    <bool name="config_unplugTurnsOnScreen">true</bool>
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
+    <bool name="config_wifi_dual_band_support">true</bool>
+    <bool name="config_wifi_softap_ieee80211ac_supported">true</bool>
+    <bool name="skip_restoring_network_selection">true</bool>
+    <dimen name="config_screenBrightnessDimFloat">0.02875</dimen>
+    <dimen name="config_screenBrightnessSettingDefaultFloat">0.38188976</dimen>
+    <dimen name="config_screenBrightnessSettingMaximumFloat">1.0</dimen>
+    <dimen name="config_screenBrightnessSettingMinimumFloat">0.02875</dimen>
+    <integer name="config_autoBrightnessBrighteningLightDebounce">500</integer>
+    <integer name="config_autoBrightnessDarkeningLightDebounce">500</integer>
+    <integer name="config_defaultPeakRefreshRate">120</integer>
+    <integer name="config_defaultRefreshRate">0</integer>
+    <integer name="config_defaultRefreshRateInZone">90</integer>
+    <integer name="config_safe_media_volume_usb_mB">-2000</integer>
+    <integer name="config_screenBrightnessDark">1</integer>
+    <integer name="config_screenBrightnessDim">1</integer>
+    <integer name="config_screenBrightnessSettingDefault">98</integer>
+    <integer name="config_screenBrightnessSettingMinimum">1</integer>
+    <string name="config_mms_user_agent" translatable="false">Android-Mms/2.0</string>
+    <string name="config_mms_user_agent_profile_url" translatable="false">http://www.google.com/oha/rdf/ua-profile-kila.xml</string>
+</resources>

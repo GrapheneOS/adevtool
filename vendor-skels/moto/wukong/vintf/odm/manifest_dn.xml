@@ -1,0 +1,13 @@
+<!--
+    Input:
+        device/moto/wukong/vintf/manifest_dn.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="hidl" override="true">
+        <name>vendor.nxp.hardware.nfc</name>
+        <transport>hwbinder</transport>
+    </hal>
+    <hal format="aidl" override="true">
+        <name>vendor.nxp.nxpnfc_aidl</name>
+    </hal>
+</manifest>

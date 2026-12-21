@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="config_ara_aid_candidate_list_ese"/>
+    <bool name="secure_element_vintf_enabled">true</bool>
+</resources>

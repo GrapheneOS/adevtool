@@ -1,0 +1,21 @@
+canonical_name: "s25011"
+version: 370920800
+apns {
+  apn {
+    name: "YOTA Internet"
+    value: "internet.yota"
+    type: DEFAULT
+    type: SUPL
+    authtype: 1
+  }
+  apn {
+    name: "YOTA MMS"
+    value: "mms.yota"
+    type: MMS
+    mmsc: "http://mmsc:8002"
+    mmsc_proxy: "10.10.10.10"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

@@ -1,0 +1,153 @@
+canonical_name: "s23453"
+version: 370920800
+apns {
+  apn {
+    name: "MobileUC"
+    value: "globaldata"
+    type: DEFAULT
+    type: MMS
+    mmsc: "http://mms.mobileuc.global/"
+    mmsc_proxy: "37.18.129.98"
+    mmsc_proxy_port: "8008"
+  }
+  apn {
+    name: "MobileUC Hotspot"
+    value: "globalhotspot"
+    type: DUN
+  }
+}
+configs {
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "05A54ED7D31A99557BF99D0E2F5E15A89D43E46387C22B30F2014F04432500FA:com.tango.mobile,com.tango.update,com.tango.entitlements"
+    }
+  }
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_wfc_roaming_mode_bool"
+    bool_value: true
+  }
+  config {
+    key: "enableSMSDeliveryReports"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: false
+  }
+  config {
+    key: "ims_conference_size_limit_int"
+    int_value: 5
+  }
+  config {
+    key: "ims_dtmf_tone_delay_int"
+    int_value: 120
+  }
+  config {
+    key: "inflate_signal_strength_bool"
+    bool_value: true
+  }
+  config {
+    key: "is_ims_conference_size_enforced_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "mmi_two_digit_number_pattern_string_array"
+    text_array {
+      item: "0"
+      item: "00"
+      item: "*0"
+      item: "*1"
+      item: "*2"
+      item: "*3"
+      item: "*4"
+      item: "*5"
+      item: "*6"
+      item: "*7"
+      item: "*8"
+      item: "*9"
+      item: "#0"
+      item: "#1"
+      item: "#2"
+      item: "#3"
+      item: "#4"
+      item: "#5"
+      item: "#6"
+      item: "#7"
+      item: "#8"
+      item: "#9"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 10
+  }
+}

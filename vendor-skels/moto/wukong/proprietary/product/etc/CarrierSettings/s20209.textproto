@@ -1,0 +1,20 @@
+canonical_name: "s20209"
+version: 370920800
+apns {
+  apn {
+    name: "Q Internet"
+    value: "myq"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Q-Telecom MMS GPRS"
+    value: "q-mms.myq.gr"
+    type: MMS
+    mmsc: "http://mms.myq.gr"
+    mmsc_proxy: "192.168.80.134"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

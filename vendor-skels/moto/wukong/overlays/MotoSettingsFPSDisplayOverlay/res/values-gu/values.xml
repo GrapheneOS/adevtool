@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">તમારી ફિંગરપ્રિન્ટ રેકોર્ડ કરવાનું શરૂ કરવા માટે સેન્સર આઇકનને ટચ કરો અને પકડી રાખો.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">હવે તમે તમારી ફિંગરપ્રિન્ટથી અનલૉક કરી શકો છો, લૉગ ઇન કરી શકો છો અને ચુકવણી કરી શકો છો</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">સ્ક્રીનની સૌથી નીચે સેન્સરને ટચ કરો</string>
+</resources>

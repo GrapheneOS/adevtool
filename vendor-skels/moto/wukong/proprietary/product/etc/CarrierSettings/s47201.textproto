@@ -1,0 +1,12 @@
+canonical_name: "s47201"
+version: 370920800
+apns {
+  apn {
+    name: "Dhiraagu"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

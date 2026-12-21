@@ -1,0 +1,817 @@
+canonical_name: "s310240gid1_3d_6917"
+version: 370920800
+apns {
+  apn {
+    name: "Wireless"
+    value: "wholesale"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: IA
+    mmsc: "http://wholesale.mmsmvno.com/mms/wapenc"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "hotspot"
+    value: "hotspot"
+    type: DUN
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "ims"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,not_restricted_rrc_idle:5G,not_restricted_rrc_con:5G"
+  }
+  config {
+    key: "5g_icon_display_grace_period_string"
+    text_value: "connected_mmwave,connected,30;connected_mmwave,not_restricted_rrc_idle,30;connected_mmwave,not_restricted_rrc_con,30;connected_mmwave,legacy,30;connected,legacy,30;not_restricted_rrc_idle,legacy,30;not_restricted_rrc_con,legacy,30;connected_rrc_idle,legacy,30"
+  }
+  config {
+    key: "5g_nr_ssrsrp_thresholds_int_array"
+    int_array {
+      item: -124
+      item: -119
+      item: -114
+      item: -109
+      item: -99
+    }
+  }
+  config {
+    key: "additional_nr_advanced_bands_int_array"
+    int_array {
+      item: 41
+    }
+  }
+  config {
+    key: "allowEnablingWapPushSI"
+    bool_value: true
+  }
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "allow_hold_call_during_emergency_bool"
+    bool_value: true
+  }
+  config {
+    key: "allow_metered_network_for_cert_download_bool"
+    bool_value: true
+  }
+  config {
+    key: "call_composer_picture_server_url_string"
+    text_value: "https://ue.fcs.mstore.msg.t-mobile.com/restclient/V1/FCS/Upload"
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "92B5F8117FBD9BD5738FF168A4FA12CBE284BE834EDE1A7BB44DD8455BA15920:com.tmobile.rsuapp,com.tmobile.echolocate,com.tmobile.services.nameid,com.tmobile.pr.mytmobile,com.tmobile.vvm.application"
+      item: "3D1A4BEF6EE7AF7D34D120E7B1AAC0DD245585DE6237CF100F68333AFACFF562:com.tmobile.rsuapp,com.tmobile.echolocate,com.tmobile.services.nameid,com.tmobile.pr.mytmobile,com.tmobile.vvm.application"
+      item: "6892793FC413019D2DF609DFED7AF622D0F2D8FCF96EFA7E3FB87EEA34E10B93:com.tmobile.rsuapp,com.tmobile.echolocate,com.tmobile.services.nameid,com.tmobile.pr.mytmobile,com.tmobile.vvm.application"
+      item: "7B68FD9D4E7610C9CB35FC0C6CC06EA04C6906E3DFA9F48F9A05460AF36BFFFC:com.tmobile.rsuapp,com.tmobile.echolocate,com.tmobile.services.nameid,com.tmobile.pr.mytmobile,com.tmobile.vvm.application"
+      item: "8C960CA3CBF4A9DA851774F2DE072E57B1289A9CF7D6BDA4A6B386A42BC4FFB3:com.trustonic.telecoms.standard.dlc,com.trustonic.telecoms.client.standard.dlc.playground,com.trustonic.telecoms.standard.dpc"
+      item: "7413E2B365230E1BCB294D687C3B87EE5BC7E3F9:com.trustonic.telecoms.standard.dlc,com.trustonic.telecoms.client.standard.dlc.playground,com.trustonic.telecoms.standard.dpc"
+    }
+  }
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_default_wfc_ims_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_ims_gba_required_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_metered_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+      item: "supl"
+    }
+  }
+  config {
+    key: "carrier_metered_roaming_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+      item: "supl"
+      item: "mms"
+    }
+  }
+  config {
+    key: "carrier_name_override_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_name_string"
+    text_value: "T-Mobile"
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+      item: 2
+    }
+  }
+  config {
+    key: "carrier_roaming_satellite_default_services_int_array"
+    int_array {
+      item: 3
+      item: 6
+    }
+  }
+  config {
+    key: "carrier_roaming_satellite_emergency_messaging_redirection_destination_string"
+    text_value: "911"
+  }
+  config {
+    key: "carrier_supported_satellite_services_per_provider_bundle"
+    bundle {
+      config {
+        key: "310830"
+        int_array {
+          item: 2
+          item: 3
+          item: 6
+        }
+      }
+      config {
+        key: "310210"
+        int_array {
+          item: 3
+        }
+      }
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vowifi_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_vvm_package_name_string"
+    text_value: "com.tmobile.vvm.application"
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_supports_wifi_only_bool"
+    bool_value: false
+  }
+  config {
+    key: "check_bandwidth_fdd_bands"
+    bool_value: true
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "config_retry_sms_over_ims"
+    bool_value: true
+  }
+  config {
+    key: "data_connected_roaming_notification_excluded_mccs_string_array"
+    text_array {
+      item: "310"
+      item: "311"
+      item: "312"
+      item: "313"
+      item: "314"
+      item: "315"
+      item: "316"
+    }
+  }
+  config {
+    key: "data_connected_roaming_notification_included_mcc_mncs_string_array"
+    text_array {
+      item: "310032"
+      item: "310033"
+      item: "310110"
+      item: "310140"
+      item: "310370"
+      item: "310400"
+      item: "310470"
+      item: "310500"
+      item: "310970"
+      item: "311170"
+      item: "311250"
+    }
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1500
+  }
+  config {
+    key: "display_hd_plus_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "display_in_call_notification_wifi_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "drop_hold_call_for_emc_sim"
+    bool_value: false
+  }
+  config {
+    key: "editable_enhanced_4g_lte_bool"
+    bool_value: false
+  }
+  config {
+    key: "editable_voicemail_number_setting_bool"
+    bool_value: false
+  }
+  config {
+    key: "editable_wfc_roaming_mode_bool"
+    bool_value: true
+  }
+  config {
+    key: "emc_connection_limit_int_sim"
+    int_value: 50000
+  }
+  config {
+    key: "emergency_call_to_satellite_t911_handover_timeout_millis_int"
+    int_value: 20000
+  }
+  config {
+    key: "emergency_messaging_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "enableMMSDeliveryReports"
+    bool_value: true
+  }
+  config {
+    key: "enableMMSReadReports"
+    bool_value: true
+  }
+  config {
+    key: "enableWapPushSI"
+    bool_value: true
+  }
+  config {
+    key: "enable_nr_advanced_for_roaming_bool"
+    bool_value: false
+  }
+  config {
+    key: "enable_nsa_uc_bands_bool"
+    bool_value: true
+  }
+  config {
+    key: "enable_omacp_bool"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gba_ua_security_organization_int"
+    int_value: 1
+  }
+  config {
+    key: "gba_ua_security_protocol_int"
+    int_value: 65536
+  }
+  config {
+    key: "gba_ua_tls_cipher_suite_int"
+    int_value: 47
+  }
+  config {
+    key: "gps.es_extension_sec"
+    text_value: "0"
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "supl.geo.t-mobile.com"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "1"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20000"
+  }
+  config {
+    key: "gsm_cdma_calls_can_be_hd_audio"
+    bool_value: true
+  }
+  config {
+    key: "gsm_roaming_networks_string_array"
+    text_array {
+      item: "310210"
+      item: "310830"
+    }
+  }
+  config {
+    key: "gsm_rssi_thresholds_int_array"
+    int_array {
+      item: -113
+      item: -103
+      item: -97
+      item: -93
+      item: -85
+    }
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_ims_apn_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_tty_hco_vco_with_rtt"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "ims.enable_presence_capability_exchange_bool"
+    bool_value: true
+  }
+  config {
+    key: "imsi_key_availability_int"
+    int_value: 2
+  }
+  config {
+    key: "imsi_key_download_url_string"
+    text_value: "https://eas3.msg.t-mobile.com:8188/ses/android/getWifiImsiEncryptionCertificate"
+  }
+  config {
+    key: "imsserviceentitlement.entitlement_server_url_string"
+    text_value: "https://ts43.eas3.msg.t-mobile.com/ts43"
+  }
+  config {
+    key: "imsserviceentitlement.show_vowifi_webview_bool"
+    bool_value: true
+  }
+  config {
+    key: "imsserviceentitlement.skip_wfc_activation_bool"
+    bool_value: true
+  }
+  config {
+    key: "low_battery_alert_interval_int"
+    int_value: 10
+  }
+  config {
+    key: "low_battery_alert_threshold_int"
+    int_value: 3
+  }
+  config {
+    key: "lte_rsrp_thresholds_int_array"
+    int_array {
+      item: -124
+      item: -119
+      item: -114
+      item: -109
+      item: -99
+    }
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 1048576
+  }
+  config {
+    key: "message_expiration_time_long"
+    long_value: 86400000
+  }
+  config {
+    key: "mmi_two_digit_number_pattern_string_array"
+    text_array {
+      item: "*2"
+      item: "*3"
+      item: "*4"
+      item: "*5"
+    }
+  }
+  config {
+    key: "mmsCloseConnection"
+    bool_value: true
+  }
+  config {
+    key: "mmsRoamingAutoRetrieveByDefault"
+    bool_value: true
+  }
+  config {
+    key: "moto_WEA3_overshoot_allowed"
+    bool_value: true
+  }
+  config {
+    key: "moto_additional_international_roaming_network_string_array"
+    text_array {
+      item: "310500"
+      item: "310970"
+      item: "310033"
+      item: "310470"
+      item: "310370"
+      item: "310032"
+      item: "310140"
+      item: "311250"
+      item: "310400"
+      item: "311170"
+      item: "310110"
+    }
+  }
+  config {
+    key: "moto_additional_nsa_advanced_bands_int_array"
+    int_array {
+      item: 41
+    }
+  }
+  config {
+    key: "moto_additional_sa_advanced_bands_int_array"
+    int_array {
+      item: 41
+    }
+  }
+  config {
+    key: "moto_carrier_specific_rtt_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_carrier_specific_vt_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_carrier_specific_wfc_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string"
+    text_value: "\n            <moto_config channel_id=\"tmo|usc\">\n                <boolean name=\"use_rcs_presence_bool\" value=\"true\" />\n                <boolean name=\"supports_call_composer_bool\" value=\"true\" />\n                <boolean name=\"supports_business_call_composer_bool\" value=\"true\" />\n                <boolean name=\"moto_carrier_chatbot_supported_bool\" value=\"true\" />\n                <boolean name=\"ims.ims_single_registration_required_bool\" value=\"true\" />\n                <boolean name=\"ims.enable_presence_publish_bool\" value=\"true\"/>\n                <boolean name=\"ims.enable_presence_capability_exchange_bool\" value=\"true\"/>\n            </moto_config>\n            <moto_config platform=\"qcom\">\n                <string name=\"config_ims_rcs_package_override_string\">vendor.qti.imsrcs</string>\n                <string name=\"config_ims_mmtel_package_override_string\">org.codeaurora.ims</string>\n            </moto_config>\n            <moto_config platform=\"mtk\" channel_id=\"tmo|metropcs|vzw|vzwpre|usc\">\n                <string name=\"config_ims_rcs_package_override_string\">com.mediatek.ims</string>\n                <string name=\"config_ims_mmtel_package_override_string\">com.mediatek.ims</string>\n            </moto_config>\n        "
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_custom_config_string_tmo_nr_config"
+    text_value: "\n            <moto_config wave_at_least=\"2025.1\">\n                <boolean name=\"vonr_setting_visibility_bool\" value=\"false\" />\n            </moto_config>\n        "
+  }
+  config {
+    key: "moto_custom_rcd_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_customized_vvm_in_dialer_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_default_disable_initial_addressbook_scan_value_int"
+    int_value: 1
+  }
+  config {
+    key: "moto_default_slicing_ip_protocol_int"
+    int_value: 1
+  }
+  config {
+    key: "moto_disable_phone_number_edit_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_enriched_call_common_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_ignore_ir94videoauth_for_video_calls"
+    bool_value: false
+  }
+  config {
+    key: "moto_ims_callcomposer_default_usersetting_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_ir94videoauth_default_int"
+    int_value: 0
+  }
+  config {
+    key: "moto_lppe_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_lte_show_one_bar_atleast_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_modem_diagnostics_and_performance_tuning_location_string"
+    text_value: "enable=true,number=5"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_nr_show_one_bar_atleast_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_signal_strength_max_level_int"
+    int_value: 5
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_sync_nrband_list_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_uce_messaging_feature_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_uce_video_feature_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_vt_common_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wcdma_rssi_thresholds_int_array"
+    int_array {
+      item: -113
+      item: -111
+      item: -101
+      item: -95
+      item: -87
+    }
+  }
+  config {
+    key: "moto_wfc_entitlement_app_name_string"
+    text_value: "TS43VWF"
+  }
+  config {
+    key: "moto_wifi_cellular_switch_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "mtk_carrier_need_geocoder_location"
+    bool_value: false
+  }
+  config {
+    key: "mtk_carrier_sms_supports_t911_location_bool"
+    bool_value: true
+  }
+  config {
+    key: "mtk_emc_rtt_guard_timer_bool"
+    bool_value: true
+  }
+  config {
+    key: "mtk_key_vt_downgrade_in_bad_bitrate"
+    bool_value: true
+  }
+  config {
+    key: "nr_advanced_threshold_bandwidth_khz_int"
+    int_value: 40000
+  }
+  config {
+    key: "override_wfc_roaming_mode_while_using_ntn_bool"
+    bool_value: true
+  }
+  config {
+    key: "ratchet_nr_advanced_bandwidth_if_rrc_idle_bool"
+    bool_value: true
+  }
+  config {
+    key: "read_only_apn_types_string_array"
+    text_array {
+      item: "ims"
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "remove_satellite_plmn_in_manual_network_scan_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_auto_upgrade_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_for_vt_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_supported_while_roaming_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_attach_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_configs_per_plmn_bundle"
+    bundle {
+      config {
+        key: "310210"
+        bundle {
+          config {
+            key: "carrier_roaming_ntn_connect_type_int"
+            int_value: 0
+          }
+        }
+      }
+    }
+  }
+  config {
+    key: "satellite_connection_hysteresis_sec_int"
+    int_value: 180
+  }
+  config {
+    key: "satellite_entitlement_status_refresh_days_int"
+    int_value: 1
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_ignore_data_roaming_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_information_redirect_url_string"
+    text_value: ""
+  }
+  config {
+    key: "satellite_supported_disaster_plmn_string_array"
+    text_array {
+      item: "310210"
+    }
+  }
+  config {
+    key: "satellite_supported_emergency_plmn_string_array"
+    text_array {
+      item: "310210"
+    }
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: false
+  }
+  config {
+    key: "show_iccid_in_sim_status_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_roaming_indicator_bool"
+    bool_value: false
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 12
+  }
+  config {
+    key: "support_video_conference_call_bool"
+    bool_value: true
+  }
+  config {
+    key: "use_only_rsrp_for_lte_signal_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "volte_replacement_rat_int"
+    int_value: 3
+  }
+  config {
+    key: "vonr_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_setting_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "vvm_destination_number_string"
+    text_value: "122"
+  }
+  config {
+    key: "vvm_port_number_int"
+    int_value: 1808
+  }
+  config {
+    key: "vvm_type_string"
+    text_value: "vvm_type_cvvm"
+  }
+  config {
+    key: "wfc_carrier_name_override_by_pnn_bool"
+    bool_value: true
+  }
+  config {
+    key: "wfc_emergency_address_carrier_app_string"
+    text_value: "com.android.imsserviceentitlement/.WfcActivationActivity"
+  }
+  config {
+    key: "wfc_operator_error_codes_string_array"
+    text_array {
+      item: "REG09|0"
+    }
+  }
+  config {
+    key: "wfc_spn_format_idx_int"
+    int_value: 1
+  }
+  config {
+    key: "wifi.carrier_profiles_version_int"
+    int_value: 1
+  }
+  config {
+    key: "wifi.network_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>TMobileWingman</SSID><Credential><SIM><EAPType>23</EAPType></SIM></Credential></WifiNetwork>"
+    }
+  }
+  config {
+    key: "wifi.passpoint_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><PasspointProfile autojoin=\"true\"><PPSMO><![CDATA[<MgmtTree xmlns=\"syncml:dmddf1.2\"><VerDTD>1.2</VerDTD><Node><NodeName>PerProviderSubscription</NodeName><RTProperties><Type><DDFName>urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0</DDFName></Type></RTProperties><Node><NodeName>i001</NodeName><Node><NodeName>HomeSP</NodeName><Node><NodeName>FriendlyName</NodeName><Value>T-Mobile passpoint</Value></Node><Node><NodeName>FQDN</NodeName><Value>t-mobile.com</Value></Node><Node><NodeName>RoamingConsortiumOI</NodeName><Value>112233,445566</Value></Node></Node><Node><NodeName>Credential</NodeName><Node><NodeName>Realm</NodeName><Value>wlan.mnc260.mcc310.3gppnetwork.org</Value></Node><Node><NodeName>SIM</NodeName><Node><NodeName>IMSI</NodeName><Value>310260*</Value></Node><Node><NodeName>EAPType</NodeName><Value>23</Value></Node></Node></Node></Node></Node></MgmtTree>]]></PPSMO></PasspointProfile>"
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><PasspointProfile autojoin=\"true\"><PPSMO><![CDATA[<MgmtTree xmlns=\"syncml:dmddf1.2\"><VerDTD>1.2</VerDTD><Node><NodeName>PerProviderSubscription</NodeName><RTProperties><Type><DDFName>urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0</DDFName></Type></RTProperties><Node><NodeName>i001</NodeName><Node><NodeName>HomeSP</NodeName><Node><NodeName>FriendlyName</NodeName><Value>T-Mobile passpoint</Value></Node><Node><NodeName>FQDN</NodeName><Value>t-mobile1.com</Value></Node><Node><NodeName>RoamingConsortiumOI</NodeName><Value>112233,445566</Value></Node></Node><Node><NodeName>Credential</NodeName><Node><NodeName>Realm</NodeName><Value>wlan.mnc310.mcc310.3gppnetwork.org</Value></Node><Node><NodeName>SIM</NodeName><Node><NodeName>IMSI</NodeName><Value>310310*</Value></Node><Node><NodeName>EAPType</NodeName><Value>23</Value></Node></Node></Node></Node></Node></MgmtTree>]]></PPSMO></PasspointProfile>"
+    }
+  }
+}

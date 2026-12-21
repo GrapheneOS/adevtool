@@ -1,0 +1,23 @@
+canonical_name: "s27213"
+version: 370920800
+apns {
+  apn {
+    name: "Lycamobile"
+    value: "data.Lycamobile.ie"
+    type: DEFAULT
+    type: SUPL
+    authtype: 1
+    protocol: IP
+    roaming_protocol: IP
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    authtype: 0
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

@@ -1,0 +1,23 @@
+canonical_name: "s60303"
+version: 370920800
+apns {
+  apn {
+    name: "Ooredoo internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    authtype: 1
+  }
+  apn {
+    name: "Ooredoo mms"
+    value: "ooredoomms"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    mmsc: "http://10.10.111.1"
+    mmsc_proxy: "192.168.52.3"
+    mmsc_proxy_port: "3128"
+  }
+}
+configs {
+}

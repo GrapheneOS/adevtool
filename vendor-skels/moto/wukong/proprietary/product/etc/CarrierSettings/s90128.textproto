@@ -1,0 +1,13 @@
+canonical_name: "s90128"
+version: 370920800
+apns {
+  apn {
+    name: "CIOT Vodafone"
+    value: "ciot.vodafone.com"
+    type: DEFAULT
+    user: "vodafone"
+    password: "vodafone"
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+canonical_name: "s63407"
+version: 370920800
+apns {
+  apn {
+    name: "Sudani One"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

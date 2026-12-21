@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">"Azica y tëgn druché l'icona dl sensur por mëte man da tó sö tüa merscia dl dëit. "</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Sëgn poste adoré tüa merscia dl dëit da desbloché, te registré y paié</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Azica le sensur jödapé dl vidrel</string>
+</resources>

@@ -1,0 +1,16 @@
+canonical_name: "s29364"
+version: 370920800
+apns {
+  apn {
+    name: "T-2"
+    value: "internet.t-2.net"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    mmsc: "http://www.mms.t-2.net:8002"
+    mmsc_proxy: "172.20.18.137"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

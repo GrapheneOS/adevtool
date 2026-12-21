@@ -1,0 +1,11 @@
+canonical_name: "s45435"
+version: 370920800
+apns {
+  apn {
+    name: "WEBBING"
+    value: "wbdata"
+    type: DEFAULT
+  }
+}
+configs {
+}

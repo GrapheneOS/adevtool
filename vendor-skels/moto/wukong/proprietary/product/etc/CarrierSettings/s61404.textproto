@@ -1,0 +1,26 @@
+canonical_name: "s61404"
+version: 370920800
+apns {
+  apn {
+    name: "Orange NE MMS"
+    value: "orange.mms"
+    type: MMS
+    user: "orange"
+    password: "orange"
+    authtype: 0
+    mmsc: "http://10.10.35:38090/was"
+    mmsc_proxy: "10.10.10.36"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Orange NE Internet"
+    value: "orange.ne"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+}
+configs {
+}

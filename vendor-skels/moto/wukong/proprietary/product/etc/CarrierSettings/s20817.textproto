@@ -1,0 +1,18 @@
+canonical_name: "s20817"
+version: 370920800
+apns {
+  apn {
+    name: "Legos"
+    value: "bornsip"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Legos MMS"
+    value: "bornsipmms"
+    type: MMS
+    mmsc: "http://mms.bornsip.fr:8191"
+  }
+}
+configs {
+}

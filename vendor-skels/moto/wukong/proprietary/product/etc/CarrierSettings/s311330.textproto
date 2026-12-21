@@ -1,0 +1,11 @@
+canonical_name: "s311330"
+version: 370920800
+apns {
+  apn {
+    name: "Bugtussel Wireless"
+    value: "mms.bugnet.mymobiletxt.com"
+    type: DEFAULT
+  }
+}
+configs {
+}

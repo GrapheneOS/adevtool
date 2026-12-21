@@ -1,0 +1,12 @@
+canonical_name: "s42888"
+version: 370920800
+apns {
+  apn {
+    name: "Unitel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

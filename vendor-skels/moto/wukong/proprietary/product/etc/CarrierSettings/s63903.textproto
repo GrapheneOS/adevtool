@@ -1,0 +1,20 @@
+canonical_name: "s63903"
+version: 370920800
+apns {
+  apn {
+    name: "Airtel"
+    value: "ke.celtel.com"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Celtel mms"
+    value: "mms"
+    type: MMS
+    mmsc: "http://mms.ke.celtel.com/servlets/mms"
+    mmsc_proxy: "172.30.8.50"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

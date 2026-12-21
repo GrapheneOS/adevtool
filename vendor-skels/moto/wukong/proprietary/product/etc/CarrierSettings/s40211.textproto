@@ -1,0 +1,12 @@
+canonical_name: "s40211"
+version: 370920800
+apns {
+  apn {
+    name: "B-Mobile"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

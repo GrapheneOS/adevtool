@@ -1,0 +1,5 @@
+vintf_fragment {
+    name: "adevtool_vintf_fragment_system_ext_manifest_mosey.xml",
+    src: "manifest_mosey.xml",
+    system_ext_specific: true,
+}

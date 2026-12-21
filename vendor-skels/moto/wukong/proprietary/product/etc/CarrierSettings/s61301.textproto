@@ -1,0 +1,12 @@
+canonical_name: "s61301"
+version: 370920800
+apns {
+  apn {
+    name: "Telmob"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

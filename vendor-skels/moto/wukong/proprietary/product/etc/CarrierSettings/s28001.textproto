@@ -1,0 +1,18 @@
+canonical_name: "s28001"
+version: 370920800
+apns {
+  apn {
+    name: "CYTA"
+    value: "cytamobile"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    user: "user"
+    password: "pass"
+    mmsc: "http://mmsc.cyta.com.cy"
+    mmsc_proxy: "212.31.96.161"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

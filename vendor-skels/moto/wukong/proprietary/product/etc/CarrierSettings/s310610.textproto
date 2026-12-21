@@ -1,0 +1,20 @@
+canonical_name: "s310610"
+version: 370920800
+apns {
+  apn {
+    name: "EpicINT"
+    value: "internet.epictouch"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "EpicMMS"
+    value: "mms.epictouch"
+    type: MMS
+    mmsc: "http://mmsc.westlinkcom.com/servlets/mms"
+    mmsc_proxy: "63.99.231.135"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

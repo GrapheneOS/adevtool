@@ -1,0 +1,20 @@
+canonical_name: "s23455"
+version: 370920800
+apns {
+  apn {
+    name: "C&W Guernsey Internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Sure Picture Messaging"
+    value: "mms"
+    type: MMS
+    mmsc: "http://mmsc.gprs.cw.com/"
+    mmsc_proxy: "10.0.3.101"
+    mmsc_proxy_port: "80"
+  }
+}
+configs {
+}

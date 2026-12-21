@@ -1,0 +1,22 @@
+canonical_name: "s43235"
+version: 370920800
+apns {
+  apn {
+    name: "Irancell-GPRS"
+    value: "mtnirancell"
+    type: DEFAULT
+    type: SUPL
+    proxy: "10.131.26.138"
+    port: "8080"
+  }
+  apn {
+    name: "Irancell-MMS"
+    value: "mtnirancell"
+    type: MMS
+    mmsc: "http://mms:8002"
+    mmsc_proxy: "10.131.26.138"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

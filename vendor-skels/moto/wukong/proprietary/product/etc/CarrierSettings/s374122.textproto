@@ -1,0 +1,23 @@
+canonical_name: "s374122"
+version: 370920800
+apns {
+  apn {
+    name: "Bmobile internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    authtype: 1
+  }
+  apn {
+    name: "Bmobile mms"
+    value: "mms"
+    type: MMS
+    authtype: 1
+    mmsc: "http://192.168.210.104/mmrelay.app"
+    mmsc_proxy: "192.168.210.104"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

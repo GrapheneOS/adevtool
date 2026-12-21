@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">バッテリーを常に 100% まで充電すると、劣化が早まります。充電上限を定期的に 80% に制限して、バッテリーの状態を良好に保ちましょう。</string>
+    <string name="battery_protection_title">バッテリー保護</string>
+    <string name="battery_protection_use_toggle_title">バッテリー保護を使用する</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">充電は 80% に制限されます</string>
+</resources>

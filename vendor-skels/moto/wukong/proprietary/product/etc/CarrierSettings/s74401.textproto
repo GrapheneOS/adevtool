@@ -1,0 +1,30 @@
+canonical_name: "s74401"
+version: 370920800
+apns {
+  apn {
+    name: "Paraguay:Voxx:Mms"
+    value: "vox.mms"
+    type: MMS
+    authtype: 1
+    mmsc: "http://srvvirtual.vox.com.py/mmsc"
+    mmsc_proxy: "172.24.97.29"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Paraguay:Voxx:Internet"
+    value: "vox.wap"
+    type: DEFAULT
+    authtype: 1
+  }
+  apn {
+    name: "Paraguay:Voxx:Modem"
+    value: "vox.wap"
+    type: DUN
+    port: "8080"
+    authtype: 1
+    mmsc: "http://www.vox.com.py/"
+    mmsc_proxy: "172.24.97.29"
+  }
+}
+configs {
+}

@@ -1,0 +1,184 @@
+canonical_name: "s310000spn_3d_bluewire"
+version: 370920800
+apns {
+  apn {
+    name: "bluewire"
+    value: "CdmaNai"
+    type: DEFAULT
+    type: MMS
+    type: DUN
+    bearer_bitmask: "4|5|6|7|8|12"
+    mmsc: "http://mms.blueunlimited.com"
+    mmsc_proxy_port: "8514"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "Bluewire FOTA"
+    value: "VZWADMIN"
+    type: FOTA
+    bearer_bitmask: "13|14|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 3
+    max_conns: 20
+    max_conns_time: 300
+  }
+  apn {
+    name: "Bluewire IMS"
+    value: "VZWIMS"
+    type: IA
+    type: IMS
+    bearer_bitmask: "13|14|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 2
+    max_conns: 20
+    max_conns_time: 300
+  }
+  apn {
+    name: "Bluewire"
+    value: "VZWINTERNET"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: DUN
+    bearer_bitmask: "13|14|20"
+    mmsc: "http://mms.blueunlimited.com"
+    mmsc_proxy_port: "8514"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 0
+    max_conns: 20
+    max_conns_time: 300
+  }
+}
+configs {
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "cdma_3waycall_flash_delay_int"
+    int_value: 200
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1422
+  }
+  config {
+    key: "display_in_call_notification_wifi_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "emailGatewayNumber"
+    text_value: "6245"
+  }
+  config {
+    key: "gps.es_extension_sec"
+    text_value: "300"
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "NONE"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "0"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20000"
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "httpParams"
+    text_value: "X-MDN: ##LINE1##"
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 1228800
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_additional_international_roaming_network_string_array"
+    text_array {
+      item: "310110"
+      item: "310140"
+      item: "310400"
+      item: "310470"
+      item: "311170"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_modem_diagnostics_and_performance_tuning_location_string"
+    text_value: "enable=true,number=5"
+  }
+  config {
+    key: "moto_mt_sms_filter_list"
+    text_array {
+      item: "byprefixsuffix;//ANDROID;com.coremobility.app.vnotes;com.coremobility.integration.message.CM_SMSReceiver;//CM"
+    }
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wifi_cellular_switch_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: false
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 1
+  }
+  config {
+    key: "use_otasp_for_provisioning_bool"
+    bool_value: true
+  }
+}

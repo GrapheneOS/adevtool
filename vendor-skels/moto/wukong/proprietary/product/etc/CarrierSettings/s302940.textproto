@@ -1,0 +1,11 @@
+canonical_name: "s302940"
+version: 370920800
+apns {
+  apn {
+    name: "Whiteman"
+    value: "internet.wightman"
+    type: DEFAULT
+  }
+}
+configs {
+}

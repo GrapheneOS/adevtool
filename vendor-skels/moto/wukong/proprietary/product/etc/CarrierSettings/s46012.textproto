@@ -1,0 +1,39 @@
+canonical_name: "s46012"
+version: 370920800
+apns {
+  apn {
+    name: "\344\270\255\345\233\275\347\224\265\344\277\241\344\272\222\350\201\224\347\275\221"
+    value: "ctnet"
+    type: DEFAULT
+    type: SUPL
+    type: FOTA
+    user: "ctnet@mycdma.cn"
+    password: "vnet.mobi"
+    protocol: IPV4V6
+    mtu: 1400
+    user_editable: false
+  }
+  apn {
+    name: "\344\270\255\345\233\275\347\224\265\344\277\241\345\275\251\344\277\241"
+    value: "ctwap"
+    type: MMS
+    user: "ctwap@mycdma.cn"
+    password: "vnet.mobi"
+    mmsc: "http://mmsc.vnet.mobi"
+    mmsc_proxy: "10.0.0.200"
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    mtu: 1400
+    user_visible: false
+  }
+  apn {
+    name: "\344\270\255\345\233\275\347\224\265\344\277\241(IMS)"
+    value: "IMS"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_editable: false
+  }
+}
+configs {
+}

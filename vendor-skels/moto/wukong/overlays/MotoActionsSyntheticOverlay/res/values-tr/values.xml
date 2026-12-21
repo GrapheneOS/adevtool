@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">"Piliniz her zaman %100'e kadar şarj edilirse ömrü daha hızlı tükenir. Şarjı düzenli olarak %80 ile sınırlayarak pil sağlığını koruyun."</string>
+    <string name="battery_protection_title">Pil koruması</string>
+    <string name="battery_protection_use_toggle_title">Pil koruması kullan</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Şarj, %80 ile sınırlı</string>
+</resources>

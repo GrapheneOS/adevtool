@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">အာရုံခံကိရိယာ ရှာရန်</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">သင့်လက်ဗွေဖြင့် သော့ဖွင့်ပါ</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">တော်သည်။ ဆက်လုပ်ပါ</string>
+    <string name="sound_settings">အသံနှင့် တုန်ခါမှု</string>
+</resources>

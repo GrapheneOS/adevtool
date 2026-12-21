@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Cerca el sensor</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Desbloqueig amb empremta</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Aixeca el dit i toca de nou</string>
+    <string name="sound_settings">So i vibració</string>
+</resources>

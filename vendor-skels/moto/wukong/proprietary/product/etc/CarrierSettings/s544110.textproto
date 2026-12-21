@@ -1,0 +1,11 @@
+canonical_name: "s544110"
+version: 370920800
+apns {
+  apn {
+    name: "Bluesky"
+    value: "4g.bluesky"
+    type: DEFAULT
+  }
+}
+configs {
+}

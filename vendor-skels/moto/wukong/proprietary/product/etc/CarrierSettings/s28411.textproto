@@ -1,0 +1,12 @@
+canonical_name: "s28411"
+version: 370920800
+apns {
+  apn {
+    name: "bulsatcom"
+    value: "bulsat.com"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

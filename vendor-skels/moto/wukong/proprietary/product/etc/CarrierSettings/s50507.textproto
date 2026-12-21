@@ -1,0 +1,20 @@
+canonical_name: "s50507"
+version: 370920800
+apns {
+  apn {
+    name: "VF AU PXT"
+    value: "live.vodafone.com"
+    type: MMS
+    mmsc: "http://pxt.vodafone.net.au/pxtsend"
+    mmsc_proxy: "10.202.2.60"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "VF Internet"
+    value: "vfinternet.au"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

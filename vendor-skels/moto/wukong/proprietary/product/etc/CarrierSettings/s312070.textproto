@@ -1,0 +1,11 @@
+canonical_name: "s312070"
+version: 370920800
+apns {
+  apn {
+    name: "Adams NetWorks"
+    value: "adams.networks"
+    type: DEFAULT
+  }
+}
+configs {
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">अगर बैटरी को हर बार 100% तक चार्ज किया जाता है, तो वह जल्दी खराब हो जाती है. नियमित रूप से चार्जिंग को 80% तक सीमित करके अपनी बैटरी की स्थिति अच्छी बनाए रखें.</string>
+    <string name="battery_protection_title">बैटरी सुरक्षा</string>
+    <string name="battery_protection_use_toggle_title">बैटरी सुरक्षा का उपयोग करें</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">चार्जिंग 80% तक सीमित कर दी गई है</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">સેન્સર શોધો</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">તમારી ફિંગરપ્રિન્ટ વડે અનલૉક કરો</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">ખૂબ સરસ! ચાલુ રાખો</string>
+    <string name="sound_settings">સાઉન્ડ અને વાઇબ્રેશન</string>
+</resources>

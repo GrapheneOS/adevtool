@@ -1,0 +1,12 @@
+canonical_name: "s45604"
+version: 370920800
+apns {
+  apn {
+    name: "qb"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

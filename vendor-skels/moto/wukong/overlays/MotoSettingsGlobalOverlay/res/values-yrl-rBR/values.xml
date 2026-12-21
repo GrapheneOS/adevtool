@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Rewasẽmu kuá sẽsú</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Redesburukeari ne ĩperasãu dijitau</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Purãga retana! Remunhã yawé</string>
+    <string name="sound_settings">Tiapusawa asuí ririsawa</string>
+</resources>

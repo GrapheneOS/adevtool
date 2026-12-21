@@ -1,0 +1,14 @@
+canonical_name: "s54900"
+version: 370920800
+apns {
+  apn {
+    name: "Digicel Samoa"
+    value: "web.digicelsamoa.ws"
+    type: DEFAULT
+    type: DUN
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">センサーを探す</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">指紋でロックを解除する</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">すばらしい！ そのまま続けてください</string>
+    <string name="sound_settings">サウンドとバイブレーション</string>
+</resources>

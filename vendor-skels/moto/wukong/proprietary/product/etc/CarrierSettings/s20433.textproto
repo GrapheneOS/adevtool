@@ -1,0 +1,15 @@
+canonical_name: "s20433"
+version: 370920800
+apns {
+  apn {
+    name: "Truphone"
+    value: "truphone.com"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: DUN
+    mmsc: "http://mmsc.truphone.com:1981/mm1"
+  }
+}
+configs {
+}

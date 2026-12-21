@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Dein Akku altert schneller, wenn er immer auf 100 % aufgeladen wird. Schütze deinen Akku, indem du das Laden regelmäßig auf 80 % begrenzt.</string>
+    <string name="battery_protection_title">Akkuschutz</string>
+    <string name="battery_protection_use_toggle_title">Akkuschutz verwenden</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Der Ladestand wird auf 80 % begrenzt.</string>
+</resources>

@@ -1,0 +1,15 @@
+canonical_name: "s72201"
+version: 370920800
+apns {
+  apn {
+    name: "Internet_TUENTI"
+    value: "internet.tuenti"
+    type: XCAP
+    type: DEFAULT
+    type: SUPL
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

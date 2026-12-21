@@ -1,0 +1,26 @@
+canonical_name: "s45207"
+version: 370920800
+apns {
+  apn {
+    name: "GMobile Internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "Gmobile MMS"
+    value: "mms"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    authtype: 1
+    mmsc: "http://mms"
+    mmsc_proxy: "10.16.70.199"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

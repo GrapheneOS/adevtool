@@ -1,0 +1,12 @@
+service vendor.keymint-strongbox_thales /vendor/bin/hw/android.hardware.security.keymint-service.strongbox-thales
+    class early_hal
+    user vendor_thales_strongbox
+    group vendor_thales_strongbox
+    disabled
+
+on init
+    setprop ro.strongbox.manufacturer "Thales"
+    setprop ro.strongbox.model "ST54L-CeSE-1.2"
+
+on property:sys.bootbroadcast_completed=1 && property:ro.vendor.build.motfactory=1 && property:ro.bootmode=mot-factory
+    stop vendor.keymint-strongbox_thales

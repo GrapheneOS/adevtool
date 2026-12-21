@@ -1,0 +1,12 @@
+canonical_name: "s62804"
+version: 370920800
+apns {
+  apn {
+    name: "Azur"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

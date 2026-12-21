@@ -1,0 +1,12 @@
+canonical_name: "s41862"
+version: 370920800
+apns {
+  apn {
+    name: "Itisaluna"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

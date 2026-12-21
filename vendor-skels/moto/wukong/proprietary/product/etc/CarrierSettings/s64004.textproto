@@ -1,0 +1,20 @@
+canonical_name: "s64004"
+version: 370920800
+apns {
+  apn {
+    name: "Vodacom WAP"
+    value: "Wap"
+    type: DEFAULT
+    type: SUPL
+    proxy: "10.154.0.8"
+    port: "9401"
+  }
+  apn {
+    name: "Vodacom MMS"
+    value: "mms"
+    type: MMS
+    mmsc: "http://10.154.0.12/mms/"
+  }
+}
+configs {
+}

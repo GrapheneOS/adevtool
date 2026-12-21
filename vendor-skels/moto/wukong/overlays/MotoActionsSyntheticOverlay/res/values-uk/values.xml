@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Батарея зношуватиметься швидше, якщо її постійно заряджати до 100 %. Підтримуйте належний стан батареї, обмеживши її заряджання до 80 %.</string>
+    <string name="battery_protection_title">Захист батареї</string>
+    <string name="battery_protection_use_toggle_title">Використовувати захист батареї</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Заряджання обмежено до рівня 80 %</string>
+</resources>

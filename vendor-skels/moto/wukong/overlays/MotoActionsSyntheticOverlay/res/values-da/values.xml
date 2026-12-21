@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Batteriet ældes hurtigere, hvis det altid er opladet til 100 %. Hold dit batteri sundt ved at begrænse opladning med jævne mellemrum til 80 %.</string>
+    <string name="battery_protection_title">Batteribeskyttelse</string>
+    <string name="battery_protection_use_toggle_title">Batteribeskyttelse</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Opladning er begrænset til 80 %</string>
+</resources>

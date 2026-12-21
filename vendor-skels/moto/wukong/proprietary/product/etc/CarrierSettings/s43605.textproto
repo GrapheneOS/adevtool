@@ -1,0 +1,12 @@
+canonical_name: "s43605"
+version: 370920800
+apns {
+  apn {
+    name: "Tacom"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">センサーアイコンをタップして長押しすると、指紋の記録が開始されます。</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">指紋を使用してロック解除、ログイン、支払いができるようになりました</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">画面下部のセンサーをタップします</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Ka tere ake te kaumātuatanga o tō pūhiko mēnā ka hiko tonu ki te 100%. Tiakina te hauora o tō pūhiko mā te whakarite i te whakahiko ki te 80%.</string>
+    <string name="battery_protection_title">Parenga pūhiko</string>
+    <string name="battery_protection_use_toggle_title">Whakamahia te parenga Pūhiko</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Ka whakatepetia te whakakī te 80%</string>
+</resources>

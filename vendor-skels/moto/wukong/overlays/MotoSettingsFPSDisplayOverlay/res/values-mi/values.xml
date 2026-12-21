@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Pā me te pupuri i te ata pūoko hei tīmata i te hopukanga tō matimati.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Inaianei ka taea e koe te whakatuwhera, te takiuru, me te utu me to tohu maihao</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Pā atu ki te pūoko kei raro o te mata</string>
+</resources>

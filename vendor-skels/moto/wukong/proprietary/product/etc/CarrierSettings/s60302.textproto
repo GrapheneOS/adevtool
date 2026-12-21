@@ -1,0 +1,25 @@
+canonical_name: "s60302"
+version: 370920800
+apns {
+  apn {
+    name: "Djezzy GPRS"
+    value: "djezzy.internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    port: "8080"
+    authtype: 0
+  }
+  apn {
+    name: "Djezzy MMS"
+    value: "djezzy.mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://172.24.97.152.10021/mmsc"
+    mmsc_proxy: "172.24.97.158"
+    mmsc_proxy_port: "9201"
+  }
+}
+configs {
+}

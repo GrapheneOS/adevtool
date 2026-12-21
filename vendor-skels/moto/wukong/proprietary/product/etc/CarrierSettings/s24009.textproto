@@ -1,0 +1,22 @@
+canonical_name: "s24009"
+version: 370920800
+apns {
+  apn {
+    name: "TelenorMobilsurf"
+    value: "services.telenor.se"
+    type: DEFAULT
+    type: SUPL
+    proxy: "173.30.253.241"
+    port: "8799"
+  }
+  apn {
+    name: "Telenor MMS"
+    value: "services.telenor.se"
+    type: MMS
+    mmsc: "http://mms"
+    mmsc_proxy: "173.30.253.241"
+    mmsc_proxy_port: "8799"
+  }
+}
+configs {
+}

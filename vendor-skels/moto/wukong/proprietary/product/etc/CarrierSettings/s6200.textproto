@@ -1,0 +1,24 @@
+canonical_name: "s6200"
+version: 370920800
+apns {
+  apn {
+    name: "Glo mms"
+    value: "glo mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms.gloworld.com/mms"
+    mmsc_proxy: "10.161.85.4"
+    mmsc_proxy_port: "8799"
+  }
+  apn {
+    name: "Glo"
+    value: "glowap"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+}
+configs {
+}

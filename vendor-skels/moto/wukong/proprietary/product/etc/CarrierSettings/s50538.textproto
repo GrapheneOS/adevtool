@@ -1,0 +1,13 @@
+canonical_name: "s50538"
+version: 370920800
+apns {
+  apn {
+    name: "Truphone"
+    value: "truphone.com"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+  }
+}
+configs {
+}

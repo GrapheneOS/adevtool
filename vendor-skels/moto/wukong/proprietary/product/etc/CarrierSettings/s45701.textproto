@@ -1,0 +1,12 @@
+canonical_name: "s45701"
+version: 370920800
+apns {
+  apn {
+    name: "LTC"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

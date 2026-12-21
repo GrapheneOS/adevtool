@@ -1,0 +1,12 @@
+canonical_name: "s54201"
+version: 370920800
+apns {
+  apn {
+    name: "Vodafone"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

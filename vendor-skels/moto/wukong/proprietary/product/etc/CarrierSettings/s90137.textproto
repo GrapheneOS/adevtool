@@ -1,0 +1,12 @@
+canonical_name: "s90137"
+version: 370920800
+apns {
+  apn {
+    name: "mobiledata"
+    value: "mobiledata"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

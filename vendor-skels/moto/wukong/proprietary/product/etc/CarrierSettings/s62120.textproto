@@ -1,0 +1,26 @@
+canonical_name: "s62120"
+version: 370920800
+apns {
+  apn {
+    name: "Zain NG Internet"
+    value: "internet.ng.zain.com"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "Zain NG MMS"
+    value: "mms.ng.zain.com"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    authtype: 0
+    mmsc: "http://172.23.1.12/wapenc"
+    mmsc_proxy: "172.18.254.5"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

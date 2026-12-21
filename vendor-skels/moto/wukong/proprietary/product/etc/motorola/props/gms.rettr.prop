@@ -1,0 +1,2 @@
+import /product/etc/motorola/props/carrier.tr.common.prop
+ro.product.product.name.suffix=tr

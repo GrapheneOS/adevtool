@@ -1,0 +1,12 @@
+canonical_name: "s60703"
+version: 370920800
+apns {
+  apn {
+    name: "Comium"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

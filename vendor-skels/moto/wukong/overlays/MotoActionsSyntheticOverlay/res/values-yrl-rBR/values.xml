@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Ne baterya umutuyué kutara píri repurakari ramẽ teñhẽ té 100%. Represerwari ítegiridadi baterya yara ypuáwa purakarisawa 80% resé mãnera suí mutekú.</string>
+    <string name="battery_protection_title">Pisirũgawa baterya yara</string>
+    <string name="battery_protection_use_toggle_title">Purú pisirũgawa baterya yara</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Uipuá purakarisá até 80%.</string>
+</resources>

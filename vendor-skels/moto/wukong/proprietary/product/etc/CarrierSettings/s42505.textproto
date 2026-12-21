@@ -1,0 +1,26 @@
+canonical_name: "s42505"
+version: 370920800
+apns {
+  apn {
+    name: "Jawwal MMS"
+    value: "mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms.jawwal.ps/servlets/mms"
+    mmsc_proxy: "213.244.118.129"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Jawwal WAP"
+    value: "wap"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    proxy: "213.244.118.129"
+    port: "8080"
+    authtype: 0
+  }
+}
+configs {
+}

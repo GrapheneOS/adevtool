@@ -1,0 +1,14 @@
+canonical_name: "s73031"
+version: 370920800
+apns {
+  apn {
+    name: "Entel IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+}

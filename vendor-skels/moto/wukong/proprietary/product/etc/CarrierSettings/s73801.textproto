@@ -1,0 +1,34 @@
+canonical_name: "s73801"
+version: 370920800
+apns {
+  apn {
+    name: "Guyana:Digicel:Internet"
+    value: "wap.digicelgy.com"
+    type: DEFAULT
+    authtype: 1
+  }
+  apn {
+    name: "Guyana:Digicel:Modem"
+    value: "wap.digicelgy.com"
+    type: DUN
+    proxy: "172.20.6.12"
+    port: "8080"
+    user: "wap"
+    password: "wap"
+    authtype: 1
+    mmsc: "http://www.digicelive.com"
+  }
+  apn {
+    name: "Guyana:Digicel:Mms"
+    value: "wap.digicelgy.com"
+    type: MMS
+    user: "wap"
+    password: "wap"
+    authtype: 1
+    mmsc: "http://mmc.digicelgy.com/servlets/mms"
+    mmsc_proxy: "172.20.6.12"
+    mmsc_proxy_port: "9201"
+  }
+}
+configs {
+}

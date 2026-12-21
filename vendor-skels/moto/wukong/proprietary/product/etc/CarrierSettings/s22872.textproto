@@ -1,0 +1,23 @@
+canonical_name: "s22872"
+version: 370920800
+apns {
+  apn {
+    name: "solnet"
+    value: "solnet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: IA
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "ims"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

@@ -1,0 +1,13 @@
+canonical_name: "s441216"
+version: 370920800
+apns {
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IP
+    user_visible: false
+  }
+}
+configs {
+}

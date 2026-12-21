@@ -1,0 +1,26 @@
+canonical_name: "s71615"
+version: 370920800
+apns {
+  apn {
+    name: "Bitel - Internet"
+    value: "bitel"
+    type: DEFAULT
+    type: SUPL
+    authtype: 1
+    protocol: IP
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Bitel - MMS"
+    value: "bitel-mms"
+    type: MMS
+    authtype: 1
+    mmsc: "http://181.176.241.99:8080"
+    mmsc_proxy: "10.121.144.3"
+    mmsc_proxy_port: "8000"
+    protocol: IP
+    roaming_protocol: IP
+  }
+}
+configs {
+}

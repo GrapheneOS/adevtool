@@ -1,0 +1,11 @@
+canonical_name: "s29509"
+version: 370920800
+apns {
+  apn {
+    name: "EMnify"
+    value: "em"
+    type: DEFAULT
+  }
+}
+configs {
+}

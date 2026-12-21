@@ -1,0 +1,336 @@
+
+# This is for Moto wukong device init rc file
+import /vendor/etc/init/hw/init.mmi.services.override.rc
+
+on late-init
+    exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules moto_swap5
+
+on post-fs && property:ro.vendor.mot.pon_log=true
+    # start pon log save
+    start vendor.pon_log_save
+
+service vendor.netconfig /vendor/bin/vendor_netconfig
+    class main
+    user root
+    group root system
+    oneshot
+    disabled
+
+on early-boot
+# Add for after-sales ois gyro cal
+    mkdir /mnt/vendor/persist/camera/gyro_compat 0770 vendor_tcmd camera
+
+    # Permission for Health Storage HAL
+    chown system system /sys/devices/platform/soc/1d84000.ufshc/hid/analysis_trigger
+    chown system system /sys/devices/platform/soc/1d84000.ufshc/hid/defrag_trigger
+    chown system system /sys/devices/platform/soc/1d84000.ufshc/hid/state
+
+service vendor.mmi-battery-sh /vendor/bin/init.mmi.battery.sh
+    class core
+    user system
+    group system
+    seclabel u:r:dynamic_battery:s0
+    oneshot
+
+# Enable WLAN FW and PCSS recovery on user build
+on early-boot && property:ro.build.type=user
+    write /sys/kernel/cnss/recovery 3
+
+# wlan subsystem crash trigger kernel panic
+on early-boot && property:ro.build.type=userdebug
+    write /sys/kernel/cnss/recovery 0
+
+# UFS crash on error: enable on non-production builds (userdebug, cid0 user), disable on production user
+on early-boot && property:ro.product.is_production=false
+    write /sys/bus/platform/devices/1d84000.ufshc/qcom/crash_on_err 1
+
+on early-boot && property:ro.product.is_production=true
+    write /sys/bus/platform/devices/1d84000.ufshc/qcom/crash_on_err 0
+
+on boot && property:ro.bootmode=mot-factory
+    start vendor.netconfig
+
+on boot
+    # allow system to access cci
+    chmod 0660 /dev/cci_intf
+    chown system camera /dev/cci_intf
+
+    #change vibrator test node file access permission
+    chmod 0660 /sys/class/qcom-haptics/enable_play
+    chown vendor_tcmd system /sys/class/qcom-haptics/enable_play
+
+    # cameraserver need to access this sysfs node for AF noise issue
+    chown cameraserver cameraserver /sys/devices/platform/soc/soc:mot,cam-actuator/onekey_actuator
+    chmod 0660 /sys/devices/platform/soc/soc:mot,cam-actuator/onekey_actuator
+
+    #bluetooth sar
+    write /data/vendor/radio/bluetooth_sar disable
+    chmod 0644 /data/vendor/radio/bluetooth_sar
+    chown radio /data/vendor/radio/bluetooth_sar
+
+    # Touch game mode control
+    chown system system /sys/class/touchscreen/primary/interpolation
+    chmod 0660 /sys/class/touchscreen/primary/interpolation
+    chown system system /sys/class/touchscreen/primary/edge
+    chmod 0660 /sys/class/touchscreen/primary/edge
+    chown system system /sys/class/touchscreen/primary/gesture
+    chmod 0660 /sys/class/touchscreen/primary/gesture
+    chown system system /sys/class/touchscreen/primary/sample
+    chmod 0660 /sys/class/touchscreen/primary/sample
+    chown system system /sys/class/touchscreen/primary/stowed
+    chmod 0660 /sys/class/touchscreen/primary/stowed
+    chown system system /sys/class/touchscreen/primary/log_trigger
+    chmod 0660 /sys/class/touchscreen/primary/log_trigger
+    chmod 0777 /sys/devices/platform/goodix_thp.0/save_moto_data
+    chown system system /sys/class/touchscreen/primary/hardware_status
+    chmod 0660 /sys/class/touchscreen/primary/hardware_status
+    chown system vendor_tcmd /sys/class/touchscreen/primary/fw_mode
+    chmod 0660 /sys/class/touchscreen/primary/fw_mode
+    chown system system /sys/class/touchscreen/primary/timestamp
+    chmod 0660 /sys/class/touchscreen/primary/timestamp
+    chown system vendor_tcmd /sys/class/touchscreen/primary/fp_int
+    chmod 0660 /sys/class/touchscreen/primary/fp_int
+    # Stylus sysfs node
+    chown system system /sys/class/touchscreen/primary/stylus_mode
+    chmod 0660 /sys/class/touchscreen/primary/stylus_mode
+    chown system system /sys/class/touchscreen/primary/stylus_report_rate
+    chmod 0660 /sys/class/touchscreen/primary/stylus_report_rate
+    chown system system /sys/class/touchscreen/primary/ble_broadcast
+    chmod 0660 /sys/class/touchscreen/primary/ble_broadcast
+    chown system system /sys/class/touchscreen/primary/device_id
+    chmod 0660 /sys/class/touchscreen/primary/device_id
+
+    # change permission for goodix TP
+    chmod 0664 /dev/gtp_tools
+    # change ownership of thp node
+    chown root root /dev/thp
+    chmod 0777 /dev/thp
+    chown root root /dev/input_agent
+    chmod 0777 /dev/input_agent
+
+    #thp
+    # create dir and set permissions
+    mkdir /data/vendor/touchscreen 0750 system system
+    chown system system /data/vendor/touchscreen
+    mkdir /data/vendor/touchscreen/fw 0750 system system
+    mkdir /data/vendor/touchscreen/logs 0750 system system
+
+    # copy files
+    copy /vendor/etc/thp/goodix_config.cfgb /data/vendor/touchscreen/fw/goodix_config.cfgb
+    copy /vendor/etc/thp/goodix_firmware.bin /data/vendor/touchscreen/fw/goodix_firmware.bin
+    copy /vendor/etc/thp/thp_cfg_9926.bin /data/vendor/touchscreen/fw/thp_cfg_9926.bin
+    copy /vendor/etc/thp/odm_tsc_cfg.ini /data/vendor/touchscreen/fw/odm_tsc_cfg.ini
+
+    # set file permissions
+    chmod 0640 /data/vendor/touchscreen/fw/goodix_config.cfgb
+    chown system system /data/vendor/touchscreen/fw/goodix_config.cfgb
+
+    chmod 0640 /data/vendor/touchscreen/fw/goodix_firmware.bin
+    chown system system /data/vendor/touchscreen/fw/goodix_firmware.bin
+
+    chmod 0640 /data/vendor/touchscreen/fw/thp_cfg_9926.bin
+    chown system system /data/vendor/touchscreen/fw/thp_cfg_9926.bin
+
+    chmod 0640 /data/vendor/touchscreen/fw/odm_tsc_cfg.ini
+    chown system system /data/vendor/touchscreen/fw/odm_tsc_cfg.ini
+
+    start odm_tsc
+
+    # Use dirty bytes
+    write /proc/sys/vm/dirty_background_bytes 26214400
+    write /proc/sys/vm/dirty_bytes 104857600
+
+    # Set QC ui perfmode prop
+    setprop sys.ui.perfmode.enable 1
+
+    # Set QPaCE compress
+    # write /sys/block/zram0/comp_algorithm qpace-lz4
+    # write /sys/block/zram0/sw_fallback lz4
+
+on fs
+    #zram wb
+    mount_all /vendor/etc/fstab.qcom.zram --early
+
+service odm_tsc /vendor/bin/odm_tsc
+    class core
+    user system
+    group system
+    capabilities SYS_NICE
+    disabled
+
+service vendor.mmi-wls-sh /vendor/bin/init.mmi.wls.sh
+    class main
+    user root
+    group root system
+    oneshot
+    disabled
+
+service vendor.pon_log_save /vendor/bin/pon_log_save.sh
+    class main
+    user root
+    group system
+    oneshot
+    disabled
+
+service vendor.mot.ftmduwb /vendor/bin/ftmdaemon -nw
+    class late_start
+    user uwb
+    group oem_2901 misc diag uwb system
+    disabled
+    oneshot
+
+on property:vendor.uwb.start_ftmduwb=1
+    start vendor.mot.ftmduwb
+
+on property:vendor.uwb.start_ftmduwb=0
+    stop vendor.mot.ftmduwb
+
+on property:sys.boot_completed=1
+    #change adsp pmic test command file access permission
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/tcmd
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_pmic_icl
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_usb_suspend
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_wls_en
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_wls_curr_max
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_wls_volt_max
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/addr
+    chown vendor_tcmd system /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/data
+    chown vendor_tcmd system /sys/class/power_supply/wireless/device/wireless_chip_id
+    chown vendor_tcmd system /sys/class/power_supply/wireless/device/wireless_fw_ver
+    chown vendor_tcmd system /sys/class/power_supply/wireless/device/tx_mode
+    chown vendor_tcmd system /sys/module/bm_adsp_ulog/parameters/debug_enabled
+    chown vendor_tcmd system /sys/module/mmi_glink_charger/parameters/factory_kill_disable
+    chmod 0660 /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/tcmd
+    chmod 0660 /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_pmic_icl
+    chmod 0660 /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_usb_suspend
+    chmod 0660 /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_wls_en
+    chmod 0660 /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_wls_curr_max
+    chmod 0660 /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/force_wls_volt_max
+    chmod 0660 /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/addr
+    chmod 0660 /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/data
+    chmod 0664 /sys/class/power_supply/wireless/device/wireless_chip_id
+    chmod 0664 /sys/class/power_supply/wireless/device/wireless_fw_ver
+    chmod 0664 /sys/class/power_supply/wireless/device/tx_mode
+    chmod 0660 /sys/module/bm_adsp_ulog/parameters/debug_enabled
+    chmod 0660 /sys/module/mmi_glink_charger/parameters/factory_kill_disable
+
+    # start wireless chip firmware upgrade
+    start vendor.mmi-wls-sh
+
+    # Change force_charging_enable access mode and permission for tcmd
+    wait /sys/class/power_supply/battery/device/force_charging_enable 2
+    chmod 0664 /sys/class/power_supply/battery/device/force_charging_enable
+    chown vendor_tcmd system /sys/class/power_supply/battery/device/force_charging_enable
+    wait /sys/class/power_supply/battery/device/direct_power_supply 1
+    chown system system /sys/class/power_supply/battery/device/direct_power_supply
+
+    # Set adaptive charging perms for HAL
+    chown system system /sys/module/qpnp_adaptive_charge/parameters/upper_limit
+    chown system system /sys/module/qpnp_adaptive_charge/parameters/lower_limit
+
+on property:sys.boot_completed=1 && property:ro.vendor.build.motfactory=1
+    wait /sys/class/drm/card0-DSI-1/panelPcdCheck
+    chmod 0666 /sys/class/drm/card0-DSI-1/panelPcdCheck
+    wait /sys/class/backlight/panel0-backlight/brightness
+    chown vendor_tcmd system /sys/class/backlight/panel0-backlight/brightness
+    chmod 0666 /sys/class/backlight/panel0-backlight/brightness
+
+on property:sys.usb.current_limit=1
+    write /sys/class/power_supply/battery/device/force_charger_suspend 1
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/typec_pwrsrc 0
+
+on property:sys.usb.current_limit=0
+    write /sys/class/power_supply/battery/device/force_charger_suspend 0
+    write /sys/devices/platform/soc/soc:pmic-glink/soc:pmic-glink:mmi,qti-glink-charger/typec_pwrsrc 2800
+
+on property:ro.boot.carrier=reteu
+    setprop persist.vendor.audio.cal_path.extend reteu
+
+on property:persist.mot_bt.sar_state=connect
+    write /data/vendor/radio/bluetooth_sar connect
+
+on property:persist.mot_bt.sar_state=disconnect
+    write /data/vendor/radio/bluetooth_sar disconnect
+
+on boot && property:ro.product.is_production=false
+    # Start mmi_watchdog for stability
+    start vendor.mmi_watchdogd
+
+    # copy qms config file
+    mkdir /data/vendor/qms_logs 0755 radio radio
+    mkdir /data/vendor/qms_logs/config 0755 radio radio
+    mkdir /data/vendor/qms_logs/main 0755 radio radio
+    mkdir /data/vendor/qms_logs/other 0755 radio radio
+    copy /vendor/etc/qms_log_config /data/vendor/qms_logs/config/qms_log_config
+    chown radio radio /data/vendor/qms_logs/config/qms_log_config
+
+on post-fs
+    start vendor.copy_qc_cert
+
+on property:persist.vendor.log.aplogd.enable=1
+    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules sys_monitor
+    wait /sys/kernel/sys_monitor/cpufreq_count
+    #for sys_monitor
+    mkdir /data/vendor/sys_monitor_temp 0770 system log
+    mkdir /data/vendor/sys_monitor_daily 0770 system log
+    chown system system /sys/kernel/sys_monitor/cpufreq_count
+    chown system system /sys/kernel/sys_monitor/screen_state
+    chown system system /sys/kernel/sys_monitor/screen0_state
+    chown system system /sys/kernel/sys_monitor/screen1_state
+    chown system system /sys/kernel/sys_monitor/refresh_rate
+    chown system system /sys/kernel/sys_monitor/refresh_by_area
+    chown system system /sys/kernel/sys_monitor/refresh_by_region
+    chown system system /sys/kernel/sys_monitor/uid_iface_stats
+    write /sys/kernel/sys_monitor/screen_state 1
+    write /sys/kernel/sys_monitor/hotspot disabled
+
+    start vendor.sys_monitor
+
+on property:vendor.wifi.tethering=false
+    write /sys/kernel/sys_monitor/hotspot disabled
+
+on property:vendor.wifi.tethering=true
+    write /sys/kernel/sys_monitor/hotspot enabled
+
+service vendor.sys_monitor /vendor/bin/sys_monitor
+    class late_start
+    user system
+    group system log diag
+    oneshot
+    disabled
+
+# WiFi status monitor through sysfs
+on property:vendor.wifi.station=true
+    write /sys/module/qca_cld3_fig_v2/parameters/sar_sta enabled
+
+on property:vendor.wifi.station=false
+    write /sys/module/qca_cld3_fig_v2/parameters/sar_sta disabled
+
+on property:vendor.wifi.tethering=false
+    write /sys/module/qca_cld3_fig_v2/parameters/sar_mhs disabled
+
+on property:vendor.wifi.tethering=true
+    write /sys/module/qca_cld3_fig_v2/parameters/sar_mhs enabled
+
+service vendor.copy_qc_cert /vendor/bin/copy_qc_cert.sh
+    class main
+    user system
+    group system root
+    oneshot
+    disabled
+
+on early-boot && property:ro.build.type=userdebug
+  setprop ro.vendor.default.disable_diag_mdlog ${persist.vendor.default.disable_diag_mdlog:-default_disable}
+
+on property:sys.boot_completed=1 && property:ro.vendor.default.disable_diag_mdlog=default_disable
+  setprop persist.vendor.sys.diag_mdlog.on 0
+  setprop persist.vendor.default.disable_diag_mdlog 1
+
+on boot
+    setprop sys.benchmark.antutu_boost false
+
+on property:sys.benchmark.antutu_boost=true
+    write /sys/kernel/mm/transparent_hugepage/enabled always
+
+on property:sys.benchmark.antutu_boost=false
+    write /sys/kernel/mm/transparent_hugepage/enabled never

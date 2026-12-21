@@ -1,0 +1,16 @@
+canonical_name: "s24204"
+version: 370920800
+apns {
+  apn {
+    name: "Tele2 Internet"
+    value: "internet.tele2.no"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    mmsc: "http://mmsc.tele2.no"
+    mmsc_proxy: "193.12.40.14"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

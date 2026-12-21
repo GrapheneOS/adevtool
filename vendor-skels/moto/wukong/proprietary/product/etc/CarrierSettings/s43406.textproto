@@ -1,0 +1,12 @@
+canonical_name: "s43406"
+version: 370920800
+apns {
+  apn {
+    name: "Perfectum Mobile"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

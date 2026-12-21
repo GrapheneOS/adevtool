@@ -1,0 +1,519 @@
+canonical_name: "s44020"
+version: 370920800
+apns {
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV6
+    roaming_protocol: IPV6
+    user_visible: false
+  }
+  apn {
+    name: "Softbank 4G"
+    value: "plus.4g"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: HIPRI
+    user: "plus"
+    password: "4g"
+    authtype: 3
+    mmsc: "http://mms-s"
+    mmsc_proxy: "andmms.plusacs.ne.jp"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Y!Mobile \343\202\271\343\203\236\343\203\233\343\203\227\343\203\251\343\203\263"
+    value: "plus.acs.jp"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: HIPRI
+    user: "ym"
+    password: "ym"
+    authtype: 2
+    mmsc: "http://mms-s"
+    mmsc_proxy: "andmms.plusacs.ne.jp"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "mineo \357\274\210\343\202\275\343\203\225\343\203\210\343\203\220\343\203\263\343\202\257\343\203\227\343\203\251\343\203\263\357\274\211 "
+    value: "mineo-s.jp"
+    type: DEFAULT
+    type: SUPL
+    user: "mineo@k-opti.com"
+    password: "mineo"
+    authtype: 3
+  }
+  apn {
+    name: "LINE\343\203\242\343\203\220\343\202\244\343\203\253"
+    value: "line.me"
+    type: DEFAULT
+    type: SUPL
+    user: "line@line"
+    password: "line"
+    authtype: 3
+  }
+  apn {
+    name: "LINEMO"
+    value: "plus.acs.jp.v6"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: HIPRI
+    type: IA
+    user: "lm"
+    password: "lm"
+    authtype: 2
+  }
+  apn {
+    name: "sos"
+    value: "sos"
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,not_restricted_rrc_idle:5G"
+  }
+  config {
+    key: "5g_icon_display_grace_period_string"
+    text_value: "connected_mmwave,legacy,31;connected_mmwave,connected,31;connected,legacy,31;             connected_mmwave,not_restricted_rrc_con,31;connected,not_restricted_rrc_con,31;             not_restricted_rrc_idle,not_restricted_rrc_con,15"
+  }
+  config {
+    key: "5g_nr_ssrsrp_thresholds_int_array"
+    int_array {
+      item: -127
+      item: -123
+      item: -121
+      item: -117
+    }
+  }
+  config {
+    key: "5g_nr_sssinr_thresholds_int_array"
+    int_array {
+      item: -19
+      item: -3
+      item: -1
+      item: 1
+    }
+  }
+  config {
+    key: "additional_nr_advanced_bands_int_array"
+    int_array {
+      item: 77
+      item: 78
+      item: 79
+    }
+  }
+  config {
+    key: "allow_dedupe_apn_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_barring_supports_deactivate_all_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_barring_supports_password_change_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_redirection_service_component_name_string"
+    text_value: "com.android.dialer/com.motorola.dialer.app.assisteddialing.callredirection.AssistedDialCallRedirectionService"
+  }
+  config {
+    key: "carrier_additional_cbs_channels_strings"
+    text_array {
+      item: "0xA800:emergency=true,type=earthquake"
+      item: "0xAFEE:emergency=true,type=tsunami"
+      item: "0xAC00-0xAFED:emergency=true,type=other"
+      item: "0xA802,0xA804:emergency=true,type=etws_default"
+    }
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "8CD14DE82459630273B8D4C4F0C7C042FA0EF419C2B76A0AAD3D7A0646B015B9:jp.linemo.app,jp.ymobile.app.esim,jp.co.softbank.wispr.froyo"
+    }
+  }
+  config {
+    key: "carrier_default_2g_protection_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+      item: 2
+    }
+  }
+  config {
+    key: "carrier_roaming_satellite_default_services_int_array"
+    int_array {
+      item: 2
+      item: 3
+      item: 6
+    }
+  }
+  config {
+    key: "carrier_supported_satellite_services_per_provider_bundle"
+    bundle {
+      config {
+        key: "44025"
+        int_array {
+          item: 2
+          item: 3
+          item: 6
+        }
+      }
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_tty_withoutcheck_device_attach_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1422
+  }
+  config {
+    key: "default_vm_number_roaming_and_ims_unregistered_string"
+    text_value: "+819066514170"
+  }
+  config {
+    key: "default_vm_number_roaming_string"
+    text_value: "+819066514170"
+  }
+  config {
+    key: "default_vm_number_string"
+    text_value: "1416"
+  }
+  config {
+    key: "display_hd_plus_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "emergency_messaging_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "enableMultipartSMS"
+    bool_value: true
+  }
+  config {
+    key: "enabledMMS"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "eutran_rsrp_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "eutran_rsrq_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "eutran_rssnr_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "geran_rssi_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "gps.enable_active_sim_emergency_supl"
+    bool_value: true
+  }
+  config {
+    key: "gps.es_extension_sec"
+    text_value: "300"
+  }
+  config {
+    key: "gps.lpp_profile"
+    text_value: "255"
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "supl.google.com"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "1"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20004"
+  }
+  config {
+    key: "gps.use_emergency_pdn_for_emergency_supl"
+    text_value: "1"
+  }
+  config {
+    key: "gsm_nonroaming_networks_string_array"
+    text_array {
+      item: "44091"
+      item: "44092"
+      item: "44093"
+      item: "44094"
+    }
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_data_enabled_changed_for_video_calls"
+    bool_value: true
+  }
+  config {
+    key: "ims_dtmf_tone_delay_int"
+    int_value: 215
+  }
+  config {
+    key: "imsserviceentitlement.entitlement_server_url_string"
+    text_value: "https://goose.mb.softbank.jp/api/v1/serviceentitlement"
+  }
+  config {
+    key: "log_calls_answered_elsewhere_bool"
+    bool_value: false
+  }
+  config {
+    key: "lte_rsrp_thresholds_int_array"
+    int_array {
+      item: -127
+      item: -123
+      item: -121
+      item: -117
+    }
+  }
+  config {
+    key: "lte_rssnr_thresholds_int_array"
+    int_array {
+      item: -19
+      item: -3
+      item: -1
+      item: 1
+    }
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 2097152
+  }
+  config {
+    key: "maxMessageTextSize"
+    int_value: -1
+  }
+  config {
+    key: "mms_max_ntn_payload_size_bytes_int"
+    int_value: -1
+  }
+  config {
+    key: "moto_config_nr_advanced_channel_number_int_array"
+    int_array {
+      item: 660768
+    }
+  }
+  config {
+    key: "moto_config_nr_advanced_threshold_bandwidth_array"
+    text_array {
+    }
+  }
+  config {
+    key: "moto_custom_config_string"
+    text_value: "\n            <moto_config channel_id=\"softbank\">\n                <boolean name=\"additional_settings_call_waiting_visibility_bool\" value=\"false\" />\n                <boolean name=\"call_forwarding_visibility_bool\" value=\"false\" />\n                <boolean name=\"hide_preset_apn_details_bool\" value=\"true\" />\n            </moto_config>\n        "
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_extra_types_to_default_apn_string_array"
+    text_array {
+      item: "ia"
+    }
+  }
+  config {
+    key: "moto_lte_show_one_bar_atleast_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_nr_show_one_bar_atleast_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_reset_retry_delay_for_permanent_failure_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_reset_timer_start_from_nr_advanced_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_voice_domain_pref_ignore_bool"
+    bool_value: true
+  }
+  config {
+    key: "ngran_ssrsrp_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "ngran_ssrsrq_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "ngran_sssinr_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "440091"
+      item: "440092"
+      item: "440094"
+    }
+  }
+  config {
+    key: "nr_advanced_requires_single_cc_above_bandwidth_threshold"
+    bool_value: true
+  }
+  config {
+    key: "nr_advanced_threshold_bandwidth_khz_int"
+    int_value: 100000
+  }
+  config {
+    key: "nr_timers_reset_if_non_endc_and_rrc_idle_bool"
+    bool_value: true
+  }
+  config {
+    key: "override_wfc_roaming_mode_while_using_ntn_bool"
+    bool_value: true
+  }
+  config {
+    key: "parameters_use_for_5g_nr_signal_bar_int"
+    int_value: 5
+  }
+  config {
+    key: "parameters_used_for_lte_signal_bar_int"
+    int_value: 5
+  }
+  config {
+    key: "read_only_apn_types_string_array"
+    text_array {
+      item: "ims"
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "remove_satellite_plmn_in_manual_network_scan_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_attach_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "satellite_connection_hysteresis_sec_int"
+    int_value: 180
+  }
+  config {
+    key: "satellite_data_support_mode_int"
+    int_value: 0
+  }
+  config {
+    key: "satellite_entitlement_status_refresh_days_int"
+    int_value: 1
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "satellite_ignore_data_roaming_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_blocking_pay_phone_option_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 10
+  }
+  config {
+    key: "tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "utran_ecno_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "utran_rscp_hysteresis_db_int"
+    int_value: 0
+  }
+  config {
+    key: "vilte_data_is_metered_bool"
+    bool_value: false
+  }
+  config {
+    key: "volte_replacement_rat_int"
+    int_value: 3
+  }
+}

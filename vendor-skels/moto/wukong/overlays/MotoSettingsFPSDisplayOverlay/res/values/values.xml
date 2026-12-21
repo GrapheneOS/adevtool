@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Touch and hold the sensor icon to start recording your fingerprint.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Now you can unlock, log in, and make payments with your fingerprint</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Touch the sensor at the bottom of the screen</string>
+</resources>

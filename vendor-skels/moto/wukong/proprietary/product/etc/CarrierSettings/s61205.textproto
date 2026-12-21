@@ -1,0 +1,13 @@
+canonical_name: "s61205"
+version: 370920800
+apns {
+  apn {
+    name: "MTN Internet CI"
+    value: "web.mtn.ci"
+    type: DEFAULT
+    user: "vide"
+    password: "vide"
+  }
+}
+configs {
+}

@@ -1,0 +1,350 @@
+canonical_name: "s46003"
+version: 370920800
+apns {
+  apn {
+    name: "\344\270\255\345\233\275\347\224\265\344\277\241\344\272\222\350\201\224\347\275\221"
+    value: "ctnet"
+    type: XCAP
+    type: DEFAULT
+    type: SUPL
+    type: FOTA
+    user: "ctnet@mycdma.cn"
+    password: "vnet.mobi"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_editable: false
+  }
+  apn {
+    name: "\344\270\255\345\233\275\347\224\265\344\277\241\345\275\251\344\277\241"
+    value: "ctwap"
+    type: MMS
+    user: "ctwap@mycdma.cn"
+    password: "vnet.mobi"
+    mmsc: "http://mmsc.vnet.mobi"
+    mmsc_proxy: "10.0.0.200"
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    mtu: 1380
+    user_visible: false
+  }
+  apn {
+    name: "\344\270\255\345\233\275\347\224\265\344\277\241(IMS)"
+    value: "IMS"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_editable: false
+  }
+}
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,not_restricted_rrc_idle:5G"
+  }
+  config {
+    key: "5g_icon_display_grace_period_string"
+    text_value: "connected_mmwave,legacy,30;connected,legacy,30;connected_mmwave,not_restricted_rrc_con,30;connected,not_restricted_rrc_con,30;not_restricted_rrc_idle,not_restricted_rrc_con,30"
+  }
+  config {
+    key: "5g_nr_ssrsrp_thresholds_int_array"
+    int_array {
+      item: -128
+      item: -121
+      item: -114
+      item: -107
+    }
+  }
+  config {
+    key: "additional_nr_advanced_bands_int_array"
+    int_array {
+      item: 78
+    }
+  }
+  config {
+    key: "additional_settings_caller_id_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "allow_concurrent_call_during_video_call"
+    bool_value: false
+  }
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "allow_hold_video_call_bool"
+    bool_value: false
+  }
+  config {
+    key: "ascii_7_bit_support_for_long_message_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_data_call_apn_retry_after_disconnect_long"
+    long_value: 100
+  }
+  config {
+    key: "carrier_eri_file_name_string"
+    text_value: "eri_china-telecom.xml"
+  }
+  config {
+    key: "carrier_ims_setting_reset_after_sim_swap_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_metered_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+      item: "supl"
+    }
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+      item: 2
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_video_crs_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "data_switch_validation_timeout_long"
+    long_value: 10000
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1400
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gsm_rssi_thresholds_int_array"
+    int_array {
+      item: -111
+      item: -105
+      item: -102
+      item: -95
+    }
+  }
+  config {
+    key: "hide_enable_2g_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_data_enabled_changed_for_video_calls"
+    bool_value: true
+  }
+  config {
+    key: "lte_rsrp_thresholds_int_array"
+    int_array {
+      item: -128
+      item: -121
+      item: -114
+      item: -107
+    }
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_auto_resume_holding_call"
+    bool_value: false
+  }
+  config {
+    key: "moto_cdma_dbm_thresholds_int_array"
+    int_array {
+      item: -109
+      item: -106
+      item: -103
+      item: -96
+    }
+  }
+  config {
+    key: "moto_convert_plus_for_ims_call_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_custom_config_string"
+    text_value: "\n            <moto_config channel_id=\"cmcc|ctcn|cbncn\">\n                <boolean name=\"hide_preferred_network_type_bool\" value=\"true\" />\n            </moto_config>\n        "
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_evdo_dbm_thresholds_int_array"
+    int_array {
+      item: -109
+      item: -106
+      item: -103
+      item: -96
+    }
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_nr_advanced_physical_channel_item_rule_string_array"
+    text_array {
+      item: "2,2"
+      item: "3,1"
+    }
+  }
+  config {
+    key: "moto_show_plmn_with_nitz_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_use_only_cdmadbm_for_cdma_signal_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_use_only_evdodbm_for_evdo_signal_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wifi_cellular_switch_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "mtk_key_vt_downgrade_in_bad_bitrate"
+    bool_value: true
+  }
+  config {
+    key: "new_apn_default_value_fields_string_array"
+    text_array {
+      item: "type:default"
+    }
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "46021"
+      item: "46060"
+    }
+  }
+  config {
+    key: "prefer_2g_bool"
+    bool_value: false
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_apn_setting_cdma_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "sim_country_iso_override_string"
+    text_value: "cn"
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+  config {
+    key: "support_pause_ims_video_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "supports_customized_ringing_signal_bool"
+    bool_value: true
+  }
+  config {
+    key: "supports_unidirectional_video_service_bool"
+    bool_value: true
+  }
+  config {
+    key: "supports_video_back_tone_bool"
+    bool_value: true
+  }
+  config {
+    key: "telephony_network_capability_priorities_string_array"
+    text_array {
+      item: "eims:90"
+      item: "supl:80"
+      item: "mms:70"
+      item: "xcap:60"
+      item: "cbs:50"
+      item: "mcx:50"
+      item: "fota:50"
+      item: "ims:40"
+      item: "dun:30"
+      item: "enterprise:20"
+      item: "internet:20"
+    }
+  }
+  config {
+    key: "vilte_data_is_metered_bool"
+    bool_value: false
+  }
+  config {
+    key: "vonr_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_on_by_default_bool"
+    bool_value: true
+  }
+}

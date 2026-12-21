@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">每次充电都充至 100% 会加速电池老化。定期将充电量限制为 80% 有助于保持电池健康。</string>
+    <string name="battery_protection_title">电池保护</string>
+    <string name="battery_protection_use_toggle_title">使用电池保护</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">充电到 80% 时停止充电</string>
+</resources>

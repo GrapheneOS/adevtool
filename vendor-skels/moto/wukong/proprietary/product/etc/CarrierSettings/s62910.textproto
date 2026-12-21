@@ -1,0 +1,12 @@
+canonical_name: "s62910"
+version: 370920800
+apns {
+  apn {
+    name: "Libertis Telecom"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,24 @@
+canonical_name: "s310480"
+version: 370920800
+apns {
+  apn {
+    name: "DataConnect"
+    value: "isp.cingular"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "MediaNet"
+    value: "wap.cingular"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    user: "WAP@CINGULARGPRS.COM"
+    password: "CINGULAR1"
+    mmsc: "http://mmsc.cingular.com"
+    mmsc_proxy: "66.209.11.32"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

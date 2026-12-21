@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">သင့်လက်ဗွေကို စတင်မှတ်တမ်းတင်ရန်အတွက် အာရုံခံအိုင်ကွန်ကို ထိပြီး ဖိထားပါ။</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">အခုဆိုရင်သင်, သော့ဖွင့်လော့ဂ်, သင်၏လက်ဗွေနှင့်အတူငွေပေးချေမှုကိုဖြစ်စေနိုင်ပါတယ်</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">မျက်နှာပြင်၏အောက်ခြေရှိ sensor ကိုတို့ထိပါ</string>
+</resources>
