@@ -1,0 +1,13 @@
+canonical_name: "s26208"
+version: 370920800
+apns {
+  apn {
+    name: "O2 DE IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

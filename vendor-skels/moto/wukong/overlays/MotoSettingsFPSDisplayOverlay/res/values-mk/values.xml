@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Допрете и задржете на иконата за сензор на екранот. Ќе треба неколкупати да го допрете сензорот за да го снимите вашиот отпечаток.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Сега можете да отклучувате, да се најавувате и да вршите плаќања со вашиот отпечаток</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Допрете го сензорот на долниот дел од екранот</string>
+</resources>

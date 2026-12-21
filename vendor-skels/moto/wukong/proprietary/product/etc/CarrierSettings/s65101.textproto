@@ -1,0 +1,20 @@
+canonical_name: "s65101"
+version: 370920800
+apns {
+  apn {
+    name: "VCL Internet GPRS"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "VCL MMS GPRS"
+    value: "mms"
+    type: MMS
+    mmsc: "http://mmsc.vodacom4me.co.ls"
+    mmsc_proxy: "10.113.63.11"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

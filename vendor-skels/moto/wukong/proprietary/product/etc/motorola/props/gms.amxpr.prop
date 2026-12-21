@@ -1,0 +1,2 @@
+import /product/etc/motorola/props/carrier.us.common.prop
+ro.product.product.name.suffix=u

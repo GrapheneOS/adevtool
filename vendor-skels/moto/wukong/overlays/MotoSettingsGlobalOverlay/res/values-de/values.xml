@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Sensor suchen</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Mit dem Fingerabdruck entsperren</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Super! Weiter so</string>
+    <string name="sound_settings">Ton &amp; Vibration</string>
+</resources>

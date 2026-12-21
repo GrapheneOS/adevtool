@@ -1,0 +1,3 @@
+/(product|system/product)/bin/init\.qti\.display\.sh u:object_r:vendor_sys_qti_display_exec:s0
+/(product|system|system_ext)/bin/qcrosvm u:object_r:vendor_qcrosvm_exec:s0
+/data/preinstall-app-lib(/.*)? u:object_r:apk_data_file:s0

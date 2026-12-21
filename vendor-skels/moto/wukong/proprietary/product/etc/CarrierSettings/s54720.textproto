@@ -1,0 +1,12 @@
+canonical_name: "s54720"
+version: 370920800
+apns {
+  apn {
+    name: "Vini"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

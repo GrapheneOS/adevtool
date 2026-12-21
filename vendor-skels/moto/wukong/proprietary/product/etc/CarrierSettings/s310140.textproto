@@ -1,0 +1,12 @@
+canonical_name: "s310140"
+version: 370920800
+apns {
+  apn {
+    name: "GU-GTA Web"
+    value: "mpulse.GTA.net"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

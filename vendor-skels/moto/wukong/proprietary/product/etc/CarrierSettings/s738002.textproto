@@ -1,0 +1,40 @@
+canonical_name: "s738002"
+version: 370920800
+apns {
+  apn {
+    name: "MMS"
+    value: "mms.cellinkgy.com"
+    type: MMS
+    user: "gtt"
+    password: "gtt"
+    mmsc: "http://10.0.1.88/mms/wapenc"
+    mmsc_proxy: "10.0.1.99"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Internet"
+    value: "internet.cellinkgy.com"
+    type: DEFAULT
+    type: SUPL
+    user: "gtt"
+    password: "gtt"
+  }
+  apn {
+    name: "Streaming"
+    value: "streaming.cellinkgy.com"
+    type: DEFAULT
+    type: SUPL
+    user: "gtt"
+    password: "gtt"
+  }
+  apn {
+    name: "Portal"
+    value: "portal.cellinkgy.com"
+    type: DEFAULT
+    type: SUPL
+    user: "gtt"
+    password: "gtt"
+  }
+}
+configs {
+}

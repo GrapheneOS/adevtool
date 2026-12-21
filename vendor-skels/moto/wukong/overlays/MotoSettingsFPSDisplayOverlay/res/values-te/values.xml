@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">మీ ఫింగర్‌ప్రింట్‌ను రికార్డ్ చేయడం స్టార్ట్ చేసేందుకు సెన్సార్ చిహ్నాన్ని టచ్ చేసి, పట్టుకోండి.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">ఇప్పుడు మీరు మీ ఫింగర్‌ప్రింట్‌తో అన్‌లాక్ చేయడం, లాగిన్ కావడం అలాగే చెల్లింపులు చేయడం వంటివి చేయవచ్చు.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">స్క్రీన్‌కి దిగువన ఉన్న సెన్సార్‌ని టచ్ చేయండి</string>
+</resources>

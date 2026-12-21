@@ -1,0 +1,216 @@
+canonical_name: "s22610spn_3d_orange"
+version: 370920800
+apns {
+  apn {
+    name: "Orange Internet"
+    value: ""
+    type: IA
+    user_editable: false
+  }
+  apn {
+    name: "Orange RO IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV6
+    roaming_protocol: IPV6
+    user_visible: false
+    user_editable: false
+  }
+  apn {
+    name: "Orange MMS"
+    value: "mms"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    authtype: 1
+    mmsc: "http://wap.mms.orange.ro:8002"
+    mmsc_proxy: "62.217.247.252"
+    mmsc_proxy_port: "8799"
+    user_editable: false
+  }
+  apn {
+    name: "Orange Internet"
+    value: "net"
+    type: DEFAULT
+    user_editable: false
+  }
+}
+configs {
+  config {
+    key: "allow_merging_rtt_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "assisted_dialing_enabled"
+    bool_value: false
+  }
+  config {
+    key: "call_barring_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "b67affcda89e3193b1595036d7c6cdbe22be5ca24c9f6cf93fc6b48f91d7310d:com.orange.contultauorange,com.orange.phone,ro.orange.yoxo,com.orange.update"
+    }
+  }
+  config {
+    key: "carrier_metered_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+      item: "supl"
+    }
+  }
+  config {
+    key: "carrier_metered_roaming_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+      item: "supl"
+    }
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "config_plans_package_override_string"
+    text_value: "com.orange.contultauorange"
+  }
+  config {
+    key: "display_hd_plus_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "display_wifi_call_icon_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_voicemail_number_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_wfc_mode_bool"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_ims_apn_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "key_moto_wfc_tile_available_on_quick_settings"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_settings_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wfc_location_privacy_policy_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wfc_start_call_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+  config {
+    key: "smsUsesSimpleCharactersOnly"
+    bool_value: true
+  }
+  config {
+    key: "supported_sms_rp_cause_values_int_array"
+    int_array {
+      item: 41
+      item: 69
+    }
+  }
+}

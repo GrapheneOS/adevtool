@@ -1,0 +1,145 @@
+canonical_name: "s25099"
+version: 370920800
+apns {
+  apn {
+    name: "Beeline Internet"
+    value: "internet.beeline.ru"
+    type: DEFAULT
+    type: SUPL
+    user: "beeline"
+    password: "beeline"
+    authtype: 1
+  }
+  apn {
+    name: "Beeline MMS"
+    value: "mms.beeline.ru"
+    type: MMS
+    user: "beeline"
+    password: "beeline"
+    authtype: 1
+    mmsc: "http://mms/"
+    mmsc_proxy: "192.168.94.23"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "IMS"
+    value: "IMS"
+    type: IMS
+    protocol: IP
+    roaming_protocol: IP
+  }
+}
+configs {
+  config {
+    key: "allow_merging_rtt_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_additional_cbs_channels_strings"
+    text_array {
+      item: "50:emergency=true"
+      item: "1000:emergency=true"
+      item: "1001:emergency=true"
+      item: "1002:emergency=true"
+      item: "1003:emergency=true"
+      item: "1004:emergency=true"
+      item: "1005:emergency=true"
+      item: "1006:emergency=true"
+      item: "1007:emergency=true"
+      item: "1008:emergency=true"
+      item: "1009:emergency=true"
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_wfc_roaming_mode_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_ims_apn_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_settings_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+}

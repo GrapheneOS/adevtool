@@ -1,0 +1,78 @@
+canonical_name: "s25915spn_3d_idc"
+version: 370920800
+configs {
+  config {
+    key: "allow_merging_rtt_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "D0635100654A8CE8680CF8D5FD098483CC2EFAB3C58A983839C49262F8EAF221:md.idc.my"
+    }
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_settings_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+}

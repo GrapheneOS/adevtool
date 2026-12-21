@@ -1,0 +1,168 @@
+canonical_name: "s314420"
+version: 370920800
+apns {
+  apn {
+    name: "Cox MSO"
+    value: "internet.cox.com"
+    type: DEFAULT
+    protocol: IPV4V6
+  }
+}
+configs {
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_additional_international_roaming_network_string_array"
+    text_array {
+      item: "310110"
+      item: "310140"
+      item: "310400"
+      item: "310470"
+      item: "311170"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_modem_diagnostics_and_performance_tuning_location_string"
+    text_value: "enable=true,number=5"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wifi_cellular_switch_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "opportunistic.5g_backoff_time_long"
+    long_value: 30000
+  }
+  config {
+    key: "opportunistic.5g_data_switch_exit_hysteresis_time_long"
+    long_value: 500
+  }
+  config {
+    key: "opportunistic.5g_data_switch_exit_hysteresis_time_long_bundle"
+    bundle {
+      config {
+        key: "48"
+        int_value: 500
+      }
+      config {
+        key: "71"
+        int_value: 500
+      }
+    }
+  }
+  config {
+    key: "opportunistic.5g_data_switch_hysteresis_time_long"
+    long_value: 3000
+  }
+  config {
+    key: "opportunistic.5g_data_switch_hysteresis_time_long_bundle"
+    bundle {
+      config {
+        key: "48"
+        int_value: 3000
+      }
+      config {
+        key: "71"
+        int_value: 3000
+      }
+    }
+  }
+  config {
+    key: "opportunistic.5g_max_backoff_time_long"
+    long_value: 90000
+  }
+  config {
+    key: "opportunistic.5g_ping_pong_time_long"
+    long_value: 60000
+  }
+  config {
+    key: "opportunistic.entry_threshold_ss_rsrp_int_bundle"
+    bundle {
+      config {
+        key: "48"
+        int_value: -115
+      }
+      config {
+        key: "71"
+        int_value: -106
+      }
+    }
+  }
+  config {
+    key: "opportunistic.entry_threshold_ss_rsrq_double_bundle"
+    bundle {
+      config {
+        key: "48"
+        double_value: -18.5
+      }
+      config {
+        key: "71"
+        double_value: -18.5
+      }
+    }
+  }
+  config {
+    key: "opportunistic.exit_threshold_ss_rsrp_int_bundle"
+    bundle {
+      config {
+        key: "48"
+        int_value: -123
+      }
+      config {
+        key: "71"
+        int_value: -109
+      }
+    }
+  }
+  config {
+    key: "opportunistic.exit_threshold_ss_rsrq_double_bundle"
+    bundle {
+      config {
+        key: "48"
+        double_value: -20
+      }
+      config {
+        key: "71"
+        double_value: -20
+      }
+    }
+  }
+  config {
+    key: "opportunistic_network_entry_threshold_rssnr_int"
+    int_value: -100
+  }
+  config {
+    key: "opportunistic_network_exit_threshold_rssnr_int"
+    int_value: -110
+  }
+  config {
+    key: "ping_test_before_data_switch_bool"
+    bool_value: true
+  }
+}

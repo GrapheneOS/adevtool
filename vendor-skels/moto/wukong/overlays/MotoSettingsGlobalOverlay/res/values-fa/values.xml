@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">پیدا کردن حسگر</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">بازکردن قفل با اثر انگشت</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">عالی بود! ادامه دهید</string>
+    <string name="sound_settings">صدا و لرزش</string>
+</resources>

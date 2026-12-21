@@ -1,0 +1,12 @@
+canonical_name: "s54501"
+version: 370920800
+apns {
+  apn {
+    name: "Kiribati - TSKL"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

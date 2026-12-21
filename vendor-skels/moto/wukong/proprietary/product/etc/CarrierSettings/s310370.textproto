@@ -1,0 +1,20 @@
+canonical_name: "s310370"
+version: 370920800
+apns {
+  apn {
+    name: "Docomo Pacific"
+    value: "gcpos"
+    type: MMS
+    mmsc: "http://mms.guamcell.cskyu.us:6672/"
+    mmsc_proxy: "209.4.229.82"
+    mmsc_proxy_port: "9201"
+  }
+  apn {
+    name: "Docomo Pacific"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

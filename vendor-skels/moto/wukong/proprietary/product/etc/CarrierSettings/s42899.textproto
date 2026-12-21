@@ -1,0 +1,12 @@
+canonical_name: "s42899"
+version: 370920800
+apns {
+  apn {
+    name: "MobiCom"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

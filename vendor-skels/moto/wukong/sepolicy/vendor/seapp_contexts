@@ -1,0 +1,4 @@
+user=_app seinfo=platform name=com.qualcomm.timeservice domain=vendor_timeservice_app type=app_data_file levelFrom=all
+user=oem_2918 seinfo=platform name=.qtidataservices domain=vendor_qtidataservices_app type=app_data_file levelFrom=all
+user=_app seinfo=platform name=.qms domain=vendor_qms_app type=app_data_file levelFrom=all
+user=oem_2920 seinfo=platform isPrivApp=true name=vendor.qti.framework.utils domain=vendor_framework_utils_app_default type=app_data_file levelFrom=all

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">"Tieni premuta l'icona del sensore per avviare la registrazione dell'impronta."</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">"Ora puoi sbloccare il telefono, effettuare l'accesso ed eseguire pagamenti con la tua impronta"</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Tocca il sensore sulla parte inferiore dello schermo</string>
+</resources>

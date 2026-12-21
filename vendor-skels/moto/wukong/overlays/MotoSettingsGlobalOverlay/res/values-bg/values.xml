@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Намиране на сензора</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Отключване с отпечатъка ви</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Страхотно! Продължавайте</string>
+    <string name="sound_settings">Звук и вибриране</string>
+</resources>

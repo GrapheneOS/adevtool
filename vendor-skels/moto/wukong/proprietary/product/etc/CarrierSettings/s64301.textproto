@@ -1,0 +1,12 @@
+canonical_name: "s64301"
+version: 370920800
+apns {
+  apn {
+    name: "mCel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,80 @@
+canonical_name: "s23458"
+version: 370920800
+apns {
+  apn {
+    name: "3G HSDPA"
+    value: "3gpronto"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Manx Telecom Pay Monthly MMS"
+    value: "mms.manxpronto.net"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    mmsc: "http://mms.manxpronto.net:8002"
+    mmsc_proxy: "195.10.99.46"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Manx Telecom Prepay MMS"
+    value: "mms.prontogo.net"
+    type: MMS
+    user: "mmsgo"
+    password: "mmsgo"
+    mmsc: "http://mms.manxpronto.net:8002"
+    mmsc_proxy: "195.10.99.41"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Manx Telecom Contract WEB"
+    value: "web.manxpronto.net"
+    type: DEFAULT
+    type: SUPL
+    user: "gprs"
+    password: "gprs"
+  }
+}
+configs {
+  config {
+    key: "default_vm_number_string"
+    text_value: "121"
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: true
+  }
+}

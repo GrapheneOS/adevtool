@@ -1,0 +1,12 @@
+canonical_name: "s64901"
+version: 370920800
+apns {
+  apn {
+    name: "MTC"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

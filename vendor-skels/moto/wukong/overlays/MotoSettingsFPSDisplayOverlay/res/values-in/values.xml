@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Sentuh dan tahan ikon sensor untuk mulai merekam sidik jari Anda.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Kini Anda dapat membuka kunci, masuk, dan melakukan pembayaran dengan sidik jari</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Sentuh sensor di bagian bawah layar</string>
+</resources>

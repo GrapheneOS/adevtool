@@ -1,0 +1,452 @@
+canonical_name: "s313100gid1_3d_52ff"
+version: 370920800
+apns {
+  apn {
+    name: "AT&T FirstNet IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "ATT FirstNet 5GC Phone"
+    value: "firstnet-5gcphone"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: FOTA
+    mmsc: "http://mmsc.mobile.att.net"
+    mmsc_proxy: "proxy.mobile.att.net"
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1342
+    user_editable: false
+  }
+  apn {
+    name: "ATT FirstNet 5GC Hotspot"
+    value: "firstnet-5gchotspot"
+    type: DUN
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1342
+    user_visible: false
+  }
+  apn {
+    name: "ATT FirstNet 5GC Phone"
+    value: "firstnet-5gcphone"
+    type: XCAP
+    bearer_bitmask: "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1430
+    user_visible: false
+    user_editable: false
+  }
+  apn {
+    name: "ATT FirstNet 5GC Phone (xcap)"
+    value: "firstnet-5gcphone"
+    type: XCAP
+    bearer_bitmask: "18"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1300
+    user_visible: false
+    user_editable: true
+  }
+  apn {
+    name: "ATT FirstNet-Phone SOS"
+    value: ""
+    type: EMERGENCY
+    bearer_bitmask: "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1430
+    user_visible: false
+  }
+  apn {
+    name: "ATT FirstNet-Phone SOS(wifi)"
+    value: "sos"
+    type: EMERGENCY
+    bearer_bitmask: "18"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1300
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "additional_nr_advanced_bands_int_array"
+    int_array {
+      item: 77
+    }
+  }
+  config {
+    key: "additional_nr_nsa_advanced_bands_int_array"
+    int_array {
+      item: 77
+    }
+  }
+  config {
+    key: "allow_hold_call_during_emergency_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "8C960CA3CBF4A9DA851774F2DE072E57B1289A9CF7D6BDA4A6B386A42BC4FFB3:com.trustonic.telecoms.standard.dlc,com.trustonic.telecoms.client.standard.dlc.playground,com.trustonic.telecoms.standard.dpc"
+      item: "7413E2B365230E1BCB294D687C3B87EE5BC7E3F9:com.trustonic.telecoms.standard.dlc,com.trustonic.telecoms.client.standard.dlc.playground,com.trustonic.telecoms.standard.dpc"
+    }
+  }
+  config {
+    key: "carrier_data_call_retry_config_strings"
+    text_array {
+      item: "default:default_randomization=2000,10000,18000:5000,720000:5000,2160000:5000"
+      item: "mms:default_randomization=2000,10000,18000:5000,720000:5000,2160000:5000"
+      item: "others:max_retries=3,5000,5000,5000"
+    }
+  }
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_metered_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+    }
+  }
+  config {
+    key: "carrier_metered_roaming_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+    }
+  }
+  config {
+    key: "carrier_name_override_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_name_string"
+    text_value: ""
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vowifi_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "config_enable_network_mode_bool"
+    bool_value: false
+  }
+  config {
+    key: "config_hide_roaming_status_in_sim_status_bool"
+    bool_value: true
+  }
+  config {
+    key: "csp_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1342
+  }
+  config {
+    key: "display_in_call_notification_wifi_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_enhanced_4g_lte_bool"
+    bool_value: false
+  }
+  config {
+    key: "enableSMSDeliveryReports"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "ftr_5083_att_enable_disable_2g_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_ims_apn_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 1048576
+  }
+  config {
+    key: "mmsRoamingAutoRetrieveByDefault"
+    bool_value: true
+  }
+  config {
+    key: "moto_additional_international_roaming_network_string_array"
+    text_array {
+      item: "310110"
+      item: "310140"
+      item: "310400"
+      item: "310470"
+      item: "311170"
+    }
+  }
+  config {
+    key: "moto_carrier_airplane_mode_alert_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_carrier_specific_rtt_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_carrier_specific_vt_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_carrier_specific_wfc_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_config_spn_display_rule_array"
+    text_array {
+      item: "HOME,2"
+      item: "ROAMING,2"
+    }
+  }
+  config {
+    key: "moto_custom_config_string"
+    text_value: "\n            <moto_config channel_id=\"att|attpre|cricket\">\n                <boolean name=\"carrier_vt_available_bool\" value=\"true\" />\n                <boolean name=\"carrier_wfc_ims_available_bool\" value=\"true\" />\n                <boolean name=\"use_rcs_presence_bool\" value=\"false\" />\n                <boolean name=\"moto_ignore_ir94videoauth_for_video_calls\" value=\"false\" />\n                <boolean name=\"ims.ims_single_registration_required_bool\" value=\"false\" />\n                <boolean name=\"ims.enable_presence_publish_bool\" value=\"false\"/>\n                <boolean name=\"ims.enable_presence_capability_exchange_bool\" value=\"false\"/>\n                <boolean name=\"ims.rcs_request_forbidden_by_sip_489_bool\" value=\"true\"/>\n                <boolean name=\"use_acs_for_rcs_bool\" value=\"false\"/>\n            </moto_config>\n        "
+  }
+  config {
+    key: "moto_custom_config_string_att_ckt_fn_signal_strength_config"
+    text_value: "\n            <moto_config wave_at_least=\"2025.4\">\n                <int name=\"moto_signal_strength_max_level_int\" value=\"4\"/>\n                <int-array name=\"5g_nr_ssrsrp_thresholds_int_array\" num=\"4\">\n                    <item value=\"-140\"/>\n                    <item value=\"-122\"/>\n                    <item value=\"-110\"/>\n                    <item value=\"-100\"/>\n                </int-array>\n                <int-array name=\"lte_rsrp_thresholds_int_array\" num=\"4\">\n                    <item value=\"-140\"/>\n                    <item value=\"-122\"/>\n                    <item value=\"-110\"/>\n                    <item value=\"-100\"/>\n                </int-array>\n            </moto_config>\n        "
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_custom_config_string_nr_config_for_product_wave"
+    text_value: "\n            <moto_config wave_at_least=\"2026.4\" channel_id=\"att|attpre|cricket|cc\">\n                <int-array name=\"carrier_nr_availabilities_int_array\" num=\"2\">\n                    <item value=\"1\"/>\n                    <item value=\"2\"/>\n                </int-array>\n            </moto_config>\n        "
+  }
+  config {
+    key: "moto_custom_rcd_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_delete_WEA_database"
+    bool_value: true
+  }
+  config {
+    key: "moto_enriched_call_common_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_force_empty_plmn_when_no_cellular_service_with_wfc_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_ims_useragent_format_str"
+    text_value: "att"
+  }
+  config {
+    key: "moto_iqi_toggle_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_lppe_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_modem_diagnostics_and_performance_tuning_location_string"
+    text_value: "enable=true,number=5"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_hd_icon_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_uce_video_feature_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_update_ims_useragent_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_vt_common_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wifi_cellular_switch_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "new_apn_default_value_fields_string_array"
+    text_array {
+      item: "type:default"
+      item: "protocol:IPV4V6"
+      item: "roaming_protocol:IPV4V6"
+    }
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "310"
+      item: "311"
+      item: "312"
+      item: "313"
+      item: "314"
+      item: "315"
+      item: "316"
+    }
+  }
+  config {
+    key: "nr_advanced_threshold_bandwidth_khz_int"
+    int_value: 50000
+  }
+  config {
+    key: "read_only_apn_types_string_array"
+    text_array {
+      item: "dun"
+    }
+  }
+  config {
+    key: "read_only_hidden_menu_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "roaming_operator_string_array"
+    text_array {
+      item: "310110"
+      item: "310140"
+      item: "310400"
+      item: "310470"
+      item: "311170"
+    }
+  }
+  config {
+    key: "rtt_auto_upgrade_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_for_vt_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_supported_while_roaming_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_iccid_in_sim_status_bool"
+    bool_value: true
+  }
+  config {
+    key: "support_video_conference_call_bool"
+    bool_value: true
+  }
+  config {
+    key: "tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "volte_replacement_rat_int"
+    int_value: 3
+  }
+  config {
+    key: "wifi.carrier_profiles_version_int"
+    int_value: 3
+  }
+  config {
+    key: "wifi.passpoint_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><PasspointProfile autojoin=\"false\" DynamicRealm=\"true\"><PPSMO><![CDATA[<MgmtTree xmlns=\"syncml:dmddf1.2\"><VerDTD>1.2</VerDTD><Node><NodeName>PerProviderSubscription</NodeName><RTProperties><Type><DDFName>urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0</DDFName></Type></RTProperties><Node><NodeName>i001</NodeName><Node><NodeName>HomeSP</NodeName><Node><NodeName>FriendlyName</NodeName><Value>AT&amp;T Secure Wi-Fi</Value></Node><Node><NodeName>FQDN</NodeName><Value>wlan.mnc100.mcc313.3gppnetwork.org</Value></Node></Node><Node><NodeName>Credential</NodeName><Node><NodeName>Realm</NodeName><Value>wlan.mnc100.mcc313.3gppnetwork.org</Value></Node><Node><NodeName>SIM</NodeName><Node><NodeName>IMSI</NodeName><Value>313100*</Value></Node><Node><NodeName>EAPType</NodeName><Value>23</Value></Node></Node></Node></Node></Node></MgmtTree>]]></PPSMO></PasspointProfile>"
+    }
+  }
+}

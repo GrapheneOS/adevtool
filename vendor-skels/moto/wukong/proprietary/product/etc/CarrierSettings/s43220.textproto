@@ -1,0 +1,20 @@
+canonical_name: "s43220"
+version: 370920800
+apns {
+  apn {
+    name: "RighTel-MMS"
+    value: "RighTel-WAP"
+    type: MMS
+    mmsc: "http://10.200.40.55:38090/was"
+    mmsc_proxy: "10.200.39.10"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "rightel"
+    value: "rightel"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

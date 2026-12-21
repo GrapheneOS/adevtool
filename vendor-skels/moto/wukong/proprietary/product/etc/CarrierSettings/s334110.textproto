@@ -1,0 +1,12 @@
+canonical_name: "s334110"
+version: 370920800
+apns {
+  apn {
+    name: "Internet"
+    value: "internet"
+    type: DEFAULT
+    type: DUN
+  }
+}
+configs {
+}

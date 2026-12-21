@@ -1,0 +1,22 @@
+canonical_name: "s73401"
+version: 370920800
+apns {
+  apn {
+    name: "Venezuela:Digitel:MMS:1"
+    value: "expresate.digitel.ve"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.412.com.ve/servlets/mms"
+    mmsc_proxy: "10.99.0.10"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Venezuela:Digitel:WEB:1"
+    value: "gprsweb.digitel.ve"
+    type: DEFAULT
+    type: DUN
+    authtype: 1
+  }
+}
+configs {
+}

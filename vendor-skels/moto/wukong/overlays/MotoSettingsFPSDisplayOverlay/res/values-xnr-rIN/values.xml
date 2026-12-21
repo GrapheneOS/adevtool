@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">अपने फिंगरप्रिंट जो रिकॉर्ड करना शुरू करने तांए सेंसर आइकन जो स्पर्श करा कने पकड़ें।</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">अब तुहां अपणे फ़िंगरप्रिंट ते अनलॉक, लॉग इन कन्ने भुगतान कर सकदे</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">स्क्रीन दे नीचे सेंसर जो स्पर्श करा</string>
+</resources>

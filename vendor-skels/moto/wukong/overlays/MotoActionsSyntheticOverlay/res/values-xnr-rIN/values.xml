@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">अगर तोहांदी बैटरी हमेशा 100% तिकर चार्ज रहती ए तो एह तेजी ते पुरानी हो जांदी ए। नियमित रूप ते चार्जिंग जो 80% तिकर सीमित करके अपनी बैटरी जो स्वस्थ रक्खा।</string>
+    <string name="battery_protection_title">बैटरी प्रोटेक्शन</string>
+    <string name="battery_protection_use_toggle_title">बैटरी सुरक्षा दा इस्तेमाल करा</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">चार्जिंग 80% तिकर सीमित</string>
+</resources>

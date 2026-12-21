@@ -1,0 +1,24 @@
+canonical_name: "s62006"
+version: 370920800
+apns {
+  apn {
+    name: "Airtel"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "Airtel mms"
+    value: "mms/airtel mms"
+    type: MMS
+    authtype: 0
+    mmsc: "http://100.1.201.171:10021/mmsc"
+    mmsc_proxy: "100.1.201.172"
+    mmsc_proxy_port: "8799"
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+canonical_name: "s43604"
+version: 370920800
+apns {
+  apn {
+    name: "Babilon-M"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,13 @@
+canonical_name: "s64110"
+version: 370920800
+apns {
+  apn {
+    name: "MTN Internet UG"
+    value: "yellopix.mtn.co.ug"
+    type: DEFAULT
+    proxy: "10.120.0.138"
+    port: "8080"
+  }
+}
+configs {
+}

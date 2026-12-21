@@ -1,0 +1,24 @@
+canonical_name: "s25035"
+version: 370920800
+apns {
+  apn {
+    name: "MOTIV Internet"
+    value: "inet.ycc.ru"
+    type: DEFAULT
+    type: SUPL
+    user: "motiv"
+    password: "motiv"
+    authtype: 2
+  }
+  apn {
+    name: "MOTIV MMS"
+    value: "mms.ycc.ru"
+    type: MMS
+    authtype: 2
+    mmsc: "http://mms.ycc.ru"
+    mmsc_proxy: "172.16.2.10"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

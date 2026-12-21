@@ -1,0 +1,33 @@
+<!--
+    Input:
+        hardware/qcom/display/composer/vendor.qti.hardware.display.composer-service3_v5.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>android.hardware.graphics.composer3</name>
+        <version>5</version>
+        <fqname>IComposer/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.qti.hardware.display.aiqe</name>
+        <version>3</version>
+        <fqname>IDisplayAiqe/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.qti.hardware.display.color</name>
+        <fqname>IDisplayColor/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.qti.hardware.display.config</name>
+        <version>18</version>
+        <fqname>IDisplayConfig/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.qti.hardware.display.postproc</name>
+        <fqname>IDisplayPostproc/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.qti.hardware.qacs.ambientdatacapture</name>
+        <fqname>IAmbientDataCapture/default</fqname>
+    </hal>
+</manifest>

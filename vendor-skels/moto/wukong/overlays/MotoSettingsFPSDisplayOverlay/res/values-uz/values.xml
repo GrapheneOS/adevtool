@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Ekrandagi sensor belgisini bosing va ushlab turing. Barmoq izini yozish uchun sensorga bir necha marta teginish kerak.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Endi siz barmoq izingiz bilan blokdan chiqarishingiz, tizimga kirishingiz va to‘lovlarni amalga oshirishingiz mumkin</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Ekranning pastki qismidagi sensorga teging</string>
+</resources>

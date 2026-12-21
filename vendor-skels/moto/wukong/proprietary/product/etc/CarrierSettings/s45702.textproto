@@ -1,0 +1,12 @@
+canonical_name: "s45702"
+version: 370920800
+apns {
+  apn {
+    name: "ETL"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

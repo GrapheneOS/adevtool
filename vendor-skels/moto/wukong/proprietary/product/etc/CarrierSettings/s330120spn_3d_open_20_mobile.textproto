@@ -1,0 +1,141 @@
+canonical_name: "s330120spn_3d_open_20_mobile"
+version: 370920800
+apns {
+  apn {
+    name: "Openmobile Ota"
+    value: "iota.openmobilepr.com"
+    type: FOTA
+    bearer_bitmask: "13|14|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+  }
+  apn {
+    name: "Openmobile eHRPD"
+    value: "sp.openmobilepr.com"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    bearer_bitmask: "13|14|20"
+    mmsc: "http://mms.openmobilepr.com"
+    mmsc_proxy_port: "1981"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+  }
+  apn {
+    name: "Openmobile Tether"
+    value: "tethering.openmobilepr.com"
+    type: DUN
+    bearer_bitmask: "13|14|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+  }
+  apn {
+    name: "openmobile"
+    value: "CdmaNai"
+    type: DEFAULT
+    type: MMS
+    type: DUN
+    bearer_bitmask: "4|5|6|7|8|12"
+    mmsc: "http://mms.openmobilepr.com"
+    mmsc_proxy_port: "1981"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+  config {
+    key: "carrier_allow_turnoff_ims_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_eri_file_name_string"
+    text_value: "eri_330120.xml"
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_provisioning_required_bool"
+    bool_value: true
+  }
+  config {
+    key: "cdma_3waycall_flash_delay_int"
+    int_value: 70
+  }
+  config {
+    key: "config_telephony_use_own_number_for_voicemail_bool"
+    bool_value: true
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1428
+  }
+  config {
+    key: "disable_cdma_activation_code_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: false
+  }
+  config {
+    key: "force_imei_bool"
+    bool_value: true
+  }
+  config {
+    key: "httpParams"
+    text_value: "X-MDN: ##LINE1##"
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 1048576
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "mmsRoamingAutoRetrieveByDefault"
+    bool_value: true
+  }
+  config {
+    key: "moto_auto_resume_holding_call"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_apn_setting_cdma_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 1
+  }
+}

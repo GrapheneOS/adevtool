@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Батерията ви се износва по-бързо, ако постоянно се зарежда до 100%. Поддържайте я в добро състояние, като редовно ограничавате зареждането до 80%.</string>
+    <string name="battery_protection_title">Защита на батерията</string>
+    <string name="battery_protection_use_toggle_title">Използване на Защита на батерията</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Зареждането е ограничено до 80%</string>
+</resources>

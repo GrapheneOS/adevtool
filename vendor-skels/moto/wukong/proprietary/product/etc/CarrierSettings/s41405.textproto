@@ -1,0 +1,12 @@
+canonical_name: "s41405"
+version: 370920800
+apns {
+  apn {
+    name: "Ooredoo Internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

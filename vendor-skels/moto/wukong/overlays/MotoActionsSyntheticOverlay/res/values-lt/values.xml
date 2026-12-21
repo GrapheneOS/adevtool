@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Akumuliatorius greičiau sensta, jei jis visada įkraunamas 100 %. Pasirūpinkite akumuliatoriaus būsena reguliariai ribodami įkrovimą iki 80 %.</string>
+    <string name="battery_protection_title">Akumuliatoriaus apsauga</string>
+    <string name="battery_protection_use_toggle_title">Naudoti akumuliatoriaus apsaugą</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Įkrovimas apribotas iki 80%</string>
+</resources>

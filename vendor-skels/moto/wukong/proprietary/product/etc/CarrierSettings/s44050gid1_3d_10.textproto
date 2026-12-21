@@ -1,0 +1,270 @@
+canonical_name: "s44050gid1_3d_10"
+version: 370920800
+apns {
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1440
+    user_visible: false
+  }
+  apn {
+    name: "5G NET"
+    value: "uad5gn.au-net.ne.jp"
+    type: DEFAULT
+    type: SUPL
+    user: "au@uad5gn.au-net.ne.jp"
+    password: "au"
+    authtype: 2
+    protocol: IPV4V6
+    mtu: 1440
+  }
+  apn {
+    name: "5G NET for DATA"
+    value: "au5g.au-net.ne.jp"
+    type: DEFAULT
+    type: SUPL
+    user: "user@au5g.au-net.ne.jp"
+    password: "au"
+    authtype: 2
+    protocol: IPV4V6
+    mtu: 1440
+  }
+  apn {
+    name: "KDDI admin"
+    value: "xcap"
+    type: XCAP
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+    user_editable: false
+  }
+  apn {
+    name: "sos"
+    value: "sos"
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,not_restricted_rrc_idle:5G"
+  }
+  config {
+    key: "5g_icon_display_grace_period_string"
+    text_value: "connected_mmwave,legacy,31;connected_mmwave,connected,31;connected_mmwave,not_restricted_rrc_con,31;connected,legacy,31;connected,not_restricted_rrc_con,31;not_restricted_rrc_idle,not_restricted_rrc_con,15"
+  }
+  config {
+    key: "additional_nr_advanced_bands_int_array"
+    int_array {
+      item: 77
+      item: 78
+      item: 79
+    }
+  }
+  config {
+    key: "allow_dedupe_apn_bool"
+    bool_value: false
+  }
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "call_forwarding_when_unreachable_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_redirection_service_component_name_string"
+    text_value: "com.android.dialer/com.motorola.dialer.app.assisteddialing.callredirection.AssistedDialCallRedirectionService"
+  }
+  config {
+    key: "carrier_additional_cbs_channels_strings"
+    text_array {
+      item: "0xA808:emergency=true,type=other"
+    }
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "108897103871B684844AA7C791E0C812AB3966576FB5D3713C2D11794C0600AD:com.kddi.cs.app001"
+      item: "5EA3181DF228B4F8B0DECC10B21783F8C6C397F1290F2395FE3E6FDB2B52E991:jp.uqmobile.uqmobileportalapp"
+      item: "891ABE3F0A0D794AD46200DC2374AFF61AFA82711C360EE0CB49C3E6BB2BA006:jp.auone.wallet"
+      item: "1001568BB4A4E65F68C8B0F2E5C9EBC97FF719898F39E421DAF29A8DACEAAF1B:com.kddi.android.cmail"
+    }
+  }
+  config {
+    key: "carrier_default_2g_protection_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_name_override_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_name_string"
+    text_value: "au"
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1420
+  }
+  config {
+    key: "disable_dun_apn_while_roaming_with_preset_apn_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "supl.google.com"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "1"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20000"
+  }
+  config {
+    key: "gsm_nonroaming_networks_string_array"
+    text_array {
+      item: "44091"
+      item: "44092"
+      item: "44093"
+      item: "44094"
+    }
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_config_nr_advanced_threshold_bandwidth_array"
+    text_array {
+      item: "77,100000"
+      item: "78,100000"
+      item: "79,100000"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_disable_tethering_when_dun_pdn_reject_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_extra_types_to_default_apn_string_array"
+    text_array {
+      item: "ia"
+    }
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_reset_retry_delay_for_permanent_failure_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_reset_timer_start_from_nr_advanced_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_voice_domain_pref_ignore_bool"
+    bool_value: true
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "440091"
+      item: "440093"
+      item: "440094"
+    }
+  }
+  config {
+    key: "nr_advanced_requires_single_cc_above_bandwidth_threshold"
+    bool_value: true
+  }
+  config {
+    key: "nr_advanced_threshold_bandwidth_khz_int"
+    int_value: 100000
+  }
+  config {
+    key: "nr_timers_reset_if_non_endc_and_rrc_idle_bool"
+    bool_value: true
+  }
+  config {
+    key: "read_only_apn_types_string_array"
+    text_array {
+      item: "ims"
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_blocking_pay_phone_option_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 10
+  }
+}

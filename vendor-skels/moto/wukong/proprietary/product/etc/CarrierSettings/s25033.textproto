@@ -1,0 +1,10 @@
+canonical_name: "s25033"
+version: 370920800
+apns {
+  apn {
+    name: "internet"
+    value: "internet.sts.ru"
+  }
+}
+configs {
+}

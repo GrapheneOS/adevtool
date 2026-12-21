@@ -1,0 +1,22 @@
+canonical_name: "s50512"
+version: 370920800
+apns {
+  apn {
+    name: "3Internet"
+    value: "3netaccess"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "3"
+    value: "3services"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    mmsc: "http://mmsc.three.net.au:10021/mmsc"
+    mmsc_proxy: "10.176.57.25"
+    mmsc_proxy_port: "8799"
+  }
+}
+configs {
+}

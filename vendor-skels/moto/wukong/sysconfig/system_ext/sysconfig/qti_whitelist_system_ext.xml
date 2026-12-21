@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<config>
+  <allow-implicit-broadcast action="org.codeaurora.intent.action.PRE_ALERTING_CALL_INFO"/>
+</config>

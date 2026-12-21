@@ -1,0 +1,12 @@
+canonical_name: "s41401"
+version: 370920800
+apns {
+  apn {
+    name: "MPT"
+    value: "mptnet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,11 @@
+canonical_name: "s64101"
+version: 370920800
+apns {
+  apn {
+    name: "Airtel Internet UG"
+    value: "internet"
+    type: DEFAULT
+  }
+}
+configs {
+}

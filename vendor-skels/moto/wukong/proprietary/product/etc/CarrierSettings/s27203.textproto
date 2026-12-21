@@ -1,0 +1,26 @@
+canonical_name: "s27203"
+version: 370920800
+apns {
+  apn {
+    name: "Meteor Data"
+    value: "data.mymeteor.ie"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "Meteor MMS"
+    value: "mms.mymeteor.ie"
+    type: MMS
+    user: "my"
+    password: "mms"
+    authtype: 0
+    mmsc: "http://mms.mymeteor.ie"
+    mmsc_proxy: "10.85.85.85"
+    mmsc_proxy_port: "8799"
+  }
+}
+configs {
+}

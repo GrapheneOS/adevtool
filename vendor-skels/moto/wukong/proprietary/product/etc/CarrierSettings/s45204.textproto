@@ -1,0 +1,20 @@
+canonical_name: "s45204"
+version: 370920800
+apns {
+  apn {
+    name: "Viettel GPRS"
+    value: "v-internet"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Viettel MMS"
+    value: "v-mms"
+    type: MMS
+    mmsc: "http://mms.viettelmobile.com.vn/mms/wapenc"
+    mmsc_proxy: "192.168.233.10"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

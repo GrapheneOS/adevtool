@@ -1,0 +1,35 @@
+canonical_name: "s40433"
+version: 370920800
+apns {
+  apn {
+    name: "Aircel Internet"
+    value: "aircelgprs"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Aircel MMS"
+    value: "aircelmms"
+    type: MMS
+    mmsc: "  http://172.17.83.67/servlets/mms"
+    mmsc_proxy: "172.17.83.69"
+    mmsc_proxy_port: "8080"
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Aircel WAP"
+    value: "aircelwap"
+    type: DEFAULT
+    type: SUPL
+    proxy: "172.17.83.69"
+    port: "8080"
+    protocol: IPV4V6
+  }
+}
+configs {
+}

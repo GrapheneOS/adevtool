@@ -1,0 +1,31 @@
+canonical_name: "s45401"
+version: 370920800
+apns {
+  apn {
+    name: "New World internet"
+    value: "internet"
+    type: DEFAULT
+    authtype: 1
+  }
+  apn {
+    name: "New World MMS"
+    value: "MMS"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mmsc.nwmobility.com:8002"
+    mmsc_proxy: "192.168.111.1"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "New World"
+    value: "wap"
+    type: DEFAULT
+    proxy: "192.168.111.1"
+    port: "8080"
+    user: "wwm"
+    password: "wwm"
+    authtype: 1
+  }
+}
+configs {
+}

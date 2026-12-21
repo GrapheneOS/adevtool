@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">גע בסמל החיישן שבמסך והחזק. תצטרך לגעת בחיישן מספר פעמים כדי לתעד את טביעת האצבע שלך.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">כעת תוכל לבטל את נעילת הטלפון, להיכנס ולבצע תשלומים באמצעות טביעת האצבע</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">גע בחיישן שבתחתית המסך</string>
+</resources>

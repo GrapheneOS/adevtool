@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Износ батареи происходит быстрее, если всегда заряжать ее до 100 %. Защитите батарею, регулярно ограничивая зарядку до 80 %.</string>
+    <string name="battery_protection_title">Защита батареи</string>
+    <string name="battery_protection_use_toggle_title">Защита батареи</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Зарядка останавливается при достижении 80 %</string>
+</resources>

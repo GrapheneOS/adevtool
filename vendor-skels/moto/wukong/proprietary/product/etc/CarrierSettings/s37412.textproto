@@ -1,0 +1,23 @@
+canonical_name: "s37412"
+version: 370920800
+apns {
+  apn {
+    name: "Trinidad And Tobago:Bmobile:Internet"
+    value: "internet"
+    type: DEFAULT
+    type: DUN
+    authtype: 1
+    mmsc: "http://www.time4lime.com/"
+  }
+  apn {
+    name: "Trinidad And Tobago:Bmobile:MMS"
+    value: "mms"
+    type: MMS
+    authtype: 1
+    mmsc: "http://192.168.210.104/mmrelay.app"
+    mmsc_proxy: "192.168.210.105"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

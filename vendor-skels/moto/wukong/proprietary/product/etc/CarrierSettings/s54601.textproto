@@ -1,0 +1,12 @@
+canonical_name: "s54601"
+version: 370920800
+apns {
+  apn {
+    name: "Mobilis"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,22 @@
+canonical_name: "s22865"
+version: 370920800
+apns {
+  apn {
+    name: "NX"
+    value: "chili"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: IA
+    authtype: 0
+    protocol: IPV4V6
+  }
+  apn {
+    name: "ims"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+  }
+}
+configs {
+}

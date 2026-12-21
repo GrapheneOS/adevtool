@@ -1,0 +1,13 @@
+canonical_name: "s23104"
+version: 370920800
+apns {
+  apn {
+    name: "TMO XCAP"
+    value: "hos"
+    type: CBS
+    protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+}

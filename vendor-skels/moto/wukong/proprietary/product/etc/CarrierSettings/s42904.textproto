@@ -1,0 +1,12 @@
+canonical_name: "s42904"
+version: 370920800
+apns {
+  apn {
+    name: "SmartCell"
+    value: "Smart"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

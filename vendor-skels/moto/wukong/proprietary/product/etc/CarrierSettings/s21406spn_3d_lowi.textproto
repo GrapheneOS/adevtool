@@ -1,0 +1,223 @@
+canonical_name: "s21406spn_3d_lowi"
+version: 370920800
+apns {
+  apn {
+    name: "Internet"
+    value: "enabler.es"
+    type: DEFAULT
+    protocol: IP
+    roaming_protocol: IP
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "HOS"
+    value: "hos"
+    type: XCAP
+    protocol: IP
+    roaming_protocol: IP
+    user_visible: false
+  }
+  apn {
+    name: "EMERGENCY"
+    value: "EMERGENCY"
+    type: EMERGENCY
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "allow_merging_rtt_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 2
+  }
+  config {
+    key: "carrier_metered_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+      item: "supl"
+    }
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+      item: 2
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "display_wifi_call_icon_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "enabledMMS"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enable_2g_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: false
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_allow_ect_over_cs"
+    bool_value: true
+  }
+  config {
+    key: "moto_config_spn_display_rule_array"
+    text_array {
+      item: "HOME,2"
+      item: "ROAMING,2"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_operator_name_replace_string_array"
+    text_array {
+      item: "ANY|[PNN]"
+    }
+  }
+  config {
+    key: "moto_preferred_display_name"
+    text_value: "[PNN]"
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wfc_spn"
+    text_value: "[PNN]"
+  }
+  config {
+    key: "moto_wfc_spn_formats_array"
+    text_array {
+      item: "%s"
+      item: "%s WiFi Call"
+    }
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_settings_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 5
+  }
+  config {
+    key: "smsUsesSimpleCharactersOnly"
+    bool_value: true
+  }
+  config {
+    key: "unloggable_numbers_string_array"
+    text_array {
+      item: "016"
+      item: "017"
+      item: "021"
+      item: "024"
+      item: "116111"
+      item: "900018018"
+    }
+  }
+  config {
+    key: "vonr_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "wfc_spn_format_idx_int"
+    int_value: 1
+  }
+  config {
+    key: "wifi.carrier_profiles_version_int"
+    int_value: 1
+  }
+  config {
+    key: "wifi.network_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>VodafoneWiFi</SSID><Credential><SIM><EAPType>23</EAPType></SIM></Credential></WifiNetwork>"
+    }
+  }
+  config {
+    key: "wifi_calling_settings_title"
+    text_value: "Llamadas WiFi"
+  }
+}

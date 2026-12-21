@@ -1,0 +1,512 @@
+canonical_name: "s311583"
+version: 370920800
+apns {
+  apn {
+    name: "UScellular"
+    value: "ims"
+    type: IMS
+    bearer_bitmask: "1|2|3|9|10|11|14|15|16|17|18|19|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    profile_id: 2
+    user_visible: false
+  }
+  apn {
+    name: "UScellular"
+    value: "ims"
+    type: IMS
+    bearer_bitmask: "4|5|6|7|8|12|13"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    profile_id: 4
+    modem_cognitive: true
+    user_visible: false
+  }
+  apn {
+    name: "UScellular"
+    value: "sos"
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "UScellular"
+    value: ""
+    type: DEFAULT
+    type: MMS
+    type: DUN
+    type: FOTA
+    bearer_bitmask: "4|5|6|7|8|12"
+    authtype: 3
+    mmsc: "http://mmsc1.uscc.net/mmsc/MMS"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1422
+    user_visible: false
+  }
+  apn {
+    name: "UScellular (Admin)"
+    value: "usccinternet"
+    type: MMS
+    type: FOTA
+    bearer_bitmask: "1|2|3|9|10|11|14|15|16|18|20"
+    mmsc: "http://mmsc1.uscc.net/mmsc/MMS"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1422
+    user_visible: false
+  }
+  apn {
+    name: "UScellular"
+    value: "usccinternet"
+    type: DEFAULT
+    type: DUN
+    type: HIPRI
+    type: IA
+    bearer_bitmask: "1|2|3|9|10|11|14|15|16|18|20"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1422
+  }
+}
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,connected_rrc_idle:5G,not_restricted_rrc_idle:5G,not_restricted_rrc_con:5G"
+  }
+  config {
+    key: "additional_nr_advanced_bands_int_array"
+    int_array {
+      item: 41
+      item: 48
+      item: 77
+    }
+  }
+  config {
+    key: "additional_settings_call_waiting_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "additional_settings_caller_id_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "allowAttachAudio"
+    bool_value: true
+  }
+  config {
+    key: "call_forwarding_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_redirection_service_component_name_string"
+    text_value: "com.motorola.callredirectionservice/.usc.UscCallRedirectionService"
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "8C960CA3CBF4A9DA851774F2DE072E57B1289A9CF7D6BDA4A6B386A42BC4FFB3:com.trustonic.telecoms.standard.dlc,com.trustonic.telecoms.client.standard.dlc.playground,com.trustonic.telecoms.standard.dpc"
+      item: "7413E2B365230E1BCB294D687C3B87EE5BC7E3F9:com.trustonic.telecoms.standard.dlc,com.trustonic.telecoms.client.standard.dlc.playground,com.trustonic.telecoms.standard.dpc"
+    }
+  }
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_default_wfc_ims_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_roaming_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_eri_file_name_string"
+    text_value: "eri_usc.xml"
+  }
+  config {
+    key: "carrier_name_override_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_name_string"
+    text_value: "UScellular"
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+    }
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "cdma_3waycall_flash_delay_int"
+    int_value: 300
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "config_telephony_use_own_number_for_voicemail_bool"
+    bool_value: true
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1422
+  }
+  config {
+    key: "disable_cdma_activation_code_bool"
+    bool_value: true
+  }
+  config {
+    key: "display_in_call_notification_wifi_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "dtmf_type_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_enhanced_4g_lte_bool"
+    bool_value: false
+  }
+  config {
+    key: "editable_wfc_mode_bool"
+    bool_value: false
+  }
+  config {
+    key: "emailGatewayNumber"
+    text_value: ""
+  }
+  config {
+    key: "enableMMSReadReports"
+    bool_value: false
+  }
+  config {
+    key: "enableMultipartSMS"
+    bool_value: false
+  }
+  config {
+    key: "enable_update_address_for_mo"
+    bool_value: false
+  }
+  config {
+    key: "enabledNotifyWapMMSC"
+    bool_value: true
+  }
+  config {
+    key: "enabledTransID"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "force_imei_bool"
+    bool_value: true
+  }
+  config {
+    key: "gps.es_extension_sec"
+    text_value: "300"
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "NONE"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "0"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20000"
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_preferred_network_type_bool"
+    bool_value: true
+  }
+  config {
+    key: "httpParams"
+    text_value: "x-vzw-mdn: 1##LINE1NOCOUNTRYCODE##"
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "ims_conference_size_limit_int"
+    int_value: 5
+  }
+  config {
+    key: "imsserviceentitlement.entitlement_server_url_string"
+    text_value: "https://aes.mnc580.mcc311.pub.3gppnetwork.org/"
+  }
+  config {
+    key: "imsserviceentitlement.fcm_sender_id_string"
+    text_value: "1074633755707"
+  }
+  config {
+    key: "imsserviceentitlement.show_vowifi_webview_bool"
+    bool_value: true
+  }
+  config {
+    key: "is_ims_conference_size_enforced_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 1048576
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_additional_international_roaming_network_string_array"
+    text_array {
+      item: "204"
+    }
+  }
+  config {
+    key: "moto_config_spn_display_rule_array"
+    text_array {
+      item: "HOME,2"
+      item: "ROAMING,2"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_disable_5GSA_during_wfc_call"
+    bool_value: true
+  }
+  config {
+    key: "moto_hide_delete_action_for_non_user_deletable_apn"
+    bool_value: true
+  }
+  config {
+    key: "moto_merge_apns_without_checking_dun_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_modem_diagnostics_and_performance_tuning_location_string"
+    text_value: "enable=true,number=5"
+  }
+  config {
+    key: "moto_need_delay_otasp"
+    bool_value: true
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_5g_warning_on_volte_off_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_voice_domain_pref_ignore_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wfc_spn"
+    text_value: "UScellular"
+  }
+  config {
+    key: "moto_wifi_cellular_switch_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "new_apn_default_value_fields_string_array"
+    text_array {
+      item: "apn:usccinternet"
+      item: "bearer:14"
+      item: "protocol:IPV4V6"
+    }
+  }
+  config {
+    key: "new_apn_read_only_apn_fields_string_array"
+    text_array {
+      item: "proxy"
+      item: "port"
+      item: "user"
+      item: "password"
+      item: "server"
+      item: "mmsc"
+      item: "mmsproxy"
+      item: "mmsport"
+      item: "mcc"
+      item: "mnc"
+      item: "authtype"
+      item: "type"
+      item: "protocol"
+      item: "roaming_protocol"
+      item: "carrier_enabled"
+      item: "bearer"
+      item: "mvno_type"
+      item: "mvno_match_data"
+    }
+  }
+  config {
+    key: "read_only_apn_fields_string_array"
+    text_array {
+      item: "apn"
+      item: "proxy"
+      item: "port"
+      item: "user"
+      item: "password"
+      item: "server"
+      item: "mmsc"
+      item: "mmsproxy"
+      item: "mmsport"
+      item: "mcc"
+      item: "mnc"
+      item: "authtype"
+      item: "type"
+      item: "protocol"
+      item: "roaming_protocol"
+      item: "carrier_enabled"
+      item: "bearer"
+      item: "mvno_type"
+      item: "mvno_match_data"
+    }
+  }
+  config {
+    key: "read_only_apn_types_string_array"
+    text_array {
+      item: "fota"
+      item: "mms"
+      item: "ims"
+      item: "emergency"
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "rtt_auto_upgrade_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_for_vt_bool"
+    bool_value: false
+  }
+  config {
+    key: "rtt_supported_while_roaming_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: false
+  }
+  config {
+    key: "show_apn_setting_cdma_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_cdma_choices_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_iccid_in_sim_status_bool"
+    bool_value: true
+  }
+  config {
+    key: "sim_country_iso_override_string"
+    text_value: "us"
+  }
+  config {
+    key: "support_ims_conference_event_package_bool"
+    bool_value: false
+  }
+  config {
+    key: "support_swap_after_merge_bool"
+    bool_value: false
+  }
+  config {
+    key: "support_wps_over_ims_bool"
+    bool_value: true
+  }
+  config {
+    key: "tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "uaProfTagName"
+    text_value: "x-wap-profile"
+  }
+  config {
+    key: "use_otasp_for_provisioning_bool"
+    bool_value: true
+  }
+  config {
+    key: "volte_5g_limited_alert_dialog_bool"
+    bool_value: true
+  }
+  config {
+    key: "wfc_emergency_address_carrier_app_string"
+    text_value: "com.android.imsserviceentitlement/.WfcActivationActivity"
+  }
+  config {
+    key: "wfc_spn_format_idx_int"
+    int_value: 4
+  }
+}

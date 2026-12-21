@@ -1,0 +1,12 @@
+canonical_name: "s61905"
+version: 370920800
+apns {
+  apn {
+    name: "Africell"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

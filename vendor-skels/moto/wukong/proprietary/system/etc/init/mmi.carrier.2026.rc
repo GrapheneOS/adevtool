@@ -1,0 +1,20 @@
+on early-fs
+    exec_start mmi-carrier-language-sh
+
+service mmi-carrier-language-sh /system/bin/init.mmi.carrier_language.sh
+    user root
+    group root
+    seclabel u:r:mmi_carrier:s0
+    oneshot
+    disabled
+
+on early-fs && property:ro.boot.carrier=usc
+    setprop cdma.operator.numeric 311580
+    setprop ro.cdma.home.operator.numeric 311580
+    setprop ro.cdma.home.operator.alpha "U.S. Cellular"
+
+on post-fs-data && property:ro.boot.carrier=tmo
+    setprop ro.sys.force_max_chrg_temp 55
+
+on post-fs-data && property:ro.boot.carrier=metropcs
+    setprop ro.sys.force_max_chrg_temp 55

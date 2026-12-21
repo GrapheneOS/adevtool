@@ -1,0 +1,12 @@
+canonical_name: "s60603"
+version: 370920800
+apns {
+  apn {
+    name: "Libya Phone"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Pinudtin at diinan ang sensor icon sa screen. Kailangan mong pindutin ng ilang beses ang sensor upang ma-rekord ang iyong fingerprint.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Ngayon maaari kang mag-unlock, mag-log in, at magbayad gamit ang iyong fingerprint</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Pindutin ang sensor sa pinakababa ng screen</string>
+</resources>

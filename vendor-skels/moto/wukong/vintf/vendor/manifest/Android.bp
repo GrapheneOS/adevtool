@@ -1,0 +1,673 @@
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_ImsRtpService-aidl.xml",
+    src: "ImsRtpService-aidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_Manifest_IAGM.xml",
+    src: "Manifest_IAGM.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_Manifest_IListenSoundModel.xml",
+    src: "Manifest_IListenSoundModel.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_Manifest_IPAL.xml",
+    src: "Manifest_IPAL.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_Manifest_IPALEventNotifier.xml",
+    src: "Manifest_IPALEventNotifier.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.contexthub-service.qmi.xml",
+    src: "android.hardware.contexthub-service.qmi.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.gatekeeper-service-qti.xml",
+    src: "android.hardware.gatekeeper-service-qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.gnss-aidl-service-qti.xml",
+    src: "android.hardware.gnss-aidl-service-qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.health-service.qti.xml",
+    src: "android.hardware.health-service.qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.powerstats-service.xml",
+    src: "android.hardware.powerstats-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.radio.config.xml",
+    src: "android.hardware.radio.config.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.radio.data.xml",
+    src: "android.hardware.radio.data.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.radio.messaging.xml",
+    src: "android.hardware.radio.messaging.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.radio.modem.xml",
+    src: "android.hardware.radio.modem.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.radio.network.xml",
+    src: "android.hardware.radio.network.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.radio.sap.xml",
+    src: "android.hardware.radio.sap.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.radio.sim.xml",
+    src: "android.hardware.radio.sim.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.radio.voice.xml",
+    src: "android.hardware.radio.voice.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.secure_element.xml",
+    src: "android.hardware.secure_element.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.keymint-service.strongbox-thales.xml",
+    src: "android.hardware.security.keymint-service.strongbox-thales.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.onekeymint-service-qti-v5.xml",
+    src: "android.hardware.security.onekeymint-service-qti-v5.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.secretkeeper-service-qti.xml",
+    src: "android.hardware.security.secretkeeper-service-qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.secureclock-service-qti.xml",
+    src: "android.hardware.security.secureclock-service-qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.sharedsecret-service-qti.xml",
+    src: "android.hardware.security.sharedsecret-service-qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.security.sharedsecret-service.strongbox-thales.xml",
+    src: "android.hardware.security.sharedsecret-service.strongbox-thales.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.thermal-service.qti.xml",
+    src: "android.hardware.thermal-service.qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.usb-service.qti.xml",
+    src: "android.hardware.usb-service.qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.usb.gadget-service.qti.xml",
+    src: "android.hardware.usb.gadget-service.qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_android.hardware.weaver-service.thales.xml",
+    src: "android.hardware.weaver-service.thales.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_atfwd-saidl.xml",
+    src: "atfwd-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_audioeffectservice_qti.xml",
+    src: "audioeffectservice_qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_avf_qcvm_manager.xml",
+    src: "avf_qcvm_manager.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_bcs-ranging.xml",
+    src: "bcs-ranging.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_bluetooth-finder.xml",
+    src: "bluetooth-finder.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_bluetooth_hci.xml",
+    src: "bluetooth_hci.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_bluetooth_sar.xml",
+    src: "bluetooth_sar.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_boot-service.qti.xml",
+    src: "boot-service.qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_bt_lmp_event-saidl.xml",
+    src: "bt_lmp_event-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_bttpi-saidl.xml",
+    src: "bttpi-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_c2_manifest_aidlv2_vendor.xml",
+    src: "c2_manifest_aidlv2_vendor.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_com.motorola.hardware.display.panel-service.xml",
+    src: "com.motorola.hardware.display.panel-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_com.motorola.hardware.display.stylus_wukong.xml",
+    src: "com.motorola.hardware.display.stylus_wukong.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_com.motorola.hardware.display.touch_wukong.xml",
+    src: "com.motorola.hardware.display.touch_wukong.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_dataconnection-saidl.xml",
+    src: "dataconnection-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_datafactoryservice-saidl.xml",
+    src: "datafactoryservice-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_deviceinfo-saidl.xml",
+    src: "deviceinfo-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_dms-service.xml",
+    src: "dms-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_dpm-saidl.xml",
+    src: "dpm-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_dvs-aidl-service.xml",
+    src: "dvs-aidl-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_fm_hci.xml",
+    src: "fm_hci.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_imsdcservice-saidl.xml",
+    src: "imsdcservice-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_manifest_audiocorehal_default.xml",
+    src: "manifest_audiocorehal_default.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_manifest_btaudiocoreservices_qti.xml",
+    src: "manifest_btaudiocoreservices_qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_manifest_mdpf.xml",
+    src: "manifest_mdpf.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_mapper.qti.xml",
+    src: "mapper.qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_memtrack_qti.xml",
+    src: "memtrack_qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_motorola.hardware.audio.radar2.xml",
+    src: "motorola.hardware.audio.radar2.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_motorola.hardware.fdr.service.xml",
+    src: "motorola.hardware.fdr.service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_motorola.hardware.health.service.xml",
+    src: "motorola.hardware.health.service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_motorola.hardware.health.storage.service.xml",
+    src: "motorola.hardware.health.storage.service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_motorola.hardware.sensorext.service.xml",
+    src: "motorola.hardware.sensorext.service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_motorola.hardware.wireless.powershare.xml",
+    src: "motorola.hardware.wireless.powershare.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_motorola.hardware.wireless.wlc.xml",
+    src: "motorola.hardware.wireless.wlc.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_mwqem-saidl.xml",
+    src: "mwqem-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment { name: "adevtool_vintf_fragment_vendor_power.xml", src: "power.xml", soc_specific: true }
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_qasr_vintf.xml",
+    src: "qasr_vintf.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_qcrilhook-saidl.xml",
+    src: "qcrilhook-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_qfp-daemon.xml",
+    src: "qfp-daemon.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_qms-saidl-dmap.xml",
+    src: "qms-saidl-dmap.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_qms-saidl-ntn.xml",
+    src: "qms-saidl-ntn.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_qms-saidl.xml",
+    src: "qms-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_qnextgen-api-fwk-mgr.xml",
+    src: "qnextgen-api-fwk-mgr.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_qtiradio-saidl.xml",
+    src: "qtiradio-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_soundtrigger.qti.xml",
+    src: "soundtrigger.qti.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_uwbhal-saidl.xml",
+    src: "uwbhal-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_uwbtpi-saidl.xml",
+    src: "uwbtpi-saidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.dolby.media.c2-default-service-dax.xml",
+    src: "vendor.dolby.media.c2-default-service-dax.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.dolby.media.c2-service-vision.xml",
+    src: "vendor.dolby.media.c2-service-vision.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.camera.aon-impl.xml",
+    src: "vendor.qti.camera.aon-impl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.camera.offlinecamera-impl.xml",
+    src: "vendor.qti.camera.offlinecamera-impl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.camera.provider.xml",
+    src: "vendor.qti.camera.provider.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.diag.hal.service.xml",
+    src: "vendor.qti.diag.hal.service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.frameworks.utils.xml",
+    src: "vendor.qti.frameworks.utils.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.gnss-service.xml",
+    src: "vendor.qti.gnss-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.bluetooth.btavsprovider.xml",
+    src: "vendor.qti.hardware.bluetooth.btavsprovider.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.bluetooth.xpanprovider.xml",
+    src: "vendor.qti.hardware.bluetooth.xpanprovider.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.c2pa-aidl-service.xml",
+    src: "vendor.qti.hardware.c2pa-aidl-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.data.connectionaidl.xml",
+    src: "vendor.qti.hardware.data.connectionaidl.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.data.iwlandata.xml",
+    src: "vendor.qti.hardware.data.iwlandata.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.display.allocator-service.xml",
+    src: "vendor.qti.hardware.display.allocator-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.display.composer-service3_v5.xml",
+    src: "vendor.qti.hardware.display.composer-service3_v5.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.display.demura-service.xml",
+    src: "vendor.qti.hardware.display.demura-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.dsp-service.xml",
+    src: "vendor.qti.hardware.dsp-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.hexlp-service.xml",
+    src: "vendor.qti.hardware.hexlp-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.lights.service.xml",
+    src: "vendor.qti.hardware.lights.service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.npu-service.xml",
+    src: "vendor.qti.hardware.npu-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.perf2.xml",
+    src: "vendor.qti.hardware.perf2.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.power.powermodule.xml",
+    src: "vendor.qti.hardware.power.powermodule.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.qconfig-service.xml",
+    src: "vendor.qti.hardware.qconfig-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.radio.am.xml",
+    src: "vendor.qti.hardware.radio.am.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.radio.ims.xml",
+    src: "vendor.qti.hardware.radio.ims.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.radio.lpa.xml",
+    src: "vendor.qti.hardware.radio.lpa.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.radio.qtiradioconfig.xml",
+    src: "vendor.qti.hardware.radio.qtiradioconfig.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.radio.uim.xml",
+    src: "vendor.qti.hardware.radio.uim.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.radio.uim_remote_client.xml",
+    src: "vendor.qti.hardware.radio.uim_remote_client.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.radio.uim_remote_server.xml",
+    src: "vendor.qti.hardware.radio.uim_remote_server.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.secureprocessor.xml",
+    src: "vendor.qti.hardware.secureprocessor.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.servicetrackeraidl-service.xml",
+    src: "vendor.qti.hardware.servicetrackeraidl-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.tetheroffload.service.xml",
+    src: "vendor.qti.hardware.tetheroffload.service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.trustedui-aidl-service.xml",
+    src: "vendor.qti.hardware.trustedui-aidl-service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.hardware.vibrator.service.xml",
+    src: "vendor.qti.hardware.vibrator.service.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.ims.factoryaidlservice.xml",
+    src: "vendor.qti.ims.factoryaidlservice.xml",
+    soc_specific: true,
+}
+
+vintf_fragment {
+    name: "adevtool_vintf_fragment_vendor_vendor.qti.syshealthmon-service.xml",
+    src: "vendor.qti.syshealthmon-service.xml",
+    soc_specific: true,
+}

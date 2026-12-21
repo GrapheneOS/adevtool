@@ -1,0 +1,14 @@
+canonical_name: "s25032"
+version: 370920800
+apns {
+  apn {
+    name: "WIN Internet"
+    value: "internet"
+    type: DEFAULT
+    user: "internet"
+    password: "internet"
+    authtype: 1
+  }
+}
+configs {
+}

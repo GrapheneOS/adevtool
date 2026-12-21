@@ -1,0 +1,12 @@
+canonical_name: "s63710"
+version: 370920800
+apns {
+  apn {
+    name: "Nationlink"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

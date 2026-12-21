@@ -1,0 +1,43 @@
+canonical_name: "s61202"
+version: 370920800
+apns {
+  apn {
+    name: "Moov Internet CI"
+    value: "moov"
+    type: DEFAULT
+    proxy: "10.172.11.17"
+    port: "8080"
+    user: "web"
+    password: "web"
+  }
+}
+configs {
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "2333f4065b9f054363ca63d1866cc168f45d641645b31131b14e173b9c922d15:co.sitic.pp"
+      item: "14d54c64599a3e9a3b766239b160de3935093e0a:co.sitic.pp"
+      item: "f54cac11d5af77a5f10c21d536ad5d1c40b00d63a92cab917aa84dc714d622d8:co.sitic.pp"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+}

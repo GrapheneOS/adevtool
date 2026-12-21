@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">센서 찾기</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">지문으로 잠금 해제</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">훌륭합니다! 계속하세요</string>
+    <string name="sound_settings">소리 및 진동</string>
+</resources>

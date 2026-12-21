@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Barmaq izini qeyd etməyə başlamaq üçün sensor ikonasına toxunub saxlayın.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">İndi barmaq izinizlə kilidi aça, daxil ola və ödəniş edə bilərsiniz</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Ekranın altındakı sensoru vurun</string>
+</resources>

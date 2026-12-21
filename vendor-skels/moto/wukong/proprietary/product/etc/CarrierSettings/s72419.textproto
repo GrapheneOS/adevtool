@@ -1,0 +1,24 @@
+canonical_name: "s72419"
+version: 370920800
+apns {
+  apn {
+    name: "TelemigC GPRS"
+    value: "gprs.telemigcelular.com.br"
+    type: DEFAULT
+    type: SUPL
+    user: "celular"
+    password: "celular"
+  }
+  apn {
+    name: "MMS Telemig"
+    value: "mmsgprs.telemigcelular.com.br"
+    type: MMS
+    user: "celular"
+    password: "celular"
+    mmsc: "http://mms.telemigcelular.com.br"
+    mmsc_proxy: "200.192.230.142"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

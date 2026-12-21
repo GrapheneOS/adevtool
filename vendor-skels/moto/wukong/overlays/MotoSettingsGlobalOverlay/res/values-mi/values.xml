@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Kimihia te pūoko</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Wetemaukati mā tō tapukara</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Tino pai! Haere tonu</string>
+    <string name="sound_settings">Oro me te wiri</string>
+</resources>

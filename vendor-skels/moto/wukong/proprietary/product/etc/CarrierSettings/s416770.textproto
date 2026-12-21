@@ -1,0 +1,109 @@
+canonical_name: "s416770"
+version: 370920800
+apns {
+  apn {
+    name: "Orange JO MMS"
+    value: "mms.orange.jo"
+    type: MMS
+    server: "http://172.16.1.96/servlets/mms"
+    proxy: "172.16.1.2"
+    port: "8080"
+    user: "mmc"
+    password: "mmc"
+    authtype: 1
+    mmsc: "http://172.16.1.96/servlets/mms"
+    mmsc_proxy: "172.16.1.2"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Orange JO"
+    value: "net.orange.jo"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    user: "net"
+    password: "net"
+    authtype: 1
+  }
+}
+configs {
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "b67affcda89e3193b1595036d7c6cdbe22be5ca24c9f6cf93fc6b48f91d7310d:com.orange.myorange.ojo,com.orange.phone.mea,com.orange.update"
+    }
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_default_wfc_ims_roaming_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "config_plans_package_override_string"
+    text_value: "com.orange.myorange.ojo"
+  }
+  config {
+    key: "editable_wfc_roaming_mode_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_data_enabled_changed_for_video_calls"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "vilte_data_is_metered_bool"
+    bool_value: false
+  }
+}

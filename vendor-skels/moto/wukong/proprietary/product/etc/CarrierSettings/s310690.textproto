@@ -1,0 +1,11 @@
+canonical_name: "s310690"
+version: 370920800
+apns {
+  apn {
+    name: "Immix Wireless"
+    value: "biz.immix.com"
+    type: DEFAULT
+  }
+}
+configs {
+}

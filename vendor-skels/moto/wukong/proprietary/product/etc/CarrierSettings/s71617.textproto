@@ -1,0 +1,252 @@
+canonical_name: "s71617"
+version: 370920800
+apns {
+  apn {
+    name: "Entel IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IP
+    user_visible: true
+    user_editable: false
+  }
+  apn {
+    name: "Entel PE"
+    value: "entel.pe"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    authtype: 0
+    protocol: IP
+    user_editable: false
+  }
+}
+configs {
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_default_wfc_ims_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_roaming_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_roaming_satellite_default_services_int_array"
+    int_array {
+      item: 3
+      item: 6
+    }
+  }
+  config {
+    key: "carrier_supported_satellite_services_per_provider_bundle"
+    bundle {
+      config {
+        key: "71688"
+        int_array {
+          item: 2
+          item: 3
+          item: 6
+        }
+      }
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "emergency_call_to_satellite_t911_handover_timeout_millis_int"
+    int_value: 20000
+  }
+  config {
+    key: "emergency_messaging_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "enabledMMS"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gps.es_extension_sec"
+    text_value: "0"
+  }
+  config {
+    key: "gps.supl_es"
+    text_value: "0"
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "h-slp.mnc017.mcc716.pub.3gppnetwork.org"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "0"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20000"
+  }
+  config {
+    key: "gps.use_emergency_pdn_for_emergency_supl"
+    text_value: "0"
+  }
+  config {
+    key: "hide_ims_apn_bool"
+    bool_value: false
+  }
+  config {
+    key: "ignore_data_enabled_changed_for_video_calls"
+    bool_value: true
+  }
+  config {
+    key: "imsserviceentitlement.entitlement_server_url_string"
+    text_value: "https://aes.mnc017.mcc716.pub.3gppnetwork.org:3443/rcs-entitlement/"
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 614400
+  }
+  config {
+    key: "maxMessageTextSize"
+    int_value: 2240
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_config_spn_display_rule_array"
+    text_array {
+      item: "71688,2"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_emergency_call_to_satellite_t911_further_notice_millis_int"
+    int_value: 30000
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_should_restore_unknown_participant_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "ntn_lte_rsrp_thresholds_int_array"
+    int_array {
+      item: -128
+      item: -118
+      item: -115
+      item: -99
+    }
+  }
+  config {
+    key: "override_wfc_roaming_mode_while_using_ntn_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "remove_satellite_plmn_in_manual_network_scan_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_attach_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_connection_hysteresis_sec_int"
+    int_value: 60
+  }
+  config {
+    key: "satellite_entitlement_status_refresh_days_int"
+    int_value: 14
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "satellite_ignore_data_roaming_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_information_redirect_url_string"
+    text_value: "https://www.entel.pe/wKz"
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsUsesSimpleCharactersOnly"
+    bool_value: true
+  }
+  config {
+    key: "vilte_data_is_metered_bool"
+    bool_value: false
+  }
+}

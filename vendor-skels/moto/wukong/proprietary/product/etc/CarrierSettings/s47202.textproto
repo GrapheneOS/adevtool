@@ -1,0 +1,19 @@
+canonical_name: "s47202"
+version: 370920800
+apns {
+  apn {
+    name: "OoredooData"
+    value: "OoredooData"
+    type: DEFAULT
+  }
+  apn {
+    name: "MMS"
+    value: "OoredooData"
+    type: MMS
+    mmsc: "http://mms.ooredoo.mv"
+    mmsc_proxy: "172.24.10.20"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

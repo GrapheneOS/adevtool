@@ -1,0 +1,5 @@
+persist.vendor.radio.force_gba_over_isim_app=true
+persist.vendor.rcs.singlereg.feature=1
+ro.mot.enable_android.hardware.telephony.ims.singlereg=true
+persist.vendor.radio.rcs_version=RCS-client/UP_2.3
+persist.vendor.radio.cpm_version=CPM/OMA2.0

@@ -1,0 +1,18 @@
+canonical_name: "s34020"
+version: 370920800
+apns {
+  apn {
+    name: "Digicel"
+    value: "digicel"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: IA
+    authtype: 1
+    mmsc: "http://mmc.digicelfr.com/servlets/mms"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

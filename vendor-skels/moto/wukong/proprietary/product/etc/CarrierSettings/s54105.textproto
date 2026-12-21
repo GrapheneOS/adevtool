@@ -1,0 +1,14 @@
+canonical_name: "s54105"
+version: 370920800
+apns {
+  apn {
+    name: "Digicel Vanuatu"
+    value: "web.digicelpacific.com"
+    type: DEFAULT
+    type: DUN
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+}
+configs {
+}

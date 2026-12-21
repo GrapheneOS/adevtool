@@ -1,0 +1,21 @@
+canonical_name: "s714040"
+version: 370920800
+apns {
+  apn {
+    name: "Panama:Digicel:Mms:2"
+    value: "wap.digicelpanama.com"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mmc.digicelpanama.com/servlets/mms"
+    mmsc_proxy: "172.27.99.99"
+    mmsc_proxy_port: "9201"
+  }
+  apn {
+    name: "Panama:Digicel:Internet:2"
+    value: "web.digicelpanama.com"
+    type: DEFAULT
+    authtype: 1
+  }
+}
+configs {
+}

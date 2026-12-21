@@ -1,0 +1,48 @@
+canonical_name: "s22606"
+version: 370920800
+apns {
+  apn {
+    name: "Cosmote Connect Mobile"
+    value: ""
+    type: IA
+  }
+  apn {
+    name: "Internet"
+    value: "broadband"
+    type: DEFAULT
+    protocol: IP
+    roaming_protocol: IP
+  }
+  apn {
+    name: "MMS"
+    value: "mms"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    authtype: 1
+    mmsc: "http://mmsc1.mms.telekom.ro:8002"
+    mmsc_proxy: "10.252.1.62"
+    mmsc_proxy_port: "8080"
+    protocol: IP
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Telekom IMS"
+    value: "ims"
+    type: IMS
+    authtype: 1
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "HOS"
+    value: "hos"
+    type: XCAP
+    authtype: 1
+    protocol: IPV4V6
+    roaming_protocol: IP
+    user_visible: false
+  }
+}
+configs {
+}

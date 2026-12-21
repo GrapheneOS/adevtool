@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Sinu aku vananeb kiiremini, kui see on kogu aeg 100% laetud. Kaitse oma akut, piirates laadimist regulaarselt 80%-le.</string>
+    <string name="battery_protection_title">Aku kaitse</string>
+    <string name="battery_protection_use_toggle_title">Kasutage aku kaitset</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Laadimine on piiratud tasemega 80%</string>
+</resources>

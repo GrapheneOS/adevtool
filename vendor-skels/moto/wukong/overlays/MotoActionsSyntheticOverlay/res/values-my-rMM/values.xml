@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">100%သို့ အမြဲအားသွင်းထားလျှင် သင့်ဘက်ထရီသက်တမ်း ပိုမြန်ပါသည်။ 80%အား ပုံမှန်အားသွင်းခြင်းကို ကန့်သတ်ခြင်းဖြင့် သင့်ဘက်ထရီကို ကျန်းမာအောင်ထားပါ။</string>
+    <string name="battery_protection_title">ဘက်ထရီကာကွယ်မှု</string>
+    <string name="battery_protection_use_toggle_title">ဘက်ထရီကာကွယ်ရေးကိုသုံးပါ။</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">အားသွင်းရန် ကန့်သတ်ထားသည်။ 80%</string>
+</resources>

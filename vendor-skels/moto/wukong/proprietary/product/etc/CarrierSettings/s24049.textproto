@@ -1,0 +1,32 @@
+canonical_name: "s24049"
+version: 370920800
+apns {
+  apn {
+    name: "TELIA S"
+    value: "online.telia.se"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+  apn {
+    name: "TELIA S mms"
+    value: "mms.telia.se"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mmsc/"
+    mmsc_proxy: "193.209.134.132"
+    mmsc_proxy_port: "80"
+  }
+  apn {
+    name: "Telia S IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+}

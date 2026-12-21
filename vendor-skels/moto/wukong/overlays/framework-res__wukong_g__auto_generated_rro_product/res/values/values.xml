@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="config_telephonyEuiccDeviceCapabilities">
+        <item>gsm,9</item>
+        <item>utran,9</item>
+        <item>eutran,18</item>
+        <item>nfc,17</item>
+    </array>
+    <array name="config_tether_usb_regexs">
+        <item>"rndis\\d"</item>
+    </array>
+    <array name="non_removable_euicc_slots">
+        <item>1</item>
+    </array>
+    <bool name="config_automatic_brightness_available">true</bool>
+    <bool name="config_device_volte_available">true</bool>
+    <bool name="config_device_vt_available">true</bool>
+    <bool name="config_device_wfc_ims_available">true</bool>
+    <bool name="config_dozeAlwaysOnEnabled">false</bool>
+    <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
+    <dimen name="config_dialogCornerRadius">24.0dp</dimen>
+    <dimen name="status_bar_height_landscape">28.0dp</dimen>
+    <dimen name="status_bar_height_portrait">135.0px</dimen>
+    <integer name="config_screenBrightnessDoze">17</integer>
+    <string name="config_dozeComponent">com.android.systemui/com.android.systemui.doze.DozeService</string>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M -40,0 L 40,0 L 50,135 L -40,135 Z</string>
+    <string name="config_mms_user_agent" translatable="false">motorolasignature27</string>
+    <string name="config_mms_user_agent_profile_url" translatable="false">http://uaprof.motorola.com/phoneconfig/motov1/Profile/motov1.rdf</string>
+</resources>

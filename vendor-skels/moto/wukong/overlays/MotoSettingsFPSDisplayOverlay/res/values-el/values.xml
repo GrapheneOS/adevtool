@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Αγγίξτε παρατεταμένα το εικονίδιο του αισθητήρα, για να ξεκινήσετε την εγγραφή του δακτυλικού σας αποτυπώματος.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Τώρα μπορείτε να ξεκλειδώσετε, να συνδεθείτε και να κάνετε πληρωμές με το δακτυλικό σας αποτύπωμα</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Αγγίξτε τον αισθητήρα στο κάτω μέρος της οθόνης</string>
+</resources>

@@ -1,0 +1,16 @@
+canonical_name: "s27211"
+version: 370920800
+apns {
+  apn {
+    name: "Tesco"
+    value: "tescomobile.liffeytelecom.com"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    mmsc: "http://mmc1/servlets/mms"
+    mmsc_proxy: "10.1.11.19"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

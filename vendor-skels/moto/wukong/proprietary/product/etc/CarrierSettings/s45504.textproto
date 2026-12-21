@@ -1,0 +1,74 @@
+canonical_name: "s45504"
+version: 370920800
+apns {
+  apn {
+    name: "CTM Data"
+    value: "ctm-mobile"
+    type: DEFAULT
+    type: SUPL
+    proxy: "192.168.99.2"
+    port: "8080"
+  }
+  apn {
+    name: "CTM MMS"
+    value: "ctmmms"
+    type: MMS
+    mmsc: "http://mms.wap.ctm.net:8002"
+    mmsc_proxy: "192.168.99.3"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "CTM (Prepaid)"
+    value: "ctmprepaid"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    proxy: "192.168.99.2"
+    port: "8080"
+    mmsc: "http://mms.wap.ctm.net:8002"
+    mmsc_proxy: "192.168.99.3"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_dss_int"
+    int_value: 0
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+}

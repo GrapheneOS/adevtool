@@ -1,0 +1,12 @@
+canonical_name: "s61601"
+version: 370920800
+apns {
+  apn {
+    name: "Libercom"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

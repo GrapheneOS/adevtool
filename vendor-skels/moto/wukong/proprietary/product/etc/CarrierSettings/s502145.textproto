@@ -1,0 +1,16 @@
+canonical_name: "s502145"
+version: 370920800
+apns {
+  apn {
+    name: "Celcom Internet"
+    value: "celcom4g"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    mmsc: "http://mms.celcom.net.my"
+    mmsc_proxy: "10.128.1.242"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

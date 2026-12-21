@@ -1,0 +1,115 @@
+on early-boot && property:ro.vendor.build.motfactory=1
+    write /proc/sys/kernel/poweroff_cmd "/system/bin/reboot -p"
+
+on post-fs && property:ro.vendor.build.motfactory=1
+    write /sys/class/power_supply/battery/device/factory_image_mode 1
+
+on post-fs
+    # change permission of utag for tcmd daemon
+    chown root system /proc/config
+    chown root system /proc/config/all
+    chown root system /proc/config/all/new
+    chown root system /proc/config/all/lock
+    chown root system /proc/config/all/.delete
+    chown root system /proc/config/barcode/ascii
+    chown root system /proc/config/battid/ascii
+    chown root system /proc/config/bootmode/ascii
+    chown root system /proc/config/bt_mac/ascii
+    chown root system /proc/config/carrier_sku/ascii
+    chown root system /proc/config/date/ascii
+    chown root system /proc/config/fti/ascii
+    chown root system /proc/config/imei/ascii
+    chown root system /proc/config/sku/ascii
+    chown root system /proc/config/reload
+    chown root system /proc/config/wifi_mac/ascii
+    chown root system /proc/hw
+    chown root system /proc/hw/all
+    chown root system /proc/hw/all/new
+    chown root system /proc/hw/all/lock
+    chown root system /proc/hw/all/.delete
+    chown root system /proc/hw/dualsim/ascii
+    chown root system /proc/hw/frontcolor/ascii
+    chown root system /proc/hw/reload
+
+    # change permission of backlight brightness for tcmd daemon
+    chmod 664 /sys/class/backlight/panel0-backlight/brightness
+
+service vendor.ftmipcd /vendor/bin/ftmipcd
+    user radio
+    group radio net_raw inet oem_2901
+    capabilities NET_RAW
+    disabled
+    oneshot
+
+service vendor.uwb_app /vendor/bin/uwb_app
+    user root
+    class main
+    group system oem_2901 net_raw net_admin shell media_rw root
+    capabilities NET_RAW
+    disabled
+    oneshot
+
+service vendor.diagdaemon /vendor/bin/diag_socket_log -a ${vendor.mot.tcmd.diag_socket_ip} -c 1
+    class late_start
+    oneshot
+    disabled
+    user root
+    group root system log diag net_raw
+
+on property:vendor.uwb.ttyport.enable=1
+    start vendor.uwb_app
+
+on property:vendor.uwb.ttyport.enable=0
+    stop vendor.uwb_app
+
+on property:ro.bootmode=factory
+    start vendor.ftmipcd
+
+on property:ro.bootmode=mot-factory
+    start vendor.ftmipcd
+    mkdir /mnt/vendor/mot_factory
+    mount tmpfs tmpfs /mnt/vendor/mot_factory
+    chown vendor_tcmd vendor_tcmd /mnt/vendor/mot_factory
+    chmod 0770 /mnt/vendor/mot_factory
+
+# Normal to suspend
+service vendor.wdsdaemon /vendor/bin/wdsdaemon -us
+    class late_start
+    user root
+    group vendor_tcmd bluetooth net_bt_admin misc oem_2901 net_bt
+    disabled
+    oneshot
+
+service vendor.fm_wdsdaemon /vendor/bin/wdsdaemon -ms
+    class late_start
+    user root
+    group vendor_tcmd
+    disabled
+    oneshot
+
+service vendor.mot.ftmd /vendor/bin/ftmdaemon -n
+    class late_start
+    user root
+    group oem_2901 bluetooth net_bt_admin misc diag net_bt
+    disabled
+    oneshot
+
+on property:sys.bootbroadcast_completed=*
+    setprop vendor.sys.bootbroadcast_completed ${sys.bootbroadcast_completed}
+
+# In case of the potential race condition, we will relabel the tmpfs
+# mounted for PKI key path
+on property:vendor.boot_completed=1 && property:ro.bootmode=mot-factory
+    restorecon_recursive /mnt/vendor/mot_factory
+
+on property:vendor.boot_completed=1
+    setprop ro.vendor.boot.hwrev                ${ro.boot.hwrev}
+    setprop ro.vendor.boot.secure_hardware      ${ro.boot.secure_hardware}
+    setprop ro.vendor.carrier                   ${ro.carrier}
+    setprop ro.vendor.build.version.sdk         ${ro.build.version.sdk}
+    setprop ro.vendor.sys.adb_reset_protected   ${ro.sys.adb_reset_protected}
+    setprop ro.vendor.telephony.default_network ${ro.telephony.default_network}
+    setprop ro.vendor.boot.radio                ${ro.boot.radio}
+    setprop ro.vendor.build.description         ${ro.build.description}
+    setprop vendor.init.svc.adbd                ${init.svc.adbd}
+    setprop persist.vendor.sys.motdpm.allow_adb ${persist.sys.motdpm.allow_adb}

@@ -1,0 +1,227 @@
+# common initialization
+
+on early-init
+    # RAM boost 2.0
+    setprop ro.config.moto_swap_supported true
+    setprop ro.config.use_common_max_apps true
+
+
+on post-fs
+    # RAM boost 4.0
+    setprop persist.sys.ramboost_pro_full true
+    # LMK
+    setprop ro.lmk.pgscan_limit 3000
+    setprop ro.lmk.swap_util_max 90
+    setprop ro.lmk.threshold_decay 50
+    setprop ro.lmk.filecache_min_kb 300000
+    # LMK 3.1
+    setprop ro.lmk.use_moto_strategy true
+    setprop ro.lmk.psi_complete_stall_ms 400
+    setprop ro.lmk.psi_partial_stall_ms 50
+    setprop ro.lmk.file_high_percentage 70
+    setprop ro.lmk.file_low_percentage 25
+    setprop ro.lmk.swap_free_low_percentage 10
+    setprop ro.lmk.kill_heaviest_task true
+    setprop ro.lmk.kill_heaviest_ordered true
+    setprop ro.lmk.kill_timeout_ms 100
+    setprop ro.lmk.stall_limit_medium 1
+    setprop ro.lmk.stall_limit_critical 8
+    setprop ro.lmk.stall_limit_freeze 15
+    setprop ro.lmk.medium_min_adj 920
+    setprop ro.lmk.critical_min_adj 201
+    setprop ro.lmk.freeze_min_adj 50
+    setprop ro.lmk.kswapd_limit 90
+    setprop ro.lmk.kswapd_limit_decay 10
+    setprop ro.lmk.kswapd_min_adj 900
+    setprop ro.lmk.kswapd_boost_limit 1
+    setprop ro.lmk.thrashing_limit 50
+    setprop ro.lmk.thrashing_limit_critical 50
+    setprop ro.lmk.thrashing_limit_decay 25
+    setprop ro.lmk.min_thrashing_limit 10
+    # proactive file reclaim for LLM, pls make sure https://gerrit.mot.com/#/c/3229654/ is picked when you enable lmkd_reclaim_file
+    setprop ro.lmk.lmkd_reclaim_file true
+    setprop ro.lmk.available_high_mb 2000
+    # use psi avg10 for mempressure in fwk to avoid ping-pong.
+    setprop ro.config.use_psi_avg10_for_mempressure true
+    # delay longer for service restart, will be rescheduled immediately once mempressure backing to normal.
+    setprop ro.config.svc_restart_delay_on_moderate_mem 60000
+    setprop ro.config.svc_restart_delay_on_low_mem 3600000
+    setprop ro.config.svc_restart_delay_on_critical_mem 3600000
+    setprop ro.lmk.always_bg_cpuset_threads kcompactd0
+    setprop ro.lmk.always_hbg_cpuset_threads kswapd0
+    setprop persist.lmk.debug true
+    #Dalvik configuration
+    setprop dalvik.vm.dex2oat-threads 6
+    setprop dalvik.vm.dex2oat-cpu-set 0,1,2,3,4,5
+    setprop persist.sys.install.dex2oat-threads 6
+    setprop persist.sys.install.dex2oat-cpu-set 1,2,3,4,5,6
+    # App compactor
+    setprop ro.config.use_compaction true
+    setprop ro.config.compact_bootcompleted true
+    setprop ro.config.compact_action_1 4
+    setprop ro.config.compact_action_2 2
+    setprop ro.config.compact_procstate_throttle 11,18
+    # LowMemoryDetector of Framework
+    setprop ro.lowmemdetector.psi_low_stall_us 100000
+    setprop ro.lowmemdetector.psi_medium_stall_us 150000
+    setprop ro.lowmemdetector.psi_high_stall_us 200000
+    # enable freezer
+    setprop ro.config.use_freezer true
+    # moto_freezer
+    setprop ro.config.smart_freezer_enabled true
+    setprop ro.config.moto_perf_fast_start_interval 10000
+    # Enable Qcom perf framework
+    setprop persist.sys.perf_fwk_enabled true
+    # do not pin dex files
+    setprop ro.config.donot_pin_dex true
+    # boost SF on touch
+    #setprop debug.sf.boost_sf_on_touch true
+    #disable no_kill_cached process after post boot
+    setprop ro.config.no_kill_duration_post_boot 0
+    # moto scroller
+    setprop ro.config.use_moto_scroller true
+    # moto curve animation
+    setprop ro.config.launcher_moto_cuv_animation true
+    # max starting in bg, can be 1 in low ram device.
+    setprop ro.config.max_starting_bg 8
+    #dex2pro
+    setprop persist.sys.dex2pro_enabled false
+    # moto_sched
+    setprop persist.sys.sched_booster_enabled true
+    setprop ro.boot.disable_thp true
+    setprop ro.config.sched_boost_fg_graphics_thread true
+    # notify scroll to SF
+    setprop ro.config.scroll_boost_refreshrate true
+    # blur effects level
+    setprop ro.config.blur_effects_level 2
+    # enable mdpf
+    setprop debug.powerhal.mdpf.on 1
+    setprop debug.sf.enable_adpf_cpu_hint true
+    setprop debug.hwui.use_hint_manager true
+    setprop persist.sys.allow_aosp_hints false
+    setprop debug.mdpf.touch.start.loadup.force 0
+    setprop debug.mdpf.touch.end.loadup.force 0
+    # recource cache enabled
+    setprop persist.sys.resourcecache.enabled true
+    # moto screen off dexopt
+    setprop persist.sys.screenoff_dexopt true
+    # moto camera auto start
+    setprop persist.sys.aitune_preload_camera_supported true
+    # ANR timeout
+    setprop persist.sys.service_timeout 40000
+    setprop persist.sys.service_bg_timeout 400000
+    setprop persist.sys.broadcast_fg_timeout 20000
+    setprop persist.sys.broadcast_bg_timeout 120000
+    setprop persist.sys.bind_timeout 36000
+    # Cancel global limit when activityStart
+    setprop ro.config.boost_activityStart true
+    # support systrace always on feature
+    setprop persist.vendor.trace_always_on.support true
+    # enable frame prediction
+    setprop persist.sys.frame_prediction.enable true
+    # enable kgsl_reclaim
+    setprop ro.config.gpu_mem_reclaim_enabled true
+    # enable smart compactor
+    setprop ro.config.smart_compactor_enabled true
+    # disable adaptivemm
+    setprop ro.config.disable_adaptivemm true
+    # pause activity advance when swipe up gesture end
+    setprop ro.config.pause_advance_for_swipeup true
+    # enable early start app cold launch animation
+    setprop ro.config.enable_early_cold_launch_animation true
+    setprop ro.config.recent_keep_alive true
+    # enable 90hz notification shade
+    setprop ro.config.use_90_for_notificationshade true
+    # enable Launcher and systemui new animation
+    setprop ro.config.sysui_animation_level 2
+
+# ANR timeout
+on post-fs && property:ro.build.type=userdebug
+    setprop persist.sys.dispatch_timeout_multiplier 2
+
+# Disable usap Process pool
+on property:persist.device_config.runtime_native.usap_pool_enabled=true
+    setprop persist.device_config.runtime_native.usap_pool_enabled false
+
+on property:vendor.post_boot.parsed=1
+    write /dev/cpuset/top-app/cpus 0-7
+    write /dev/cpuset/foreground/cpus 0-5
+    write /dev/cpuset/system-background/cpus 0-5
+    write /dev/cpuset/background/cpus 0-5
+    write /dev/cpuset/restricted/cpus 0-5
+    write /dev/cpuset/boost-app/cpus 0-5
+    write /dev/cpuset/h-background/cpus 0-5
+
+on property:sys.boot_completed=1 && property:ro.vendor.zram.product_swapon=true
+    trigger sys-boot-completed-set
+
+on sys-boot-completed-set && property:persist.sys.zram_wb_enabled=false
+    swapon_all /vendor/etc/fstab.qcom.zram
+on sys-boot-completed-set && property:persist.sys.zram_wb_enabled=true
+    swapon_all /vendor/etc/fstab.qcom.zramwb
+
+on property:ro.product.is_production=false
+    setprop log.tag.debugtouch D
+    setprop log.tag.debugkey D
+
+on property:ro.product.cpu.abi=arm64-v8a
+    setprop dalvik.vm.dex2oat64.enabled true
+
+on post-fs && property:ro.vendor.hw.ram=4GB
+    setprop dalvik.vm.heapstartsize 8m
+    setprop dalvik.vm.heapgrowthlimit 256m
+    setprop dalvik.vm.heapsize 512m
+    setprop dalvik.vm.heaptargetutilization 0.75
+    setprop dalvik.vm.heapminfree 1m
+    setprop dalvik.vm.heapmaxfree 8m
+    setprop persist.sys.dispatch_timeout_multiplier 2
+on post-fs && property:ro.vendor.hw.ram=6GB
+    setprop dalvik.vm.heapstartsize 8m
+    setprop dalvik.vm.heapgrowthlimit 256m
+    setprop dalvik.vm.heapsize 512m
+    setprop dalvik.vm.heaptargetutilization 0.75
+    setprop dalvik.vm.heapminfree 2m
+    setprop dalvik.vm.heapmaxfree 8m
+on post-fs && property:ro.vendor.hw.ram=8GB
+    setprop dalvik.vm.heapstartsize 8m
+    setprop dalvik.vm.heaptargetutilization 0.75
+    setprop dalvik.vm.heapminfree 2m
+    setprop dalvik.vm.heapmaxfree 8m
+    setprop dalvik.vm.heapgrowthlimit 256m
+    setprop dalvik.vm.heapsize 512m
+    setprop ro.config.provider_retain_time 5000
+on post-fs && property:ro.vendor.hw.ram=12GB
+    setprop dalvik.vm.heapstartsize 16m
+    setprop dalvik.vm.heapgrowthlimit 384m
+    setprop dalvik.vm.heapsize 512m
+    setprop dalvik.vm.heaptargetutilization 0.5
+    setprop dalvik.vm.heapminfree 8m
+    setprop dalvik.vm.heapmaxfree 32m
+on post-fs && property:ro.vendor.hw.ram=16GB
+    setprop dalvik.vm.heapstartsize 16m
+    setprop dalvik.vm.heapgrowthlimit 384m
+    setprop dalvik.vm.heapsize 768m
+    setprop dalvik.vm.heaptargetutilization 0.5
+    setprop dalvik.vm.heapminfree 8m
+    setprop dalvik.vm.heapmaxfree 32m
+
+on post-fs && property:ro.product.is_prc="true"
+    setprop ro.config.poi_tune_enabled true
+    setprop dalvik.vm.heapsize 768m
+    setprop dalvik.vm.heapgrowthlimit 384m
+on post-fs && property:ro.product.is_prc=
+    setprop ro.config.dual_pulse_enabled true
+
+on boot
+    #MotoBtAptxMode
+    setprop persist.mot_bt.qss_cert true
+    #bt stack
+    setprop persist.vendor.btstack.qhs_enable true
+    #aptX lossless
+    setprop persist.mot_bt.lossless_cert true
+    #aptX adaptive R2.2 support for aptx lossless
+    setprop persist.vendor.qcom.bluetooth.aptxadaptiver2_2_support true
+    #LHDC
+    setprop persist.mot_bt.lhdc_enable true
+    #le batch scan threshold report disable
+    setprop persist.mot_bt.le_scan_batch_threshold_disable true

@@ -1,0 +1,22 @@
+canonical_name: "s310720"
+version: 370920800
+apns {
+  apn {
+    name: "Rogers Internet"
+    value: "internet.com"
+    type: DEFAULT
+    proxy: "10.128.1.69"
+    port: "80"
+  }
+  apn {
+    name: "Rogers Media"
+    value: "media.com"
+    type: MMS
+    proxy: "10.128.1.69"
+    port: "80"
+    user: "media"
+    password: "mda01"
+  }
+}
+configs {
+}

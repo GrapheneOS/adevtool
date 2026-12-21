@@ -1,0 +1,12 @@
+canonical_name: "s63704"
+version: 370920800
+apns {
+  apn {
+    name: "Somafone"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

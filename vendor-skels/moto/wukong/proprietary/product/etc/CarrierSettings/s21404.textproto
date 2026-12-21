@@ -1,0 +1,27 @@
+canonical_name: "s21404"
+version: 370920800
+apns {
+  apn {
+    name: "Internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: IA
+  }
+  apn {
+    name: "ims"
+    value: "ims"
+    type: IMS
+    user_visible: false
+  }
+  apn {
+    name: "hos"
+    value: "hos"
+    type: CBS
+    type: XCAP
+    protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+}

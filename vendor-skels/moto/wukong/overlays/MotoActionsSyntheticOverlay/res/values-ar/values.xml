@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">تتراجع فترة استهلاك بطارية جهازك بشكل أسرع إذا تم شحنها دائمًا إلى نسبة 100%. حافظ على سلامة بطاريتك عن طريق حد الشحن عند نسبة 80% بانتظام.</string>
+    <string name="battery_protection_title">حماية البطارية</string>
+    <string name="battery_protection_use_toggle_title">استخدام حماية البطارية</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">الشحن محدود بـ ٨٠٪</string>
+</resources>

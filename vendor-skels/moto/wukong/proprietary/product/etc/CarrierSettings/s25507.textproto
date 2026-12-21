@@ -1,0 +1,20 @@
+canonical_name: "s25507"
+version: 370920800
+apns {
+  apn {
+    name: "Utel Internet"
+    value: "3g.utel.ua"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Utel MMS"
+    value: "3g.utel.ua"
+    type: MMS
+    mmsc: "http://10.212.1.4/mms/wapenc"
+    mmsc_proxy: "10.212.3.148"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

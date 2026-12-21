@@ -1,0 +1,248 @@
+canonical_name: "s310950gid1_3d_80ff"
+version: 370920800
+apns {
+  apn {
+    name: "ATT Nxtgenphone"
+    value: "nxtgenphone"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: FOTA
+    bearer_bitmask: "1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19|20"
+    mmsc: "http://mmsc.mobile.att.net"
+    mmsc_proxy: "proxy.mobile.att.net"
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1430
+    user_editable: false
+  }
+  apn {
+    name: "ATT Nxtgenphone(wifi)"
+    value: "nxtgenphone"
+    type: MMS
+    bearer_bitmask: "18"
+    mmsc: "http://mmsc.mobile.att.net"
+    mmsc_proxy: "proxy.mobile.att.net"
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1430
+    user_visible: false
+    user_editable: true
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1430
+  }
+  apn {
+    name: "AT&T Hotspot"
+    value: "hotspot"
+    type: DUN
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1430
+    user_visible: false
+    user_editable: false
+  }
+  apn {
+    name: "SOS"
+    value: ""
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,not_restricted_rrc_idle:5G,not_restricted_rrc_con:5G"
+  }
+  config {
+    key: "5g_icon_display_grace_period_string"
+    text_value: "connected_mmwave,any,30"
+  }
+  config {
+    key: "5g_nr_ssrsrp_thresholds_int_array"
+    int_array {
+      item: -124
+      item: -118
+      item: -112
+      item: -106
+      item: -100
+    }
+  }
+  config {
+    key: "additional_nr_advanced_bands_int_array"
+    int_array {
+      item: 77
+    }
+  }
+  config {
+    key: "additional_nr_nsa_advanced_bands_int_array"
+    int_array {
+      item: 77
+    }
+  }
+  config {
+    key: "carrier_default_data_roaming_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+    }
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "cellular_usage_setting_int"
+    int_value: 2
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "display_in_call_notification_wifi_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_enhanced_4g_lte_bool"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gps.es_extension_sec"
+    text_value: "0"
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "NONE"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "1"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20000"
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_lte_plus_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "lte_rsrp_thresholds_int_array"
+    int_array {
+      item: -140
+      item: -118
+      item: -112
+      item: -106
+      item: -100
+    }
+  }
+  config {
+    key: "mmsRoamingAutoRetrieveByDefault"
+    bool_value: true
+  }
+  config {
+    key: "moto_additional_international_roaming_network_string_array"
+    text_array {
+      item: "310110"
+      item: "310140"
+      item: "310400"
+      item: "310470"
+      item: "311170"
+    }
+  }
+  config {
+    key: "moto_carrier_specific_wfc_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_modem_diagnostics_and_performance_tuning_location_string"
+    text_value: "enable=true,number=5"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_signal_strength_max_level_int"
+    int_value: 5
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wifi_cellular_switch_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "nr_advanced_threshold_bandwidth_khz_int"
+    int_value: 50000
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: false
+  }
+  config {
+    key: "use_only_rsrp_for_lte_signal_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "wifi.carrier_profiles_version_int"
+    int_value: 3
+  }
+  config {
+    key: "wifi.network_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>Z736563757265</SSID><Credential><SIM><EAPType>23</EAPType></SIM></Credential></WifiNetwork>"
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>attwifi</SSID></WifiNetwork>"
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>attmetrowifi</SSID></WifiNetwork>"
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>Wayport_Access</SSID></WifiNetwork>"
+    }
+  }
+  config {
+    key: "wifi.passpoint_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><PasspointProfile autojoin=\"true\" DynamicRealm=\"true\"><PPSMO><![CDATA[<MgmtTree xmlns=\"syncml:dmddf1.2\"><VerDTD>1.2</VerDTD><Node><NodeName>PerProviderSubscription</NodeName><RTProperties><Type><DDFName>urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0</DDFName></Type></RTProperties><Node><NodeName>i001</NodeName><Node><NodeName>HomeSP</NodeName><Node><NodeName>FriendlyName</NodeName><Value>AT&amp;T Secure Wi-Fi</Value></Node><Node><NodeName>FQDN</NodeName><Value>wlan.mnc410.mcc310.3gppnetwork.org</Value></Node></Node><Node><NodeName>Credential</NodeName><Node><NodeName>Realm</NodeName><Value>wlan.mnc410.mcc310.3gppnetwork.org</Value></Node><Node><NodeName>SIM</NodeName><Node><NodeName>IMSI</NodeName><Value>310410*</Value></Node><Node><NodeName>EAPType</NodeName><Value>23</Value></Node></Node></Node></Node></Node></MgmtTree>]]></PPSMO></PasspointProfile>"
+    }
+  }
+}

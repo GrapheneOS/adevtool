@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">"Appuyez de manière prolongée sur l'icône du capteur pour commencer l'enregistrement de votre empreinte digitale."</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">"Maintenant, vous pouvez déverrouiller l'appareil, vous connecter et effectuer des paiements avec votre empreinte digitale"</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">"Appuyez sur le capteur au bas de l'écran"</string>
+</resources>

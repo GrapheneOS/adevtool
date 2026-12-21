@@ -1,0 +1,292 @@
+canonical_name: "s73010"
+version: 370920800
+apns {
+  apn {
+    name: "Entel IA"
+    value: ""
+    type: IA
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1500
+    user_visible: false
+  }
+  apn {
+    name: "Entel IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1500
+    user_visible: false
+  }
+  apn {
+    name: "Internet Movil"
+    value: "bam.entelpcs.cl"
+    type: DEFAULT
+    user: "entelpcs"
+    password: "entelpcs"
+    authtype: 1
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1500
+    user_editable: false
+  }
+  apn {
+    name: "Entel XCAP"
+    value: "hos"
+    type: XCAP
+    protocol: IP
+    roaming_protocol: IP
+    mtu: 1500
+    user_visible: false
+  }
+  apn {
+    name: "Entel SOS"
+    value: "SOS"
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1500
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "carrier_default_2g_protection_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+      item: 2
+    }
+  }
+  config {
+    key: "carrier_roaming_satellite_default_services_int_array"
+    int_array {
+      item: 3
+      item: 6
+    }
+  }
+  config {
+    key: "carrier_supported_satellite_services_per_provider_bundle"
+    bundle {
+      config {
+        key: "73031"
+        int_array {
+          item: 2
+          item: 3
+          item: 6
+        }
+      }
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "emergency_call_to_satellite_t911_handover_timeout_millis_int"
+    int_value: 20000
+  }
+  config {
+    key: "emergency_messaging_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gsm_cdma_calls_can_be_hd_audio"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_ims_apn_bool"
+    bool_value: true
+  }
+  config {
+    key: "imsserviceentitlement.entitlement_server_url_string"
+    text_value: "https://aes.mnc001.mcc730.pub.3gppnetwork.org:3444/rcs-entitlement/"
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_config_spn_display_rule_array"
+    text_array {
+      item: "73029,2"
+      item: "73031,2"
+      item: "ROAMING,1"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_custom_rcd_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_emergency_call_to_satellite_t911_further_notice_millis_int"
+    int_value: 30000
+  }
+  config {
+    key: "moto_ims_callcomposer_default_usersetting_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_vonr_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_stir_shaken_common_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_video_calling_on_by_default_bool"
+    bool_value: false
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "73002"
+      item: "73003"
+      item: "73004"
+      item: "73005"
+      item: "73006"
+      item: "73007"
+      item: "73008"
+      item: "73009"
+      item: "73011"
+      item: "73012"
+      item: "73013"
+      item: "73016"
+      item: "73019"
+      item: "73099"
+    }
+  }
+  config {
+    key: "override_wfc_roaming_mode_while_using_ntn_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "remove_satellite_plmn_in_manual_network_scan_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_attach_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_connection_hysteresis_sec_int"
+    int_value: 60
+  }
+  config {
+    key: "satellite_entitlement_status_refresh_days_int"
+    int_value: 14
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "satellite_ignore_data_roaming_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_information_redirect_url_string"
+    text_value: "https://www.entel.cl/starlink"
+  }
+  config {
+    key: "shall_filt_ims_conference_dialing_paricipant_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+  config {
+    key: "smsUsesSimpleCharactersOnly"
+    bool_value: true
+  }
+  config {
+    key: "vonr_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "vonr_setting_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "wfc_spn_format_idx_int"
+    int_value: 0
+  }
+}

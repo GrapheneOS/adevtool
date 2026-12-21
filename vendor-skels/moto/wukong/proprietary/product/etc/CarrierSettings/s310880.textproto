@@ -1,0 +1,20 @@
+canonical_name: "s310880"
+version: 370920800
+apns {
+  apn {
+    name: "DTC dtcmms"
+    value: "mmsdtcw.com"
+    type: MMS
+    mmsc: "http://mmsdtcw.com"
+    mmsc_proxy: "192.168.20.42"
+    mmsc_proxy_port: "80"
+  }
+  apn {
+    name: "WAP"
+    value: "wapdtcw.com"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

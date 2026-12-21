@@ -1,0 +1,12 @@
+canonical_name: "s60704"
+version: 370920800
+apns {
+  apn {
+    name: "QCell"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

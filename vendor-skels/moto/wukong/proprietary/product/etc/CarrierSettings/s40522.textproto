@@ -1,0 +1,93 @@
+canonical_name: "s40522"
+version: 370920800
+apns {
+  apn {
+    name: "Reliance MMS"
+    value: "rcommms"
+    type: MMS
+    mmsc: "http://10.239.221.47/mms/"
+    mmsc_proxy: "10.239.221.5"
+    mmsc_proxy_port: "8080"
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "Reliance Internet"
+    value: "rcomnet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+}
+configs {
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_back_to_auto_network_selection_timer"
+    int_value: 300000
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_modem_ims_register_emc_recovery_apm_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_smart_5g_args_str"
+    text_value: "\"disable_endc_screen_off_support=true\""
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "roaming_operator_string_array"
+    text_array {
+      item: "404"
+      item: "405"
+    }
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+}

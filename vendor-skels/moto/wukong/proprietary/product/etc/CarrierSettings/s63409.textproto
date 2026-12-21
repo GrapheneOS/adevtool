@@ -1,0 +1,12 @@
+canonical_name: "s63409"
+version: 370920800
+apns {
+  apn {
+    name: "Privet Network"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+<!--
+    Input:
+        vendor/qcom/proprietary/qcril-nr/modules/aidl/proprietary_hals/android_ims_radio/vendor.qti.hardware.radio.ims.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>vendor.qti.hardware.radio.ims</name>
+        <version>23</version>
+        <fqname>IImsRadio/imsradio0</fqname>
+        <fqname>IImsRadio/imsradio1</fqname>
+    </hal>
+</manifest>

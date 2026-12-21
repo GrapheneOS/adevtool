@@ -1,0 +1,12 @@
+canonical_name: "s311810"
+version: 370920800
+apns {
+  apn {
+    name: "Bluegrass"
+    value: "apn1.bgclte.com"
+    type: DEFAULT
+    protocol: IPV4V6
+  }
+}
+configs {
+}

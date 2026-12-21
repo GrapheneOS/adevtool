@@ -1,0 +1,12 @@
+canonical_name: "s20630"
+version: 370920800
+apns {
+  apn {
+    name: "Unleashed"
+    value: "web.be"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

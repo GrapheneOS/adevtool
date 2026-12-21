@@ -1,0 +1,12 @@
+canonical_name: "s43601"
+version: 370920800
+apns {
+  apn {
+    name: "Tcell"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

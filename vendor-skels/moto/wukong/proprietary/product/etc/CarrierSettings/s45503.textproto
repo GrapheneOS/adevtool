@@ -1,0 +1,26 @@
+canonical_name: "s45503"
+version: 370920800
+apns {
+  apn {
+    name: "3 Macau LTE"
+    value: "3mobile.three.com.mo"
+    type: DEFAULT
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.three.com.mo:10021/mmsc"
+    mmsc_proxy: "mms.three.com.mo"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "3 Macau"
+    value: "mobile.three.com.mo"
+    type: DEFAULT
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms.three.com.mo:10021/mmsc"
+    mmsc_proxy: "mms.three.com.mo"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Bateria se învechește mai repede dacă este încărcată întotdeauna la 100%. Menține bateria în stare bună de funcționare, impunând regula de limitare a încărcării la 80%.</string>
+    <string name="battery_protection_title">Protecție baterie</string>
+    <string name="battery_protection_use_toggle_title">Folosește protecția bateriei</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Încărcarea este limitată la 80%</string>
+</resources>

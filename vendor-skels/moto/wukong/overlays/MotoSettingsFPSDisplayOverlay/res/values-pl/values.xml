@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Dotknij ikony czytnika i przytrzymaj ją, aby rozpocząć rejestrację linii papilarnych.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Teraz możesz odblokować telefon, zalogować się i dokonywać płatności za pomocą odcisku palca</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Dotknij czujnika znajdującego się u dołu ekranu</string>
+</resources>

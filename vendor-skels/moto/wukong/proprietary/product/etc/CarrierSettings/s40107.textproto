@@ -1,0 +1,12 @@
+canonical_name: "s40107"
+version: 370920800
+apns {
+  apn {
+    name: "ALTEL INTERNET"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

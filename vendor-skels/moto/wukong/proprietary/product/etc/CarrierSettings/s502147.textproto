@@ -1,0 +1,19 @@
+canonical_name: "s502147"
+version: 370920800
+apns {
+  apn {
+    name: "Maxis Internet"
+    value: "max4g"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    user: "maxis"
+    password: "wap"
+    authtype: 1
+    mmsc: "http://172.16.74.100:10021/mmsc"
+    mmsc_proxy: "202.75.133.49"
+    mmsc_proxy_port: "80"
+  }
+}
+configs {
+}

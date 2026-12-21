@@ -1,0 +1,16 @@
+canonical_name: "s62130"
+version: 370920800
+apns {
+  apn {
+    name: "MTN NG Internet"
+    value: "web.gprs.mtnnigeria.net"
+    user: "web"
+    password: "web"
+    authtype: 0
+    mmsc: "http://10.199.212.8/servlets/mms"
+    mmsc_proxy: "10.199.212.2"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

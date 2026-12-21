@@ -1,0 +1,85 @@
+canonical_name: "s23491spn_3d_vodafone_20_uk"
+version: 370920800
+configs {
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "call_barring_supports_deactivate_all_bool"
+    bool_value: true
+  }
+  config {
+    key: "call_barring_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "display_wifi_call_icon_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_wfc_mode_bool"
+    bool_value: false
+  }
+  config {
+    key: "enableSMSDeliveryReports"
+    bool_value: true
+  }
+  config {
+    key: "hide_enable_2g_bool"
+    bool_value: false
+  }
+  config {
+    key: "key_voicemail_notification_persistent_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_update_cb_with_password_over_ims"
+    bool_value: true
+  }
+  config {
+    key: "moto_wfc_spn"
+    text_value: "WiFi Call"
+  }
+  config {
+    key: "read_only_apn_types_string_array"
+    text_array {
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "wfc_spn_format_idx_int"
+    int_value: 0
+  }
+}

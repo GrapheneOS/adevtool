@@ -1,0 +1,20 @@
+canonical_name: "s46688"
+version: 370920800
+apns {
+  apn {
+    name: "\345\222\214\344\277\241\351\233\273\350\250\212(KGT-Online) (Internet)"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "\345\222\214\344\277\241\351\233\273\350\250\212(KGT-Online) (MMS)"
+    value: "kgtmms"
+    type: MMS
+    mmsc: "http://mms.kgtmms.net.tw/mms/wapenc"
+    mmsc_proxy: "172.28.33.5"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

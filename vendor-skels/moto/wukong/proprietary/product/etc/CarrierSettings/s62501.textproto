@@ -1,0 +1,12 @@
+canonical_name: "s62501"
+version: 370920800
+apns {
+  apn {
+    name: "CVMOVEL"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

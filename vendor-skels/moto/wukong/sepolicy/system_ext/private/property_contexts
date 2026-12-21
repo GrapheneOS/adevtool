@@ -1,0 +1,213 @@
+ro.vendor.qti.va_aosp.support u:object_r:vendor_exported_system_prop:s0 exact bool
+ro.vendor.qti.va_odm.support u:object_r:vendor_exported_odm_prop:s0 exact bool
+ro.vendor.perf.scroll_opt.heavy_app u:object_r:vendor_exported_system_prop:s0 exact int
+ro.netflix.bsp_rev u:object_r:vendor_exported_system_prop:s0 exact string
+vendor.qti.bhs.enable u:object_r:vendor_qti_bhs_prop:s0
+persist.vendor.dpm. u:object_r:vendor_persist_dpm_prop:s0
+persist.vendor.rcs. u:object_r:vendor_persist_rcs_prop:s0
+persist.vendor.tcmd. u:object_r:vendor_persist_tcm_prop:s0
+persist.vendor.ntn. u:object_r:vendor_persist_ntn_prop:s0
+persist.vendor.btstack u:object_r:bluetooth_prop:s0
+persist.vendor.bluetooth.emailaccountcount u:object_r:bluetooth_prop:s0
+persist.vendor.bt.a2dp u:object_r:bluetooth_prop:s0
+persist.vendor.bt_logger. u:object_r:bluetooth_prop:s0
+persist.vendor.service.bt. u:object_r:bluetooth_prop:s0
+ro.vendor.btstack. u:object_r:bluetooth_prop:s0
+vendor.pts. u:object_r:bluetooth_prop:s0
+vendor.bt.pts. u:object_r:bluetooth_prop:s0
+vendor.bluetooth. u:object_r:bluetooth_prop:s0
+persist.vendor.ai-director. u:object_r:vendor_persist_camera_prop:s0
+vendor.mm.enable.qcom_parser u:object_r:vendor_mm_parser_prop:s0
+vendor.qcom_parser. u:object_r:vendor_mm_parser_prop:s0
+vendor.debug.mmosal.config u:object_r:vendor_mm_osal_prop:s0
+vendor.perf.workloadclassifier.enable u:object_r:vendor_wlc_prop:s0
+persist.vendor.build.date.utc u:object_r:vendor_wlc_prop:s0
+vendor.mpctl.init.complete u:object_r:vendor_wlc_public_prop:s0
+vendor.perf.framepacing. u:object_r:vendor_afp_prop:s0
+persist.vendor.debug.av.logs.lvl u:object_r:debug_prop:s0
+persist.vendor.debug.en.drpcrpt u:object_r:vendor_mm_video_prop:s0
+persist.vendor.media.hls. u:object_r:vendor_mm_video_prop:s0
+persist.vendor.sys.media.rtp-ports u:object_r:vendor_mm_video_prop:s0
+vendor.encoder.video.profile u:object_r:vendor_mm_video_prop:s0
+vendor.sys.media.target.version u:object_r:vendor_sys_video_prop:s0
+vendor.sys.media.target.qssi u:object_r:vendor_sys_video_prop:s0
+persist.vendor.wigig. u:object_r:vendor_wigig_core_prop:s0
+persist.vendor.fst. u:object_r:vendor_fst_prop:s0
+persist.dpm.feature u:object_r:vendor_persist_dpm_prop:s0
+ctl.stop$dpmd u:object_r:ctl_dpmd_prop:s0
+ctl.stop$tcmd u:object_r:ctl_tcmd_prop:s0
+ro.vendor.beluga.p u:object_r:vendor_exported_system_prop:s0
+ro.vendor.beluga.c u:object_r:vendor_exported_system_prop:s0
+ro.vendor.beluga.s u:object_r:vendor_exported_system_prop:s0
+ro.vendor.beluga.t u:object_r:vendor_exported_system_prop:s0
+ro.vendor.bootreceiver.enable u:object_r:vendor_bootreceiver_prop:s0 exact bool
+ro.vendor.power.tuning.support u:object_r:vendor_exported_system_prop:s0 exact bool
+vendor.sys.location. u:object_r:vendor_sys_location_prop:s0
+persist.vendor.sys.location. u:object_r:vendor_sys_location_prop:s0
+vendor.sys.bugreport.cpuinfo.disable u:object_r:vendor_sys_bugreport_cpuinfo_disable:s0
+vendor.sys.ims. u:object_r:vendor_sys_ims_prop:s0
+persist.vendor.sys.ims. u:object_r:vendor_sys_ims_prop:s0
+persist.vendor.sys.qti.telephony.vt_cam_interface u:object_r:vendor_sys_ims_prop:s0
+persist.nfc_vendor_extn.lib_file_name u:object_r:nfc_prop:s0
+sys.cppreopt_oem u:object_r:cppreopt_prop:s0
+ro.nfc. u:object_r:nfc_prop:s0
+ro.location.providers.allowed u:object_r:system_prop:s0
+media.httplive. u:object_r:audio_prop:s0
+media.proxy. u:object_r:media_proxy_prop:s0
+persist.app.facebook.partnerid u:object_r:fb_partner_id_prop:s0
+persist.app.settings.enterprise_edition u:object_r:enterprise_edition_prop:s0
+persist.app.settings.channel_id u:object_r:channel_id_prop:s0
+persist.app.settings.sub_channel_id u:object_r:channel_id_prop:s0
+mot.modem.stats.service u:object_r:mot_modem_stats_prop:s0
+ro.csc.spotify.music.referrerid u:object_r:thirdparty_prop:s0
+ro.csc.spotify.music.partnerid u:object_r:thirdparty_prop:s0
+persist.app.spotify.music.partnerid u:object_r:thirdparty_persist_prop:s0
+persist.app.spotify.music.referrerid u:object_r:thirdparty_persist_prop:s0
+ro.trackingId.booking u:object_r:thirdparty_prop:s0
+persist.app.booking.trackingid u:object_r:thirdparty_persist_prop:s0
+ro.inmobi.weather u:object_r:thirdparty_prop:s0
+persist.app.inmobi.weather u:object_r:thirdparty_persist_prop:s0
+ro.meta.app.attribution u:object_r:thirdparty_prop:s0
+persist.app.meta.attribution u:object_r:thirdparty_persist_prop:s0
+persist.dbg.show_ims_icon u:object_r:ims_dbg_prop:s0
+persist.dbg.vce_avail_ovr u:object_r:ims_dbg_prop:s0
+persist.dbg.volte_avail_ovr u:object_r:ims_dbg_prop:s0
+persist.dbg.vt_avail_ovr u:object_r:ims_dbg_prop:s0
+persist.dbg.wfc_avail_ovr u:object_r:ims_dbg_prop:s0
+persist.carrier u:object_r:carrier_prop:s0
+mot.network.behavior_time u:object_r:carrier_prop:s0
+mot.network.behavior_name u:object_r:carrier_prop:s0
+pinner.pin_camera u:object_r:system_prop:s0
+persist.omadm.operator. u:object_r:persist_omadm_prop:s0
+rcs.publish.status u:object_r:radio_prop:s0
+ro.mot.version.full u:object_r:moto_ota_prop:s0
+ro.cdma.home.operator. u:object_r:radio_prop:s0
+cdma.operator.numeric u:object_r:radio_prop:s0
+fw.max_users u:object_r:framework_prop:s0
+fw.show_multiuserui u:object_r:framework_prop:s0
+persist.mot u:object_r:moto_system_prop:s0
+ro.sys.adb_reset_protected u:object_r:system_prop:s0
+persist.mot.dogfooding u:object_r:moto_df_prop:s0
+ro.facebook.partnerid u:object_r:system_prop:s0
+ro.product.brand1 u:object_r:system_prop:s0
+ro.mot.gms.clientidbase u:object_r:system_prop:s0
+ro.mot.gms.defaults. u:object_r:system_prop:s0
+persist.mot.gms. u:object_r:system_prop:s0
+ro.mot.gms.rlz_ap_whitelist u:object_r:system_prop:s0
+ro.mot.config.ringtone u:object_r:system_prop:s0
+ro.mot.config.notification_sound u:object_r:system_prop:s0
+persist.switch.bootanimation u:object_r:mot_bootanimation_prop:s0
+ro.mot.popup_device u:object_r:system_prop:s0
+persist.sys.popup_sound u:object_r:system_prop:s0
+ro.boot.hab.product u:object_r:bootloader_prop:s0 exact string
+ro.boot.hab.cid u:object_r:bootloader_prop:s0 exact int
+ro.boot.hab.csv u:object_r:bootloader_prop:s0 exact int
+ro.mot.hab.product u:object_r:bootloader_prop:s0 exact string
+ro.mot.hab.cid u:object_r:bootloader_prop:s0 exact int
+ro.mot.hab.csv u:object_r:bootloader_prop:s0 exact int
+ro.boot.secure_hardware u:object_r:bootloader_prop:s0 exact int
+ro.boot.updating u:object_r:bootloader_prop:s0 exact int
+partition.oem.verified u:object_r:verity_status_prop:s0 exact int
+ro.build.version.full u:object_r:build_prop:s0 exact string
+ro.build.artifacts u:object_r:build_prop:s0 exact string
+ro.mot.build.customerid u:object_r:build_prop:s0 exact string
+persist.dbg.allow_ims_off u:object_r:telephony_config_prop:s0 exact int
+persist.dbg.show_ims_icon u:object_r:telephony_config_prop:s0 exact int
+persist.dbg.vce_avail_ovr u:object_r:telephony_config_prop:s0 exact int
+persist.sys.phonelock.mode u:object_r:exported_system_prop:s0 exact int
+persist.sys.usb.policylocked u:object_r:exported_system_prop:s0 exact int
+ro.sys.adb_reset_protected u:object_r:exported_system_prop:s0 exact int
+sys.tcmd_system.action u:object_r:exported_config_prop:s0 exact string
+ro.build.shutdown_timeout u:object_r:build_config_prop:s0 exact int
+camera.mot.rc_id u:object_r:exported_system_prop:s0 exact int
+camera.mot.mod_id u:object_r:exported_system_prop:s0 exact int
+gsm.operator.numeric u:object_r:telephony_status_prop:s0 exact string
+ro.camera.req.fmq.size u:object_r:camera_config_prop:s0 exact int
+ro.camera.res.fmq.size u:object_r:camera_config_prop:s0 exact int
+ro.build.tf_modelnumber u:object_r:exported_default_prop:s0 exact string
+ro.build.sw_version u:object_r:exported_default_prop:s0 exact string
+ro.mot.hardware.profile u:object_r:exported_default_prop:s0 exact string
+ro.com.google.rlz_ap_whitelist u:object_r:exported_config_prop:s0 exact string
+persist.charge.led.lighting u:object_r:exported_system_prop:s0 exact string
+camera.mot.is.coming.cts u:object_r:exported_system_prop:s0 exact string
+camera.mot.is.coming.aosp u:object_r:exported_system_prop:s0 exact string
+camera.mot.is.client.foreground u:object_r:exported_system_prop:s0 exact string
+camera.mot.apps.value u:object_r:exported_system_prop:s0 exact string
+camera.mot.apps.activity.value u:object_r:exported_system_prop:s0 exact string
+camera.mot.is.logical.request u:object_r:exported_system_prop:s0 exact string
+camera.mot.csid.error u:object_r:moto_camera_csid_error_prop:s0 exact string
+ro.hardware.soc.manufacturer u:object_r:soc_prop:s0 exact string
+persist.mot_bt. u:object_r:mot_bt_prop:s0
+init.svc.bootanim u:object_r:init_service_status_prop:s0 exact string
+sys.mod.batterymode u:object_r:exported_system_prop:s0 exact int
+ro.hardware.device.pvtui u:object_r:exported_default_prop:s0 exact string
+ro.hardware.device.ram_size u:object_r:exported_default_prop:s0 exact string
+persist.wlan.debug_log u:object_r:wlan_log_prop:s0
+mot.hdmi.audio_allow u:object_r:mot_desktop_prop:s0
+mot.rdp.audio_output_activated u:object_r:mot_desktop_prop:s0
+mot.audio.allow_recording_voip u:object_r:mot_desktop_prop:s0
+persist.desktop. u:object_r:mot_desktop_prop:s0
+ro.product.readyfor.lite u:object_r:build_prop:s0 exact int
+ro.setupwizard.require_network u:object_r:carrier_prop:s0
+ro.setupwizard.user_req_network u:object_r:carrier_prop:s0
+persist.sys.zram_wb_enabled u:object_r:zram_control_prop:s0 exact bool
+persist.sys.zram_wb_size u:object_r:zram_control_prop:s0 exact string
+ro.product.is_prc u:object_r:build_prop:s0 exact bool
+ro.product.is_fcnt u:object_r:build_prop:s0 exact bool
+ro.product.region u:object_r:build_prop:s0 exact string
+ro.product.is_legion u:object_r:build_prop:s0 exact bool
+ro.mot.enable_tmo_messaging_ps_feature u:object_r:telephony_config_prop:s0 exact string
+ro.mot.enable_att_messaging_ps_feature u:object_r:telephony_config_prop:s0 exact string
+persist.sys.overlayfonts u:object_r:exported_system_prop:s0 exact string
+ro.lmk.pgscan_limit u:object_r:lmkd_config_prop:s0 exact int
+ro.lmk.file_low_percentage u:object_r:lmkd_config_prop:s0 exact int
+ro.lmk.file_high_percentage u:object_r:lmkd_config_prop:s0 exact int
+ro.lmk.threshold_decay u:object_r:lmkd_config_prop:s0 exact int
+ro.sys.force_demo_mode u:object_r:system_prop:s0
+ro.sys.force_max_chrg_temp u:object_r:system_prop:s0
+ro.product.is_production u:object_r:system_prop:s0
+persist.motocam.iscoming u:object_r:exported_system_prop:s0 exact int
+ro.telephony.sim.count u:object_r:telephony_config_prop:s0 exact int
+ro.rkp.csr_uploaded u:object_r:rkp_config_prop:s0 exact int
+ro.audio.feature.hi_res.supported u:object_r:audio_config_prop:s0 exact bool
+ro.audio.useNewDeviceInventory u:object_r:audio_config_prop:s0 exact bool
+persist.mot_dm. u:object_r:mot_dm_prop:s0
+mot.oobe.rubbish.screenshot u:object_r:moto_oobe_rubbish_prop:s0
+ro.sys.battery.FirstUsageDate u:object_r:moto_battinfo_prop:s0
+sys.clear_batt_first_usage_date u:object_r:moto_battinfo_prop:s0
+persist.sys.ese.keymint.upgrade_enable u:object_r:moto_upgrade_enable_keymint_prop:s0
+persist.sys.rkp.csr u:object_r:moto_rkp_csr_prop:s0
+persist.sys.tksautoboot u:object_r:mot_auto_boot_prop:s0
+persist.sys.play_all_sounds_on_speaker u:object_r:mot_play_all_sounds_on_speaker_prop:s0
+persist.motosecure.secure_lock_state u:object_r:motsecure_sandbox_state_prop:s0 exact int
+sys.motoservice. u:object_r:moto_service_prop:s0
+ro.product.is_thinkphone u:object_r:build_vendor_prop:s0 exact bool
+debug.sf.track_jank_info u:object_r:surfaceflinger_display_prop:s0 exact string
+mot.iplog.state u:object_r:mot_iplog_data_prop:s0
+sys.ese. u:object_r:moto_secure_element_prop:s0
+ro.product.name.canonical u:object_r:build_prop:s0 exact string
+ro.product.device.canonical u:object_r:build_prop:s0 exact string
+ro.mot.uxcore.enable u:object_r:system_prop:s0 exact string
+persist.rkp.http_code u:object_r:moto_rkp_checkin_prop:s0
+persist.security.rkp_result u:object_r:moto_rkp_checkin_prop:s0
+persist.keystore.rkp.km_error u:object_r:moto_rkp_checkin_prop:s0
+persist.sys.rkp.wv.health.status u:object_r:moto_rkp_checkin_prop:s0
+sys.pen.exit_shipmode u:object_r:moto_stylus_shipmode_prop:s0 exact int
+sys.ce_storage_unlock.status. u:object_r:moto_fbe_checkin_prop:s0
+sys.router_model.ready u:object_r:moto_router_prop:s0 exact int
+persist.mot_panic.band.0 u:object_r:mot_panic_checkin_prop:s0
+persist.mot_panic.band.1 u:object_r:mot_panic_checkin_prop:s0
+persist.mot_panic.plmn.0 u:object_r:mot_panic_checkin_prop:s0
+persist.mot_panic.plmn.1 u:object_r:mot_panic_checkin_prop:s0
+ro.arm64.memtag.bootctl_settings_toggle u:object_r:mot_memtag_bootctl_prop:s0
+persist.wifi.antenna_switch.enable u:object_r:moto_wifi_ant_sw_prop:s0
+persist.wifi.video_mode_flag u:object_r:moto_wifi_ant_sw_prop:s0
+persist.wifi.game_mode_flag u:object_r:moto_wifi_ant_sw_prop:s0
+persist.wifi.context_orientation u:object_r:moto_wifi_ant_sw_prop:s0
+persist.wifi.force_5g_antenna_switch u:object_r:moto_wifi_ant_sw_prop:s0
+sys.moto.mic_hot_capture_allowlist u:object_r:moto_mic_hot_capture_prop:s0
+ro.vendor.boot.powerup_reason u:object_r:vendor_boot_powerup_reason_prop:s0
+persist.wlansniffer. u:object_r:mot_wlansniffer_prop:s0
+persist.audio.dolby. u:object_r:mot_audio_dolby_prop:s0
+persist.sys.dolby. u:object_r:dolby_dvca_prop:s0
+persist.sys.dolbyeffect.version u:object_r:system_dolbyeffect_prop:s0

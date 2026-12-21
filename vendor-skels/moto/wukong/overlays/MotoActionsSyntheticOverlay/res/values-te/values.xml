@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">బ్యాటరీని ఎప్పుడూ 100% వరకు ఛార్జ్ చేస్తే, అది త్వరగా పాడవుతుంది. ఛార్జింగ్‌ను క్రమం తప్పకుండా 80% వద్ద పరిమితం చేయడం ద్వారా మీ బ్యాటరీ ఆరోగ్యాన్ని కాపాడుకోండి.</string>
+    <string name="battery_protection_title">బ్యాటరీ ప్రొటెక్షన్</string>
+    <string name="battery_protection_use_toggle_title">బ్యాటరీ ప్రొటెక్షన్‍ను ఉపయోగించు</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">ఛార్జింగ్ 80%కి పరిమితం చేయబడింది</string>
+</resources>

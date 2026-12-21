@@ -1,0 +1,16 @@
+<compatibility-matrix version="9.0" type="framework">
+  <hal format="aidl">
+    <name>com.google.android.moseyservice</name>
+    <interface>
+      <name>IMoseyService</name>
+      <instance>default</instance>
+    </interface>
+  </hal>
+  <hal format="aidl">
+    <name>vendor.dolby.dms</name>
+    <interface>
+      <name>IDms</name>
+      <instance>default</instance>
+    </interface>
+  </hal>
+</compatibility-matrix>

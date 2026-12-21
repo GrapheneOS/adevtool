@@ -1,0 +1,55 @@
+canonical_name: "s62402"
+version: 370920800
+apns {
+  apn {
+    name: "Orange CM Internet"
+    value: "orange"
+    type: DEFAULT
+    type: SUPL
+    user: "orange"
+    password: "orange"
+    authtype: 0
+  }
+  apn {
+    name: "Orange CM"
+    value: "orangecmgprs"
+    user: "orange"
+    password: "orange"
+    authtype: 0
+    mmsc: "http://mms.orange.cm"
+    mmsc_proxy: "192.168.122.101"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "b67affcda89e3193b1595036d7c6cdbe22be5ca24c9f6cf93fc6b48f91d7310d:com.orange.myorange.ocm,com.orange.phone.mea,com.orange.update"
+    }
+  }
+  config {
+    key: "config_plans_package_override_string"
+    text_value: "com.orange.myorange.ocm"
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+}

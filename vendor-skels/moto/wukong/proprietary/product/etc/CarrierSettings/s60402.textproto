@@ -1,0 +1,68 @@
+canonical_name: "s60402"
+version: 370920800
+apns {
+  apn {
+    name: "MMS"
+    value: "mms.wana.ma"
+    type: MMS
+    mmsc: "http://mms.wana.ma:38090"
+    mmsc_proxy: "10.86.0.10"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "WAP"
+    value: "www.wana.ma"
+    type: DEFAULT
+    type: SUPL
+    proxy: "10.86.0.10"
+    port: "8080"
+  }
+  apn {
+    name: "WEB"
+    value: "www.wana.ma"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 102400
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+}

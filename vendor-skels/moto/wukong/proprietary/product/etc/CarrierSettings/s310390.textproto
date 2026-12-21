@@ -1,0 +1,16 @@
+canonical_name: "s310390"
+version: 370920800
+apns {
+  apn {
+    name: "Celloneet MMS"
+    value: "mms.celloneet.com"
+    type: MMS
+    user: "user1@mms.celloneet.com"
+    password: "celloneet"
+    mmsc: "http://mms.celloneet.com/servlets/mms"
+    mmsc_proxy: "63.99.231.135"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

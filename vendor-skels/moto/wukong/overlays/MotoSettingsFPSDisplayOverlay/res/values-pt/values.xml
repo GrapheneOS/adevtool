@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Mantenha o ícone do sensor pressionado para iniciar o registro da sua impressão digital.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Agora você pode desbloquear, fazer login e pagamentos usando a impressão digital.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Toque no sensor na parte inferior da tela</string>
+</resources>

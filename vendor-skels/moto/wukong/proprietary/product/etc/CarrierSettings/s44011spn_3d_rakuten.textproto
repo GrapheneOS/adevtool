@@ -1,0 +1,276 @@
+canonical_name: "s44011spn_3d_rakuten"
+version: 370920800
+apns {
+  apn {
+    name: "\346\245\275\345\244\251(rakuten.jp)"
+    value: "rakuten.jp"
+    type: DEFAULT
+    type: SUPL
+    type: IA
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "sos"
+    value: ""
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,not_restricted_rrc_idle:5G"
+  }
+  config {
+    key: "5g_icon_display_grace_period_string"
+    text_value: "connected_mmwave,legacy,31;connected_mmwave,connected,31;connected_mmwave,not_restricted_rrc_con,31;connected,legacy,31;connected,not_restricted_rrc_con,31;not_restricted_rrc_idle,not_restricted_rrc_con,15"
+  }
+  config {
+    key: "5g_nr_ssrsrp_thresholds_int_array"
+    int_array {
+      item: -125
+      item: -120
+      item: -115
+      item: -110
+    }
+  }
+  config {
+    key: "additional_nr_advanced_bands_int_array"
+    int_array {
+      item: 77
+      item: 78
+      item: 79
+    }
+  }
+  config {
+    key: "additional_settings_call_waiting_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "additional_settings_caller_id_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "allow_dedupe_apn_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_forwarding_visibility_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_redirection_service_component_name_string"
+    text_value: "com.android.dialer/com.motorola.dialer.app.assisteddialing.callredirection.AssistedDialCallRedirectionService"
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "99F04B13AA9672BD6292921D88365D9C1953BD6078E4BFAD344D02CDCFACF17E:jp.co.rakuten.mobile.ecare"
+    }
+  }
+  config {
+    key: "carrier_default_2g_protection_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "enabledMMS"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "eutran_rsrq_hysteresis_db_int"
+    int_value: 1
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "supl.google.com"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "1"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20000"
+  }
+  config {
+    key: "gsm_nonroaming_networks_string_array"
+    text_array {
+      item: "44053"
+      item: "44091"
+      item: "44092"
+      item: "44093"
+      item: "44094"
+    }
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "lte_rsrp_thresholds_int_array"
+    int_array {
+      item: -128
+      item: -123
+      item: -118
+      item: -113
+    }
+  }
+  config {
+    key: "lte_rsrq_thresholds_int_array"
+    int_array {
+      item: -19
+      item: -17
+      item: -14
+      item: -12
+    }
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 2097152
+  }
+  config {
+    key: "moto_config_nr_advanced_threshold_bandwidth_array"
+    text_array {
+      item: "77,100000"
+      item: "78,100000"
+      item: "79,100000"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_extra_types_to_default_apn_string_array"
+    text_array {
+      item: "ia"
+    }
+  }
+  config {
+    key: "moto_lte_show_one_bar_atleast_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_nr_show_one_bar_atleast_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_reset_retry_delay_for_permanent_failure_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_reset_timer_start_from_nr_advanced_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_voice_domain_pref_ignore_bool"
+    bool_value: true
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "440091"
+      item: "440092"
+      item: "440093"
+    }
+  }
+  config {
+    key: "nr_advanced_requires_single_cc_above_bandwidth_threshold"
+    bool_value: true
+  }
+  config {
+    key: "nr_advanced_threshold_bandwidth_khz_int"
+    int_value: 100000
+  }
+  config {
+    key: "nr_timers_reset_if_non_endc_and_rrc_idle_bool"
+    bool_value: true
+  }
+  config {
+    key: "parameters_used_for_lte_signal_bar_int"
+    int_value: 3
+  }
+  config {
+    key: "read_only_apn_types_string_array"
+    text_array {
+      item: "ims"
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_blocking_pay_phone_option_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 10
+  }
+  config {
+    key: "wifi.carrier_profiles_version_int"
+    int_value: 1
+  }
+  config {
+    key: "wifi.network_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>0000Rakuten</SSID><Credential><SIM><EAPType>23</EAPType></SIM></Credential></WifiNetwork>"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+canonical_name: "s43405"
+version: 370920800
+apns {
+  apn {
+    name: "internet"
+    value: "internet"
+    type: DEFAULT
+    authtype: 0
+  }
+}
+configs {
+}

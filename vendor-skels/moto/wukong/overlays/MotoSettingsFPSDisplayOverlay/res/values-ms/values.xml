@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Sentuh dan tahan ikon penderia pada skrin. Anda perlu menyentuh penderia beberapa kali untuk merakam cap jari anda.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Sekarang anda boleh membuka kunci, log masuk, dan membuat bayaran dengan cap jari anda</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Sentuh penderia di bahagian bawah skrin</string>
+</resources>

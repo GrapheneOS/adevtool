@@ -1,0 +1,22 @@
+canonical_name: "s24410"
+version: 370920800
+apns {
+  apn {
+    name: "TDC Internet"
+    value: "internet.song.fi"
+    type: DEFAULT
+    type: SUPL
+    user: "song@internet"
+    password: "songnet"
+  }
+  apn {
+    name: "TDC MMS"
+    value: "mms.song.fi"
+    type: MMS
+    mmsc: "http://mms.song.fi"
+    mmsc_proxy: "213.161.41.58"
+    mmsc_proxy_port: "80"
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+canonical_name: "s43701"
+version: 370920800
+apns {
+  apn {
+    name: "Beeline"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

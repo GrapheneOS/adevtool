@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Најдете го сензорот</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Отклучете со отпечаток</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Одлично! Продолжете</string>
+    <string name="sound_settings">Звук и вибрации</string>
+</resources>

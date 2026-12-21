@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">المس مع الاستمرار رمز المستشعر لبدء تسجيل بصمة إصبعك.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">أصبح بإمكانك الآن إلغاء القفل وتسجيل الدخول وإجراء المدفوعات بواسطة بصمة إصبعك</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">المس أداة الاستشعار في أسفل الشاشة</string>
+</resources>

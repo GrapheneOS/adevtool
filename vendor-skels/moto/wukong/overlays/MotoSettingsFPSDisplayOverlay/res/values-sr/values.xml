@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Додирните и држите икону сензора да бисте започели снимање отиска прста.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Сада можете да откључавате уређај, да се пријављујете и да плаћате помоћу отиска прста</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Додирните сензор у дну екрана</string>
+</resources>

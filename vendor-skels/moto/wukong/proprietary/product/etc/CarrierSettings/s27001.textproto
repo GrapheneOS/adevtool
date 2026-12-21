@@ -1,0 +1,27 @@
+canonical_name: "s27001"
+version: 370920800
+apns {
+  apn {
+    name: "LUXGSM mms"
+    value: "mms.pt.lu"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    authtype: 0
+    mmsc: "http://mmsc.pt.lu"
+    mmsc_proxy: "194.154.192.88"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "LUXGSM"
+    value: "web.pt.lu"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    server: "194.154.192.101"
+    authtype: 0
+  }
+}
+configs {
+}

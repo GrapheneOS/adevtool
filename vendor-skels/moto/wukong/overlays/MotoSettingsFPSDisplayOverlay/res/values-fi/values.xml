@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Aloita sormenjäljen tallennus koskettamalla tunnistinkuvaketta pitkään.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Nyt voit käyttää sormenjälkeäsi avaamiseen, kirjautumiseen ja maksamiseen</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Kosketa näytön alaosassa olevaa tunnistinta</string>
+</resources>

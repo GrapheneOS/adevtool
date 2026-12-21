@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">"Votre batterie se détériorera plus rapidement si elle est constamment chargée à 100 %. Préservez l'état de votre batterie en limitant régulièrement sa charge à 80 %."</string>
+    <string name="battery_protection_title">Protection de la batterie</string>
+    <string name="battery_protection_use_toggle_title">Utiliser la protection de batterie</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">La charge est limitée à 80 %</string>
+</resources>

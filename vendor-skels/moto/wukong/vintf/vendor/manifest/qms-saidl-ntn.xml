@@ -1,0 +1,10 @@
+<!--
+    Input:
+        vendor/qcom/proprietary/qms/daemon/android/src/qms-saidl-ntn.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>vendor.qti.data.ntn</name>
+        <fqname>IQmsSatelliteService/default</fqname>
+    </hal>
+</manifest>

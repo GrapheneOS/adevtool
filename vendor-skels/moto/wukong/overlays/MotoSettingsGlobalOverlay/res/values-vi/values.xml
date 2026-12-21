@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Tìm cảm biến</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Mở khóa bằng vân tay của bạn</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Tuyệt vời! Hãy tiếp tục như thế</string>
+    <string name="sound_settings">Âm thanh và rung</string>
+</resources>

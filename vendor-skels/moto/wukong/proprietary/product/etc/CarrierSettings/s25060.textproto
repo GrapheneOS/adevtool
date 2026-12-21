@@ -1,0 +1,13 @@
+canonical_name: "s25060"
+version: 370920800
+apns {
+  apn {
+    name: "internet"
+    value: "internet"
+    type: DEFAULT
+    user: "internet"
+    password: "internet"
+  }
+}
+configs {
+}

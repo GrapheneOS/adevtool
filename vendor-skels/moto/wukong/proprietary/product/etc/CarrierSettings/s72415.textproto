@@ -1,0 +1,26 @@
+canonical_name: "s72415"
+version: 370920800
+apns {
+  apn {
+    name: "Sercomtel:MMS"
+    value: "mms.sercomtel.com.br"
+    type: MMS
+    user: "sercomtel"
+    password: "sercomtel"
+    authtype: 1
+    mmsc: "http://mms.claro.com.br"
+    mmsc_proxy: "200.169.126.10"
+    mmsc_proxy_port: "8799"
+  }
+  apn {
+    name: "Sercomtel:Dados"
+    value: "sercomtel.com.br"
+    type: DEFAULT
+    type: DUN
+    user: "sercomtel"
+    password: "sercomtel"
+    authtype: 1
+  }
+}
+configs {
+}

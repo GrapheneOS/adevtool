@@ -1,0 +1,23 @@
+canonical_name: "s360110"
+version: 370920800
+apns {
+  apn {
+    name: "St Vincent:Lime:Internet"
+    value: "internet"
+    type: DEFAULT
+    type: DUN
+    authtype: 1
+    mmsc: "http://www.time4lime.com/"
+  }
+  apn {
+    name: "St Vincent:Lime:Mms"
+    value: "multimedia"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mmsc"
+    mmsc_proxy: "10.20.5.34"
+    mmsc_proxy_port: "8799"
+  }
+}
+configs {
+}

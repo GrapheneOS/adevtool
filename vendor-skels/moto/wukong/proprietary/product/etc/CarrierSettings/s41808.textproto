@@ -1,0 +1,12 @@
+canonical_name: "s41808"
+version: 370920800
+apns {
+  apn {
+    name: "SanaTel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

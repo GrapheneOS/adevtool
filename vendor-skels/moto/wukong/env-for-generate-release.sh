@@ -1,0 +1,6 @@
+export AVB_ALGORITHM='SHA256_RSA4096'
+export BOOTLOADER='MBM-3.0-wukong_g-c69e0f8951b9-261107-A170CWV.36-35-ST3.3-d44691'
+export FASTBOOT_MAX_DOWNLOAD_SIZE='0x30000000'
+export MOTO_CIDS='0x0032|0x0000'
+export RADIO='A172CW.36-35-1'
+export STOCK_APEXES='com.google.android.widevine.nonupdatable.apex'

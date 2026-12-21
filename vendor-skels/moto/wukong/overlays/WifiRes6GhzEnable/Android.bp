@@ -1,0 +1,1 @@
+runtime_resource_overlay { name: "WifiRes6GhzEnable", soc_specific: true, }

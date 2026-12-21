@@ -1,0 +1,25 @@
+canonical_name: "s41503"
+version: 370920800
+apns {
+  apn {
+    name: "MTC touch GPRS"
+    value: "gprs.mtctouch.com.lb"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    port: "8080"
+    authtype: 0
+  }
+  apn {
+    name: "MTC touch MMS"
+    value: "mms.mtctouch.com.lb"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms:8088/mms/"
+    mmsc_proxy: "192.168.4.103"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

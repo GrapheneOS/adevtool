@@ -1,0 +1,2 @@
+import /product/etc/motorola/props/carrier.jp.common.prop
+ro.product.product.name.suffix=j

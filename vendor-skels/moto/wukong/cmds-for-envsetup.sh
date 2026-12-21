@@ -1,0 +1,2 @@
+export BUILD_ID_wukong="A172CW.36-35-1"
+unset PLATFORM_SECURITY_PATCH_wukong

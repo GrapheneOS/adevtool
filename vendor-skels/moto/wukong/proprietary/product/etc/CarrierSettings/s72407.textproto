@@ -1,0 +1,24 @@
+canonical_name: "s72407"
+version: 370920800
+apns {
+  apn {
+    name: "SCTL MMS"
+    value: "mms.sercomtel.com.br"
+    type: MMS
+    user: "sercomtel"
+    password: "sercomtel"
+    mmsc: "http://mms.claro.com.br"
+    mmsc_proxy: "200.169.126.10"
+    mmsc_proxy_port: "8799"
+  }
+  apn {
+    name: "SCTL GPRS"
+    value: "sercomtel.com.br"
+    type: DEFAULT
+    type: SUPL
+    user: "sercomtel"
+    password: "sercomtel"
+  }
+}
+configs {
+}

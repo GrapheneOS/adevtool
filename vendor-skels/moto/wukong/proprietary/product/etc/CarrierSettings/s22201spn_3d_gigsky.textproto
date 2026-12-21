@@ -1,0 +1,133 @@
+canonical_name: "s22201spn_3d_gigsky"
+version: 370920800
+apns {
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "iTIM"
+    value: "unico.tim.it"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms.tim.it/servlets/mms"
+    mmsc_proxy: "213.230.130.89"
+    mmsc_proxy_port: "80"
+  }
+  apn {
+    name: "WAP TIM"
+    value: "wap.tim.it"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    authtype: 0
+  }
+  apn {
+    name: "TIM XCAP"
+    value: "xcap.tim.it"
+    type: CBS
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "allow_merging_rtt_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_barring_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "config_show_connection_dialog_before_reset_esim"
+    bool_value: true
+  }
+  config {
+    key: "display_call_type_icon_bool"
+    bool_value: false
+  }
+  config {
+    key: "display_call_type_icon_bool_in_call_log"
+    bool_value: false
+  }
+  config {
+    key: "display_call_type_icon_bool_in_incall_ui"
+    bool_value: false
+  }
+  config {
+    key: "force_home_network_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enable_2g_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "inflate_signal_strength_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_settings_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 10
+  }
+}

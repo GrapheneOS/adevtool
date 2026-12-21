@@ -1,0 +1,11 @@
+<!--
+    Input:
+        out/soong/.intermediates/vendor/google/qcom-chre/contexthub_qmi_vintf_manifest/gen/android.hardware.contexthub-service.qmi.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>android.hardware.contexthub</name>
+        <version>3</version>
+        <fqname>IContextHub/default</fqname>
+    </hal>
+</manifest>

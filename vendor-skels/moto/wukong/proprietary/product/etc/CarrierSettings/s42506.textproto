@@ -1,0 +1,22 @@
+canonical_name: "s42506"
+version: 370920800
+apns {
+  apn {
+    name: "Internet"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    proxy: "10.100.129.111"
+    port: "8080"
+  }
+  apn {
+    name: "Wataniya_mms"
+    value: "mms"
+    type: MMS
+    mmsc: "http://mms.wataniya.ps/servlets/mms"
+    mmsc_proxy: "10.100.129.111"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

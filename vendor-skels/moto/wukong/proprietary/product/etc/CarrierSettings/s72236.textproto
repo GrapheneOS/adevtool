@@ -1,0 +1,113 @@
+canonical_name: "s72236"
+version: 370920800
+apns {
+  apn {
+    name: "Argentina:Nuestro:Internet"
+    value: "gprs.nuestro.com.ar"
+    type: DEFAULT
+    user: "gprs"
+    authtype: 0
+  }
+  apn {
+    name: "Argentina:Nuestro:MMS"
+    value: "mms.nuestro.com.ar"
+    type: MMS
+    user: "mms"
+    authtype: 0
+    mmsc: "http://mms.nuestro.com.ar"
+    mmsc_proxy: "172.16.0.20"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: false
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_custom_rcd_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_ims_callcomposer_default_usersetting_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_stir_shaken_common_req_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "72234"
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+  config {
+    key: "smsUsesSimpleCharactersOnly"
+    bool_value: true
+  }
+  config {
+    key: "unloggable_numbers_string_array"
+    text_array {
+      item: "144"
+    }
+  }
+  config {
+    key: "wifi.carrier_profiles_version_int"
+    int_value: 1
+  }
+  config {
+    key: "wifi.network_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>Personal EAP</SSID><Credential><SIM><EAPType>18</EAPType></SIM></Credential></WifiNetwork>"
+    }
+  }
+}

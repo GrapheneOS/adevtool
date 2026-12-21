@@ -1,0 +1,17 @@
+canonical_name: "s45500"
+version: 370920800
+apns {
+  apn {
+    name: "SmarTone Macau"
+    value: "smartgprs"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    authtype: 3
+    mmsc: "http://momms.smartone.com/dmog/mo"
+    mmsc_proxy: "10.9.9.29"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

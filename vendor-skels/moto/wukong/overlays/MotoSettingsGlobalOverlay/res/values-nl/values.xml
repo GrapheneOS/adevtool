@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">De sensor zoeken</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Ontgrendelen met je vingerafdruk</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Prima, ga door</string>
+    <string name="sound_settings">Geluid en trillen</string>
+</resources>

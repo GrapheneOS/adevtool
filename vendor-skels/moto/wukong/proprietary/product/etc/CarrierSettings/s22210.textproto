@@ -1,0 +1,313 @@
+canonical_name: "s22210"
+version: 370920800
+apns {
+  apn {
+    name: "Accesso a Internet da cellulare"
+    value: ""
+    type: IA
+    protocol: IPV4V6
+  }
+  apn {
+    name: "MMS Vodafone"
+    value: "mms.vodafone.it"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms.vodafone.it/servlets/mms"
+    mmsc_proxy: "10.128.224.10"
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "Accesso a Internet da cellulare"
+    value: "mobile.vodafone.it"
+    type: DEFAULT
+    type: SUPL
+    type: FOTA
+    authtype: 0
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "Tethering Internet"
+    value: "web.omnitel.it"
+    type: DUN
+    authtype: 0
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+  }
+  apn {
+    name: "IMS Vodafone"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "allow_merging_rtt_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "call_barring_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_allow_transfer_ims_call_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "EEFD6F2D255BAE73FDEDB112CF60DEEBD82ABFD1846D7E8A4B4896EF6A1BAE4A:it.vodafone.my190"
+    }
+  }
+  config {
+    key: "carrier_default_wfc_ims_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_metered_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+      item: "supl"
+    }
+  }
+  config {
+    key: "carrier_metered_roaming_apn_types_strings"
+    text_array {
+      item: "default"
+      item: "dun"
+      item: "supl"
+    }
+  }
+  config {
+    key: "carrier_nr_availabilities_int_array"
+    int_array {
+      item: 1
+    }
+  }
+  config {
+    key: "carrier_roaming_satellite_default_services_int_array"
+    int_array {
+      item: 2
+      item: 3
+      item: 6
+    }
+  }
+  config {
+    key: "carrier_supported_satellite_services_per_provider_bundle"
+    bundle {
+      config {
+        key: "22206"
+        int_array {
+          item: 2
+          item: 3
+          item: 6
+        }
+      }
+    }
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "check_pricing_with_carrier_data_roaming_bool"
+    bool_value: true
+  }
+  config {
+    key: "config_show_connection_dialog_before_reset_esim"
+    bool_value: true
+  }
+  config {
+    key: "default_mtu_int"
+    int_value: 1358
+  }
+  config {
+    key: "default_vm_number_string"
+    text_value: "42020"
+  }
+  config {
+    key: "editable_enhanced_4g_lte_bool"
+    bool_value: false
+  }
+  config {
+    key: "editable_voicemail_number_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "emergency_messaging_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gsm_roaming_networks_string_array"
+    text_array {
+      item: "22206"
+    }
+  }
+  config {
+    key: "hide_enable_2g_bool"
+    bool_value: false
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_ims_apn_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_allow_ect_over_cs"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_enable_warning_message_for_allow_2G_disablement_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_should_restore_anonymous_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_should_restore_unknown_participant_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_smart_5g_enabled_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_smart_5g_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_wfc_spn"
+    text_value: "Vodafone WiFiCall"
+  }
+  config {
+    key: "mtk_wos_flight_mode_support_bool"
+    bool_value: false
+  }
+  config {
+    key: "read_only_hidden_menu_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "remove_satellite_plmn_in_manual_network_scan_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_settings_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_attach_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "satellite_data_support_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "satellite_display_name_string"
+    text_value: "Fastweb Sat - Starlink"
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 10
+  }
+  config {
+    key: "volte_replacement_rat_int"
+    int_value: 3
+  }
+}

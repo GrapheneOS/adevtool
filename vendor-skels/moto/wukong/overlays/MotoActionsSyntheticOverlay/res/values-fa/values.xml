@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">اگر باتری شما همیشه تا ۱۰۰% شارژ شود، عمر آن سریع تمام می‌شود. با محدود کردن شارژ به‌طور منظم به ۸۰%، باتری خود را سالم نگه دارید.</string>
+    <string name="battery_protection_title">محافظت از باتری</string>
+    <string name="battery_protection_use_toggle_title">از محافظ از باتری استفاده کنید</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">شارژ به ۸۰% محدود می‌شود</string>
+</resources>

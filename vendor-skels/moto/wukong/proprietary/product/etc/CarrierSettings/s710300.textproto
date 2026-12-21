@@ -1,0 +1,106 @@
+canonical_name: "s710300"
+version: 370920800
+apns {
+  apn {
+    name: "Tigo Internet"
+    value: "internet.tigo.ni"
+    type: DEFAULT
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1500
+    user_editable: false
+  }
+  apn {
+    name: "IMS"
+    value: "IMS"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1450
+    user_editable: false
+  }
+  apn {
+    name: "XCAP"
+    value: "XCAP"
+    type: XCAP
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1450
+    user_editable: false
+  }
+  apn {
+    name: "IMS Emergency"
+    value: "sos"
+    type: EMERGENCY
+    protocol: IP
+    roaming_protocol: IPV4V6
+    mtu: 1500
+    user_editable: false
+  }
+}
+configs {
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "show_4g_for_lte_data_icon_bool"
+    bool_value: false
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+  config {
+    key: "smsUsesSimpleCharactersOnly"
+    bool_value: true
+  }
+}

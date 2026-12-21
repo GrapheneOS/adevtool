@@ -1,0 +1,11 @@
+<!--
+    Input:
+        vendor/qcom/proprietary/bluetooth/audio_bluetooth_qti_sw/manifest_btaudiocoreservices_qti.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>android.hardware.audio.core</name>
+        <version>4</version>
+        <fqname>IModule/bluetooth</fqname>
+    </hal>
+</manifest>

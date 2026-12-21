@@ -1,0 +1,70 @@
+canonical_name: "s42508"
+version: 370920800
+apns {
+  apn {
+    name: "GolanTelecom Internet"
+    value: "internet.golantelecom.net.il"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "GolanTelecom MMS"
+    value: "mms.golantelecom.net.il"
+    type: MMS
+    mmsc: "http://mmsc.golantelecom.co.il"
+    mmsc_proxy: "10.224.228.81"
+    mmsc_proxy_port: "80"
+  }
+}
+configs {
+  config {
+    key: "carrier_name_override_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_name_string"
+    text_value: "Golan Telecom"
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "42502"
+    }
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+}

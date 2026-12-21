@@ -1,0 +1,24 @@
+canonical_name: "s62003"
+version: 370920800
+apns {
+  apn {
+    name: "Tigo mms"
+    value: "mms.tigo.com.gh"
+    type: MMS
+    authtype: 0
+    mmsc: "http://mms/"
+    mmsc_proxy: "10.4.1.7"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Tigo"
+    value: "wap.tigo.com"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    authtype: 0
+  }
+}
+configs {
+}

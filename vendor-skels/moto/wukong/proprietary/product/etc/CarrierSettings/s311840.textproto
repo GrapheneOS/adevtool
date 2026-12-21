@@ -1,0 +1,78 @@
+canonical_name: "s311840"
+version: 370920800
+apns {
+  apn {
+    name: "Cellcom IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 2
+    user_visible: false
+  }
+  apn {
+    name: "Cellcom Admin"
+    value: "ccadmin"
+    type: FOTA
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 3
+    user_visible: false
+  }
+  apn {
+    name: "Cellcom"
+    value: "ccinternet"
+    type: DEFAULT
+    type: FOTA
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 0
+    user_editable: false
+  }
+  apn {
+    name: "Cellcom MMS"
+    value: "ccapps"
+    type: MMS
+    mmsc: "http://mms.cellcom.com/cellcom/mms.php"
+    mmsc_proxy: "mms.cellcom.com"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    user_visible: false
+  }
+  apn {
+    name: "Cellcom HotSpot"
+    value: "cchotspot"
+    type: DUN
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 4
+    user_visible: false
+  }
+  apn {
+    name: "Cellcom XCAP"
+    value: "xcap"
+    type: XCAP
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 5
+    user_visible: false
+  }
+  apn {
+    name: "Cellcom SOS"
+    value: "SOS"
+    type: EMERGENCY
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1428
+    profile_id: 6
+    user_visible: false
+  }
+}
+configs {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Parmak izinizi kaydetmeye başlamak için sensör simgesine dokunup basılı tutun.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Artık parmak izinizle kilit açabilir, oturum açabilir ve ödeme yapabilirsiniz</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Ekranın alt kısmındaki sensöre dokunun</string>
+</resources>

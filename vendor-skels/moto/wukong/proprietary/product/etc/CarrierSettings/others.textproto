@@ -1,0 +1,377 @@
+version: 370920800
+setting {
+  canonical_name: "000000"
+  configs {
+    config {
+      key: "allow_video_call_in_low_battery"
+      bool_value: true
+    }
+    config {
+      key: "call_redirection_service_component_name_string"
+      text_value: "com.trustonic.telecoms.standard.dpc/com.trustonic.telecoms.entrypoint.carrier.CallRedirectionService"
+    }
+    config {
+      key: "call_screening_app"
+      text_value: "com.trustonic.telecoms.standard.dpc/com.trustonic.telecoms.entrypoint.carrier.CallScreeningService"
+    }
+    config {
+      key: "carrier_volte_available_bool"
+      bool_value: true
+    }
+    config {
+      key: "carrier_volte_tty_supported_bool"
+      bool_value: false
+    }
+    config {
+      key: "display_in_call_notification_wifi_icon_bool"
+      bool_value: false
+    }
+    config {
+      key: "enhanced_4g_lte_on_by_default_bool"
+      bool_value: false
+    }
+    config {
+      key: "ignore_rtt_mode_setting_bool"
+      bool_value: false
+    }
+    config {
+      key: "moto_carrier_chatbot_supported_bool"
+      bool_value: false
+    }
+    config {
+      key: "moto_custom_config_string_data_stall_feature"
+      text_value: ""
+    }
+    config {
+      key: "moto_custom_config_string_no_sim"
+      text_value: "\n            \n            <moto_config no_sim=\"true\">\n                <boolean name=\"ignore_rtt_mode_setting_bool\" value=\"true\"/>\n            </moto_config>\n        "
+    }
+    config {
+      key: "moto_custom_config_string_transferrable_carrier_ids"
+      text_value: "\n            <moto_config wave_at_least=\"2024.2\" channel_id=\"boost\">\n                <int-array name=\"moto_boost_transferrable_carrier_ids\" num=\"32\">\n                    <item value=\"2525\" />\n                    <item value=\"2526\" />\n                    <item value=\"2606\" />\n                    <item value=\"2607\" />\n                    <item value=\"2534\" />\n                    <item value=\"2608\" />\n                    <item value=\"2527\" />\n                    <item value=\"2609\" />\n                    <item value=\"2538\" />\n                    <item value=\"2539\" />\n                    <item value=\"2610\" />\n                    <item value=\"2611\" />\n                    <item value=\"1951\" />\n                    <item value=\"2523\" />\n                    <item value=\"2519\" />\n                    <item value=\"2627\" />\n                    <item value=\"2612\" />\n                    <item value=\"2518\" />\n                    <item value=\"2613\" />\n                    <item value=\"2614\" />\n                    <item value=\"2615\" />\n                    <item value=\"2517\" />\n                    <item value=\"2528\" />\n                    <item value=\"2616\" />\n                    <item value=\"2520\" />\n                    <item value=\"2617\" />\n                    <item value=\"2521\" />\n                    <item value=\"2618\" />\n                    <item value=\"2619\" />\n                    <item value=\"2620\" />\n                    <item value=\"2621\" />\n                    <item value=\"2622\" />\n                </int-array>\n            </moto_config>\n        "
+    }
+    config {
+      key: "moto_data_stall_check_count_int"
+      int_value: 30
+    }
+    config {
+      key: "moto_data_stall_config_string"
+      text_value: "rsrp=-108,sinr=-1,deop=false"
+    }
+    config {
+      key: "moto_net_improvement_args_str"
+      text_value: "endcIratPingpongRestrict=true"
+    }
+    config {
+      key: "moto_oem_bootstrap_transfer_carrier_list"
+      text_value: "\n            {\"options\":{\"suwDirect\":false,\"settingsDirect\":false,\"suwExclusive\":true,\"settingsExclusive\":true},\"carriers_config_names\":[\n                \"carrier_tmobile_transfer\",\n                \"carrier_att_transfer\",\n                \"carrier_dt_transfer\",\n                \"carrier_cricket_us_transfer\",\n                \"carrier_koodo_transfer\",\n                \"carrier_telus_transfer\",\n                \"carrier_telefonica_uk_transfer\",\n                \"carrier_bell_ca_transfer\",\n                \"carrier_virgin_plus_ca_transfer\",\n                \"carrier_lucky_mobile_ca_transfer\",\n                \"carrier_docomo_jp_transfer\",\n                \"carrier_meo_pt_transfer\",\n                \"carrier_uscc_us_transfer\",\n                \"carrier_firstnet_us_transfer\",\n                \"carrier_swisscom_ch_transfer\",\n                \"carrier_freedom_mobile_ca_transfer\",\n                \"carrier_boost_2518_us_transfer\",\n                \"carrier_boost_2525_us_transfer\",\n                \"carrier_orange_fr_transfer\",\n                \"carrier_sfr_transfer\",\n                \"carrier_ee_gb_transfer\",\n                \"carrier_jio_transfer\",\n                \"carrier_a1_at_transfer\",\n                \"carrier_verizon_transfer\"\n            ]}\n        "
+    }
+    config {
+      key: "moto_roaming_bootstrap_supported"
+      bool_value: false
+    }
+    config {
+      key: "moto_subsidy_lock_carrier_mapping_string_array"
+      text_array {
+        item: "att:1187,10021,2119,2120,1779,10028"
+        item: "attpre:1187,10021,2119,2120,1779,10028"
+        item: "cc:2023,10022,10023"
+        item: "comcast:2032,2532,2556"
+        item: "cricket:1187,10021,10028,1779"
+        item: "fi:1989"
+        item: "spectrum:2126,2449"
+        item: "tmo:1,1949,2433"
+        item: "tracfone:2022,10000,10001,10008,2146"
+        item: "usc:1952"
+        item: "vzw:1839"
+        item: "vzwpre:1839"
+        item: "attmx:1915"
+      }
+    }
+    config {
+      key: "moto_support_data_stall_detect_bool"
+      bool_value: true
+    }
+    config {
+      key: "mtk_rtt_audio_indication_supported_bool"
+      bool_value: true
+    }
+    config {
+      key: "show_ims_registration_status_bool"
+      bool_value: true
+    }
+    config {
+      key: "supports_call_composer_bool"
+      bool_value: false
+    }
+  }
+}
+setting {
+  canonical_name: "20404SPN=C SPIRE\r"
+  apns {
+    apn {
+      name: "CSpire international FOTA"
+      value: "admin.cs4glte.com"
+      type: FOTA
+      user: "Uniroam@inet.cs.com"
+      password: "cs3g"
+      protocol: IPV4V6
+      roaming_protocol: IPV4V6
+      mtu: 1428
+      user_editable: false
+      skip_464xlat: SKIP_464XLAT_DISABLE
+    }
+    apn {
+      name: "CSpire international"
+      value: "internet.cs4glte.com"
+      type: DEFAULT
+      type: MMS
+      type: XCAP
+      user: "Uniroam@inet.cs.com"
+      password: "cs3g"
+      authtype: 3
+      mmsc: "http://pix.cspire.com/servlets/mms"
+      protocol: IPV4V6
+      roaming_protocol: IPV4V6
+      mtu: 1428
+      user_editable: false
+      skip_464xlat: SKIP_464XLAT_DISABLE
+    }
+    apn {
+      name: "CSpire international DUN"
+      value: "tethering.cs4glte.com"
+      type: DUN
+      user: "Uniroam@inet.cs.com"
+      password: "cs3g"
+      protocol: IPV4V6
+      roaming_protocol: IPV4V6
+      mtu: 1428
+      user_editable: false
+      skip_464xlat: SKIP_464XLAT_DISABLE
+    }
+    apn {
+      name: "CSpire international IMS"
+      value: "ims"
+      type: IMS
+      user: "Uniroam@inet.cs.com"
+      password: "cs3g"
+      protocol: IPV4V6
+      roaming_protocol: IPV4V6
+      mtu: 1428
+      user_editable: false
+      skip_464xlat: SKIP_464XLAT_DISABLE
+    }
+    apn {
+      name: "CSpire international SOS"
+      value: "sos"
+      type: EMERGENCY
+      protocol: IPV4V6
+      roaming_protocol: IPV4V6
+      mtu: 1428
+      user_editable: false
+      skip_464xlat: SKIP_464XLAT_DISABLE
+    }
+  }
+  configs {
+    config {
+      key: "allow_emergency_numbers_in_call_log_bool"
+      bool_value: true
+    }
+    config {
+      key: "allow_merging_rtt_calls_bool"
+      bool_value: false
+    }
+    config {
+      key: "always_show_emergency_alert_onoff_bool"
+      bool_value: true
+    }
+    config {
+      key: "call_barring_visibility_bool"
+      bool_value: true
+    }
+    config {
+      key: "carrier_default_wfc_ims_enabled_bool"
+      bool_value: true
+    }
+    config {
+      key: "carrier_default_wfc_ims_mode_int"
+      int_value: 1
+    }
+    config {
+      key: "carrier_force_disable_etws_cmas_test_bool"
+      bool_value: true
+    }
+    config {
+      key: "carrier_metered_apn_types_strings"
+      text_array {
+        item: "default"
+        item: "dun"
+        item: "supl"
+      }
+    }
+    config {
+      key: "carrier_nr_availabilities_int_array"
+      int_array {
+        item: 1
+      }
+    }
+    config {
+      key: "carrier_supports_ss_over_ut_bool"
+      bool_value: true
+    }
+    config {
+      key: "carrier_volte_available_bool"
+      bool_value: true
+    }
+    config {
+      key: "carrier_volte_tty_supported_bool"
+      bool_value: false
+    }
+    config {
+      key: "carrier_wfc_ims_available_bool"
+      bool_value: true
+    }
+    config {
+      key: "check_pricing_with_carrier_data_roaming_bool"
+      bool_value: true
+    }
+    config {
+      key: "config_show_connection_dialog_before_reset_esim"
+      bool_value: true
+    }
+    config {
+      key: "default_mtu_int"
+      int_value: 1358
+    }
+    config {
+      key: "default_vm_number_string"
+      text_value: "+31654501233"
+    }
+    config {
+      key: "display_hd_plus_icon_bool"
+      bool_value: true
+    }
+    config {
+      key: "display_wifi_call_icon_in_call_log_bool"
+      bool_value: true
+    }
+    config {
+      key: "editable_voicemail_number_setting_bool"
+      bool_value: false
+    }
+    config {
+      key: "enabledMMS"
+      bool_value: false
+    }
+    config {
+      key: "enhanced_4g_lte_on_by_default_bool"
+      bool_value: true
+    }
+    config {
+      key: "hide_enable_2g_bool"
+      bool_value: false
+    }
+    config {
+      key: "hide_enhanced_4g_lte_bool"
+      bool_value: true
+    }
+    config {
+      key: "ignore_rtt_mode_setting_bool"
+      bool_value: true
+    }
+    config {
+      key: "maxImageHeight"
+      int_value: 1944
+    }
+    config {
+      key: "maxImageWidth"
+      int_value: 2592
+    }
+    config {
+      key: "maxMessageSize"
+      int_value: 1048576
+    }
+    config {
+      key: "moto_custom_config_string_data_stall_feature"
+      text_value: ""
+    }
+    config {
+      key: "moto_data_stall_check_count_int"
+      int_value: 30
+    }
+    config {
+      key: "moto_data_stall_config_string"
+      text_value: "rsrp=-108,sinr=-1,deop=false"
+    }
+    config {
+      key: "moto_net_improvement_args_str"
+      text_value: "endcIratPingpongRestrict=true"
+    }
+    config {
+      key: "moto_smart_5g_enabled_bool"
+      bool_value: false
+    }
+    config {
+      key: "moto_smart_5g_supported_bool"
+      bool_value: false
+    }
+    config {
+      key: "moto_support_data_stall_detect_bool"
+      bool_value: true
+    }
+    config {
+      key: "moto_wfc_spn"
+      text_value: "Vodafone NL Wifi"
+    }
+    config {
+      key: "read_only_hidden_menu_bool"
+      bool_value: true
+    }
+    config {
+      key: "recipientLimit"
+      int_value: 20
+    }
+    config {
+      key: "rtt_downgrade_supported_bool"
+      bool_value: true
+    }
+    config {
+      key: "rtt_settings_visibility_bool"
+      bool_value: true
+    }
+    config {
+      key: "rtt_supported_bool"
+      bool_value: true
+    }
+    config {
+      key: "rtt_upgrade_supported_bool"
+      bool_value: true
+    }
+    config {
+      key: "show_4g_for_lte_data_icon_bool"
+      bool_value: true
+    }
+    config {
+      key: "show_wifi_calling_icon_in_status_bar_bool"
+      bool_value: true
+    }
+    config {
+      key: "smsToMmsTextThreshold"
+      int_value: -1
+    }
+    config {
+      key: "wfc_spn_format_idx_int"
+      int_value: 0
+    }
+    config {
+      key: "wifi.carrier_profiles_version_int"
+      int_value: 1
+    }
+    config {
+      key: "wifi.network_profiles_string_array"
+      text_array {
+        item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><WifiNetwork><SSID>Vodafone NL WiFi</SSID><Credential><SIM><EAPType>23</EAPType></SIM></Credential></WifiNetwork>"
+      }
+    }
+  }
+}

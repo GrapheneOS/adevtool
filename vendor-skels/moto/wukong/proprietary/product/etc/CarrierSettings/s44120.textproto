@@ -1,0 +1,88 @@
+canonical_name: "s44120"
+version: 370920800
+configs {
+  config {
+    key: "5g_icon_configuration_string"
+    text_value: "connected_mmwave:5G_Plus,connected:5G,not_restricted_rrc_idle:5G"
+  }
+  config {
+    key: "5g_icon_display_grace_period_string"
+    text_value: "connected_mmwave,legacy,31;connected_mmwave,connected,31;connected_mmwave,not_restricted_rrc_con,31;connected,legacy,31;connected,not_restricted_rrc_con,31;not_restricted_rrc_idle,not_restricted_rrc_con,15"
+  }
+  config {
+    key: "call_redirection_service_component_name_string"
+    text_value: "com.android.dialer/com.motorola.dialer.app.assisteddialing.callredirection.AssistedDialCallRedirectionService"
+  }
+  config {
+    key: "carrier_force_disable_etws_cmas_test_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: false
+  }
+  config {
+    key: "enabledMMS"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 307200
+  }
+  config {
+    key: "maxMessageTextSize"
+    int_value: -1
+  }
+  config {
+    key: "moto_config_nr_advanced_threshold_bandwidth_array"
+    text_array {
+      item: "77,100000"
+      item: "78,100000"
+      item: "79,100000"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_voice_domain_pref_ignore_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+  config {
+    key: "volte_replacement_rat_int"
+    int_value: 3
+  }
+}

@@ -1,0 +1,15 @@
+canonical_name: "s60803"
+version: 370920800
+apns {
+  apn {
+    name: "Expresso Internet SN"
+    value: "expresso"
+    type: DEFAULT
+    proxy: "10.71.123.69"
+    port: "8080"
+    user: "wap"
+    password: "wap"
+  }
+}
+configs {
+}

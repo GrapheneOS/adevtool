@@ -1,0 +1,12 @@
+canonical_name: "s60901"
+version: 370920800
+apns {
+  apn {
+    name: "Mattel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">உங்கள் கைரேகையைப் பதிவுசெய்ய தொடங்க உணர்வி ஐகானைத் தொட்டுப் பிடிக்கவும்.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">இப்போது நீங்கள் உங்கள் கைரேகை மூலம், தடைநீக்கலாம், உள்நுழையலாம் மற்றும் பணம் செலுத்தலாம்</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">திரையின் அடிப்பகுதியில் உள்ள உணர்வியைத் தொடவும்</string>
+</resources>

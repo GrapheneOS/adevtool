@@ -1,0 +1,12 @@
+canonical_name: "s62703"
+version: 370920800
+apns {
+  apn {
+    name: "Hits GQ"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

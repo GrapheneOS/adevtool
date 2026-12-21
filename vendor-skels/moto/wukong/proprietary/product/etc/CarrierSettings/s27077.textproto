@@ -1,0 +1,28 @@
+canonical_name: "s27077"
+version: 370920800
+apns {
+  apn {
+    name: "TANGO"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    user: "tango"
+    password: "tango"
+    authtype: 0
+  }
+  apn {
+    name: "TANGO mms"
+    value: "mms"
+    type: MMS
+    user: "tango"
+    password: "tango"
+    authtype: 1
+    mmsc: "http://mms.tango.lu"
+    mmsc_proxy: "212.66.75.3"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

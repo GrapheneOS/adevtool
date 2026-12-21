@@ -1,0 +1,355 @@
+canonical_name: "s334070"
+version: 370920800
+apns {
+  apn {
+    name: "Internet"
+    value: "ott.iot.attmex.mx"
+    type: DEFAULT
+    type: DUN
+    authtype: 0
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_editable: false
+  }
+}
+configs {
+  config {
+    key: "allow_emergency_numbers_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "allow_metered_network_for_cert_download_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_2g_protection_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_default_wfc_ims_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "carrier_default_wfc_ims_roaming_enabled_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_roaming_satellite_default_services_int_array"
+    int_array {
+      item: 2
+      item: 3
+    }
+  }
+  config {
+    key: "carrier_supported_satellite_services_per_provider_bundle"
+    bundle {
+      config {
+        key: "334040"
+        int_array {
+          item: 2
+          item: 3
+        }
+      }
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_wfc_ims_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "com.google.android.dialer.display_wifi_calling_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "default_vm_number_string"
+    text_value: "*86"
+  }
+  config {
+    key: "display_wifi_call_icon_in_call_log_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "editable_voicemail_number_setting_bool"
+    bool_value: false
+  }
+  config {
+    key: "editable_wfc_mode_bool"
+    bool_value: false
+  }
+  config {
+    key: "editable_wfc_roaming_mode_bool"
+    bool_value: false
+  }
+  config {
+    key: "emergency_call_to_satellite_t911_handover_timeout_millis_int"
+    int_value: 20000
+  }
+  config {
+    key: "emergency_messaging_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "enable_update_address_for_mo"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "gps.es_extension_sec"
+    text_value: "0"
+  }
+  config {
+    key: "gps.supl_host"
+    text_value: "supl.google.com"
+  }
+  config {
+    key: "gps.supl_mode"
+    text_value: "1"
+  }
+  config {
+    key: "gps.supl_ver"
+    text_value: "0x20000"
+  }
+  config {
+    key: "gsm_cdma_calls_can_be_hd_audio"
+    bool_value: true
+  }
+  config {
+    key: "gsm_roaming_networks_string_array"
+    text_array {
+      item: "334040"
+    }
+  }
+  config {
+    key: "hide_ims_apn_bool"
+    bool_value: true
+  }
+  config {
+    key: "imsi_key_availability_int"
+    int_value: 2
+  }
+  config {
+    key: "imsi_key_download_url_string"
+    text_value: "https://pki.securewifi.att.com.mx/devices/download/wifioattcommx.json"
+  }
+  config {
+    key: "lte_plus_threshold_bandwidth_khz_int"
+    int_value: 0
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "maxMessageSize"
+    int_value: 599000
+  }
+  config {
+    key: "maxSubjectLength"
+    int_value: 80
+  }
+  config {
+    key: "mmi_two_digit_number_pattern_string_array"
+    text_array {
+      item: "#9"
+    }
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_emergency_call_to_satellite_t911_further_notice_millis_int"
+    int_value: 30000
+  }
+  config {
+    key: "moto_enable_ussd_alert"
+    bool_value: true
+  }
+  config {
+    key: "moto_force_empty_plmn_when_no_cellular_service_with_wfc_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_operator_name_replace_string_array"
+    text_array {
+      item: "SAT:334040|NOOP"
+      item: "ROAMING:DOMESTIC|AT&T"
+    }
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "non_roaming_operator_string_array"
+    text_array {
+      item: "33403"
+      item: "334020"
+      item: "334030"
+      item: "334050"
+      item: "334070"
+      item: "334090"
+    }
+  }
+  config {
+    key: "ntn_lte_rsrp_thresholds_int_array"
+    int_array {
+      item: -128
+      item: -118
+      item: -108
+      item: -98
+    }
+  }
+  config {
+    key: "ntn_lte_rsrq_thresholds_int_array"
+    int_array {
+      item: -20
+      item: -17
+      item: -14
+      item: -11
+    }
+  }
+  config {
+    key: "override_wfc_roaming_mode_while_using_ntn_bool"
+    bool_value: true
+  }
+  config {
+    key: "parameters_used_for_ntn_lte_signal_bar_int"
+    int_value: 1
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "remove_satellite_plmn_in_manual_network_scan_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_attach_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_connection_hysteresis_sec_int"
+    int_value: 180
+  }
+  config {
+    key: "satellite_data_support_mode_int"
+    int_value: 1
+  }
+  config {
+    key: "satellite_display_name_string"
+    text_value: "AT&T Starlink"
+  }
+  config {
+    key: "satellite_entitlement_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "satellite_ignore_data_roaming_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "satellite_information_redirect_url_string"
+    text_value: ""
+  }
+  config {
+    key: "satellite_supported_msg_apps_string_array"
+    text_array {
+      item: "com.google.android.apps.messaging"
+    }
+  }
+  config {
+    key: "show_wfc_start_call_button_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "skip_cf_fail_to_disable_dialog_bool"
+    bool_value: false
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 5
+  }
+  config {
+    key: "sms_rp_cause_values_to_fallback_int_array"
+    int_array {
+      item: 28
+    }
+  }
+  config {
+    key: "support_ims_conference_event_package_bool"
+    bool_value: false
+  }
+  config {
+    key: "supported_sms_rp_cause_values_int_array"
+    int_array {
+      item: 28
+      item: 38
+      item: 41
+      item: 42
+      item: 69
+    }
+  }
+  config {
+    key: "voicemail_notification_persistent_bool"
+    bool_value: true
+  }
+  config {
+    key: "wifi.carrier_profiles_version_int"
+    int_value: 5
+  }
+  config {
+    key: "wifi.passpoint_profiles_string_array"
+    text_array {
+      item: "<?xml version=\"1.0\" encoding=\"UTF-8\"?><PasspointProfile autojoin=\"true\"><PPSMO><![CDATA[<MgmtTree xmlns=\"syncml:dmddf1.2\"><VerDTD>1.2</VerDTD><Node><NodeName>PerProviderSubscription</NodeName><RTProperties><Type><DDFName>urn:wfa:mo:hotspot2dot0-perprovidersubscription:1.0</DDFName></Type></RTProperties><Node><NodeName>i001</NodeName><Node><NodeName>HomeSP</NodeName><Node><NodeName>FriendlyName</NodeName><Value>AT&amp;T MX Wi-Fi</Value></Node><Node><NodeName>FQDN</NodeName><Value>attmexwifi.com</Value></Node><Node><NodeName>RoamingConsortiumOI</NodeName><Value>112233,445566</Value></Node></Node><Node><NodeName>Credential</NodeName><Node><NodeName>Realm</NodeName><Value>wlan.mnc050.mcc334.3gppnetwork.org,attmexwifi.com</Value></Node><Node><NodeName>SIM</NodeName><Node><NodeName>IMSI</NodeName><Value>334050*</Value></Node><Node><NodeName>EAPType</NodeName><Value>23</Value></Node></Node></Node></Node></Node></MgmtTree>]]></PPSMO></PasspointProfile>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+  ~ All rights reserved.
+  ~ Confidential and Proprietary - Qualcomm Technologies, Inc.
+-->
+<!--
+This XML file explicitly denies signature|privileged permissions to
+com.qualcomm.qti.cne on the vendor partition so that CTS-on-GSI passes.
+On production OEM builds the app is not privileged, so this denylist is
+ignored and the permissions are still granted via signature match.
+-->
+<permissions>
+    <privapp-permissions package="com.qualcomm.qti.cne">
+        <deny-permission name="android.permission.PACKAGE_USAGE_STATS"/>
+        <deny-permission name="android.permission.INTERACT_ACROSS_USERS"/>
+        <deny-permission name="android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS"/>
+        <deny-permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+        <deny-permission name="android.permission.WRITE_SECURE_SETTINGS"/>
+        <deny-permission name="android.permission.PACKET_KEEPALIVE_OFFLOAD"/>
+    </privapp-permissions>
+</permissions>

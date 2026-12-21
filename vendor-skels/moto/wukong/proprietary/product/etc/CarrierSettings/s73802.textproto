@@ -1,0 +1,12 @@
+canonical_name: "s73802"
+version: 370920800
+apns {
+  apn {
+    name: "GT&T Cellink Plus"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

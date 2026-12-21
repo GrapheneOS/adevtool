@@ -1,0 +1,12 @@
+canonical_name: "s61925"
+version: 370920800
+apns {
+  apn {
+    name: "Mobitel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

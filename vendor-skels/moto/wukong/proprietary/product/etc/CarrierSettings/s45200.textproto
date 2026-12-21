@@ -1,0 +1,23 @@
+canonical_name: "s45200"
+version: 370920800
+apns {
+  apn {
+    name: "Mobifone MMS"
+    value: "m-i090"
+    type: MMS
+    user: "wap"
+    password: "wap"
+    mmsc: "http://203.162.21.114/mmsc"
+    mmsc_proxy: "203.162.21.114"
+    mmsc_proxy_port: "8000"
+  }
+  apn {
+    name: "Mobifone"
+    value: "m-wap"
+    type: DEFAULT
+    user: "mms"
+    password: "mms"
+  }
+}
+configs {
+}

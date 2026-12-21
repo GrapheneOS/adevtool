@@ -1,0 +1,11 @@
+<!--
+    Input:
+        vendor/qcom/proprietary/qcril-nr/modules/aidl/proprietary_hals/vendor_qti_hardware_radio_uimremoteserver/vendor.qti.hardware.radio.uim_remote_server.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>vendor.qti.hardware.radio.uim_remote_server</name>
+        <fqname>IUimRemoteServiceServer/uimRemoteServer0</fqname>
+        <fqname>IUimRemoteServiceServer/uimRemoteServer1</fqname>
+    </hal>
+</manifest>

@@ -1,0 +1,22 @@
+canonical_name: "s45414"
+version: 370920800
+apns {
+  apn {
+    name: "3-DB-MMS"
+    value: "mms-g.three.com.hk"
+    type: MMS
+    mmsc: "http://10.30.15.51:10021/mmsc"
+    mmsc_proxy: "10.30.15.53"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "3-DB-GPRS"
+    value: "web-g.three.com.hk"
+    type: DEFAULT
+    type: SUPL
+    proxy: "10.30.15.53"
+    port: "8080"
+  }
+}
+configs {
+}

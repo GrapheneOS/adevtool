@@ -1,0 +1,22 @@
+canonical_name: "s73406"
+version: 370920800
+apns {
+  apn {
+    name: "Venezuela:Movilnet:INTERNET"
+    value: "int.movilnet.com.ve"
+    type: DEFAULT
+    type: DUN
+    authtype: 1
+  }
+  apn {
+    name: "Venezuela:Movilnet:MMS"
+    value: "mm.movilnet.com.ve"
+    type: MMS
+    authtype: 1
+    mmsc: "http://mms2.movilnet.com.ve/servlets/mms"
+    mmsc_proxy: "192.168.16.12"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

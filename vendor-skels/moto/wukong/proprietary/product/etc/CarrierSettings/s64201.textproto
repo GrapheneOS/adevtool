@@ -1,0 +1,12 @@
+canonical_name: "s64201"
+version: 370920800
+apns {
+  apn {
+    name: "Spacetel"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

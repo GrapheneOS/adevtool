@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_introduction_title">I-unlock gamit ang iyong fingerprint</string>
+    <string name="sound_settings">Tunog at pag-vibrate</string>
+</resources>

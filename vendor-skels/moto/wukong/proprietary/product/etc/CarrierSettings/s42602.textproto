@@ -1,0 +1,85 @@
+canonical_name: "s42602"
+version: 370920800
+apns {
+  apn {
+    name: "Zain Internet"
+    value: "internet"
+    type: DEFAULT
+    authtype: 1
+  }
+  apn {
+    name: "Zain MMS"
+    value: "mms"
+    type: MMS
+    authtype: 1
+    mmsc: "http://172.18.83.129"
+    mmsc_proxy: "172.18.85.34"
+    mmsc_proxy_port: "80"
+  }
+  apn {
+    name: "ims"
+    value: "ims"
+    type: IMS
+    protocol: IP
+  }
+  apn {
+    name: "hos"
+    value: "hos"
+    type: CBS
+    protocol: IP
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "carrier_certificate_string_array"
+    text_array {
+      item: "8C960CA3CBF4A9DA851774F2DE072E57B1289A9CF7D6BDA4A6B386A42BC4FFB3:com.trustonic.telecoms.standard.dpc"
+      item: "7413E2B365230E1BCB294D687C3B87EE5BC7E3F9:com.trustonic.telecoms.standard.dpc"
+    }
+  }
+  config {
+    key: "carrier_supports_ss_over_ut_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_volte_tty_supported_bool"
+    bool_value: false
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "show_wifi_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Temukan sensor</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Membuka kunci dengan sidik jari</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Bagus! Teruskan</string>
+    <string name="sound_settings">Suara &amp; getaran</string>
+</resources>

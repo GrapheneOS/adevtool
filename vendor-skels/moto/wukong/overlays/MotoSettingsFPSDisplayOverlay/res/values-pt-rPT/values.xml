@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Toque sem soltar no ícone do sensor para iniciar a gravação da impressão digital.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Agora, pode desbloquear o dispositivo, iniciar sessão e realizar pagamentos com a sua impressão digital</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Toque no sensor na parte inferior do ecrã</string>
+</resources>

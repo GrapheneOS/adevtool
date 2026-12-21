@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Baterie stárne rychleji, pokud ji stále dobíjíte na 100 %. Udržujte zdraví baterie pravidelným omezováním nabíjení na 80 %.</string>
+    <string name="battery_protection_title">Ochrana baterie</string>
+    <string name="battery_protection_use_toggle_title">Použít ochranu baterie</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Nabíjení je omezeno na 80 %</string>
+</resources>

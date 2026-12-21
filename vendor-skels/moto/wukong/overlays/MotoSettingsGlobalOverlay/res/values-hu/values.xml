@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Keresse meg az érzékelőt</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Feloldás ujjlenyomattal</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Nagyszerű! Folytassa tovább</string>
+    <string name="sound_settings">Hang és rezgés</string>
+</resources>

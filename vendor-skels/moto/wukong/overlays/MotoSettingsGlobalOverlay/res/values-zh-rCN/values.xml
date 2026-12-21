@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">找到传感器</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">使用指纹解锁</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">不错！继续保持</string>
+    <string name="sound_settings">声音与振动</string>
+</resources>

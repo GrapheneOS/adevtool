@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">"La batteria si deteriora più rapidamente se viene caricata sempre al 100%. Preserva lo stato di salute della batteria interrompendo regolarmente la ricarica all'80%."</string>
+    <string name="battery_protection_title">Protezione batteria</string>
+    <string name="battery_protection_use_toggle_title">Utilizza Protezione batteria</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">"La carica è limitata all'80%"</string>
+</resources>

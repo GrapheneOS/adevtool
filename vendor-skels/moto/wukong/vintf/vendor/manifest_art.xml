@@ -1,0 +1,33 @@
+<!--
+    Input:
+        device/qcom/art/manifest_art.xml
+        device/moto/wukong/manifest_wukong.xml
+        vendor/payjoy/access/rpmb/aidl/default/motorola.hardware.rpmb.service.xml
+-->
+<manifest version="9.0" type="device" target-level="202604">
+    <hal format="aidl">
+        <name>android.hardware.nfc</name>
+        <version>2</version>
+        <fqname>INfc/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>android.hardware.secure_element</name>
+        <fqname>ISecureElement/eSE1</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>com.motorola.hardware.biometric.fingerprint</name>
+        <version>3</version>
+        <fqname>IMotoFingerPrint/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>motorola.hardware.rpmb</name>
+        <fqname>IMotoRpmbHardware/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.nxp.nxpnfc_aidl</name>
+        <fqname>INxpNfc/default</fqname>
+    </hal>
+    <sepolicy>
+        <version>202604</version>
+    </sepolicy>
+</manifest>

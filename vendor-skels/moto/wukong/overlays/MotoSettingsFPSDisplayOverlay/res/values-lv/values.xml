@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Pieskarieties un turiet sensora ikonu uz ekrāna. Lai reģistrētu savu pirkstu nospiedumu, jums vairākas reizes būs jāpieskaras sensoram.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Tagad jūs varat atbloķēt, pierakstīties un veikt maksājumus, izmantojot savu pirkstu nospiedumu</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Pieskarieties sensoram ekrāna apakšā</string>
+</resources>

@@ -1,0 +1,12 @@
+canonical_name: "s25028"
+version: 370920800
+apns {
+  apn {
+    name: "VODA internet"
+    value: "vodalte.ru"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

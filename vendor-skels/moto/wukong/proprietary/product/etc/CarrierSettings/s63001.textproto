@@ -1,0 +1,26 @@
+canonical_name: "s63001"
+version: 370920800
+apns {
+  apn {
+    name: "Vodacom MMS"
+    value: "vodalive"
+    type: MMS
+    authtype: 0
+    mmsc: "http://172.24.97.1/mmsc"
+    mmsc_proxy: "172.24.97.1"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "Vodacom Internet"
+    value: "vodanet-wap"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    proxy: "172.24.97.2"
+    port: "8080"
+    authtype: 0
+  }
+}
+configs {
+}

@@ -1,0 +1,24 @@
+canonical_name: "s51518"
+version: 370920800
+apns {
+  apn {
+    name: "SUN WAP GPRS"
+    value: "redmms"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    proxy: "10.138.3.35"
+    port: "8080"
+    mmsc: "http://10.102.61.193:8002/mmsc"
+    mmsc_proxy: "10.138.3.35"
+    mmsc_proxy_port: "8080"
+  }
+  apn {
+    name: "RED INTERNET"
+    value: "redinternet"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

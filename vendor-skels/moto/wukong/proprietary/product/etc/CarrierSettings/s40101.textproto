@@ -1,0 +1,30 @@
+canonical_name: "s40101"
+version: 370920800
+apns {
+  apn {
+    name: "Beeline Internet"
+    value: "internet.beeline.kz"
+    type: DEFAULT
+    type: SUPL
+    user: "@internet.beeline"
+    password: "beeline"
+  }
+  apn {
+    name: "DOS Internet"
+    value: "internet.dos.kz"
+    type: DEFAULT
+    type: SUPL
+  }
+  apn {
+    name: "Beeline MMS"
+    value: "mms.beeline.kz"
+    type: MMS
+    user: "@mms.beeline"
+    password: "beeline"
+    mmsc: "http://mms.beeline.kz/mms/wapenc"
+    mmsc_proxy: "172.27.6.93"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

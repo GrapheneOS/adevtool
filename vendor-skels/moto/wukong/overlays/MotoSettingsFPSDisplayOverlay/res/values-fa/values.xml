@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">برای شروع ضبط اثر انگشت، نماد حسگر را لمس کرده و نگه دارید.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">اکنون می‌توانید با اثر انگشت خود قفل را باز کنید، وارد شوید و پرداخت انجام دهید</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">حسگر پایین صفحه را لمس کنید</string>
+</resources>

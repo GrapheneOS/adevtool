@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string formatted="false" name="battery_protection_summary">Batteriet åldras snabbare om det alltid är laddat till 100 %. Håll batteriet i bra skick genom att begränsa laddningen till 80 %.</string>
+    <string name="battery_protection_title">Batteriskydd</string>
+    <string name="battery_protection_use_toggle_title">Använd Batteriskydd</string>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary">Laddningen är begränsad till 80 %</string>
+</resources>

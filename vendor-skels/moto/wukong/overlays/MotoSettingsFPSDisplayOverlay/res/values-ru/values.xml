@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Коснитесь и удерживайте значок сканера, чтобы начать запись отпечатка пальца.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Теперь вы можете снимать блокировку экрана, входить в систему и совершать платежи с помощью отпечатка пальца.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Коснитесь сканера в нижней части экрана</string>
+</resources>

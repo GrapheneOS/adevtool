@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Localiser le capteur</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Déverrouiller avec votre empreinte</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Parfait ! Continuez</string>
+    <string name="sound_settings">Son et vibreur</string>
+</resources>

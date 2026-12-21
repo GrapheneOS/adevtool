@@ -1,0 +1,11 @@
+<!--
+    Input:
+        motorola/hardware/interfaces/power/mdpf/libmdpfmain/manifest/manifest_mdpf.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>motorola.hardware.power</name>
+        <version>2</version>
+        <fqname>IMdpfExt/default</fqname>
+    </hal>
+</manifest>

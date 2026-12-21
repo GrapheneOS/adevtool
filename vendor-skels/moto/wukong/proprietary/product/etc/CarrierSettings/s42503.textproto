@@ -1,0 +1,29 @@
+canonical_name: "s42503"
+version: 370920800
+apns {
+  apn {
+    name: "Multimedia Pelephone"
+    value: "mms.pelephone.net.il"
+    type: MMS
+    user: "pcl@3g"
+    password: "pcl"
+    authtype: 0
+    mmsc: "http://mmsu.pelephone.net.il"
+    mmsc_proxy: "10.170.9.54"
+    mmsc_proxy_port: "9093"
+  }
+  apn {
+    name: "Sphone Pelephone"
+    value: "sphone.pelephone.net.il"
+    type: DEFAULT
+    type: SUPL
+    type: DUN
+    type: FOTA
+    port: "8080"
+    user: "pcl@3g"
+    password: "pcl"
+    authtype: 0
+  }
+}
+configs {
+}

@@ -1,0 +1,11 @@
+canonical_name: "s311970"
+version: 370920800
+apns {
+  apn {
+    name: "Big River"
+    value: "internet.br4glte.com"
+    type: DEFAULT
+  }
+}
+configs {
+}

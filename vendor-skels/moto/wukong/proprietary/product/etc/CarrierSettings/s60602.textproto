@@ -1,0 +1,12 @@
+canonical_name: "s60602"
+version: 370920800
+apns {
+  apn {
+    name: "Al-Jeel Phone"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

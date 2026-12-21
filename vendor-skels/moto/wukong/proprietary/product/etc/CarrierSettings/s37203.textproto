@@ -1,0 +1,92 @@
+canonical_name: "s37203"
+version: 370920800
+apns {
+  apn {
+    name: "natcom"
+    value: "natcom"
+    type: DEFAULT
+    authtype: 0
+    protocol: IP
+    roaming_protocol: IP
+    mtu: 1500
+  }
+  apn {
+    name: "ims"
+    value: "ims"
+    type: IMS
+    protocol: IP
+    roaming_protocol: IP
+    mtu: 1500
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "allow_hold_video_call_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_allow_transfer_ims_call_bool"
+    bool_value: true
+  }
+  config {
+    key: "carrier_use_ims_first_for_emergency_bool"
+    bool_value: false
+  }
+  config {
+    key: "carrier_vt_available_bool"
+    bool_value: true
+  }
+  config {
+    key: "enhanced_4g_lte_on_by_default_bool"
+    bool_value: true
+  }
+  config {
+    key: "hide_enhanced_4g_lte_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_data_enabled_changed_for_video_calls"
+    bool_value: true
+  }
+  config {
+    key: "ims_conference_size_limit_int"
+    int_value: 6
+  }
+  config {
+    key: "imsvoice.carrier_volte_roaming_available_bool"
+    bool_value: false
+  }
+  config {
+    key: "is_ims_conference_size_enforced_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_show_volte_calling_icon_in_status_bar_bool"
+    bool_value: true
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "vilte_data_is_metered_bool"
+    bool_value: false
+  }
+}

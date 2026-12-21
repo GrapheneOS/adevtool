@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device name="Android">
+    <item name="none">0</item>
+    <item name="screen.on">91</item>
+    <item name="screen.full">475.7</item>
+    <item name="wifi.on">0.77</item>
+    <item name="wifi.active">122.5</item>
+    <item name="wifi.scan">67.34</item>
+    <item name="camera.avg">422.02</item>
+    <item name="camera.flashlight">167</item>
+    <item name="gps.on">40</item>
+    <item name="radio.active">83.9</item>
+    <item name="radio.scanning">1.26</item>
+    <array name="radio.on">
+        <value>61.04</value>
+        <value>55.13</value>
+        <value>49.23</value>
+        <value>43.32</value>
+        <value>37.41</value>
+        <value>31.51</value>
+        <value>25.60</value>
+        <value>19.69</value>
+    </array>
+    <array name="cpu.clusters.cores">
+        <value>3</value>
+        <value>3</value>
+        <value>2</value>
+    </array>
+    <array name="cpu.core_speeds.cluster0">
+        <value>288000</value>
+        <value>384000</value>
+        <value>450000</value>
+        <value>480000</value>
+        <value>576000</value>
+        <value>691200</value>
+        <value>806400</value>
+        <value>921600</value>
+        <value>1036800</value>
+        <value>1152000</value>
+        <value>1267200</value>
+        <value>1382400</value>
+        <value>1497600</value>
+        <value>1612800</value>
+        <value>1728000</value>
+        <value>1843200</value>
+        <value>1958400</value>
+        <value>2073600</value>
+        <value>2188800</value>
+        <value>2304000</value>
+        <value>2419200</value>
+        <value>2534400</value>
+        <value>2649600</value>
+        <value>2764800</value>
+        <value>2880000</value>
+        <value>2995200</value>
+        <value>3110400</value>
+        <value>3225600</value>
+        <value>3340800</value>
+        <value>3456000</value>
+        <value>3571200</value>
+    </array>
+    <array name="cpu.core_speeds.cluster1">
+        <value>288000</value>
+        <value>384000</value>
+        <value>480000</value>
+        <value>576000</value>
+        <value>691200</value>
+        <value>806400</value>
+        <value>921600</value>
+        <value>1036800</value>
+        <value>1152000</value>
+        <value>1267200</value>
+        <value>1382400</value>
+        <value>1497600</value>
+        <value>1612800</value>
+        <value>1728000</value>
+        <value>1843200</value>
+        <value>1958400</value>
+        <value>2073600</value>
+        <value>2188800</value>
+        <value>2304000</value>
+        <value>2419200</value>
+        <value>2534400</value>
+        <value>2649600</value>
+        <value>2764800</value>
+        <value>2880000</value>
+        <value>2995200</value>
+        <value>3110400</value>
+        <value>3225600</value>
+        <value>3340800</value>
+        <value>3456000</value>
+        <value>3571200</value>
+        <value>3686400</value>
+        <value>3801600</value>
+        <value>3916800</value>
+        <value>4032000</value>
+    </array>
+    <array name="cpu.core_speeds.cluster2">
+        <value>288000</value>
+        <value>384000</value>
+        <value>480000</value>
+        <value>576000</value>
+        <value>691200</value>
+        <value>806400</value>
+        <value>921600</value>
+        <value>1036800</value>
+        <value>1152000</value>
+        <value>1267200</value>
+        <value>1382400</value>
+        <value>1497600</value>
+        <value>1612800</value>
+        <value>1728000</value>
+        <value>1843200</value>
+        <value>1958400</value>
+        <value>2073600</value>
+        <value>2188800</value>
+        <value>2419200</value>
+        <value>2649600</value>
+        <value>2880000</value>
+        <value>3110400</value>
+        <value>3340800</value>
+        <value>3571200</value>
+        <value>3801600</value>
+        <value>3916800</value>
+        <value>4032000</value>
+        <value>4147200</value>
+        <value>4262400</value>
+        <value>4377600</value>
+        <value>4492800</value>
+        <value>4608000</value>
+    </array>
+    <array name="cpu.core_power.cluster0">
+        <value>64.5</value>
+        <value>60.8</value>
+        <value>70.86</value>
+        <value>75.3</value>
+        <value>79.21</value>
+        <value>86.92</value>
+        <value>98.41</value>
+        <value>106.51</value>
+        <value>116.44</value>
+        <value>127.76</value>
+        <value>131.28</value>
+        <value>143.89</value>
+        <value>155.49</value>
+        <value>162.47</value>
+        <value>176.23</value>
+        <value>192.22</value>
+        <value>206.63</value>
+        <value>224.38</value>
+        <value>236.11</value>
+        <value>249.61</value>
+        <value>269.83</value>
+        <value>285.33</value>
+        <value>317.9</value>
+        <value>324.69</value>
+        <value>373.52</value>
+        <value>385.47</value>
+        <value>423.45</value>
+        <value>497.26</value>
+        <value>541.66</value>
+        <value>738</value>
+        <value>787</value>
+    </array>
+    <array name="cpu.core_power.cluster1">
+        <value>72.31</value>
+        <value>73.12</value>
+        <value>77.14</value>
+        <value>83.95</value>
+        <value>90.48</value>
+        <value>99.24</value>
+        <value>107.97</value>
+        <value>113.18</value>
+        <value>126.17</value>
+        <value>130.31</value>
+        <value>145.33</value>
+        <value>158.45</value>
+        <value>166.73</value>
+        <value>177.81</value>
+        <value>193.52</value>
+        <value>205.11</value>
+        <value>229.1</value>
+        <value>241.32</value>
+        <value>251.32</value>
+        <value>266.46</value>
+        <value>289.81</value>
+        <value>298.78</value>
+        <value>331.26</value>
+        <value>367.85</value>
+        <value>398.51</value>
+        <value>431.06</value>
+        <value>518.86</value>
+        <value>555.15</value>
+        <value>602.61</value>
+        <value>641.45</value>
+        <value>678</value>
+        <value>722.76</value>
+        <value>782</value>
+        <value>832</value>
+    </array>
+    <array name="cpu.core_power.cluster2">
+        <value>91.76</value>
+        <value>92.67</value>
+        <value>92</value>
+        <value>103</value>
+        <value>118</value>
+        <value>145.78</value>
+        <value>153.6</value>
+        <value>170.81</value>
+        <value>188.76</value>
+        <value>209.52</value>
+        <value>243.75</value>
+        <value>260.48</value>
+        <value>282.44</value>
+        <value>305.63</value>
+        <value>323.58</value>
+        <value>371.01</value>
+        <value>392</value>
+        <value>407</value>
+        <value>496</value>
+        <value>523</value>
+        <value>603</value>
+        <value>723</value>
+        <value>807</value>
+        <value>1051</value>
+        <value>1097</value>
+        <value>1189</value>
+        <value>1298</value>
+        <value>1415</value>
+        <value>1502</value>
+        <value>1591</value>
+        <value>1612</value>
+        <value>1668</value>
+    </array>
+    <item name="cpu.cluster_power.cluster0">6.17</item>
+    <item name="cpu.cluster_power.cluster1">12.34</item>
+    <item name="cpu.cluster_power.cluster2">18.51</item>
+    <item name="cpu.suspend">0</item>
+    <item name="cpu.idle">8.62</item>
+    <item name="cpu.active">50.69</item>
+    <item name="battery.capacity.dynamic">1</item>
+    <item name="battery.capacity">7000</item>
+</device>

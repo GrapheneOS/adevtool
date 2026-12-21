@@ -1,0 +1,12 @@
+canonical_name: "s63302"
+version: 370920800
+apns {
+  apn {
+    name: "Mediatech International"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,34 @@
+canonical_name: "s74603"
+version: 370920800
+apns {
+  apn {
+    name: "Suriname:Digicel:Modem"
+    value: "wap.digicelsr.com"
+    type: DUN
+    proxy: "172.20.6.12"
+    port: "8080"
+    user: "wap"
+    password: "wap"
+    authtype: 1
+    mmsc: "http://wapdigicel.com"
+  }
+  apn {
+    name: "Suriname:Digicel:Mms"
+    value: "wap.digicelsr.com"
+    type: MMS
+    user: "wap"
+    password: "wap"
+    authtype: 1
+    mmsc: "http://mmc.digicelsr.com/servlets/mms"
+    mmsc_proxy: "172.20.6.12"
+    mmsc_proxy_port: "9201"
+  }
+  apn {
+    name: "Suriname:Digicel:Internet"
+    value: "web.digicelsr.com"
+    type: DEFAULT
+    authtype: 1
+  }
+}
+configs {
+}

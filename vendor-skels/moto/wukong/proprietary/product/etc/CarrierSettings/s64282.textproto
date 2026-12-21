@@ -1,0 +1,12 @@
+canonical_name: "s64282"
+version: 370920800
+apns {
+  apn {
+    name: "Leo"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

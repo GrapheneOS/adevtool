@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Sensörü bulun</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Parmak izinizle kilit açın</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Harika! Devam edin</string>
+    <string name="sound_settings">Ses ve titreşim</string>
+</resources>

@@ -1,0 +1,25 @@
+canonical_name: "s25701"
+version: 370920800
+apns {
+  apn {
+    name: "velcom"
+    value: "vmi.velcom.by"
+    type: DEFAULT
+    user: "velcom"
+    password: "velcom"
+    authtype: 1
+  }
+  apn {
+    name: "VELCOM MMS"
+    value: "mms.velcom.by"
+    type: MMS
+    user: "mms"
+    password: "mms"
+    authtype: 1
+    mmsc: "http://mmsc"
+    mmsc_proxy: "10.200.15.15"
+    mmsc_proxy_port: "8080"
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+canonical_name: "s64202"
+version: 370920800
+apns {
+  apn {
+    name: "Tempo"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

@@ -1,0 +1,12 @@
+canonical_name: "s45605"
+version: 370920800
+apns {
+  apn {
+    name: "Star-Cell"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

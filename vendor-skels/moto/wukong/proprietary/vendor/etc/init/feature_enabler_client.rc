@@ -1,0 +1,5 @@
+on post-fs-data
+    mkdir /mnt/vendor/persist/data/pfm 0755 system system
+    mkdir /mnt/vendor/persist/data/pfm/licenses 0755 system system
+    chown system system /mnt/vendor/persist/feature_enabler_client
+    chmod 0775 /mnt/vendor/persist/feature_enabler_client

@@ -1,0 +1,12 @@
+canonical_name: "s41201"
+version: 370920800
+apns {
+  apn {
+    name: "AWCC"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

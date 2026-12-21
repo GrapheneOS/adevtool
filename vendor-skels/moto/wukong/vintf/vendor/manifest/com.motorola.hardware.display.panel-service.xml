@@ -1,0 +1,11 @@
+<!--
+    Input:
+        motorola/hardware/interfaces/display/panel/aidl/default/com.motorola.hardware.display.panel-service.xml
+-->
+<manifest version="9.0" type="device">
+    <hal format="aidl">
+        <name>com.motorola.hardware.display.panel</name>
+        <version>3</version>
+        <fqname>IDisplayPanel/default</fqname>
+    </hal>
+</manifest>

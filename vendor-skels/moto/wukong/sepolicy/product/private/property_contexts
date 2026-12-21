@@ -1,0 +1,8 @@
+vendor.display.disable_rounded_corner u:object_r:vendor_display_notch_prop:s0
+vendor.qvirtmgr. u:object_r:vendor_qvirtmgr_prop:s0
+ro.csc.amazon.partnerid u:object_r:amazon_partner_id_prop:s0
+ro.mot.enable_android.hardware.telephony.ims.singlereg u:object_r:telephony_config_prop:s0 exact string
+ro.mot.enable_glance_highlights u:object_r:moto_glance_partner_id_prop:s0 exact string
+ro.mot.enable_glance_spaces u:object_r:moto_glance_partner_id_prop:s0 exact string
+ro.mot.enable_glance_expressions u:object_r:moto_glance_partner_id_prop:s0 exact string
+persist.radio.cc_version u:object_r:radio_cc_version_prop:s0

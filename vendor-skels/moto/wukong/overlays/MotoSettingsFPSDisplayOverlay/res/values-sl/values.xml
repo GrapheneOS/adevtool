@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Za začetek snemanja prstnega odtisa pridržite ikono senzorja.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Zdaj lahko s prstnim odtisom odklepate, se prijavljate in plačujete</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Dotaknite se senzorja na dnu zaslona</string>
+</resources>

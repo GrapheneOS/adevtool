@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="rounded_corner_radius">24.0dp</dimen>
+    <string name="config_mainDisplayShape" translatable="false">M20 0C10.7 0 0 10.7 0 24v0h24V0z</string>
+</resources>

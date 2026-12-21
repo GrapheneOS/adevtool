@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">Iskanje senzorja</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">Odklepanje s prstnim odtisom</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">Odlično! Nadaljujte.</string>
+    <string name="sound_settings">Zvok in vibriranje</string>
+</resources>

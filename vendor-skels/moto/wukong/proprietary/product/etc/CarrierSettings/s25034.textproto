@@ -1,0 +1,12 @@
+canonical_name: "s25034"
+version: 370920800
+apns {
+  apn {
+    name: "KTK"
+    value: "internet.ktkru.ru"
+    user: ""
+    password: ""
+  }
+}
+configs {
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">العثور على المستشعر</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">إلغاء القفل باستخدام بصمة الإصبع</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">أحسنت! تابع</string>
+    <string name="sound_settings">الصوت والاهتزاز</string>
+</resources>

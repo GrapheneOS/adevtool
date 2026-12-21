@@ -1,0 +1,23 @@
+canonical_name: "s334160"
+version: 370920800
+apns {
+  apn {
+    name: "INTERNET"
+    value: "mvne.izzi.mx"
+    type: DEFAULT
+    type: DUN
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_editable: false
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+}

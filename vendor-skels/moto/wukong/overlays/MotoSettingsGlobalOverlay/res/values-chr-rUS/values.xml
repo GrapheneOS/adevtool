@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">ᎠᏩᏘᏍᎩ ᎯᏩᏔ</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">ᎠᏂᏐᎭᎾᎳᎩ ᏄᏐᏯᏍᏛᎾ ᎬᏗᎭ ᏣᏰᏌᏛᎢ ᏅᏙᏪᎸᎢ</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">ᎣᏍᏓ! ᏣᎮᏍᏗ ᏓᏰᏏ</string>
+    <string name="sound_settings">ᎤᏃᏴᎬ ᎠᎴ ᎠᎵᏖᎸᎲᏍᎦ</string>
+</resources>

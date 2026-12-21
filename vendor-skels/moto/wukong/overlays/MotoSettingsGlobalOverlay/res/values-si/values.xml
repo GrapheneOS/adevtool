@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_introduction_title">ඔබේ ඇඟිලි සලකුණින් අගුළු හරින්න</string>
+    <string name="sound_settings">ශබ්ද සහ කම්පනය</string>
+</resources>

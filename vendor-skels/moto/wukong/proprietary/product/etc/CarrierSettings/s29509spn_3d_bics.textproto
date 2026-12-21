@@ -1,0 +1,11 @@
+canonical_name: "s29509spn_3d_bics"
+version: 370920800
+apns {
+  apn {
+    name: "BICS"
+    value: "bicsapn"
+    type: DEFAULT
+  }
+}
+configs {
+}

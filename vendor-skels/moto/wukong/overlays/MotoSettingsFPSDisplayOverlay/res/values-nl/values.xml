@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Houd het sensorpictogram ingedrukt om de opname van je vingerafdruk te starten.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Nu kun je met je vingerafdruk ontgrendelen, inloggen en betalen.</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Raak de sensor onderaan het scherm aan</string>
+</resources>

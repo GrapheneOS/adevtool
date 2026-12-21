@@ -1,0 +1,12 @@
+canonical_name: "s61503"
+version: 370920800
+apns {
+  apn {
+    name: "Moov"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

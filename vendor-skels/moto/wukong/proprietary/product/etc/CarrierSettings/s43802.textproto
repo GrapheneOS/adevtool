@@ -1,0 +1,12 @@
+canonical_name: "s43802"
+version: 370920800
+apns {
+  apn {
+    name: "TM-Cell"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

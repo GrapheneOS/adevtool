@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="1" android:versionName="1.0" package="com.motorola.systemui.overlay.jp">
+    <overlay android:category="com.android.systemui.res.overlay" android:priority="2" android:targetPackage="com.android.systemui"/>
+    <application android:hasCode="false" android:label="vendor_systemui_overlay"/>
+</manifest>

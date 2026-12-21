@@ -1,0 +1,46 @@
+canonical_name: "s26803"
+version: 370920800
+apns {
+  apn {
+    name: "PortalOptimus"
+    value: ""
+    type: IA
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+  apn {
+    name: "Internet"
+    value: "umts"
+    type: DEFAULT
+    type: MMS
+    type: SUPL
+    type: DUN
+    authtype: 0
+    mmsc: "http://mmsc:10021/mmsc"
+    mmsc_proxy: "62.169.66.5"
+    mmsc_proxy_port: "8799"
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_editable: false
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    mtu: 1380
+    user_visible: false
+  }
+  apn {
+    name: "HOS"
+    value: "hos"
+    type: XCAP
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+}

@@ -1,0 +1,11 @@
+canonical_name: "s45409"
+version: 370920800
+apns {
+  apn {
+    name: "SCT"
+    value: "cmnet"
+    type: DEFAULT
+  }
+}
+configs {
+}

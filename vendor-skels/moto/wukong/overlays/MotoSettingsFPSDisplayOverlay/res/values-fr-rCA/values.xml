@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Maintenez votre doigt sur l’icône du capteur pour commencer à enregistrer votre empreinte digitale.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Vous pouvez maintenant déverrouiller votre téléphone, vous connecter et effectuer des paiements avec votre empreinte digitale</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">"Touchez le capteur au bas de l'écran"</string>
+</resources>

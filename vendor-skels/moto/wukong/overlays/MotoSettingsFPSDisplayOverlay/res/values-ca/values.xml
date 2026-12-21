@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">"Mantén premuda la icona del sensor per començar a enregistrar l'empremta dactilar."</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Ara ja pots desbloquejar el mòbil, iniciar la sessió i realitzar pagaments amb la teva empremta digital</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Toca el sensor que hi ha a la part inferior de la pantalla</string>
+</resources>

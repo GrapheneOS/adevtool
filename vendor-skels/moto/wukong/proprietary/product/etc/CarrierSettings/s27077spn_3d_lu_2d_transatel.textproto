@@ -1,0 +1,14 @@
+canonical_name: "s27077spn_3d_lu_2d_transatel"
+version: 370920800
+apns {
+  apn {
+    name: "netgprs.com"
+    value: "netgprs.com"
+    type: DEFAULT
+    type: SUPL
+    user: "tsl"
+    password: "tsl"
+  }
+}
+configs {
+}

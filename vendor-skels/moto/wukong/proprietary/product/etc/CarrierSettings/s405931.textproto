@@ -1,0 +1,13 @@
+canonical_name: "s405931"
+version: 370920800
+apns {
+  apn {
+    name: "Cheers"
+    value: "internet"
+    type: DEFAULT
+    type: SUPL
+    protocol: IPV4V6
+  }
+}
+configs {
+}

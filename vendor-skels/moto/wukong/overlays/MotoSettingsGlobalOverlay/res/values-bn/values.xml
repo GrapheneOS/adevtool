@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_title">সেন্সরটি খুঁজুন</string>
+    <string name="security_settings_fingerprint_enroll_introduction_title">আপনার আঙ্গুলের ছাপ দিয়ে আনলক করুন</string>
+    <string name="security_settings_fingerprint_enroll_repeat_title">দুর্দান্ত! চালিয়ে যান</string>
+    <string name="sound_settings">সাউন্ড ও ভাইব্রেশন</string>
+</resources>

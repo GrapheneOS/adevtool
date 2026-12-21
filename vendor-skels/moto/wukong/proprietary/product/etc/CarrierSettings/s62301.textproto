@@ -1,0 +1,12 @@
+canonical_name: "s62301"
+version: 370920800
+apns {
+  apn {
+    name: "CTP"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}

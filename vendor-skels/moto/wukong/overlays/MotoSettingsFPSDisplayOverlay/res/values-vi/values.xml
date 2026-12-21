@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_fingerprint_enroll_find_sensor_message">Chạm giữ biểu tượng cảm biến để bắt đầu ghi vân tay.</string>
+    <string name="security_settings_fingerprint_enroll_finish_message">Bây giờ bạn có thể mở khóa, đăng nhập và thanh toán bằng vân tay</string>
+    <string name="security_settings_fingerprint_enroll_touch_dialog_message">Chạm vào cảm ứng dưới cùng màn hình</string>
+</resources>

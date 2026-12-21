@@ -1,0 +1,105 @@
+canonical_name: "s23203gid1_3d_c5"
+version: 370920800
+apns {
+  apn {
+    name: "Internet"
+    value: "internet.t-mobile.at"
+    type: DEFAULT
+    type: SUPL
+    type: IA
+    user: "T"
+    password: "tm"
+    authtype: 1
+    protocol: IPV4V6
+    roaming_protocol: IP
+  }
+  apn {
+    name: "HOS"
+    value: "hos"
+    type: MMS
+    type: XCAP
+    user: "t-mobile"
+    password: "tm"
+    authtype: 1
+    mmsc: "http://mmsc.t-mobile.at/servlets/mms"
+    mmsc_proxy: "10.12.0.20"
+    mmsc_proxy_port: "80"
+    protocol: IPV4V6
+    roaming_protocol: IP
+    user_visible: false
+  }
+  apn {
+    name: "IMS"
+    value: "ims"
+    type: IMS
+    protocol: IPV4V6
+    roaming_protocol: IPV4V6
+    user_visible: false
+  }
+}
+configs {
+  config {
+    key: "allow_merging_rtt_calls_bool"
+    bool_value: false
+  }
+  config {
+    key: "force_home_network_bool"
+    bool_value: true
+  }
+  config {
+    key: "ignore_rtt_mode_setting_bool"
+    bool_value: true
+  }
+  config {
+    key: "maxImageHeight"
+    int_value: 1944
+  }
+  config {
+    key: "maxImageWidth"
+    int_value: 2592
+  }
+  config {
+    key: "moto_custom_config_string_data_stall_feature"
+    text_value: ""
+  }
+  config {
+    key: "moto_data_stall_check_count_int"
+    int_value: 30
+  }
+  config {
+    key: "moto_data_stall_config_string"
+    text_value: "rsrp=-108,sinr=-1,deop=false"
+  }
+  config {
+    key: "moto_net_improvement_args_str"
+    text_value: "endcIratPingpongRestrict=true"
+  }
+  config {
+    key: "moto_support_data_stall_detect_bool"
+    bool_value: true
+  }
+  config {
+    key: "recipientLimit"
+    int_value: 20
+  }
+  config {
+    key: "rtt_downgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_settings_visibility_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "rtt_upgrade_supported_bool"
+    bool_value: true
+  }
+  config {
+    key: "smsToMmsTextThreshold"
+    int_value: 6
+  }
+}

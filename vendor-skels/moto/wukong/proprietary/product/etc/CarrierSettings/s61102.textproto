@@ -1,0 +1,12 @@
+canonical_name: "s61102"
+version: 370920800
+apns {
+  apn {
+    name: "Sotelgui"
+    value: "default"
+    type: DEFAULT
+    type: SUPL
+  }
+}
+configs {
+}
