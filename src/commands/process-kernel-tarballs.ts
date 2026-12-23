@@ -11,7 +11,7 @@ import { assertDefined, compareStrings, updateMultiMap } from '../util/data'
 import { isDirectory, isFile, readFile } from '../util/fs'
 import { spawnGit } from '../util/git'
 import { log } from '../util/log'
-import { spawnAsyncNoOut } from '../util/process'
+import { spawnAsync, spawnAsyncNoOut } from '../util/process'
 
 interface KernelDir {
   targetName: string | null
@@ -148,31 +148,31 @@ export class ProcessKernelTarballs extends Command {
         await Promise.all(
           buildNumberMap.values().map(async dirs => {
             let sortedDirs = dirs.toSorted((a, b) => compareStrings(a.srcName, b.srcName))
-            let reference = sortedDirs[0]
             if (sortedDirs.length > 1) {
               log('checking for duplicates among ' + sortedDirs.map(e => e.srcName).join(', '))
-              await Promise.all(
-                sortedDirs.slice(1).map(async dir => {
-                  await assertDirsAreEqual(reference.dirPath, dir.dirPath)
-                  log(`${reference.osBuildId}: checked that ${reference.srcName} and ${dir.srcName} are the same`)
-                }),
-              )
             }
-            let targetNames = sortedDirs
-              .map(e => e.targetName)
-              .filter(e => e !== null)
-              .sort()
-            let dir: ReferenceKernelDir = {
-              dir: reference,
-              targetNames,
+            for (let equalDirs of await groupEqualDirs(sortedDirs)) {
+              let targetNames = equalDirs
+                .map(e => e.targetName)
+                .filter(e => e !== null)
+                .sort()
+              let dir: ReferenceKernelDir = {
+                dir: equalDirs[0],
+                targetNames,
+              }
+              referenceKernelDirs.push(dir)
             }
-            referenceKernelDirs.push(dir)
           }),
         )
       }),
     )
 
-    referenceKernelDirs.sort((a, b) => a.dir.buildNumber - b.dir.buildNumber || a.dir.sourceIdx - b.dir.sourceIdx)
+    referenceKernelDirs.sort(
+      (a, b) =>
+        a.dir.buildNumber - b.dir.buildNumber ||
+        a.dir.sourceIdx - b.dir.sourceIdx ||
+        compareStrings(a.dir.srcName, b.dir.srcName),
+    )
 
     log(
       chalk.bold('unique trees:') +
@@ -288,7 +288,29 @@ async function untar(srcPath: string, dstDir: string) {
   })
 }
 
-async function assertDirsAreEqual(dirA: string, dirB: string) {
+// Splits dirs into groups that have the same contents. Order of dirs is preserved.
+async function groupEqualDirs(dirs: KernelDir[]) {
+  let groups: KernelDir[][] = []
+  while (dirs.length > 0) {
+    let [reference, ...others] = dirs
+    let areEqual = await Promise.all(
+      others.map(async dir => {
+        let isEqual = await areDirsEqual(reference.dirPath, dir.dirPath)
+        let result = isEqual ? 'the same' : 'different'
+        log(`${reference.osBuildId}: checked that ${reference.srcName} and ${dir.srcName} are ${result}`)
+        return isEqual
+      }),
+    )
+    groups.push([reference, ...others.filter((_, idx) => areEqual[idx])])
+    dirs = others.filter((_, idx) => !areEqual[idx])
+  }
+  return groups
+}
+
+async function areDirsEqual(dirA: string, dirB: string) {
   // plain diff doesn't compare file permission bits, git diff does compare them
-  await spawnAsyncNoOut('git', ['diff', '--no-index', '--name-status', dirA, dirB])
+  let args = ['diff', '--no-index', '--no-renames', '--name-status', dirA, dirB]
+  // exit code is 1 when there are differences
+  let diff = await spawnAsync('git', args, undefined, undefined, [0, 1])
+  return diff.length === 0
 }
