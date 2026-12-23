@@ -1,0 +1,3 @@
+# Android fstab file for the persist partition in 16kb kernels
+# <src>                  <mnt_point>         <type>    <mnt_flags and options>                               <fs_mgr_flags>
+/data/vendor/copied/persist  /mnt/vendor/persist none      bind 	latemount

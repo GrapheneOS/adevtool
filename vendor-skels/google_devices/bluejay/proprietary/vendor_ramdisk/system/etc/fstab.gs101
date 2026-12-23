@@ -1,0 +1,22 @@
+# Android fstab file.
+#
+# The filesystem that contains the filesystem checker binary (typically /system) cannot
+# specify MF_CHECK, and must come before any filesystems that do specify MF_CHECK
+#
+#<src>                                                   <mnt_point>                 <type>  <mnt_flags and options>  <fs_mgr_flags>
+system                                                   /system                     ext4    noatime,ro             wait,slotselect,avb=vbmeta,logical,first_stage_mount,readahead_size_kb=128
+system_ext                                               /system_ext                 ext4    noatime,ro             wait,slotselect,avb=vbmeta,logical,first_stage_mount,readahead_size_kb=128
+product                                                  /product                    ext4    noatime,ro             wait,slotselect,avb=vbmeta,logical,first_stage_mount,readahead_size_kb=128
+vendor                                                   /vendor                     ext4    noatime,ro             wait,slotselect,avb=vbmeta,logical,first_stage_mount,readahead_size_kb=128
+vendor_dlkm                                              /vendor_dlkm                ext4    noatime,ro             wait,slotselect,avb=vbmeta,logical,first_stage_mount
+/dev/block/by-name/boot            /boot                       emmc    defaults                 slotselect,avb=vbmeta,first_stage_mount
+/dev/block/by-name/efs             /mnt/vendor/efs             ext4    defaults,noatime,rw      wait,check,formattable
+/dev/block/by-name/efs_backup      /mnt/vendor/efs_backup      ext4    defaults,noatime,rw      wait,check,formattable
+/dev/block/by-name/modem_userdata  /mnt/vendor/modem_userdata  ext4    defaults,noatime,rw      wait,check,formattable
+/dev/block/by-name/modem           /mnt/vendor/modem_img       ext4    noatime,ro,context=u:object_r:modem_img_file:s0    wait,slotselect
+/dev/block/by-name/misc            /misc                       emmc    defaults                 wait
+/dev/block/by-name/metadata                   /metadata                   ext4    noatime,nosuid,nodev,data=journal,commit=1    wait,check,formattable,first_stage_mount,metadata_csum
+/dev/block/by-name/pvmfw           /pvmfw                      emmc    defaults                 wait,slotselect,avb=vbmeta,first_stage_mount
+/dev/block/by-name/userdata        /data                       f2fs    noatime,nosuid,nodev,discard,reserve_root=32768,reserve_node=8192,resgid=1065,fsync_mode=nobarrier,inlinecrypt,atgc,checkpoint_merge    latemount,wait,check,quota,formattable,sysfs_path=/dev/sys/block/bootdevice,checkpoint=fs,reservedsize=128M,fileencryption=::inlinecrypt_optimized+wrappedkey_v0,metadata_encryption=:wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,fscompress,readahead_size_kb=128
+/dev/block/by-name/vbmeta          /vbmeta                     emmc    defaults                 slotselect,first_stage_mount
+/devices/platform/11110000.usb*                          auto                        vfat    defaults                 voldmanaged=usb:auto
