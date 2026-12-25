@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Exempt ImsStack from privacy (location) indicators -->
+    <string name="config_systemTelephonyPackage" translatable="false">com.android.imsstack</string>
+
     <bool name="config_Google_apps_can_have_special_access_to_accelerators">true</bool>
 
     <bool name="config_GoogleCamera_needs_seinfo_for_access_to_accelerators">true</bool>
