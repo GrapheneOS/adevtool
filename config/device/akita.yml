@@ -8,3 +8,8 @@ device:
     - G576D # 5G Sub 6GHz JP
 includes:
   - common/gen8pixel.yml
+
+filters:
+  file_exclusions:
+    match:
+      - vendor/lib64/libcurl.so

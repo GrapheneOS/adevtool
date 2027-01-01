@@ -10,6 +10,7 @@
     <integer name="setting_default_display_color_mode">0</integer> <!-- COLOR_MODE_NATURAL -->
 
     <string name="config_gnssPsdsType">samsung</string>
+    <bool name="config_gnssIonoProxySupported">true</bool>
 
     <bool name="config_usbPortSecuritySupported">true</bool>
 </resources>

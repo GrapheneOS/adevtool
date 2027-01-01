@@ -5,6 +5,8 @@ include vendor/adevtool/config/mk/google_devices/common/BoardConfig-armv9.mk
 
 include vendor/adevtool/config/mk/google_devices/common/BoardConfig-common-gs201-plus.mk
 
+BOARD_VENDOR_SEPOLICY_DIRS += vendor/adevtool/config/mk/google_devices/common/sepolicy/gnss_iono_proxy
+
 # system.img
 BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
 # persist.img

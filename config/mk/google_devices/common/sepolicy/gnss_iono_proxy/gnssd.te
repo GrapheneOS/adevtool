@@ -1,0 +1,1 @@
+get_prop(gnssd, gnss_iono_proxy_prop)
