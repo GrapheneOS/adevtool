@@ -382,7 +382,12 @@ function patchGpsXml(orig: string) {
 }
 
 function patchGpsCfg(orig: string) {
-  let extraLines = ['UseNtpForAiding=0']
+  let extraLines = [
+    'UseNtpForAiding=0',
+    // This controls prefetching DNS for the SUPL server on each network connection, including when
+    // we have SUPL disabled, in addition to caching it for supl.google.com.
+    'GlueLayer_IsSlpIpCachingEnable=0',
+  ]
   return (
     extraLines.join('\n') +
     '\n\n' +

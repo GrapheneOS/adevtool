@@ -3582,7 +3582,7 @@ proprietary/vendor/etc/future_vt_prediction_model.tflite: a15166f122081843a05ba0
 proprietary/vendor/etc/gnss: dir
 proprietary/vendor/etc/gnss/bypass.bin: e66451366ab220626f5c85f627a2847bbaf1d6bdab9d9bbfe7ebb7b41a331940
 proprietary/vendor/etc/gnss/ca.pem: 730fc9a6b512cf2782351b22f870f83cbf79bd51a1891f22edb3bb987a5f2422
-proprietary/vendor/etc/gnss/gps.cfg: f1dded53a85114ad5d1a26384dcc6509b84682044af2187c685e95801f564b61
+proprietary/vendor/etc/gnss/gps.cfg: 9003f2450de52ad4bac096437a169c50b4b643873224ba1e92abc91ef64ff872
 proprietary/vendor/etc/gnss/hash.bin: 0772419b65a8356cb7d6faf793214c77fcc19f38125649efccc063864e61fb87
 proprietary/vendor/etc/init: dir
 proprietary/vendor/etc/init.common.cfg: f4104573e29026ac335f03703e24242a304bd74cbb99f5d5848c9968901444fb

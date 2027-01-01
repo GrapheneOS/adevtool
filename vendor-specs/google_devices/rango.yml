@@ -3803,7 +3803,7 @@ proprietary/vendor/etc/fstab.zram.6g: c95836903adda8686c47db76c8aca64c52a45c74a6
 proprietary/vendor/etc/gnss: dir
 proprietary/vendor/etc/gnss/bypass.bin: e66451366ab220626f5c85f627a2847bbaf1d6bdab9d9bbfe7ebb7b41a331940
 proprietary/vendor/etc/gnss/ca.pem: 730fc9a6b512cf2782351b22f870f83cbf79bd51a1891f22edb3bb987a5f2422
-proprietary/vendor/etc/gnss/gps.cfg: 22dcfd0010caf0ff7c1acc54aa0659dc40a69c89da33b36fcb0886117574be20
+proprietary/vendor/etc/gnss/gps.cfg: aea34fa893875942af05bffbf09a8c86de0be771222b39d36a944f3d9e6cf2f1
 proprietary/vendor/etc/gnss/hash.bin: 0772419b65a8356cb7d6faf793214c77fcc19f38125649efccc063864e61fb87
 proprietary/vendor/etc/init: dir
 proprietary/vendor/etc/init.common.cfg: f4104573e29026ac335f03703e24242a304bd74cbb99f5d5848c9968901444fb

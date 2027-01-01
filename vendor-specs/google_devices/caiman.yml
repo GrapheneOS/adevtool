@@ -3722,7 +3722,7 @@ proprietary/vendor/etc/fstab.zumapro: 9f58784616d772692154024911db0f71aadc125703
 proprietary/vendor/etc/gnss: dir
 proprietary/vendor/etc/gnss/bypass.bin: e66451366ab220626f5c85f627a2847bbaf1d6bdab9d9bbfe7ebb7b41a331940
 proprietary/vendor/etc/gnss/ca.pem: 730fc9a6b512cf2782351b22f870f83cbf79bd51a1891f22edb3bb987a5f2422
-proprietary/vendor/etc/gnss/gps.cfg: 769ae56c8131c36c3fa8e7e56e2299e8edc0fd73623b12f35a18672a867db061
+proprietary/vendor/etc/gnss/gps.cfg: 000c817e430454f6bdad8f8018959e4f48f2009c0ca7adb40982bdb9e89a310b
 proprietary/vendor/etc/gnss/hash.bin: 0772419b65a8356cb7d6faf793214c77fcc19f38125649efccc063864e61fb87
 proprietary/vendor/etc/init: dir
 proprietary/vendor/etc/init.common.cfg: f4104573e29026ac335f03703e24242a304bd74cbb99f5d5848c9968901444fb
